@@ -9,9 +9,10 @@ export const EXTRA_LEGS: readonly RoadLeg[] = [
   {
     a: 'rio-gallegos',
     b: 'rio-grande',
-    // Our estimate: some five hours at the wheel, and two for the ferry and both borders.
-    hours: 7,
-    km: 380,
+    // 357 km and 4 h 28 at the wheel (ruta0.com, December 2026), plus our estimate of two
+    // hours for the ferry and both borders.
+    hours: 6.5,
+    km: 357,
     unpavedKm: 0,
     line: encodeLine([
       [-51.623, -69.218],
@@ -23,6 +24,6 @@ export const EXTRA_LEGS: readonly RoadLeg[] = [
       [-53.7858, -67.7019],
     ]),
     // Unknown on the Chilean side: marked at both ends only.
-    fuel: [0, 380],
+    fuel: [0, 357],
   },
 ];

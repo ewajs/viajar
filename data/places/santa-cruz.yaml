@@ -10,32 +10,30 @@
   access: paved
   car: helps
   about:
-    es: 'Ciudad sobre la costa sur del lago Argentino y base para el Parque Nacional Los Glaciares: el Perito Moreno queda a 80 km. Tiene aeropuerto y todos los servicios que faltan en el resto de la ruta.'
-    en: 'A town on the south shore of Lago Argentino and the base for Los Glaciares National Park: the Perito Moreno glacier is 80 km away. It has an airport and every service the rest of the road lacks.'
+    es: 'Ciudad sobre el lago Argentino, a 80 km del glaciar Perito Moreno y a 220 km de El Chaltén. Tiene aeropuerto internacional a 23 km del centro y es la base para el sur del Parque Nacional Los Glaciares.'
+    en: 'A town on Lago Argentino, 80 km from the Perito Moreno glacier and 220 km from El Chaltén. It has an international airport 23 km from the centre and is the base for the south of Los Glaciares National Park.'
   todo:
     es:
-      - 'Pasar un día entero en las pasarelas del glaciar Perito Moreno'
-      - 'Caminar la reserva Laguna Nimez, al borde del lago'
-      - 'Navegar a los glaciares desde Puerto Bandera, a 47 km'
-      - 'Visitar el Glaciarium para entender el hielo antes de verlo'
+      - 'Pasar el día en las pasarelas del glaciar Perito Moreno'
+      - 'Navegar por el lago Argentino desde Puerto Bandera'
+      - 'Manejar los 220 km de asfalto hasta El Chaltén para caminar al pie del Fitz Roy'
     en:
-      - 'Spend a whole day on the walkways at the Perito Moreno glacier'
-      - 'Walk the Laguna Nimez reserve, on the edge of the lake'
-      - 'Sail to the glaciers from Puerto Bandera, 47 km away'
-      - 'Visit the Glaciarium to understand the ice before seeing it'
+      - 'Spend the day on the Perito Moreno glacier walkways'
+      - 'Sail on Lago Argentino from Puerto Bandera'
+      - 'Drive the 220 km of paved road to El Chaltén to hike at the foot of Fitz Roy'
   tip:
-    es: 'En verano el aeropuerto recibe más de doce vuelos por día: reservá alojamiento con tiempo o andá en octubre o abril.'
-    en: 'In summer the airport gets more than twelve flights a day: book well ahead, or go in October or April.'
+    es: 'Casi todo lo que hay para ver queda a más de una hora del pueblo: el glaciar a 80 km y El Chaltén a 220. Pensá las noches con eso.'
+    en: 'Almost everything worth seeing is over an hour from town: the glacier at 80 km and El Chaltén at 220. Plan your nights around that.'
   photos:
     - 'Bahía Redonda - El Calafate.jpg'
   wikipedia: 'El Calafate'
   sources:
-    - { title: 'Wikipedia: El Calafate', url: 'https://es.wikipedia.org/wiki/El_Calafate' }
     - {
         title: 'Los Glaciares: horarios y cómo llegar (Parques Nacionales)',
         url: 'https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares/horarios-como-llegar-0',
       }
-  draft: true
+    - { title: 'El Calafate (InterPatagonia)', url: 'https://www.interpatagonia.com/elcalafate/' }
+    - { title: 'Wikipedia: El Calafate', url: 'https://es.wikipedia.org/wiki/El_Calafate' }
 
 - id: glaciar-perito-moreno
   province: santa-cruz
@@ -49,23 +47,23 @@
   access: paved
   car: helps
   about:
-    es: 'Un frente de hielo de unos 5 km que termina en el lago Argentino, visto desde pasarelas a pocos cientos de metros. Cada tanto se desprenden bloques y se escucha antes de verse.'
-    en: 'An ice front about 5 km wide ending in Lago Argentino, seen from walkways a few hundred metres away. Blocks break off now and then, and you hear them before you see them.'
+    es: 'Glaciar que llega hasta el lago Argentino, a 80 km de El Calafate por la ruta provincial 11. Se recorre por pasarelas a distintas alturas, y el derrumbe de bloques de hielo es lo que todos esperan.'
+    en: 'A glacier that reaches Lago Argentino, 80 km from El Calafate along provincial route 11. You walk it on boardwalks at different heights, and everyone waits for blocks of ice to collapse.'
   todo:
     es:
-      - 'Recorrer las pasarelas sin apuro y esperar un desprendimiento'
-      - 'Navegar frente a la pared de hielo'
-      - 'Caminar sobre el glaciar con guía y grampones'
+      - 'Recorrer las pasarelas y esperar un derrumbe'
+      - 'Navegar frente a la pared de hielo en catamarán'
+      - 'Caminar sobre el hielo del glaciar en una excursión'
     en:
-      - 'Walk the boardwalks slowly and wait for a calving'
-      - 'Take a boat along the ice wall'
-      - 'Walk on the glacier with a guide and crampons'
+      - 'Walk the boardwalks and wait for a collapse'
+      - 'Take a catamaran along the ice wall'
+      - 'Walk on the glacier ice on an excursion'
   tip:
-    es: 'Son 80 km de asfalto desde El Calafate. Llegá a la apertura o después de las 15: al mediodía coinciden todos los micros.'
-    en: 'It is 80 km of paved road from El Calafate. Arrive at opening time or after 3 pm: every coach is there at noon.'
+    es: 'Calculá un día completo: son unas 1 h 30 de viaje en cada sentido y las pasarelas piden tiempo.'
+    en: 'Plan a full day: it is about 1 h 30 each way and the walkways take time.'
   notes:
-    - es: 'El corredor al glaciar abre de 8 a 18 del 1 de septiembre al 30 de abril y de 9 a 16 del 1 de mayo al 31 de agosto. Se cobra entrada en la portada.'
-      en: 'The road to the glacier opens 8 am to 6 pm from 1 September to 30 April, and 9 am to 4 pm from 1 May to 31 August. There is an entry fee at the gate.'
+    - es: 'El corredor al glaciar abre de 8 a 18 del 1 de septiembre al 30 de abril y de 9 a 16 del 1 de mayo al 31 de agosto; se puede quedar hasta las 20 en el primer período y hasta las 18 en el segundo. Hay cobro de acceso.'
+      en: 'The road to the glacier opens 8 am to 6 pm from 1 September to 30 April and 9 am to 4 pm from 1 May to 31 August; you may stay until 8 pm in the first period and 6 pm in the second. There is an entry fee.'
       checked: '2026-12-24'
       url: https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares/horarios-como-llegar-0
   photos:
@@ -78,10 +76,13 @@
         url: 'https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares/horarios-como-llegar-0',
       }
     - {
+        title: 'Glaciar Perito Moreno (argentina.travel)',
+        url: 'https://www.argentina.travel/actividades/glaciar-perito-moreno',
+      }
+    - {
         title: 'Wikipedia: Glaciar Perito Moreno',
         url: 'https://es.wikipedia.org/wiki/Glaciar_Perito_Moreno',
       }
-  draft: true
 
 - id: el-chalten
   province: santa-cruz
@@ -95,40 +96,52 @@
   access: paved
   car: helps
   about:
-    es: 'Pueblo fundado en 1985 al pie del Fitz Roy, dentro del Parque Nacional Los Glaciares. Los senderos salen de la última cuadra: no hace falta auto para caminar hasta las lagunas.'
-    en: 'A village founded in 1985 at the foot of Fitz Roy, inside Los Glaciares National Park. The trails start at the last street: no car is needed to walk to the lagoons.'
+    es: 'Pueblo al pie del Fitz Roy, dentro del Parque Nacional Los Glaciares, conocido como la capital del trekking. Está a 220 km de El Calafate por ruta asfaltada y los senderos principales salen del propio pueblo.'
+    en: 'A village at the foot of Fitz Roy, inside Los Glaciares National Park, known as the trekking capital. It is 220 km from El Calafate on a paved road and the main trails start from the village itself.'
   todo:
     es:
       - 'Caminar a la Laguna de los Tres: unos 25 km ida y vuelta, 8 a 9 horas'
-      - 'Ir a la Laguna Torre o, más corto, a la Laguna Capri'
-      - 'Manejar hasta el Lago del Desierto el día que las piernas piden descanso'
+      - 'Ir a la Laguna Torre: 18 km ida y vuelta, 7 a 8 horas'
+      - 'Hacer la Laguna Capri, un trekking fácil de 4 a 5 horas'
+      - 'Manejar hasta el Lago del Desierto'
     en:
       - 'Hike to Laguna de los Tres: about 25 km return, 8 to 9 hours'
-      - 'Walk to Laguna Torre or, shorter, to Laguna Capri'
-      - 'Drive to Lago del Desierto on the day your legs ask for a rest'
+      - 'Walk to Laguna Torre: 18 km return, 7 to 8 hours'
+      - 'Do Laguna Capri, an easy 4 to 5 hour trek'
+      - 'Drive to Lago del Desierto'
   tip:
-    es: 'Dejá días de sobra: el Fitz Roy pasa jornadas enteras tapado. Cargá nafta al llegar, hay una sola estación a 1,2 km del pueblo.'
-    en: 'Leave spare days: Fitz Roy spends whole days in cloud. Fill up when you arrive, there is one petrol station, 1.2 km from the village.'
+    es: 'Cargá nafta antes de salir hacia el Lago del Desierto: la única estación está a 1,2 km del pueblo, hacia la estepa, y no hay otra en el camino.'
+    en: 'Fill up before heading to Lago del Desierto: the only petrol station is 1.2 km from the village, towards the steppe, and there is none on the road.'
   notes:
-    - es: 'Los senderos son pagos: la entrada al parque se compra en ventaweb.apn.gob.ar y se muestra en el portal. De mayo a septiembre además hay que registrarse en el centro de visitantes.'
-      en: 'The trails have a fee: buy the park pass at ventaweb.apn.gob.ar and show it at the gate. From May to September you must also register at the visitor centre.'
+    - es: 'Los senderos tienen entrada: el pase del parque se compra online en ventaweb.apn.gob.ar. De mayo a septiembre hay que registrarse antes de salir en el centro de visitantes del parque.'
+      en: 'The trails have a fee: buy the park pass online at ventaweb.apn.gob.ar. From May to September you must register at the park visitor centre before setting off.'
       checked: '2026-12-24'
-      url: https://elchalten.com/v4/es/laguna-de-los-tres-el-chalten.php
+      url: https://elchalten.com/v4/en/laguna-de-los-tres-trek-el-chalten.php
   photos:
     - 'Argentina 2015-11-20 (24095278854).jpg'
     - 'Argentina 2015-11-19 (24344594979).jpg'
   wikipedia: 'El Chaltén'
   sources:
-    - { title: 'Wikipedia: El Chaltén', url: 'https://es.wikipedia.org/wiki/El_Chalt%C3%A9n' }
     - {
         title: 'Laguna de los Tres (elchalten.com)',
-        url: 'https://elchalten.com/v4/es/laguna-de-los-tres-el-chalten.php',
+        url: 'https://elchalten.com/v4/en/laguna-de-los-tres-trek-el-chalten.php',
+      }
+    - {
+        title: 'Laguna Torre (elchalten.com)',
+        url: 'https://elchalten.com/v4/en/laguna-torre-trek-el-chalten.php',
       }
     - {
         title: 'Driving around El Chaltén (elchalten.com)',
         url: 'https://elchalten.com/v4/en/car-rides-in-el-chalten.php',
       }
-  draft: true
+    - {
+        title: 'El Chaltén (argentina.travel)',
+        url: 'https://www.argentina.travel/actividades/el-chalten',
+      }
+    - {
+        title: 'Los Glaciares: horarios y cómo llegar (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares/horarios-como-llegar-0',
+      }
 
 - id: lago-del-desierto
   province: santa-cruz
@@ -142,20 +155,25 @@
   access: gravel
   car: needed
   about:
-    es: 'Lago angosto de 10 km entre bosque y glaciares, al final de la ruta provincial 41. El camino desde El Chaltén, 37 km de ripio junto al río de las Vueltas, es la mitad del paseo.'
-    en: 'A narrow 10 km lake between forest and glaciers, at the end of provincial route 41. The road from El Chaltén, 37 km of gravel along the Río de las Vueltas, is half the outing.'
+    es: 'Lago al norte de El Chaltén, entre bosques de lenga y ñire, al final de la ruta provincial 41. El camino son 37 km de ripio junto al río de las Vueltas.'
+    en: 'A lake north of El Chaltén, between lenga and ñire forest, at the end of provincial route 41. The road is 37 km of gravel along the Río de las Vueltas.'
   todo:
     es:
-      - 'Manejar despacio y parar en los puentes sobre los ríos de deshielo'
-      - 'Caminar por la costa desde la punta sur'
-      - 'Tomar una excursión en lancha o kayak por el lago'
+      - 'Manejar los 37 km de ripio sin apuro'
+      - 'Navegar el lago en catamarán'
+      - 'Caminar a un mirador y al glaciar Huemul'
     en:
-      - 'Drive slowly and stop at the bridges over the meltwater rivers'
-      - 'Walk along the shore from the southern end'
-      - 'Take a boat or kayak trip on the lake'
+      - 'Drive the 37 km of gravel slowly'
+      - 'Sail the lake on a catamaran'
+      - 'Hike to a viewpoint and the Huemul glacier'
   tip:
-    es: 'No hay nafta ni paradores en todo el camino. Abrí las puertas del auto agarrándolas: las ráfagas las arrancan.'
-    en: 'There is no fuel or roadside stop on the whole road. Hold the car doors when you open them: gusts tear them off.'
+    es: 'No hay nafta ni paradores entre el pueblo y el lago: cargá antes en la YPF de El Chaltén.'
+    en: 'There is no fuel or roadside stop between the village and the lake: fill up first at the YPF in El Chaltén.'
+  notes:
+    - es: 'Con lluvias fuertes o deshielo, el camino de ripio puede cortarse en algunos tramos: consultá el parte provincial antes de salir. Con manejo lento alcanza un auto común.'
+      en: 'In heavy rain or snowmelt the gravel road can be cut in places: check the provincial road report before leaving. A regular car will do if you drive slowly.'
+      checked: '2026-12-24'
+      url: https://elchalten.com/v4/en/car-rides-in-el-chalten.php
   photos:
     - 'Fitz Roy- Lago del Desierto.JPG'
     - 'Laguna del Desierto (1).jpg'
@@ -166,10 +184,13 @@
         url: 'https://elchalten.com/v4/en/car-rides-in-el-chalten.php',
       }
     - {
+        title: 'Lago del Desierto (argentina.travel)',
+        url: 'https://www.argentina.travel/en/activities/lago-del-desierto',
+      }
+    - {
         title: 'Wikipedia: Lago del Desierto',
         url: 'https://es.wikipedia.org/wiki/Lago_del_Desierto',
       }
-  draft: true
 
 - id: parque-nacional-perito-moreno
   province: santa-cruz
@@ -184,23 +205,21 @@
   car: needed
   closedMonths: [5, 6, 7, 8, 9]
   about:
-    es: 'Lagos de montaña, estepa con guanacos y cóndores, y casi nadie: no tiene nada que ver con el glaciar del mismo nombre. Queda tan lejos de todo que se duerme adentro, en refugios o carpa.'
-    en: 'Mountain lakes, steppe with guanacos and condors, and almost nobody: it has nothing to do with the glacier of the same name. It is so far from everything that you sleep inside, in huts or a tent.'
+    es: 'Parque nacional de lagos y montañas en el oeste de Santa Cruz, sin relación con el glaciar del mismo nombre. Se llega por unos 220 km desde Gobernador Gregores, 90 de ripio, y se duerme adentro: hay refugios, domos y parcelas de acampe.'
+    en: 'A national park of lakes and mountains in western Santa Cruz, unrelated to the glacier of the same name. You get there by about 220 km from Gobernador Gregores, 90 of them gravel, and you sleep inside: there are huts, domes and camping plots.'
   todo:
     es:
-      - 'Registrarse en el centro operativo Onelli al llegar'
-      - 'Caminar la península del lago Belgrano entre guanacos'
-      - 'Dormir en un refugio con reserva previa'
+      - 'Registrarte en el centro operativo Clemente Onelli al llegar'
+      - 'Reservar antes un refugio, un domo o una parcela de acampe'
     en:
-      - 'Register at the Onelli ranger centre on arrival'
-      - 'Walk the Lago Belgrano peninsula among guanacos'
-      - 'Sleep in a hut, booked ahead'
+      - 'Register at the Clemente Onelli ranger centre on arrival'
+      - 'Book a hut, a dome or a camping plot beforehand'
   tip:
-    es: 'Son unos 220 km desde Gobernador Gregores, 90 de ripio, sin colectivos ni nafta: salí con el tanque lleno y comida para todos los días. El viento pasa seguido los 100 km/h.'
-    en: 'It is about 220 km from Gobernador Gregores, 90 of them gravel, with no bus and no fuel: leave with a full tank and food for every day. The wind often tops 100 km/h.'
+    es: 'Desde Gobernador Gregores son unos 220 km y desde Perito Moreno unos 320: chequeá el estado de las rutas antes de salir y llegá con luz al refugio o a la parcela que reservaste.'
+    en: 'It is about 220 km from Gobernador Gregores and about 320 from Perito Moreno: check the road status before leaving and reach your hut or plot while there is still daylight.'
   notes:
-    - es: 'Abre del 1 de octubre al 30 de abril, según el estado de los caminos. El registro en Onelli es obligatorio, de 9 a 19, y refugios, domos y parcelas se reservan antes.'
-      en: 'Open from 1 October to 30 April, depending on the roads. Registering at Onelli is mandatory, 9 am to 7 pm, and huts, domes and pitches are booked beforehand.'
+    - es: 'Abre del 1 de octubre al 30 de abril y las fechas pueden cambiar según el estado de los caminos. El registro en Onelli es obligatorio, de 9 a 19; refugios, domos y parcelas se reservan antes por correo.'
+      en: 'Open from 1 October to 30 April, and dates can change with road conditions. Registering at Onelli is mandatory, 9 am to 7 pm; huts, domes and plots are booked beforehand by email.'
       checked: '2026-12-24'
       url: https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-perito-moreno/planea-tu-visita
   wikipedia: 'Parque nacional Perito Moreno'
@@ -217,7 +236,6 @@
         title: 'Wikipedia: Parque nacional Perito Moreno',
         url: 'https://es.wikipedia.org/wiki/Parque_nacional_Perito_Moreno',
       }
-  draft: true
 
 - id: los-antiguos
   province: santa-cruz
@@ -231,26 +249,36 @@
   access: paved
   car: needed
   about:
-    es: 'Pueblo de chacras sobre el lago Buenos Aires, con un microclima que da cerezas en plena Patagonia. Es la base cómoda para la Cueva de las Manos y el Parque Patagonia.'
-    en: 'A village of orchards on Lago Buenos Aires, with a microclimate that grows cherries in the middle of Patagonia. It is the comfortable base for Cueva de las Manos and Parque Patagonia.'
+    es: 'Pueblo de chacras a orillas del lago Buenos Aires, cuyo microclima permite cultivar cerezas, la zona más austral del país para eso. Queda a 58 km de Perito Moreno por la ruta provincial 43 y frente a Chile Chico, del otro lado del lago.'
+    en: 'A village of farms on the shore of Lago Buenos Aires, whose microclimate allows cherry growing, the southernmost area in the country for it. It is 58 km from Perito Moreno along provincial route 43, facing Chile Chico across the lake.'
   todo:
     es:
-      - 'Cosechar cerezas en una chacra, en verano'
-      - 'Subir a los miradores sobre el lago'
-      - 'Tomar el camino del monte Zeballos hacia el sur'
+      - 'Visitar una chacra para probar cerezas, frutas finas y dulces caseros'
+      - 'Ir a la Fiesta Nacional de la Cereza, en enero'
     en:
-      - 'Pick cherries at an orchard, in summer'
-      - 'Go up to the viewpoints over the lake'
-      - 'Take the Monte Zeballos road south'
+      - 'Visit a farm to taste cherries, soft fruit and homemade preserves'
+      - 'Go to the National Cherry Festival, in January'
   tip:
-    es: 'En enero es la fiesta de la cereza y el pueblo se llena. Perito Moreno, sobre la ruta 40, queda a 57 km de asfalto.'
-    en: 'The cherry festival is in January and the village fills up. Perito Moreno, on route 40, is 57 km away on a paved road.'
+    es: 'Los cerezos florecen en octubre y la cosecha va de noviembre a febrero: fuera de esos meses no hay fruta fresca.'
+    en: 'The cherry trees blossom in October and the harvest runs from November to February: outside those months there is no fresh fruit.'
+  notes:
+    - es: 'La 36.ª Fiesta Nacional de la Cereza tiene noches de escenario el 8 y el 9 de enero de 2027, y jineteada del 8 al 10, a orillas del lago Buenos Aires.'
+      en: 'The 36th National Cherry Festival has its stage nights on 8 and 9 January 2027, with a rodeo from the 8th to the 10th, on the shore of Lago Buenos Aires.'
+      checked: '2026-12-24'
+      url: https://www.interpatagonia.com/noticias/2026/11/06/154-la-fiesta-nacional-de-la-cereza-ya-tiene-grilla-musica-el-8-y-9-de-enero-y-jineteada-hasta-el-10
   photos:
     - 'Los Antiguos.JPG'
   wikipedia: 'Los Antiguos'
   sources:
+    - {
+        title: 'Fiesta Nacional de la Cereza y Los Antiguos (InterPatagonia)',
+        url: 'https://www.interpatagonia.com/losantiguos/fiesta-nacional-cereza.html',
+      }
+    - {
+        title: 'La Fiesta Nacional de la Cereza ya tiene grilla (InterPatagonia, 2026)',
+        url: 'https://www.interpatagonia.com/noticias/2026/11/06/154-la-fiesta-nacional-de-la-cereza-ya-tiene-grilla-musica-el-8-y-9-de-enero-y-jineteada-hasta-el-10',
+      }
     - { title: 'Wikipedia: Los Antiguos', url: 'https://es.wikipedia.org/wiki/Los_Antiguos' }
-  draft: true
 
 - id: cueva-de-las-manos
   province: santa-cruz
@@ -264,23 +292,21 @@
   access: gravel
   car: needed
   about:
-    es: 'Cientos de manos pintadas en negativo y escenas de caza de guanacos sobre los paredones del cañón del río Pinturas; las más antiguas tienen unos 9.300 años. Es Patrimonio Mundial desde 1999.'
-    en: 'Hundreds of stencilled hands and guanaco hunting scenes on the walls of the Río Pinturas canyon; the oldest are about 9,300 years old. A World Heritage Site since 1999.'
+    es: 'Manos en negativo, hechas soplando pigmento por huesos huecos, y escenas de caza de guanacos sobre las paredes del cañón del río Pinturas; hay pinturas de hace más de 9.000 años. Es Patrimonio Mundial de la UNESCO desde 1999.'
+    en: 'Negative hand stencils, made by blowing pigment through hollow bones, and guanaco hunting scenes on the walls of the Río Pinturas canyon; some paintings are over 9,000 years old. It has been a UNESCO World Heritage Site since 1999.'
   todo:
     es:
-      - 'Hacer la visita guiada por la pasarela, 1,5 km'
-      - 'Pasar antes por el centro de interpretación'
-      - 'Asomarse al cañón desde el borde'
+      - 'Hacer la visita guiada por la pasarela de 1,5 km'
+      - 'Empezar por el centro de interpretación'
     en:
-      - 'Take the guided visit along the walkway, 1.5 km'
-      - 'Stop at the interpretation centre first'
-      - 'Look into the canyon from the rim'
+      - 'Take the guided visit along the 1.5 km walkway'
+      - 'Start at the interpretation centre'
   tip:
-    es: 'El desvío sale de la ruta 40 unos 90 km al sur de Perito Moreno y tiene 29 km de ripio. Calculá el día entero desde Los Antiguos.'
-    en: 'The turn-off leaves route 40 about 90 km south of Perito Moreno and has 29 km of gravel. Allow the whole day from Los Antiguos.'
+    es: 'El acceso sale de la ruta 40 unos 90 km al sur de Perito Moreno y son 29 km de ripio; desde Los Antiguos son unos 180 km de ida, así que calculá el día entero.'
+    en: 'The turn-off leaves route 40 about 90 km south of Perito Moreno and is 29 km of gravel; from Los Antiguos it is about 180 km each way, so allow the whole day.'
   notes:
-    - es: 'Los portales Cañadón Pinturas y Cueva de las Manos tienen un arancel único de $10.000, gratis para residentes de Santa Cruz, jubilados y menores de 12. Se paga con tarjeta o transferencia.'
-      en: 'The Cañadón Pinturas and Cueva de las Manos gates share one fee of AR$10,000, free for Santa Cruz residents, pensioners and under-12s. Pay by card or transfer.'
+    - es: 'Los portales Cañadón Pinturas y Cueva de las Manos tienen un arancel único de $10.000, gratis para residentes de Santa Cruz, jubilados y menores de 12. Se paga con tarjeta o transferencia en los centros de informes.'
+      en: 'The Cañadón Pinturas and Cueva de las Manos gates share one fee of AR$10,000, free for Santa Cruz residents, pensioners and under-12s. Pay by card or transfer at the information centres.'
       checked: '2026-12-24'
       url: https://parquepatagoniaargentina.org/planifica-tu-visita.html
   photos:
@@ -288,18 +314,17 @@
   wikipedia: 'Cueva de las Manos'
   sources:
     - {
-        title: 'Wikipedia: Cueva de las Manos',
-        url: 'https://es.wikipedia.org/wiki/Cueva_de_las_Manos',
-      }
-    - {
-        title: 'Cómo llegar a la Cueva de las Manos (Meteored, 2024)',
+        title: 'Cómo llegar a la Cueva de las Manos (Meteored)',
         url: 'https://www.meteored.com.ar/noticias/actualidad/como-llegar-a-la-cueva-de-las-manos-santa-cruz.html',
       }
     - {
         title: 'Planificá tu visita (Parque Patagonia)',
         url: 'https://parquepatagoniaargentina.org/planifica-tu-visita.html',
       }
-  draft: true
+    - {
+        title: 'Wikipedia: Cueva de las Manos',
+        url: 'https://es.wikipedia.org/wiki/Cueva_de_las_Manos',
+      }
 
 - id: parque-patagonia
   province: santa-cruz
@@ -313,20 +338,22 @@
   access: gravel
   car: needed
   about:
-    es: 'Estepa, mesetas y cañadones de colores sobre la ruta 40, 54 km al sur de Perito Moreno, con más de 80 km de senderos y campings. Hay guanacos, choiques y cóndores, y pumas para quien tenga suerte.'
-    en: 'Steppe, plateaus and coloured canyons on route 40, 54 km south of Perito Moreno, with more than 80 km of trails and campsites. There are guanacos, rheas and condors, and pumas for the lucky.'
+    es: 'Parque en la estepa sobre la ruta 40, a 54 km al sur de Perito Moreno, con más de 80 km de senderos entre cañadones y mesetas de colores. Tiene campings, un centro de interpretación con planetario y un observatorio de estrellas de uso libre.'
+    en: 'A steppe park on route 40, 54 km south of Perito Moreno, with over 80 km of trails among coloured canyons and plateaus. It has campsites, an interpretation centre with a planetarium and a free-access stargazing observatory.'
   todo:
     es:
       - 'Caminar uno de los senderos del cañadón'
-      - 'Acampar y mirar el cielo desde el observatorio'
+      - 'Acampar en La Señalada o El Mollar'
+      - 'Mirar las estrellas desde el observatorio'
       - 'Visitar el centro de interpretación y planetario'
     en:
       - 'Walk one of the canyon trails'
-      - 'Camp and watch the sky from the observatory'
+      - 'Camp at La Señalada or El Mollar'
+      - 'Watch the stars from the observatory'
       - 'Visit the interpretation centre and planetarium'
   tip:
-    es: 'No se puede hacer fuego: llevá calentador. Cargá nafta, agua y comida en Perito Moreno, adentro casi no hay servicios.'
-    en: 'Fires are not allowed: bring a stove. Get fuel, water and food in Perito Moreno, there are hardly any services inside.'
+    es: 'No se puede hacer fuego: llevá calentador y gas. Los servicios son limitados y todo el alojamiento se reserva antes, así que cargá combustible, agua y comida; el agua del río del cañadón no es potable.'
+    en: 'Fires are not allowed: bring a stove and gas. Services are limited and all lodging is booked ahead, so bring fuel, water and food; the canyon river water is not drinkable.'
   wikipedia: 'Parque nacional Patagonia (Argentina)'
   sources:
     - { title: 'Parque Patagonia Argentina', url: 'https://parquepatagoniaargentina.org/' }
@@ -334,7 +361,6 @@
         title: 'Patagonia Park kicks off the season (Noticias Ambientales, 2025)',
         url: 'https://noticiasambientales.com/tourism/patagonia-park-kicks-off-the-season-camping-ecotourism-and-tips-to-discover-one-of-the-countrys-wildest-landscapes/',
       }
-  draft: true
 
 - id: puerto-deseado
   province: santa-cruz
@@ -348,31 +374,38 @@
   access: paved
   car: helps
   about:
-    es: 'Puerto pesquero sobre una ría de 42 km donde el mar entra entre paredones de roca, con toninas overas, cormoranes y lobos marinos a minutos del muelle. Pocos se desvían los 126 km desde la ruta 3, y es un error.'
-    en: 'A fishing port on a 42 km estuary where the sea runs in between rock walls, with Commerson dolphins, cormorants and sea lions minutes from the pier. Few people take the 126 km detour from route 3, and that is a mistake.'
+    es: 'Puerto sobre una ría que se abre al Atlántico, a 126 km de la ruta 3 por la ruta nacional 281. Desde acá se navega a las colonias de cormoranes y las loberías de la costa, y a la isla Pingüino.'
+    en: 'A port on an estuary that opens onto the Atlantic, 126 km from route 3 along national route 281. From here you sail to the cormorant colonies and sea lion sites on the coast, and to Isla Pingüino.'
   todo:
     es:
-      - 'Navegar la ría para ver toninas overas y colonias de aves'
-      - 'Ir en lancha a la isla Pingüino'
-      - 'Visitar el museo de la vieja estación del ferrocarril'
+      - 'Navegar la ría para ver la fauna de la costa'
+      - 'Ir en barco a la isla Pingüino'
+      - 'Visitar el museo del tren, en la antigua estación'
     en:
-      - 'Sail the estuary to see Commerson dolphins and bird colonies'
+      - 'Sail the estuary to see the coastal wildlife'
       - 'Take the boat to Isla Pingüino'
-      - 'Visit the museum in the old railway station'
+      - 'Visit the railway museum, in the old station'
   tip:
-    es: 'Las salidas dependen del viento y la marea: quedate dos noches para tener una segunda oportunidad.'
-    en: 'Boat trips depend on wind and tide: stay two nights to get a second chance.'
+    es: 'Quedate dos noches: si el viento o el mar no dejan navegar, tenés una segunda oportunidad.'
+    en: 'Stay two nights: if wind or sea stop the boats, you get a second chance.'
   photos:
     - 'Puerto Deseado Ciudad.jpg'
     - 'Desemboca ria deseado.jpg'
   wikipedia: 'Puerto Deseado'
   sources:
-    - { title: 'Wikipedia: Puerto Deseado', url: 'https://es.wikipedia.org/wiki/Puerto_Deseado' }
     - {
         title: 'Isla Pingüino: horarios y cómo llegar (Parques Nacionales)',
         url: 'https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-interjurisdiccional-marino-isla-pinguino/horarios-como',
       }
-  draft: true
+    - {
+        title: 'Puerto Deseado (argentina.travel)',
+        url: 'https://www.argentina.travel/actividades/puerto-deseado',
+      }
+    - {
+        title: 'Puerto Deseado (InterPatagonia)',
+        url: 'https://www.interpatagonia.com/puertodeseado/',
+      }
+    - { title: 'Wikipedia: Puerto Deseado', url: 'https://es.wikipedia.org/wiki/Puerto_Deseado' }
 
 - id: isla-pinguino
   province: santa-cruz
@@ -387,23 +420,21 @@
   tour: { from: puerto-deseado, hours: 6 }
   car: 'no'
   about:
-    es: 'Isla con un faro viejo donde anidan pingüinos de penacho amarillo, los de cejas amarillas y ojos rojos, junto a miles de pingüinos de Magallanes. Según Parques Nacionales es la única colonia de esa especie en el continente que se puede visitar.'
-    en: 'An island with an old lighthouse where southern rockhopper penguins, the ones with yellow brows and red eyes, nest beside thousands of Magellanic penguins. According to the national parks service it is the only colony of the species on the continent open to visitors.'
+    es: 'Isla con un faro viejo de la Armada entre las ruinas de una fábrica de grasa de lobos marinos, donde vive una colonia de pingüinos de penacho amarillo. Según Parques Nacionales es la única de esa especie en el continente que se puede visitar.'
+    en: 'An island with an old Navy lighthouse among the ruins of a sea lion fat factory, home to a colony of rockhopper penguins. According to the national parks service it is the only colony of the species on the continent open to visitors.'
   todo:
     es:
-      - 'Desembarcar y caminar entre los nidos con el guía'
-      - 'Buscar lobos y elefantes marinos en la playa'
-      - 'Mirar toninas overas desde la lancha'
+      - 'Desembarcar y caminar con el guía'
+      - 'Mirar las colonias de lobos y elefantes marinos'
     en:
-      - 'Land and walk among the nests with the guide'
-      - 'Look for sea lions and elephant seals on the beach'
-      - 'Watch Commerson dolphins from the boat'
+      - 'Land and walk with the guide'
+      - 'Watch the sea lion and elephant seal colonies'
   tip:
-    es: 'El primer tramo de la navegación se mueve bastante y arriba se camina sobre piedras sueltas. Llevá abrigo aunque sea enero.'
-    en: 'The first stretch of the crossing is rough, and on the island you walk on loose stones. Bring warm clothes even in January.'
+    es: 'El primer tramo del viaje en barco es agitado y en la isla se camina sobre piedras desparejas: llevá abrigo, campera cerrada y calzado firme.'
+    en: 'The first stretch of the boat trip is rough and on the island you walk on uneven stones: bring warm clothes, a closed jacket and sturdy shoes.'
   notes:
-    - es: 'Solo se llega con las excursiones náuticas habilitadas, que salen de Puerto Deseado. Los pingüinos de penacho amarillo están de octubre a abril.'
-      en: 'It can only be reached on the authorised boat trips from Puerto Deseado. The rockhopper penguins are there from October to April.'
+    - es: 'Solo se llega con las excursiones náuticas habilitadas desde Puerto Deseado, de tres prestadores. Las fuentes no coinciden en cuánto dura: una dice todo el día, otra media jornada; confirmalo con el prestador.'
+      en: 'You can only get there on the authorised boat excursions from Puerto Deseado, run by three operators. Sources disagree on how long it takes: one says all day, another half a day; confirm with the operator.'
       checked: '2026-12-24'
       url: https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-interjurisdiccional-marino-isla-pinguino/horarios-como
   photos:
@@ -412,7 +443,7 @@
   wikipedia: 'Parque interjurisdiccional marino Isla Pingüino'
   sources:
     - {
-        title: 'Parque Interjurisdiccional Marino Isla Pingüino (Parques Nacionales)',
+        title: 'Isla Pingüino (Parques Nacionales)',
         url: 'https://www.argentina.gob.ar/node/152988',
       }
     - {
@@ -423,7 +454,6 @@
         title: 'Navegación a la isla Pingüino (Welcome Argentina)',
         url: 'https://www.welcomeargentina.com/puertodeseado/isla-pinguino.html',
       }
-    - { title: 'Wikipedia: Puerto Deseado', url: 'https://es.wikipedia.org/wiki/Puerto_Deseado' }
   draft: true
 
 - id: bosques-petrificados
@@ -438,21 +468,21 @@
   access: gravel
   car: needed
   about:
-    es: 'Troncos de araucarias de hace unos 150 millones de años, convertidos en piedra y tirados en una estepa sin un solo árbol vivo. El cerro Madre e Hija, un volcán apagado, cierra el paisaje.'
-    en: 'Araucaria trunks about 150 million years old, turned to stone and lying on a steppe without a single living tree. Cerro Madre e Hija, an extinct volcano, closes the view.'
+    es: 'Troncos fosilizados de bosques de hace unos 150 millones de años, tirados en la estepa. El cerro Madre e Hija, un volcán extinto cubierto de lava, se ve desde el sitio.'
+    en: 'Fossilised trunks from forests about 150 million years old, lying on the steppe. Cerro Madre e Hija, an extinct volcano capped with lava, is visible from the site.'
   todo:
     es:
-      - 'Caminar el sendero paleontológico, 2 km'
-      - 'Ver la sala de visitantes de la seccional'
+      - 'Caminar el sendero de 2 km entre las araucarias petrificadas'
+      - 'Mirar el cerro Madre e Hija'
     en:
-      - 'Walk the palaeontology trail, 2 km'
-      - 'See the visitor room at the ranger station'
+      - 'Walk the 2 km trail among the petrified araucarias'
+      - 'Look at Cerro Madre e Hija'
   tip:
-    es: 'El desvío sale del km 2074 de la ruta 3 y son unos 50 km hasta la seccional. No hay agua, comida ni nafta, y adentro no se acampa.'
-    en: 'The turn-off is at km 2074 of route 3, about 50 km from the ranger station. There is no water, food or fuel, and no camping inside.'
+    es: 'El desvío sale del km 2074 de la ruta 3 y son 50 km por la ruta provincial 49 hasta la seccional. No se puede acampar adentro y el agua, la comida y la nafta quedan lejos: llevá todo.'
+    en: 'The turn-off is at km 2074 of route 3, then 50 km along provincial route 49 to the ranger station. Camping inside is not allowed and water, food and fuel are far away: bring everything.'
   notes:
-    - es: 'Abre todo el año y es gratis: de 9 a 19 del 1 de octubre al 31 de marzo, de 10 a 17 el resto del año.'
-      en: 'Open all year and free: 9 am to 7 pm from 1 October to 31 March, 10 am to 5 pm the rest of the year.'
+    - es: 'Abre todo el año y la entrada es gratis: de 9 a 19 del 1 de octubre al 31 de marzo, de 10 a 17 del 1 de abril al 30 de septiembre.'
+      en: 'Open all year with free entry: 9 am to 7 pm from 1 October to 31 March, 10 am to 5 pm from 1 April to 30 September.'
       checked: '2026-12-24'
       url: https://www.argentina.gob.ar/interior/ambiente/parquesnacionales/bosquespetrificados/como-llegar
   photos:
@@ -465,10 +495,13 @@
         url: 'https://www.argentina.gob.ar/interior/ambiente/parquesnacionales/bosquespetrificados/como-llegar',
       }
     - {
+        title: 'Parque Nacional Bosques Petrificados de Jaramillo (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-bosques-petrificados-de-jaramillo',
+      }
+    - {
         title: 'Wikipedia: Parque nacional Bosques Petrificados de Jaramillo',
         url: 'https://es.wikipedia.org/wiki/Parque_nacional_Bosques_Petrificados_de_Jaramillo',
       }
-  draft: true
 
 - id: puerto-san-julian
   province: santa-cruz
@@ -482,34 +515,37 @@
   access: paved
   car: helps
   about:
-    es: 'En esta bahía invernó Magallanes en 1520 y de acá salió la palabra «patagón». Es la parada con más para ver de la ruta 3 santacruceña: una réplica de la nao Victoria, costa con lobos y pingüinos.'
-    en: 'Magellan wintered in this bay in 1520 and the word "Patagonia" comes from here. It is the stop with the most to see on route 3 in Santa Cruz: a replica of the ship Victoria and a coast with sea lions and penguins.'
+    es: 'En esta bahía pasó el invierno de 1520 la expedición de Magallanes. Hoy hay en la costanera una réplica de la nao Victoria con un museo adentro, y un circuito costero con lobería y cormoranera.'
+    en: "Magellan's expedition spent the winter of 1520 in this bay. Today the waterfront has a replica of the ship Victoria with a museum inside, and a coastal circuit with a sea lion colony and a cormorant colony."
   todo:
     es:
-      - 'Subir a la réplica de la nao Victoria en la costanera'
+      - 'Visitar la réplica de la nao Victoria y su museo'
       - 'Recorrer el circuito costero hasta la lobería'
-      - 'Preguntar por las salidas en lancha por la bahía'
+      - 'Mirar pingüinos y toninas en la costa'
     en:
-      - 'Board the replica of the Victoria on the waterfront'
+      - 'Visit the replica of the Victoria and its museum'
       - 'Drive the coastal circuit to the sea lion colony'
-      - 'Ask about boat trips in the bay'
+      - 'Look for penguins and dolphins along the coast'
   tip:
-    es: 'Queda 360 km al norte de Río Gallegos y 427 al sur de Comodoro Rivadavia: conviene cortar el viaje acá y no en un parador.'
-    en: 'It is 360 km north of Río Gallegos and 427 south of Comodoro Rivadavia: break the drive here rather than at a roadhouse.'
+    es: 'Está a unos 355 km de Río Gallegos y a 125 km de Piedra Buena: sirve para partir en dos el tramo de la ruta 3.'
+    en: 'It is about 355 km from Río Gallegos and 125 km from Piedra Buena: a good place to split the stretch of route 3.'
   photos:
     - 'Buque Nao Victoria.jpg'
     - 'Bahia de San Julian.jpg'
   wikipedia: 'Puerto San Julián'
   sources:
     - {
-        title: 'Wikipedia: Puerto San Julián',
-        url: 'https://es.wikipedia.org/wiki/Puerto_San_Juli%C3%A1n',
-      }
-    - {
         title: 'Puerto San Julián (argentina.travel)',
         url: 'https://www.argentina.travel/actividades/puerto-san-julian',
       }
-  draft: true
+    - {
+        title: 'Cómo llegar a Río Gallegos y distancias (InterPatagonia)',
+        url: 'https://www.interpatagonia.com/riogallegos/comollegar.html',
+      }
+    - {
+        title: 'Wikipedia: Puerto San Julián',
+        url: 'https://es.wikipedia.org/wiki/Puerto_San_Juli%C3%A1n',
+      }
 
 - id: monte-leon
   province: santa-cruz
@@ -523,23 +559,21 @@
   access: gravel
   car: needed
   about:
-    es: 'Treinta y seis kilómetros de costa con acantilados, una colonia de unas 60.000 parejas de pingüinos de Magallanes e islas llenas de cormoranes. Está al lado de la ruta 3 y casi todos pasan de largo.'
-    en: 'Thirty-six kilometres of coast with cliffs, a colony of about 60,000 pairs of Magellanic penguins and islands covered in cormorants. It is right beside route 3 and almost everyone drives past.'
+    es: 'Parque nacional con 36 km de costa sobre el Atlántico, una colonia de pingüinos de Magallanes y cormoranes que anidan en la isla Monte León y en los acantilados. Está sobre la ruta 3, a 35 km de Piedra Buena.'
+    en: 'A national park with 36 km of Atlantic coast, a colony of Magellanic penguins and cormorants nesting on Isla Monte León and the cliffs. It is on route 3, 35 km from Piedra Buena.'
   todo:
     es:
-      - 'Registrarse en el centro operativo, km 2400 de la ruta 3'
+      - 'Registrarte en el centro operativo, km 2400 de la ruta 3'
       - 'Caminar el sendero a la pingüinera'
-      - 'Mirar la isla Monte León y la Cabeza de León desde los miradores'
     en:
       - 'Register at the ranger centre, km 2400 of route 3'
       - 'Walk the trail to the penguin colony'
-      - 'See Isla Monte León and the Cabeza de León from the viewpoints'
   tip:
-    es: 'Los puntos de interés llevan el día entero; solo entrar y salir en auto son dos horas. Preguntá por el estado de la ruta 63 en el centro operativo antes de bajar a la costa.'
-    en: 'The sights take a whole day; just driving in and out is two hours. Ask about the state of route 63 at the ranger centre before heading down to the coast.'
+    es: 'La ruta provincial 63 baja a la costa y el sitio oficial no informa su estado: preguntá en el centro operativo antes de bajar.'
+    en: 'Provincial route 63 goes down to the coast and the official site does not report its state: ask at the ranger centre before heading down.'
   notes:
-    - es: 'De octubre a abril el parque abre de 9 a 20 y el sendero de la pingüinera de 9 a 17; de mayo a septiembre, de 10 a 17 y de 10 a 15.'
-      en: 'From October to April the park opens 9 am to 8 pm and the penguin trail 9 am to 5 pm; from May to September, 10 am to 5 pm and 10 am to 3 pm.'
+    - es: 'De octubre a abril el parque abre de 9 a 20 y el sendero de la pingüinera de 9 a 17; de mayo a septiembre, de 10 a 17 y de 10 a 15. El registro en el centro operativo es obligatorio.'
+      en: 'From October to April the park opens 9 am to 8 pm and the penguin trail 9 am to 5 pm; from May to September, 10 am to 5 pm and 10 am to 3 pm. Registering at the ranger centre is mandatory.'
       checked: '2026-12-24'
       url: https://www.argentina.gob.ar/interior/ambiente/parquesnacionales/monteleon/como-llegar
   photos:
@@ -555,7 +589,6 @@
         title: 'Wikipedia: Parque nacional Monte León',
         url: 'https://es.wikipedia.org/wiki/Parque_nacional_Monte_Le%C3%B3n',
       }
-  draft: true
 
 - id: rio-gallegos
   province: santa-cruz
@@ -569,25 +602,24 @@
   access: paved
   car: helps
   about:
-    es: 'Capital de Santa Cruz y última ciudad del continente antes de cruzar a Tierra del Fuego. Se duerme acá por el viaje, y sobra una mañana para la ría y sus aves, o un día para Cabo Vírgenes.'
-    en: 'The capital of Santa Cruz and the last city on the mainland before crossing to Tierra del Fuego. You sleep here for the drive, with a morning to spare for the estuary and its birds, or a day for Cabo Vírgenes.'
+    es: 'Capital de Santa Cruz y la ciudad continental más austral del país, junto a la ría del río Gallegos. Se duerme acá para seguir a Chile y Tierra del Fuego, o para ir a Cabo Vírgenes.'
+    en: 'The capital of Santa Cruz and the southernmost mainland city in the country, beside the Río Gallegos estuary. You sleep here to continue to Chile and Tierra del Fuego, or to go to Cabo Vírgenes.'
   todo:
     es:
-      - 'Caminar la costanera de la ría con binoculares'
-      - 'Ir a la Laguna Azul, un cráter con agua a 60 km por la ruta 3'
+      - 'Caminar la costanera de la ría y mirar las aves'
+      - 'Ir al paisaje volcánico de la Laguna Azul, a 60 km por la ruta 3 hacia el sur'
       - 'Dedicar un día a los pingüinos de Cabo Vírgenes'
     en:
-      - 'Walk the estuary waterfront with binoculars'
-      - 'Drive to Laguna Azul, a water-filled crater 60 km down route 3'
+      - 'Walk the estuary waterfront and watch the birds'
+      - 'Drive to the volcanic landscape of Laguna Azul, 60 km south on route 3'
       - 'Give a day to the penguins at Cabo Vírgenes'
   tip:
-    es: 'Hacé acá las compras y la nafta antes de la frontera, y comé la fruta: a Chile no entra.'
-    en: 'Shop and fill up here before the border, and eat your fruit: it cannot enter Chile.'
+    es: 'Cargá nafta y comprá lo que necesites acá: el camino a Cabo Vírgenes no tiene servicios. Y Chile exige declarar todo producto animal o vegetal que lleves.'
+    en: 'Fill up and shop here: the road to Cabo Vírgenes has no services. And Chile requires you to declare every animal or plant product you carry.'
   photos:
     - 'Cartel de la costanera de Río Gallego.jpg'
   wikipedia: 'Río Gallegos'
   sources:
-    - { title: 'Wikipedia: Río Gallegos', url: 'https://es.wikipedia.org/wiki/R%C3%ADo_Gallegos' }
     - {
         title: 'Excursiones fuera de la ciudad (Welcome Argentina)',
         url: 'https://www.welcomeargentina.com/riogallegos/excursiones-fuera-ciudad.html',
@@ -596,7 +628,7 @@
         title: 'Ingreso a Chile (SAG)',
         url: 'https://www.sag.gob.cl/ambitos-de-accion/ingreso-chile',
       }
-  draft: true
+    - { title: 'Wikipedia: Río Gallegos', url: 'https://es.wikipedia.org/wiki/R%C3%ADo_Gallegos' }
 
 - id: cabo-virgenes
   province: santa-cruz
@@ -610,23 +642,23 @@
   access: gravel
   car: needed
   about:
-    es: 'La punta sudeste del continente: un faro de 1904 en la boca del estrecho de Magallanes, el kilómetro 0 de la ruta 40 y más de cien mil parejas de pingüinos de Magallanes.'
-    en: 'The south-eastern tip of the mainland: a 1904 lighthouse at the mouth of the Strait of Magellan, kilometre 0 of route 40 and more than a hundred thousand pairs of Magellanic penguins.'
+    es: 'La punta sudeste del continente: un faro de 1904 en la boca del estrecho de Magallanes, el kilómetro 0 de la ruta 40 y una de las mayores colonias de pingüinos de Magallanes de Sudamérica. Junto al faro hay un museo de la Universidad Nacional de la Patagonia Austral.'
+    en: 'The south-eastern tip of the mainland: a 1904 lighthouse at the mouth of the Strait of Magellan, kilometre 0 of route 40 and one of the largest Magellanic penguin colonies in South America. Next to the lighthouse is a museum run by the Universidad Nacional de la Patagonia Austral.'
   todo:
     es:
-      - 'Caminar el sendero entre los nidos'
+      - 'Caminar entre los nidos de pingüinos'
       - 'Mirar la boca del estrecho desde el faro'
-      - 'Sacarse la foto en el km 0 de la ruta 40'
+      - 'Sacarte la foto en el km 0 de la ruta 40'
     en:
-      - 'Walk the trail among the nests'
+      - 'Walk among the penguin nests'
       - 'Look over the mouth of the strait from the lighthouse'
       - 'Take the photo at km 0 of route 40'
   tip:
-    es: 'Son unos 130 km desde Río Gallegos por la ruta 3 y la provincial 1, sin servicios ni nafta en todo el camino.'
-    en: 'It is about 130 km from Río Gallegos by route 3 and provincial route 1, with no services or fuel on the way.'
+    es: 'Son unos 130 km desde Río Gallegos: un tramo corto de asfalto en la ruta 3 y el resto de ripio ancho por la ruta provincial 1, sin servicios ni nafta. Cargá en la ciudad.'
+    en: 'It is about 130 km from Río Gallegos: a short paved stretch on route 3 and the rest on wide gravel along provincial route 1, with no services or fuel. Fill up in town.'
   notes:
-    - es: 'Los pingüinos llegan entre septiembre y octubre y los pichones nacen en noviembre. En 2026 se estimaron entre 110.000 y 125.000 parejas.'
-      en: 'The penguins arrive in September and October and the chicks hatch in November. In 2026 the colony was estimated at 110,000 to 125,000 pairs.'
+    - es: 'Los pingüinos llegan en septiembre y octubre y los pichones nacen desde noviembre. En 2026 se estimaron entre 110.000 y 125.000 parejas. La reserva cobra entrada.'
+      en: 'The penguins arrive in September and October and chicks hatch from November. In 2026 the colony was estimated at 110,000 to 125,000 pairs. The reserve charges an entry fee.'
       checked: '2026-12-24'
       url: https://www.interpatagonia.com/noticias/2026/11/21/260-cabo-virgenes-en-plena-temporada-mas-de-110-mil-parejas-de-pinguinos-y-pichones-que-ya-nacen
   photos:
@@ -639,11 +671,13 @@
         url: 'https://www.interpatagonia.com/noticias/2026/11/21/260-cabo-virgenes-en-plena-temporada-mas-de-110-mil-parejas-de-pinguinos-y-pichones-que-ya-nacen',
       }
     - {
+        title: 'Ruta 40, primer tramo (Turismo Ruta 40)',
+        url: 'https://www.turismoruta40.com.ar/en/section1.html',
+      }
+    - {
         title: 'Excursiones fuera de la ciudad (Welcome Argentina)',
         url: 'https://www.welcomeargentina.com/riogallegos/excursiones-fuera-ciudad.html',
       }
-    - { title: 'Wikipedia: Cabo Vírgenes', url: 'https://es.wikipedia.org/wiki/Cabo_V%C3%ADrgenes' }
-  draft: true
 
 - id: caleta-olivia
   province: santa-cruz
@@ -655,7 +689,6 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: 'no'
-  draft: true
 
 - id: piedra-buena
   province: santa-cruz
@@ -667,7 +700,6 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: 'no'
-  draft: true
 
 - id: gobernador-gregores
   province: santa-cruz
@@ -680,11 +712,10 @@
   access: paved
   car: 'no'
   notes:
-    - es: 'Entre el desvío al lago Cardiel y Tres Lagos la ruta 40 tiene unos 70 km de ripio. En julio de 2026 Vialidad Nacional la informaba habilitada, con huellones y escarcha; con lluvia se pone muy difícil para un auto bajo.'
-      en: 'Between the Lago Cardiel turn-off and Tres Lagos, route 40 has about 70 km of gravel. In July 2026 the national road agency reported it open, with ruts and frost; rain makes it very hard for a low car.'
+    - es: 'Entre el desvío al lago Cardiel y Tres Lagos la ruta 40 tiene unos 70 km de ripio. El último parte de Vialidad Nacional que vimos es del 10 de julio de 2026: habilitada, con precaución por escarcha y huellones. Con lluvia es muy difícil para un auto bajo.'
+      en: 'Between the Lago Cardiel turn-off and Tres Lagos, route 40 has about 70 km of gravel. The latest national road agency report we saw is from 10 July 2026: open, with caution for frost and ruts. In rain it is very hard for a low car.'
       checked: '2026-12-24'
       url: https://www.ruta0.com/estado-de-rutas/rn-40/santa-cruz/desvio-a-lago-cardiel--tres-lagos.htm
-  draft: true
 
 - id: perito-moreno-santa-cruz
   province: santa-cruz
@@ -696,4 +727,3 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: 'no'
-  draft: true

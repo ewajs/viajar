@@ -10,33 +10,31 @@
   access: paved
   car: helps
   about:
-    es: 'Ciudad entre el canal Beagle y los montes Martial, donde termina la ruta 3. Bosque, glaciares chicos y mar a minutos del centro, con un verano que rara vez pasa los 20 grados.'
-    en: 'A city between the Beagle Channel and the Martial range, where route 3 ends. Forest, small glaciers and sea minutes from the centre, with a summer that rarely tops 20 degrees.'
+    es: 'Ciudad sobre el canal Beagle, a 593 km por ruta de Río Gallegos y base para el Parque Nacional Tierra del Fuego, a unos 11 km. Por tierra se llega por la ruta 3, que desde Santa Cruz obliga a cruzar Chile.'
+    en: 'A city on the Beagle Channel, 593 km by road from Río Gallegos and the base for Tierra del Fuego National Park, about 11 km away. By land you arrive on route 3, which from Santa Cruz means crossing Chile.'
   todo:
     es:
-      - 'Navegar el canal Beagle hasta la isla de los Lobos y el faro Les Éclaireurs'
       - 'Pasar un día en el Parque Nacional Tierra del Fuego'
-      - 'Subir hacia el glaciar Martial, a 7 km del centro'
-      - 'Recorrer el Museo Marítimo y del Presidio, en la vieja cárcel'
+      - 'Recorrer el Museo Marítimo y del Presidio, en la antigua cárcel'
+      - 'Caminar a la Laguna Esmeralda, a 18 km del centro'
     en:
-      - 'Sail the Beagle Channel to the sea lion island and the Les Éclaireurs lighthouse'
       - 'Spend a day in Tierra del Fuego National Park'
-      - 'Walk up towards the Martial glacier, 7 km from the centre'
-      - 'Tour the maritime and prison museum, in the old jail'
+      - 'Tour the Maritime and Prison museums, in the old jail'
+      - 'Hike to Laguna Esmeralda, 18 km from the centre'
   tip:
-    es: 'Llueve unos 150 días al año y el tiempo cambia en una hora: campera impermeable siempre, y dejá la navegación para el día más calmo.'
-    en: 'It rains about 150 days a year and the weather turns within an hour: always carry a waterproof, and keep the boat trip for the calmest day.'
+    es: 'Desde Santa Cruz hay que cruzar Chile y volver a entrar: llevá los papeles en regla y leé las notas de abajo antes de salir.'
+    en: 'From Santa Cruz you cross Chile and re-enter: carry your papers in order and read the notes below before leaving.'
   notes:
     - es: 'Por tierra se llega cruzando Chile: se sale de Santa Cruz por Monte Aymond, se cruza el estrecho de Magallanes en barcaza por Primera Angostura y se vuelve a entrar a la Argentina por San Sebastián.'
       en: 'By road you get here through Chile: leave Santa Cruz at Monte Aymond, cross the Strait of Magellan by ferry at Primera Angostura and re-enter Argentina at San Sebastián.'
       checked: '2026-12-24'
       url: https://www.argentina.gob.ar/tierradelfuego/llegar
-    - es: 'Papeles: DNI o pasaporte vigente de cada uno (no sirve la constancia de trámite) y, para menores, lo que acredite el vínculo o la autorización. Del auto: licencia, cédula verde o título, seguro con cobertura internacional y patente grabada en los cristales; si no sos titular, autorización certificada.'
-      en: 'Paperwork: a valid ID card or passport each (a renewal receipt is not accepted) and, for minors, proof of parentage or a travel permit. For the car: licence, registration card or title, insurance with international cover and the plate number etched on the windows; if you are not the owner, a certified authorisation.'
+    - es: 'Papeles: DNI o pasaporte vigente de cada uno (no sirve la constancia de trámite) y, para menores, lo que acredite el vínculo o la autorización del padre ausente. Del auto: licencia, cédula verde o título, seguro con cobertura internacional y patente grabada en parabrisas y luneta; si no sos titular, autorización del dueño.'
+      en: 'Paperwork: a valid ID card or passport each (a renewal receipt is not accepted) and, for minors, proof of parentage or the absent parents permit. For the car: licence, registration card or title, insurance with international cover and the plate number etched on the windscreen and rear window; if you are not the owner, the owners authorisation.'
       checked: '2026-12-24'
       url: https://www.arca.gob.ar/viajeros/ayuda/viajes-a-chile.asp
-    - es: 'Chile obliga a declarar todo producto animal o vegetal en ingresoachile.cl: no cruces con fruta, carne ni miel.'
-      en: 'Chile requires you to declare every animal or plant product at ingresoachile.cl: do not cross with fruit, meat or honey.'
+    - es: 'Chile obliga a declarar todo producto animal o vegetal, sin importar la cantidad, con la declaración jurada de ingreso.'
+      en: 'Chile requires you to declare every animal or plant product, whatever the quantity, on the entry declaration.'
       checked: '2026-12-24'
       url: https://www.sag.gob.cl/ambitos-de-accion/ingreso-chile
   photos:
@@ -44,7 +42,6 @@
     - 'Amanecer en el Canal de Beagle P1050414.JPG'
   wikipedia: 'Ushuaia'
   sources:
-    - { title: 'Wikipedia: Ushuaia', url: 'https://es.wikipedia.org/wiki/Ushuaia' }
     - {
         title: 'Cómo llegar a Tierra del Fuego (argentina.gob.ar)',
         url: 'https://www.argentina.gob.ar/tierradelfuego/llegar',
@@ -61,8 +58,14 @@
         title: 'Ingreso a Chile (SAG)',
         url: 'https://www.sag.gob.cl/ambitos-de-accion/ingreso-chile',
       }
-    - { title: 'Wikipedia: Glaciar Martial', url: 'https://es.wikipedia.org/wiki/Glaciar_Martial' }
-  draft: true
+    - {
+        title: 'Museo Marítimo y del Presidio (Turismo Ushuaia)',
+        url: 'https://turismoushuaia.com/actividad/museo-maritimo-presidio-ushuaia/?lang=en_US',
+      }
+    - {
+        title: 'Sendero Laguna Esmeralda (Instituto Fueguino de Turismo)',
+        url: 'https://findelmundo.tur.ar/en/senderos/2262',
+      }
 
 - id: parque-nacional-tierra-del-fuego
   province: tierra-del-fuego
@@ -76,8 +79,8 @@
   access: gravel
   car: helps
   about:
-    es: 'Bosque de lengas que baja hasta el canal Beagle, a unos 12 km de Ushuaia. Acá termina la ruta 3, en la bahía Lapataia, y es de los pocos parques nacionales con costa de mar.'
-    en: 'Lenga forest running down to the Beagle Channel, about 12 km from Ushuaia. Route 3 ends here, at Lapataia Bay, and it is one of the few national parks with a sea coast.'
+    es: 'Parque de bosque y costa sobre el canal Beagle, al que se entra por la ruta 3 desde Ushuaia, a unos 11 km. En la bahía Lapataia termina la ruta 3.'
+    en: 'A park of forest and coast on the Beagle Channel, entered by route 3 from Ushuaia, about 11 km away. Route 3 ends at Lapataia Bay.'
   todo:
     es:
       - 'Llegar al cartel del final de la ruta 3 en bahía Lapataia'
@@ -88,8 +91,8 @@
       - 'Walk along the coast from Ensenada Zaratiegui'
       - 'Stop at Lago Acigami and the Alakush visitor centre'
   tip:
-    es: 'Adentro se maneja a 40 km/h como máximo y hay estacionamiento en cada sector. Sin auto, salen traslados regulares del centro de Ushuaia con siete paradas.'
-    en: 'The speed limit inside is 40 km/h and each area has a car park. Without a car, regular shuttles leave central Ushuaia and make seven stops.'
+    es: 'Adentro se maneja a 40 km/h como máximo y hay estacionamiento en seis sectores. Sin auto, el traslado regular sale del centro de Ushuaia, en Fadul y Maipú, y hace siete paradas.'
+    en: 'The speed limit inside is 40 km/h and there is parking in six areas. Without a car, the regular shuttle leaves central Ushuaia, at Fadul and Maipú, and makes seven stops.'
   notes:
     - es: 'Abre de 8 a 21 de diciembre a febrero, de 8 a 20 en marzo, octubre y noviembre, y de 9 a 18 de abril a septiembre.'
       en: 'Open 8 am to 9 pm from December to February, 8 am to 8 pm in March, October and November, and 9 am to 6 pm from April to September.'
@@ -108,7 +111,6 @@
         title: 'Wikipedia: Parque nacional Tierra del Fuego',
         url: 'https://es.wikipedia.org/wiki/Parque_nacional_Tierra_del_Fuego',
       }
-  draft: true
 
 - id: laguna-esmeralda
   province: tierra-del-fuego
@@ -122,18 +124,18 @@
   access: paved
   car: helps
   about:
-    es: 'Caminata de 8,6 km ida y vuelta por bosque y turbales hasta una laguna verde al pie de un glaciar. Sale de la ruta 3, a 18 km de Ushuaia, y es la más popular de la zona.'
-    en: 'An 8.6 km return walk through forest and peat bog to a green lagoon below a glacier. It starts on route 3, 18 km from Ushuaia, and is the most popular walk in the area.'
+    es: 'Sendero de 8,6 km ida y vuelta por bosque y turbales hasta una laguna, en la reserva del valle de Tierra Mayor. Sale de la ruta 3, a 18 km de Ushuaia.'
+    en: 'An 8.6 km return trail through forest and peat bog to a lagoon, in the Tierra Mayor valley reserve. It starts on route 3, 18 km from Ushuaia.'
   todo:
     es:
       - 'Caminar hasta la laguna: unas 5 horas en total'
-      - 'Buscar las castoreras en el valle'
+      - 'Cruzar el bosque y los turbales hasta la zona de montaña'
     en:
       - 'Walk to the lagoon: about 5 hours in all'
-      - 'Look for the beaver dams in the valley'
+      - 'Cross forest and peat bog up to the mountain zone'
   tip:
-    es: 'El turbal es barro siempre: botas impermeables y bastones. En otoño e invierno hay hielo y poca luz.'
-    en: 'The peat bog is always mud: waterproof boots and poles. In autumn and winter there is ice and little daylight.'
+    es: 'El terreno es húmedo y resbaloso: botas impermeables, ropa impermeable y bastones. En invierno hay hielo o nieve.'
+    en: 'The ground is wet and slippery: waterproof boots and clothing, and walking poles. In winter there is ice or snow.'
   notes:
     - es: 'No se puede empezar el sendero después de las 15 en primavera y verano, ni después de las 12 en otoño e invierno. No se permiten mascotas.'
       en: 'You may not start the trail after 3 pm in spring and summer, or after noon in autumn and winter. No pets.'
@@ -144,7 +146,6 @@
         title: 'Sendero Laguna Esmeralda (Instituto Fueguino de Turismo)',
         url: 'https://findelmundo.tur.ar/en/senderos/2262',
       }
-  draft: true
 
 - id: paso-garibaldi
   province: tierra-del-fuego
@@ -158,29 +159,28 @@
   access: paved
   car: needed
   about:
-    es: 'El punto más alto de la ruta 3, a unos 450 m, donde el asfalto cruza los Andes fueguinos. Desde el mirador se ve el lago Escondido abajo y, al fondo, una punta del Fagnano.'
-    en: 'The highest point of route 3, at about 450 m, where the road crosses the Fuegian Andes. From the lookout you see Lago Escondido below and, beyond it, one end of Lago Fagnano.'
+    es: 'El único paso de ruta por la cordillera fueguina, a unos 450 m, el punto más alto de la ruta 3. El mirador, de dos niveles, da al lago Escondido y a un pedazo del Fagnano, unos 60 km al norte de Ushuaia.'
+    en: 'The only road pass through the Fuegian Andes, at about 450 m, the highest point of route 3. The two-level lookout faces Lago Escondido and part of Lago Fagnano, about 60 km north of Ushuaia.'
   todo:
     es:
       - 'Parar en el mirador del lago Escondido'
-      - 'Buscar abajo las curvas del camino viejo'
+      - 'Seguir a Tolhuin, a 56 km'
     en:
       - 'Stop at the Lago Escondido lookout'
-      - 'Spot the hairpins of the old road below'
+      - 'Carry on to Tolhuin, 56 km away'
   tip:
-    es: 'Queda de paso entre Tolhuin y Ushuaia. La ruta está abierta todo el año, pero en invierno las nevadas fuertes la cortan seguido.'
-    en: 'It is on the way between Tolhuin and Ushuaia. The road is open all year, but in winter heavy snowfalls often close it.'
+    es: 'La ruta está abierta todo el año, pero en invierno las nevadas fuertes la cortan seguido.'
+    en: 'The road is open all year, but in winter heavy snowfalls often close it.'
   photos:
     - 'Paso Garibaldi.JPG'
     - 'Lago Escondido2.jpg'
   wikipedia: 'Paso Garibaldi'
   sources:
-    - { title: 'Wikipedia: Paso Garibaldi', url: 'https://es.wikipedia.org/wiki/Paso_Garibaldi' }
     - {
-        title: 'Wikipedia: Lago Escondido (lago de Tierra del Fuego)',
-        url: 'https://es.wikipedia.org/wiki/Lago_Escondido_(lago_de_Tierra_del_Fuego)',
+        title: 'Visitar los lagos (Instituto Fueguino de Turismo)',
+        url: 'https://findelmundo.tur.ar/es/actividades/s/73',
       }
-  draft: true
+    - { title: 'Wikipedia: Paso Garibaldi', url: 'https://es.wikipedia.org/wiki/Paso_Garibaldi' }
 
 - id: estancia-harberton
   province: tierra-del-fuego
@@ -196,20 +196,20 @@
   closedMonths: [4, 5, 6, 7, 8, 9]
   openDays: [0, 1, 3, 4, 5, 6]
   about:
-    es: 'La primera estancia de Tierra del Fuego, fundada en 1886 por el misionero Thomas Bridges sobre el canal Beagle, y todavía en manos de sus descendientes. Queda a unos 90 km de Ushuaia, al final de la ruta J.'
-    en: 'The first ranch in Tierra del Fuego, founded in 1886 by the missionary Thomas Bridges on the Beagle Channel, and still run by his descendants. It is about 90 km from Ushuaia, at the end of route J.'
+    es: 'La primera estancia de Tierra del Fuego, fundada en 1886 por el misionero Thomas Bridges sobre el canal Beagle, hoy en manos de la quinta y la sexta generación de la familia. Queda a unos 90 km de Ushuaia, en el km 43 de la ruta J.'
+    en: "The first ranch in Tierra del Fuego, founded in 1886 by the missionary Thomas Bridges on the Beagle Channel, now run by the family's fifth and sixth generations. It is about 90 km from Ushuaia, at km 43 of route J."
   todo:
     es:
-      - 'Hacer la visita guiada por el casco'
-      - 'Ver los esqueletos de mamíferos marinos del museo Acatushún'
+      - 'Hacer una de las visitas guiadas'
+      - 'Ver los huesos de mamíferos marinos en la sala del museo'
       - 'Tomar el té con vista al canal'
     en:
-      - 'Take the guided tour of the homestead'
-      - 'See the marine mammal skeletons at the Acatushún museum'
+      - 'Take one of the guided tours'
+      - 'See the marine mammal bones in the museum room'
       - 'Have tea overlooking the channel'
   tip:
-    es: 'Combinalo con el almuerzo en Puerto Almanza, sobre el mismo camino. No es apto para movilidad reducida.'
-    en: 'Combine it with lunch in Puerto Almanza, on the same road. It is not suitable for reduced mobility.'
+    es: 'La ruta J es de ripio y se puede hacer en un auto común si manejás despacio y con tiempo seco. Puerto Almanza queda a unos 19 km sobre el mismo camino, para almorzar.'
+    en: 'Route J is gravel and a regular car can do it if you drive slowly in dry weather. Puerto Almanza is about 19 km along the same road, for lunch.'
   notes:
     - es: 'Abre del 11 de octubre a marzo, de 12 a 19. Cierra los martes, el 25 de diciembre y el 1 de enero.'
       en: 'Open from 11 October to March, noon to 7 pm. Closed on Tuesdays, 25 December and 1 January.'
@@ -222,10 +222,13 @@
   sources:
     - { title: 'Estancia Harberton', url: 'https://www.estanciaharberton.com/home' }
     - {
+        title: 'Ruta Provincial J (Dangerous Roads)',
+        url: 'https://www.dangerousroads.org/south-america/argentina/5987-ruta-provincial-j.html',
+      }
+    - {
         title: 'Wikipedia: Estancia Harberton',
         url: 'https://es.wikipedia.org/wiki/Estancia_Harberton',
       }
-  draft: true
 
 - id: puerto-almanza
   province: tierra-del-fuego
@@ -239,31 +242,32 @@
   access: gravel
   car: needed
   about:
-    es: 'Caserío de pescadores sobre el canal Beagle, con 85 habitantes y Puerto Williams enfrente, del lado chileno. Se va a comer centolla recién sacada en las casas de las familias que la pescan.'
-    en: 'A fishing hamlet on the Beagle Channel, with 85 inhabitants and Puerto Williams across the water, on the Chilean side. People come to eat king crab straight from the sea at the homes of the families who catch it.'
+    es: 'Caserío de pescadores sobre el canal Beagle, a unos 72 km de Ushuaia por la ruta 3 y la ruta provincial J. Es famoso por la centolla, pescada a pocos metros y cocinada en el momento por las familias del lugar.'
+    en: 'A fishing hamlet on the Beagle Channel, about 72 km from Ushuaia along route 3 and provincial route J. It is known for king crab, caught a few metres away and cooked on the spot by local families.'
   todo:
     es:
       - 'Almorzar centolla frente al canal'
-      - 'Mirar las lanchas y las casas de los pescadores'
-      - 'Seguir hasta la estancia Harberton'
+      - 'Seguir hasta la estancia Harberton, a unos 19 km'
     en:
       - 'Have king crab for lunch facing the channel'
-      - 'Watch the boats and the fishing families at work'
-      - 'Carry on to Estancia Harberton'
+      - 'Carry on to Estancia Harberton, about 19 km away'
   tip:
-    es: 'Son unos 75 km desde Ushuaia: ruta 3 hasta Rancho Hambre y después la ruta J. Reservá mesa antes de salir, los comedores son chicos.'
-    en: 'It is about 75 km from Ushuaia: route 3 to Rancho Hambre, then route J. Book a table before leaving, the dining rooms are small.'
+    es: 'Desde Rancho Hambre la ruta J es de ripio: manejá despacio y, de ser posible, con tiempo seco.'
+    en: 'From Rancho Hambre route J is gravel: drive slowly and, if you can, in dry weather.'
   photos:
     - 'Puerto Almanza.JPG'
     - 'PuertoAlmanza-TierradelFuego.jpg'
   wikipedia: 'Puerto Almanza'
   sources:
-    - { title: 'Wikipedia: Puerto Almanza', url: 'https://es.wikipedia.org/wiki/Puerto_Almanza' }
     - {
         title: 'Puerto Almanza (argentina.travel)',
         url: 'https://argentina.travel/actividades/puerto-almanza',
       }
-  draft: true
+    - {
+        title: 'Ruta Provincial J (Dangerous Roads)',
+        url: 'https://www.dangerousroads.org/south-america/argentina/5987-ruta-provincial-j.html',
+      }
+    - { title: 'Wikipedia: Puerto Almanza', url: 'https://es.wikipedia.org/wiki/Puerto_Almanza' }
 
 - id: tolhuin
   province: tierra-del-fuego
@@ -277,27 +281,34 @@
   access: paved
   car: needed
   about:
-    es: 'El único pueblo entre Río Grande y Ushuaia, en la cabecera del lago Fagnano, que tiene unos 104 km de largo. Sirve para cortar el viaje y para dormir una noche frente al lago, lejos del movimiento de Ushuaia.'
-    en: 'The only town between Río Grande and Ushuaia, at the head of Lago Fagnano, which is about 104 km long. It breaks the drive and gives you a night by the lake, away from the bustle of Ushuaia.'
+    es: 'El único poblado entre Ushuaia y Río Grande, a 111 km de una y 105 de la otra, en el extremo oriental del lago Fagnano, de unos 100 km de largo. Sirve para cortar el viaje y es la base para Cabo San Pablo.'
+    en: 'The only settlement between Ushuaia and Río Grande, 111 km from one and 105 from the other, at the eastern end of Lago Fagnano, about 100 km long. It breaks the drive and is the base for Cabo San Pablo.'
   todo:
     es:
-      - 'Bajar a la costa del lago Fagnano'
       - 'Subir al mirador del cerro Jeujepen'
-      - 'Caminar por la reserva Laguna Negra'
+      - 'Visitar la reserva Laguna Negra'
+      - 'Ir a Cabo San Pablo, a 81 km'
     en:
-      - 'Go down to the shore of Lago Fagnano'
       - 'Climb to the Cerro Jeujepen lookout'
-      - 'Walk in the Laguna Negra reserve'
+      - 'Visit the Laguna Negra reserve'
+      - 'Go to Cabo San Pablo, 81 km away'
   tip:
-    es: 'Está a 105 km de Río Grande y 111 de Ushuaia: es la base para ir a Cabo San Pablo sin apuro.'
-    en: 'It is 105 km from Río Grande and 111 from Ushuaia: the base for an unhurried trip to Cabo San Pablo.'
+    es: 'Para Cabo San Pablo son 81 km desde el pueblo y los últimos 40 son de ripio: salí con tiempo y tanque lleno.'
+    en: 'It is 81 km from the village to Cabo San Pablo and the last 40 are gravel: leave with time and a full tank.'
   photos:
     - 'Centre Tolhuin.jpg'
   wikipedia: 'Tolhuin'
   sources:
     - { title: 'Wikipedia: Tolhuin', url: 'https://es.wikipedia.org/wiki/Tolhuin' }
-    - { title: 'Wikipedia: Lago Fagnano', url: 'https://es.wikipedia.org/wiki/Lago_Fagnano' }
-  draft: true
+    - {
+        title: 'Visitar los lagos (Instituto Fueguino de Turismo)',
+        url: 'https://findelmundo.tur.ar/es/actividades/s/73',
+      }
+    - { title: 'Tolhuin (argentina.travel)', url: 'https://argentina.travel/actividades/tolhuin' }
+    - {
+        title: 'Sendero Mirador Cabo San Pablo (Instituto Fueguino de Turismo)',
+        url: 'https://findelmundo.tur.ar/en/senderos/4255',
+      }
 
 - id: cabo-san-pablo
   province: tierra-del-fuego
@@ -311,26 +322,29 @@
   access: gravel
   car: needed
   about:
-    es: 'Un carguero oxidado, el Desdémona, varado desde 1985 en una playa del Atlántico donde el bosque se termina y empieza la estepa. Con marea baja el mar se retira y el casco queda en seco.'
-    en: 'A rusting freighter, the Desdémona, beached since 1985 on an Atlantic shore where the forest ends and the steppe begins. At low tide the sea pulls back and leaves the hull dry.'
+    es: 'Un cabo sobre el Atlántico con un faro automático de la Armada y, varado desde 1985 en la playa, el carguero Desdémona. Queda a 81 km de Tolhuin y 123 de Río Grande, por la ruta 3 y la complementaria A, con unos 40 km de ripio.'
+    en: 'A cape on the Atlantic with an automatic Navy lighthouse and, beached since 1985, the freighter Desdémona. It is 81 km from Tolhuin and 123 from Río Grande, along route 3 and complementary route A, with about 40 km of gravel.'
   todo:
     es:
-      - 'Caminar hasta el barco con la marea baja'
-      - 'Mirar el cabo y el faro desde la playa'
+      - 'Caminar el sendero al mirador, 4,4 km y unas 2 horas'
+      - 'Bajar a la playa y ver el barco con marea baja'
     en:
-      - 'Walk up to the ship at low tide'
-      - 'See the cape and its lighthouse from the beach'
+      - 'Walk the trail to the viewpoint, 4.4 km and about 2 hours'
+      - 'Go down to the beach and see the ship at low tide'
   tip:
-    es: 'Se entra desde la ruta 3 por la ruta complementaria A. No hay nada abierto: la hostería está abandonada. Mirá la tabla de mareas, la amplitud es grande.'
-    en: 'The way in is from route 3 along complementary route A. Nothing is open: the inn is abandoned. Check the tide table, the range is large.'
+    es: 'No hay servicios: la hostería junto al cabo está abandonada. Mirá la tabla de mareas, porque el casco queda al descubierto con marea baja.'
+    en: 'There are no services: the inn by the cape is abandoned. Check the tide table, because the hull is exposed at low tide.'
   wikipedia: 'Cabo San Pablo'
   sources:
-    - { title: 'Wikipedia: Cabo San Pablo', url: 'https://es.wikipedia.org/wiki/Cabo_San_Pablo' }
+    - {
+        title: 'Sendero Mirador Cabo San Pablo (Instituto Fueguino de Turismo)',
+        url: 'https://findelmundo.tur.ar/en/senderos/4255',
+      }
     - {
         title: 'Desdémona, el buque que encalló en la Patagonia (Billiken, 2024)',
         url: 'https://billiken.lat/interesante/desdemona-el-misterioso-buque-aleman-que-encallo-en-la-patagonia-hace-39-anos/',
       }
-  draft: true
+    - { title: 'Wikipedia: Cabo San Pablo', url: 'https://es.wikipedia.org/wiki/Cabo_San_Pablo' }
 
 - id: rio-grande
   province: tierra-del-fuego
@@ -343,19 +357,31 @@
   access: paved
   car: 'no'
   notes:
-    - es: 'Es la primera ciudad después de cruzar por Chile: Monte Aymond, barcaza de Primera Angostura y reingreso por San Sebastián. El paso San Sebastián atiende de 6 a 22 para entrar al país y hasta las 21:40 para salir.'
-      en: 'This is the first city after the crossing through Chile: Monte Aymond, the Primera Angostura ferry and re-entry at San Sebastián. The San Sebastián post is open 6 am to 10 pm to enter Argentina and until 9:40 pm to leave.'
+    - es: 'Es la primera ciudad después de cruzar por Chile: Monte Aymond, barcaza de Primera Angostura y reingreso por San Sebastián. El paso San Sebastián atiende de 6 a 22 para entrar al país y hasta las 21:40 para salir; el horario de Monte Aymond no pudimos confirmarlo.'
+      en: 'This is the first city after the crossing through Chile: Monte Aymond, the Primera Angostura ferry and re-entry at San Sebastián. The San Sebastián post is open 6 am to 10 pm to enter Argentina and until 9:40 pm to leave; we could not confirm the Monte Aymond hours.'
       checked: '2026-12-24'
       url: https://www.argentina.gob.ar/interior/centros-de-frontera/san-sebastian
     - es: 'Desde el 4 de diciembre de 2026 la barcaza cruza todos los días de 8:30 a 24, hasta nuevo aviso: último cruce a las 23 desde Punta Delgada y a las 24 desde Bahía Azul.'
       en: 'Since 4 December 2026 the ferry runs daily from 8:30 am to midnight, until further notice: last crossing at 11 pm from Punta Delgada and at midnight from Bahía Azul.'
       checked: '2026-12-24'
       url: https://www.interpatagonia.com/noticias/2026/12/04/360-la-barcaza-de-primera-angostura-amplia-su-horario-hasta-la-medianoche
+    - es: 'Desde Río Gallegos son unos 355 a 365 km según las fuentes, más o menos 4 h 30 de manejo sin contar las fronteras ni la espera de la barcaza, que cruza en unos 30 minutos. Parte del camino es de ripio y las fuentes no coinciden en cuánto.'
+      en: 'From Río Gallegos it is about 355 to 365 km depending on the source, roughly 4 h 30 of driving not counting the borders or the wait for the ferry, which crosses in about 30 minutes. Part of the road is gravel and the sources disagree on how much.'
+      checked: '2026-12-24'
+      url: https://www.interpatagonia.com/riogrande/comollegar.html
     - es: 'Papeles: DNI o pasaporte vigente de cada uno; del auto, licencia, cédula verde o título, seguro con cobertura internacional y patente grabada en los cristales, más autorización certificada si no sos titular. Chile exige declarar todo producto animal o vegetal.'
       en: 'Paperwork: a valid ID card or passport each; for the car, licence, registration card or title, insurance with international cover and the plate number etched on the windows, plus a certified authorisation if you are not the owner. Chile requires you to declare every animal or plant product.'
       checked: '2026-12-24'
       url: https://www.arca.gob.ar/viajeros/ayuda/viajes-a-chile.asp
   sources:
+    - {
+        title: 'Cómo llegar a Río Grande (InterPatagonia)',
+        url: 'https://www.interpatagonia.com/riogrande/comollegar.html',
+      }
+    - {
+        title: 'Río Gallegos a Río Grande (Ruta0)',
+        url: 'https://www.ruta0.com/ruta/argentina/rio-gallegos-a-rio-grande/',
+      }
     - {
         title: 'Cómo llegar a Tierra del Fuego (argentina.gob.ar)',
         url: 'https://www.argentina.gob.ar/tierradelfuego/llegar',
@@ -376,4 +402,3 @@
         title: 'La barcaza de Primera Angostura amplía su horario (InterPatagonia, 2026)',
         url: 'https://www.interpatagonia.com/noticias/2026/12/04/360-la-barcaza-de-primera-angostura-amplia-su-horario-hasta-la-medianoche',
       }
-  draft: true
