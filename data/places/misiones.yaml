@@ -1,0 +1,364 @@
+- id: puerto-iguazu
+  name:
+    es: 'Puerto Iguazú'
+    en: 'Puerto Iguazú'
+  role: stay
+  pos: [-25.6108, -54.5764]
+  tags: [city, forest, water]
+  nights: 3
+  appeal: { relax: 3, nature: 4, water: 3, culture: 2, wildlife: 3 }
+  crowd: [4, 4, 3, 4, 2, 2, 5, 3, 3, 3, 3, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'La ciudad donde se duerme para ver las Cataratas, a 18 km de la entrada del parque. Está en la punta del país: desde el Hito Tres Fronteras se ven Brasil y Paraguay, cada uno del otro lado de un río.'
+    en: 'The town you sleep in to see the Falls, 18 km from the park gate. It sits at the tip of the country: from the Three Borders landmark you look at Brazil and Paraguay, each across a river.'
+  todo:
+    es:
+      - 'Ver el atardecer en el Hito Tres Fronteras'
+      - 'Visitar Güirá Oga, el centro que recupera aves y fauna de la selva'
+      - 'Recorrer el complejo La Aripuca'
+      - 'Cruzar un día al lado brasileño por el puente Tancredo Neves'
+    en:
+      - 'Watch the sunset at the Three Borders landmark'
+      - 'Visit Güirá Oga, the centre that rehabilitates rainforest birds and wildlife'
+      - 'Walk around the La Aripuca complex'
+      - 'Cross to the Brazilian side for a day over the Tancredo Neves bridge'
+  tip:
+    es: 'Las Cataratas piden dos días: uno para los paseos y la Garganta del Diablo, otro para lo que quedó o para el lado brasileño. Calculá tres noches.'
+    en: 'The Falls need two days: one for the walkways and the Devil’s Throat, another for what was left or for the Brazilian side. Plan three nights.'
+  photos:
+    - 'Avenida Victoria Aguirre en Puerto Iguazú, Provincia de Misiones (Argentina).jpg'
+  wikipedia: 'Puerto Iguazú'
+  sources:
+    - { title: 'Wikipedia: Puerto Iguazú', url: 'https://es.wikipedia.org/wiki/Puerto_Iguaz%C3%BA' }
+    - {
+        title: 'Cómo llegar (Parque Nacional Iguazú)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-iguazu/horarios-como-llegar',
+      }
+  draft: true
+
+- id: cataratas-del-iguazu
+  name:
+    es: 'Cataratas del Iguazú'
+    en: 'Iguazú Falls'
+  role: visit
+  pos: [-25.6831, -54.4551]
+  tags: [water, forest, wildlife, trek]
+  hours: 8
+  appeal: { nature: 5, water: 5, trek: 2, wildlife: 4 }
+  crowd: [5, 4, 4, 4, 3, 3, 5, 4, 4, 4, 3, 4]
+  access: paved
+  car: helps
+  about:
+    es: 'Unos 275 saltos sobre el río Iguazú, la mayoría del lado argentino, que se recorren por pasarelas entre la selva. La Garganta del Diablo, de 82 m, se mira desde un balcón pegado a la caída.'
+    en: 'Some 275 waterfalls on the Iguazú river, most of them on the Argentine side, seen from walkways through the rainforest. The Devil’s Throat, 82 m high, is watched from a balcony right at the drop.'
+  todo:
+    es:
+      - 'Ir primero a la Garganta del Diablo: tren y 1.100 m de pasarela sobre el río'
+      - 'Caminar el Paseo Superior (1.850 m, sin escaleras) y el Inferior (1.750 m, con escaleras)'
+      - 'Hacer el sendero Macuco, 7 km ida y vuelta por la selva'
+      - 'Reservar el paseo de luna llena, si coincide la fecha'
+    en:
+      - 'Go to the Devil’s Throat first: train plus a 1,100 m walkway over the river'
+      - 'Walk the Upper Circuit (1,850 m, no stairs) and the Lower one (1,750 m, with stairs)'
+      - 'Hike the Macuco trail, 7 km return through the forest'
+      - 'Book the full moon walk, if your dates match'
+  tip:
+    es: 'Guardá la entrada: el segundo día sale la mitad. Llegá a la apertura y andá directo a la Garganta del Diablo, antes de que se llene.'
+    en: 'Keep your ticket: the second day costs half. Arrive at opening time and go straight to the Devil’s Throat, before it fills up.'
+  notes:
+    - es: 'Abre todos los días de 8 a 18; se entra hasta las 16 y el último tren a la Garganta sale 15:30. Entrada desde junio de 2026: $60.000 general y $25.000 residentes argentinos; el segundo día tiene 50 % de descuento dentro de las 72 horas. El estacionamiento se paga aparte.'
+      en: 'Open daily 8 to 18; last entry at 16 and the last train to the Devil’s Throat leaves at 15:30. Tickets since June 2026: ARS 60,000 general and ARS 25,000 for Argentine residents; the second day is 50% off within 72 hours. Parking is paid separately.'
+      checked: '2026-12-24'
+      url: https://www.argentina.gob.ar/parquesnacionales/tarifas
+  photos:
+    - 'Cataratas Iguazu vista general.JPG'
+    - 'Cataratas de Iguazú Octubre 2024.jpg'
+  wikipedia: 'Cataratas del Iguazú'
+  sources:
+    - {
+        title: 'Horarios y cómo llegar (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-iguazu/horarios-como-llegar',
+      }
+    - {
+        title: 'Actividades (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-iguazu/actividades',
+      }
+    - {
+        title: 'Tarifas (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/tarifas',
+      }
+    - {
+        title: 'Wikipedia: Cataratas del Iguazú',
+        url: 'https://es.wikipedia.org/wiki/Cataratas_del_Iguaz%C3%BA',
+      }
+  draft: true
+
+- id: san-ignacio
+  name:
+    es: 'San Ignacio'
+    en: 'San Ignacio'
+  role: stay
+  pos: [-27.2586, -55.539]
+  tags: [town, culture, forest, water]
+  nights: 2
+  appeal: { relax: 3, nature: 3, culture: 5, water: 2, beach: 2, trek: 2 }
+  crowd: [3, 2, 2, 3, 2, 2, 4, 2, 2, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Pueblo sobre la RN 12 con las ruinas de San Ignacio Miní en pleno centro: la misión jesuítica mejor conservada del lado argentino, Patrimonio Mundial desde 1984. A pocos kilómetros están la casa de Horacio Quiroga y el peñón del Teyú Cuaré sobre el Paraná.'
+    en: 'A town on RN 12 with the ruins of San Ignacio Miní right in the centre: the best preserved Jesuit mission on the Argentine side, World Heritage since 1984. A few kilometres away are writer Horacio Quiroga’s house and the Teyú Cuaré crag above the Paraná.'
+  todo:
+    es:
+      - 'Recorrer las ruinas de día y volver a la noche para el espectáculo de luz y sonido'
+      - 'Visitar la casa museo de Horacio Quiroga'
+      - 'Subir al peñón del Teyú Cuaré y a los miradores de Osununú'
+      - 'Bajar al río en la Playa del Sol'
+    en:
+      - 'Walk the ruins by day and come back at night for the light and sound show'
+      - 'Visit Horacio Quiroga’s house museum'
+      - 'Climb the Teyú Cuaré crag and the Osununú lookouts'
+      - 'Go down to the river at Playa del Sol'
+  tip:
+    es: 'Andá a primera hora o al final de la tarde: hace menos calor y la piedra roja se ve mejor.'
+    en: 'Go first thing or late in the afternoon: it is cooler and the red stone looks its best.'
+  photos:
+    - 'Ruins of San Ignacio Miní.jpg'
+    - 'Ruins of San Ignacio Miní - Church 2.jpg'
+  wikipedia: 'San Ignacio (Misiones)'
+  sources:
+    - {
+        title: 'Wikipedia: San Ignacio (Misiones)',
+        url: 'https://es.wikipedia.org/wiki/San_Ignacio_(Misiones)',
+      }
+    - {
+        title: 'Wikipedia: Misión jesuítica de San Ignacio Miní',
+        url: 'https://es.wikipedia.org/wiki/Misi%C3%B3n_jesu%C3%ADtica_de_San_Ignacio_Min%C3%AD',
+      }
+  draft: true
+
+- id: santa-ana-y-loreto
+  name:
+    es: 'Misiones de Santa Ana y Loreto'
+    en: 'Santa Ana & Loreto missions'
+  role: visit
+  pos: [-27.3884, -55.5806]
+  tags: [culture, forest]
+  hours: 3
+  appeal: { culture: 4, nature: 2, relax: 2 }
+  crowd: [2, 1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Dos reducciones jesuíticas entre Posadas y San Ignacio, las dos Patrimonio Mundial y mucho menos visitadas. Acá la selva ganó: los muros de Santa Ana (1633) y Loreto (1610) aparecen entre raíces y árboles.'
+    en: 'Two Jesuit missions between Posadas and San Ignacio, both World Heritage and far less visited. Here the forest won: the walls of Santa Ana (1633) and Loreto (1610) show up among roots and trees.'
+  todo:
+    es:
+      - 'Caminar Santa Ana, a 2 km de la RN 12'
+      - 'Seguir hasta Loreto, donde trabajó la imprenta de las misiones, que sacó su primer libro en 1700'
+      - 'Comparar con San Ignacio Miní: la misma planta, otro estado'
+    en:
+      - 'Walk Santa Ana, 2 km off RN 12'
+      - 'Go on to Loreto, where the missions’ printing press worked; its first book came out in 1700'
+      - 'Compare with San Ignacio Miní: same layout, another state'
+  photos:
+    - 'Ruinas Jesuíticas de Santa Ana.JPG'
+    - 'Iglesia -Ruinas de Loreto -Misiones- Argentina.JPG'
+  wikipedia: 'Misión jesuítica de Nuestra Señora de Santa Ana'
+  sources:
+    - {
+        title: 'Wikipedia: Misión jesuítica de Nuestra Señora de Santa Ana',
+        url: 'https://es.wikipedia.org/wiki/Misi%C3%B3n_jesu%C3%ADtica_de_Nuestra_Se%C3%B1ora_de_Santa_Ana',
+      }
+    - {
+        title: 'Wikipedia: Misión jesuítica de Nuestra Señora de Loreto',
+        url: 'https://es.wikipedia.org/wiki/Misi%C3%B3n_jesu%C3%ADtica_de_Nuestra_Se%C3%B1ora_de_Loreto',
+      }
+    - {
+        title: 'Wikipedia: Santa Ana (Misiones)',
+        url: 'https://es.wikipedia.org/wiki/Santa_Ana_(Misiones)',
+      }
+  draft: true
+
+- id: santa-maria-la-mayor
+  name:
+    es: 'Misión de Santa María la Mayor'
+    en: 'Santa María la Mayor mission'
+  role: visit
+  pos: [-27.8917, -55.3452]
+  tags: [culture]
+  hours: 1.5
+  appeal: { culture: 4, relax: 2, nature: 1 }
+  crowd: [1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'La cuarta misión Patrimonio Mundial de Misiones y la más solitaria, al lado de la RP 2, la ruta costera del río Uruguay. Fundada en 1626, conserva viviendas, patios y una capilla, y tiene centro de visitantes.'
+    en: 'The fourth World Heritage mission in Misiones and the loneliest, beside RP 2, the road along the Uruguay river. Founded in 1626, it keeps dwellings, courtyards and a chapel, and has a visitor centre.'
+  todo:
+    es:
+      - 'Recorrer los patios y las viviendas con el plano del centro de visitantes'
+      - 'Seguir por la RP 2 hacia El Soberbio, bordeando el río Uruguay'
+    en:
+      - 'Walk the courtyards and dwellings with the visitor centre’s map'
+      - 'Carry on along RP 2 towards El Soberbio, following the Uruguay river'
+  photos:
+    - 'Ruinas Santa Maria Patio Viviendas Capilla.jpg'
+  wikipedia: 'Misión jesuítica de Santa María la Mayor'
+  sources:
+    - {
+        title: 'Wikipedia: Misión jesuítica de Santa María la Mayor',
+        url: 'https://es.wikipedia.org/wiki/Misi%C3%B3n_jesu%C3%ADtica_de_Santa_Mar%C3%ADa_la_Mayor',
+      }
+  draft: true
+
+- id: posadas
+  name:
+    es: 'Posadas'
+    en: 'Posadas'
+  role: stay
+  pos: [-27.3665, -55.8943]
+  tags: [city, water, culture]
+  nights: 1
+  appeal: { relax: 3, culture: 3, water: 2, beach: 2 }
+  crowd: [3, 3, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  about:
+    es: 'La capital de Misiones, sobre una costanera de varios kilómetros frente al Paraná, con Encarnación (Paraguay) enfrente y un puente que las une. Es la parada natural antes de subir a las misiones jesuíticas o a las Cataratas, a 310 km.'
+    en: 'The capital of Misiones, on a riverside promenade several kilometres long facing the Paraná, with Encarnación (Paraguay) opposite and a bridge joining them. It is the natural stop before heading up to the Jesuit missions or the Falls, 310 km away.'
+  todo:
+    es:
+      - 'Caminar la costanera al atardecer'
+      - 'Bajar por la Bajada Vieja hasta el monumento a Andresito'
+      - 'Ir a la playa El Brete si hace calor'
+      - 'Visitar el Palacio del Mate'
+    en:
+      - 'Walk the riverside promenade at sunset'
+      - 'Go down the Bajada Vieja to the Andresito monument'
+      - 'Head to El Brete beach if it is hot'
+      - 'Visit the Palacio del Mate museum'
+  photos:
+    - 'Posadasaerea2.jpg'
+  wikipedia: 'Posadas'
+  sources:
+    - { title: 'Wikipedia: Posadas', url: 'https://es.wikipedia.org/wiki/Posadas' }
+  draft: true
+
+- id: salto-encantado
+  name:
+    es: 'Salto Encantado'
+    en: 'Salto Encantado'
+  role: visit
+  pos: [-27.0585, -54.8281]
+  tags: [water, forest, trek, wildlife]
+  hours: 3
+  appeal: { nature: 4, water: 4, trek: 3, wildlife: 2, relax: 2 }
+  crowd: [2, 2, 1, 2, 1, 1, 3, 1, 1, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Un salto de 64 m del arroyo Cuñá Pirú que cae a un valle cerrado de selva, en un parque provincial de 13.227 hectáreas. Se entra desde la RN 14, entre Aristóbulo del Valle y Dos de Mayo, por 5 km de asfalto.'
+    en: 'A 64 m waterfall on the Cuñá Pirú stream dropping into a closed rainforest valley, inside a 13,227-hectare provincial park. The way in is from RN 14, between Aristóbulo del Valle and Dos de Mayo, along 5 km of tarmac.'
+  todo:
+    es:
+      - 'Mirar el salto desde los miradores'
+      - 'Caminar a los saltos La Olla, Picaflor y Escondido'
+      - 'Buscar aves: hay 214 especies registradas'
+    en:
+      - 'See the waterfall from the lookouts'
+      - 'Hike to the La Olla, Picaflor and Escondido falls'
+      - 'Look for birds: 214 species are on record'
+  tip:
+    es: 'Queda de paso entre San Ignacio y El Soberbio: es la parada que parte en dos ese día de ruta.'
+    en: 'It lies on the way between San Ignacio and El Soberbio: the stop that breaks that day’s drive in two.'
+  photos:
+    - 'Misiones - Salto Encantado (1).jpg'
+  wikipedia: 'Parque provincial Salto Encantado del Valle del Arroyo Cuñá Pirú'
+  sources:
+    - {
+        title: 'Wikipedia: Parque provincial Salto Encantado del Valle del Arroyo Cuñá Pirú',
+        url: 'https://es.wikipedia.org/wiki/Parque_provincial_Salto_Encantado',
+      }
+  draft: true
+
+- id: el-soberbio
+  name:
+    es: 'El Soberbio'
+    en: 'El Soberbio'
+  role: stay
+  pos: [-27.2955, -54.1963]
+  tags: [town, forest, water]
+  nights: 2
+  appeal: { relax: 4, nature: 4, water: 3, wildlife: 2, trek: 2 }
+  crowd: [2, 2, 1, 2, 1, 1, 3, 1, 1, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Pueblo de colonos sobre el río Uruguay, con Brasil en la otra orilla, y la base para ir a los Saltos del Moconá. Alrededor hay chacras de yerba, té y esencias, y cabañas metidas en la selva.'
+    en: 'A settlers’ town on the Uruguay river, with Brazil on the far bank, and the base for the Moconá Falls. Around it are yerba mate, tea and essential-oil farms, and cabins tucked into the forest.'
+  todo:
+    es:
+      - 'Salir temprano a los Saltos del Moconá por la RP 2'
+      - 'Caminar la costanera y mirar Porto Soberbo enfrente'
+      - 'Dormir en un lodge de selva sobre la ruta costera'
+    en:
+      - 'Leave early for the Moconá Falls along RP 2'
+      - 'Walk the riverfront and look across to Porto Soberbo'
+      - 'Sleep in a forest lodge on the coast road'
+  tip:
+    es: 'Quedate dos noches: si el río está alto el primer día, te queda otro para intentar los saltos.'
+    en: 'Stay two nights: if the river is high on the first day, you have another to try for the falls.'
+  photos:
+    - 'Costanera de El Soberbio, Provincia de Misiones, Argentina, sobre el Río Uruguay, frontera con Brasil.jpg'
+  wikipedia: 'El Soberbio'
+  sources:
+    - { title: 'Wikipedia: El Soberbio', url: 'https://es.wikipedia.org/wiki/El_Soberbio' }
+    - {
+        title: 'Wikipedia: Saltos del Moconá',
+        url: 'https://es.wikipedia.org/wiki/Saltos_del_Mocon%C3%A1',
+      }
+  draft: true
+
+- id: saltos-del-mocona
+  name:
+    es: 'Saltos del Moconá'
+    en: 'Moconá Falls'
+  role: visit
+  pos: [-27.1394, -53.8825]
+  tags: [water, forest, wildlife]
+  hours: 3
+  appeal: { nature: 5, water: 4, wildlife: 2, trek: 1 }
+  crowd: [3, 3, 2, 2, 1, 1, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Una falla parte el río Uruguay a lo largo y el agua cae de costado durante unos 3 km, en saltos de 5 a 10 m: una catarata paralela al río, no atravesada. Se ven desde una lancha que sale del parque provincial, en plena reserva de biosfera Yabotí.'
+    en: 'A fault splits the Uruguay river lengthwise and the water falls sideways for about 3 km, in drops of 5 to 10 m: a waterfall that runs along the river, not across it. You see it from a boat that leaves from the provincial park, inside the Yabotí biosphere reserve.'
+  todo:
+    es:
+      - 'Hacer el paseo en lancha al pie de los saltos'
+      - 'Caminar los senderos de selva del parque'
+      - 'Mirar el río Uruguay y la costa brasileña desde el parque'
+    en:
+      - 'Take the boat ride along the foot of the falls'
+      - 'Walk the park’s forest trails'
+      - 'Look over the Uruguay river and the Brazilian bank from the park'
+  tip:
+    es: 'Dependen del río: con el Uruguay alto los saltos quedan tapados, y si crece el arroyo Yabotí el parque directamente cierra. Preguntá el estado del día antes de salir de El Soberbio.'
+    en: 'It all depends on the river: when the Uruguay is high the falls are covered, and if the Yabotí stream rises the park simply closes. Ask about the day’s status before leaving El Soberbio.'
+  photos:
+    - 'Mocona6.jpg'
+  wikipedia: 'Saltos del Moconá'
+  sources:
+    - {
+        title: 'Wikipedia: Saltos del Moconá',
+        url: 'https://es.wikipedia.org/wiki/Saltos_del_Mocon%C3%A1',
+      }
+    - {
+        title: 'Acceso y paseos náuticos (Primera Edición, 2024)',
+        url: 'https://primeraedicion.com.ar/nota/100955495/los-paseos-nauticos-en-el-parque-mocona-estan-habilitados',
+      }
+  draft: true
