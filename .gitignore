@@ -1,0 +1,12 @@
+# No trailing slash: in a worktree it's a symlink, which `node_modules/` would miss.
+node_modules
+dist/
+/coverage/
+.vite/
+*.tsbuildinfo
+test-results/
+playwright-report/
+# Downloads the data scripts reuse (Commons originals, OSM extract, API answers).
+.cache/
+# Compiled from data/ by `npm run data`.
+public/data/

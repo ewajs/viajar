@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<title>Viajar</title>
+<clipPath id="c"><rect width="512" height="512" rx="0"/></clipPath>
+<g clip-path="url(#c)">
+<rect width="512" height="512" fill="#74acdf"/>
+<g transform="translate(330 168)" fill="#f6b40e"><path d="M-9 -62 L0 -98 L9 -62Z" transform="rotate(0)"/><path d="M-9 -62 L0 -88 L9 -62Z" transform="rotate(22.5)"/><path d="M-9 -62 L0 -98 L9 -62Z" transform="rotate(45)"/><path d="M-9 -62 L0 -88 L9 -62Z" transform="rotate(67.5)"/><path d="M-9 -62 L0 -98 L9 -62Z" transform="rotate(90)"/><path d="M-9 -62 L0 -88 L9 -62Z" transform="rotate(112.5)"/><path d="M-9 -62 L0 -98 L9 -62Z" transform="rotate(135)"/><path d="M-9 -62 L0 -88 L9 -62Z" transform="rotate(157.5)"/><path d="M-9 -62 L0 -98 L9 -62Z" transform="rotate(180)"/><path d="M-9 -62 L0 -88 L9 -62Z" transform="rotate(202.5)"/><path d="M-9 -62 L0 -98 L9 -62Z" transform="rotate(225)"/><path d="M-9 -62 L0 -88 L9 -62Z" transform="rotate(247.5)"/><path d="M-9 -62 L0 -98 L9 -62Z" transform="rotate(270)"/><path d="M-9 -62 L0 -88 L9 -62Z" transform="rotate(292.5)"/><path d="M-9 -62 L0 -98 L9 -62Z" transform="rotate(315)"/><path d="M-9 -62 L0 -88 L9 -62Z" transform="rotate(337.5)"/><circle r="54"/></g>
+<path d="M-20 372 L132 188 L206 280 L268 214 L400 350 L532 270 V532 H-20Z" fill="#ffffff"/>
+<path d="M-20 372 L132 188 L166 230 L128 262 L150 300 L96 350 L-20 420Z" fill="#dce9f5"/>
+<path d="M-20 392 Q250 318 532 384 V532 H-20Z" fill="#1f62a6"/>
+<path d="M206 532 C214 462 300 446 292 404 C288 380 250 376 262 352 L272 350 C272 374 330 376 334 404 C340 450 318 470 330 532Z" fill="#13304d"/>
+<path d="M268 520 C272 476 316 452 312 408" fill="none" stroke="#f6b40e" stroke-width="9" stroke-dasharray="26 18" stroke-linecap="round"/>
+</g></svg>

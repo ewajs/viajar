@@ -1,0 +1,9 @@
+- id: junin
+  name: { es: Junín, en: Junín }
+  role: stopover
+  pos: [-34.585, -60.949]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no

@@ -1,0 +1,138 @@
+/**
+ * The three things Viajar gets from outside and may one day get from someone else (ADR 0003):
+ * the map, travel times and weather. The app only knows these contracts; `main.ts` picks who
+ * fulfils them. Ours come first and work offline; Google's could take their place.
+ */
+import type { Place } from './places.ts';
+
+/** Latitude and longitude, degrees. */
+export type LatLng = readonly [number, number];
+
+/** Who to thank, shown on the map and in the credits. */
+export interface Credit {
+  readonly text: string;
+  readonly url: string;
+}
+
+// ---- Travel times
+
+/** How much gravel the driver accepts: only what can't be avoided, some, or any. */
+export type GravelTolerance = 'avoid' | 'some' | 'any';
+
+/** A way between two places. */
+export interface Route {
+  readonly hours: number;
+  readonly km: number;
+  /** Kilometres of it that aren't paved. */
+  readonly unpavedKm: number;
+}
+
+/**
+ * Travel between any two places, answered at once: planning compares thousands of routes, so
+ * a provider that asks a server has to fetch what it needs first, in `load`.
+ */
+export interface TravelTable {
+  /** The best route; `null` when there's no way by car. */
+  route(from: string, to: string, gravel: GravelTolerance): Route | null;
+  /** Its line on the map; empty when the provider has none. */
+  line(from: string, to: string, gravel: GravelTolerance): LatLng[];
+}
+
+export interface TravelProvider {
+  readonly id: string;
+  readonly credit: Credit;
+  load(places: readonly Place[]): Promise<TravelTable>;
+}
+
+// ---- Weather
+
+/** What a month is usually like. */
+export interface MonthClimate {
+  /** Average daily high and low, °C. */
+  readonly high: number;
+  readonly low: number;
+  /** Days with at least 1 mm of rain or snow. */
+  readonly wetDays: number;
+}
+
+export interface DayForecast {
+  /** `YYYY-MM-DD`, local. */
+  readonly date: string;
+  readonly high: number;
+  readonly low: number;
+  /** Chance of rain, 0 to 100. */
+  readonly rainChance: number;
+  /** Strongest gusts, km/h: they matter with a car in Patagonia. */
+  readonly gusts: number;
+  readonly sky: 'clear' | 'partly' | 'cloudy' | 'fog' | 'rain' | 'snow' | 'storm';
+}
+
+export interface WeatherProvider {
+  readonly id: string;
+  readonly credit: Credit;
+  /** Twelve months, January first; `null` for a place it doesn't know. Works offline. */
+  climate(placeId: string): readonly MonthClimate[] | null;
+  /** The coming days, as far as it can see. Rejects when there's no signal. */
+  forecast(pos: LatLng): Promise<readonly DayForecast[]>;
+}
+
+// ---- Map
+
+export interface MapMarker {
+  readonly id: string;
+  readonly pos: LatLng;
+  readonly label: string;
+  /** A stop is numbered and always shows; a trip is seen from a stop; a place is a suggestion. */
+  readonly kind: 'home' | 'stop' | 'overnight' | 'trip' | 'place';
+  readonly number?: number;
+  /** A small picture's address. */
+  readonly photo?: string;
+  /** Higher wins when labels collide. */
+  readonly rank: number;
+}
+
+export interface MapLine {
+  readonly id: string;
+  readonly points: readonly LatLng[];
+  readonly kind: 'leg' | 'trip';
+  /** A leg that breaks a limit is drawn as a warning. */
+  readonly over: boolean;
+  /** Shown halfway ("4 h 10"). */
+  readonly label?: string;
+}
+
+/** Pixels the panels cover at each edge: the map frames things in what's left. */
+export interface MapPadding {
+  readonly top: number;
+  readonly right: number;
+  readonly bottom: number;
+  readonly left: number;
+}
+
+export interface MapView {
+  setMarkers(markers: readonly MapMarker[]): void;
+  setLines(lines: readonly MapLine[]): void;
+  /** Rings the marker; `null` for none. */
+  select(id: string | null): void;
+  setPadding(padding: MapPadding): void;
+  /** Frames all of the points. */
+  fit(points: readonly LatLng[], animate?: boolean): void;
+  flyTo(pos: LatLng, zoom?: number): void;
+  setDark(dark: boolean): void;
+  destroy(): void;
+}
+
+export interface MapEvents {
+  /** A marker was tapped; `null`, the empty map. */
+  onSelect(id: string | null): void;
+}
+
+export interface MapProvider {
+  readonly id: string;
+  readonly credits: readonly Credit[];
+  create(container: HTMLElementLike, events: MapEvents): Promise<MapView>;
+}
+
+/** `HTMLElement`, which core can't name: it has no DOM types (tsconfig.core.json). */
+// eslint-disable-next-line @typescript-eslint/no-empty-object-type
+export interface HTMLElementLike {}

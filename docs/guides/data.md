@@ -1,0 +1,54 @@
+# The catalogue
+
+One YAML file per province in `data/places/`, each a list of places. `npm run data` checks it
+all and names every problem. The reference for each field is `Place` in
+[`src/core/places.ts`](../../src/core/places.ts); this page is about judgement.
+
+## Three roles
+
+- **`stay`**: worth sleeping in. Has `nights` (what we'd suggest). It's a base for day trips.
+- **`visit`**: seen for some `hours` on a day trip or on the way: a park, a canyon, a road.
+- **`stopover`**: a town that only breaks a long drive. Needs no texts or sources.
+
+`pos` is where the car ends up: the town square, the park's entrance or car park, never the
+middle of a park. Travel times start and end there.
+
+## Estimates
+
+`appeal` (0 to 5) and `crowd` (1 to 5 for each month, January first) are our judgement, and the
+app shows them as such. Use the whole scale: 5 is among the best in the country at that, 3 is a
+good reason to go, 1 is "there's a bit". Leave out what's 0. For crowds, 5 is Mar del Plata in
+January and 1 is having it to yourself.
+
+Everything else with a number needs a source.
+
+## Texts
+
+- `about`: two sentences. What it is and why someone would drive there. Concrete, no brochure
+  adjectives ("mágico", "imperdible", "breathtaking").
+- `todo`: two to four things to do, starting with a verb in Spanish's infinitive.
+- `tip`: what a friend who has been there would warn you about, and that doesn't expire.
+- `notes`: what does expire (opening season, price, state of a road), with the day it was
+  `checked` and its `url`.
+- Spanish is Argentine, with voseo. Every text is ours: facts can come from anywhere, sentences
+  can't. Never copy or closely paraphrase, Wikipedia included.
+
+## Access
+
+`paved` (all the way), `gravel` (a last stretch a low car can take with care) or `tour` (you
+can't or shouldn't drive there: a guide or a 4x4 is needed). For `tour`, `tour.from` is the
+place it leaves from. `car` says whether you need your own.
+
+## Photos
+
+File names on Wikimedia Commons, without `File:`, best first, one or two. Landscape, sharp, and
+of the place itself. `npm run data:photos` fetches them with their credits.
+
+## Drafts
+
+`draft: true` means nobody has checked the entry against its sources yet; the app says so.
+Remove it only after checking the coordinates, the access and every claim in the texts.
+
+## Example
+
+See `barreal` in [`san-juan.yaml`](../../data/places/san-juan.yaml).

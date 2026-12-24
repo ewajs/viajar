@@ -1,0 +1,9 @@
+- id: rosario
+  name: { es: Rosario, en: Rosario }
+  role: stopover
+  pos: [-32.9468, -60.6393]
+  tags: [city]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
