@@ -4,7 +4,6 @@ import { calendarFile, type CalendarEntry } from '../core/calendar.ts';
 import { addDays, nightsBetween, weekdayOf } from '../core/dates.ts';
 import { EMPTY_PLAN, fixPlan } from '../core/planner/edit.ts';
 import { planName, proposePlans, type Proposal } from '../core/planner/propose.ts';
-import { hasNotebook } from '../core/notebook.ts';
 import { daysOf } from '../core/planner/read.ts';
 import type { World } from '../core/planner/world.ts';
 import { APPEALS, PROVINCES, REGIONS, type Region } from '../core/places.ts';
@@ -18,7 +17,8 @@ import type { BottomSheet, SheetSize } from './bottom-sheet.ts';
 import { count, list, range } from './format.ts';
 import { icon } from './icons.ts';
 import { BASE } from './parts.ts';
-import { compareScene, googleMapsLink, sceneOf, type Scene } from './scene.ts';
+import { googleMapsLink } from './navigation.ts';
+import { compareScene, sceneOf, type Scene } from './scene.ts';
 import type { SettingsDialog } from './settings-dialog.ts';
 import type { LinkDialog } from './link-dialog.ts';
 import type { Whereabouts } from './near-view.ts';
@@ -420,10 +420,7 @@ export class ViajarApp extends LitElement {
       propose: (query, edit) => void this.#propose(query, edit),
       startTrip: () => this.#go({ name: 'setup', edit: false, query: this.#newQuery() }),
       addTrip: (shared) => this.#add(shared),
-      share: (shared) => {
-        if (hasNotebook(shared.notes, shared.budget)) void this.shareDialog.open(shared);
-        else this.#share(shared, false);
-      },
+      share: (shared) => void this.shareDialog.open(shared),
       toast: (text) => this.notify(text),
     };
   }

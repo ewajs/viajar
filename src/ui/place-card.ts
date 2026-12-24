@@ -17,6 +17,7 @@ import { language, t } from '../i18n/i18n.ts';
 import { placeIn, shared, ViajarElement } from './base.ts';
 import { count, day, hours, km, monthName, nights } from './format.ts';
 import { icon, type IconName } from './icons.ts';
+import { wazeTo } from './navigation.ts';
 import './note-form.ts';
 import { BASE, draftBadge, why } from './parts.ts';
 import { ACCESS_TEXT, CAR_TEXT, CROWD_TEXT } from './texts.ts';
@@ -375,6 +376,10 @@ export class PlaceCard extends ViajarElement {
           target="_blank"
           rel="noopener"
           >${t({ es: 'Ver en Google Maps', en: 'See on Google Maps' })}</a
+        >
+        ·
+        <a href=${wazeTo(ctx.world, place.id)} target="_blank" rel="noopener"
+          >${t({ es: 'Ir con Waze', en: 'Go with Waze' })}</a
         >
       </li>
     </ul>`;

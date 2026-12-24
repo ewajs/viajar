@@ -49,7 +49,7 @@ import {
 import { icon, type IconName } from './icons.ts';
 import { contactLink } from './note-form.ts';
 import { thumb, why } from './parts.ts';
-import { googleMapsLeg } from './scene.ts';
+import { googleMapsLeg, wazeTo } from './navigation.ts';
 import './reorder-list.ts';
 
 interface Idea {
@@ -422,6 +422,9 @@ export class ItineraryView extends ViajarElement {
         align-items: flex-start;
         font-size: 0.92rem;
       }
+      .road .go .button {
+        flex: 1;
+      }
       .road .icon {
         margin-top: 2px;
         color: var(--color-accent-strong);
@@ -786,12 +789,20 @@ export class ItineraryView extends ViajarElement {
             </li>`
           : nothing
       }
-      <li>
-        ${icon('out', 18)}<a
+      <li class="go">
+        <a
+          class="button"
           href=${googleMapsLeg(ctx.world, [leg.from, ...leg.via, leg.to])}
           target="_blank"
           rel="noopener"
-          >${t({ es: 'Este tramo en Google Maps', en: 'This drive in Google Maps' })}</a
+          >Google Maps</a
+        >
+        <a
+          class="button"
+          href=${wazeTo(ctx.world, leg.via[0] ?? leg.to)}
+          target="_blank"
+          rel="noopener"
+          >Waze</a
         >
       </li>
     </ul>`;
