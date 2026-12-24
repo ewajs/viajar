@@ -40,7 +40,6 @@
         title: 'Circuito Chico (La Nación, 2009, actualizado en 2020)',
         url: 'https://lanacion.com.ar/turismo/bariloche-circuito-chico-nid1963120',
       }
-  draft: true
 
 - id: circuito-chico
   name:
@@ -168,8 +167,13 @@
       - 'Go up Piltriquitrón to the Bosque Tallado carved forest'
       - 'Spend an afternoon down at Lake Puelo'
   tip:
-    es: 'En enero los refugios se llenan: si querés dormir arriba, reservá antes de subir.'
-    en: 'In January the huts fill up: if you want to sleep up there, book before you go.'
+    es: 'Los refugios no funcionan todos igual: algunos se reservan antes y otros son por orden de llegada, así que averiguá antes de subir.'
+    en: 'Refuges do not all work the same: some must be booked ahead and others are first come, first served, so check before you climb.'
+  notes:
+    - es: 'Para ir al Cajón del Azul hay que registrarse antes en la oficina de turismo o en anprale.com, y las visitas de un día tienen un tope de 1.000 personas por día.'
+      en: 'To go to the Cajón del Azul you register first at the tourist office or at anprale.com, and day visits are capped at 1,000 people a day.'
+      checked: '2026-12-24'
+      url: https://www.rionegro.com.ar/?p=2722355
   photos:
     - 'Rio Quemquetreu - El Bolson - Rio Negro - Argentina - panoramio.jpg'
     - 'Plaza pagano - El Bolzon.jpg'
@@ -180,7 +184,6 @@
         title: 'Lo que hay que saber para ir al Cajón del Azul (Diario Río Negro, 2023)',
         url: 'https://www.rionegro.com.ar/?p=2722355',
       }
-  draft: true
 
 - id: cajon-del-azul
   name:
@@ -266,7 +269,6 @@
         url: 'https://www.rionegro.com.ar/?p=3799258',
       }
     - { title: 'Wikipedia: Las Grutas', url: 'https://es.wikipedia.org/wiki/Las_Grutas' }
-  draft: true
 
 - id: punta-perdices
   name:
@@ -281,8 +283,8 @@
   access: gravel
   car: needed
   about:
-    es: 'Una playa de conchillas blancas y agua turquesa transparente junto al puerto de San Antonio Este, a unos 65 km de Las Grutas. Le dicen el Caribe patagónico, y con marea alta y sin viento se entiende por qué.'
-    en: 'A beach of white shells and clear turquoise water next to the port of San Antonio Este, about 65 km from Las Grutas. They call it the Patagonian Caribbean, and at high tide with no wind you can see why.'
+    es: 'Una playa de conchillas blancas y agua turquesa junto al puerto de San Antonio Este, a unos 65 km por ruta desde Las Grutas, del otro lado de la bahía. Le dicen el Caribe patagónico, y con marea alta y sin viento se entiende por qué.'
+    en: 'A beach of white shells and turquoise water next to the port of San Antonio Este, some 65 km by road from Las Grutas, across the bay. It is called the Patagonian Caribbean, and at high tide with no wind you see why.'
   todo:
     es:
       - 'Meterse al agua con marea alta'
@@ -291,11 +293,11 @@
       - 'Swim at high tide'
       - 'Walk the shell shore towards the point'
   tip:
-    es: Llevá calzado para el agua, porque las conchillas cortan.
-    en: Bring water shoes, as the shells cut.
+    es: 'Llevá calzado para el agua: la playa es de conchillas.'
+    en: 'Bring water shoes: the beach is made of shells.'
   notes:
-    - es: 'Desde el verano 2026/2027 los autos estacionan solo en un sector marcado, con baños y seguridad, para cuidar el manto de conchillas. Es pago para quienes no viven en la zona.'
-      en: 'Since the 2026/2027 summer cars park only in a marked area, with toilets and security, to protect the shell bed. It is paid for those who do not live locally.'
+    - es: 'Desde el verano 2026/2027 los autos estacionan solo en un sector marcado, con baños y seguridad, para cuidar el manto de conchillas. Es pago para quienes no viven en la zona. El último tramo, hasta la playa, es de ripio.'
+      en: 'From the 2026/2027 summer, cars park only in a marked area, with toilets and security, to protect the shell bed. It is paid for anyone who does not live nearby. The last stretch, to the beach, is gravel.'
       checked: '2026-12-24'
       url: https://www.interpatagonia.com/noticias/2026/12/18/451-punta-perdices-el-caribe-patagonico-ordeno-su-estacionamiento-para-cuidar-las-conchillas-este-verano
   wikipedia: 'San Antonio Este'
@@ -308,7 +310,6 @@
         title: 'Wikipedia: San Antonio Este',
         url: 'https://es.wikipedia.org/wiki/San_Antonio_Este',
       }
-  draft: true
 
 - id: playas-doradas
   name:
@@ -323,17 +324,17 @@
   access: paved
   car: needed
   about:
-    es: 'Una villa chica sobre el golfo San Matías, a 28 km de Sierra Grande, con una playa ancha de arena fina y poca gente. Es la parada de mar más tranquila de la ruta 3 entre Las Grutas y Puerto Madryn.'
-    en: 'A small village on the San Matías gulf, 28 km from Sierra Grande, with a wide beach of fine sand and few people. It is the quietest seaside stop on Route 3 between Las Grutas and Puerto Madryn.'
+    es: 'Una villa chica sobre el golfo San Matías, a 27 km de Sierra Grande por la ruta provincial 5, con camping municipal y alojamiento de alquiler. Es una salida al mar desde la ruta 3, entre Las Grutas y Puerto Madryn.'
+    en: 'A small village on the Gulf of San Matías, 27 km from Sierra Grande on Provincial Route 5, with a municipal campsite and rental lodging. It is a way down to the sea from Route 3, between Las Grutas and Puerto Madryn.'
   todo:
     es:
       - 'Caminar la playa con marea baja'
-      - 'Ver cómo el mar entra y sale del arroyo Salado'
-      - 'Pescar desde la costa'
+      - 'Acampar en el camping municipal'
+      - 'Resolver las compras en Sierra Grande antes de bajar'
     en:
       - 'Walk the beach at low tide'
-      - 'Watch the sea run in and out of the Salado stream'
-      - 'Fish from the shore'
+      - 'Camp at the municipal campsite'
+      - 'Do your shopping in Sierra Grande before going down'
   tip:
     es: 'El pueblo con más servicios es Sierra Grande, sobre la ruta 3: resolvé ahí lo que necesites antes de bajar a la costa.'
     en: 'The town with more services is Sierra Grande, on Route 3: sort out what you need there before heading down to the coast.'
@@ -342,12 +343,12 @@
     - 'Panoramica de playas doradas.JPG'
   wikipedia: 'Playas Doradas'
   sources:
-    - { title: 'Wikipedia: Playas Doradas', url: 'https://es.wikipedia.org/wiki/Playas_Doradas' }
-    - {
-        title: 'Playas Doradas, lista para el verano (Gobierno de Río Negro, 2025)',
-        url: 'https://rionegro.gov.ar/articulo/57058/playas-doradas-lista-para-una-nueva-temporada-de-verano',
-      }
-  draft: true
+    - title: 'Wikipedia: Playas Doradas'
+      url: https://es.wikipedia.org/wiki/Playas_Doradas
+    - title: 'Playas Doradas, lista para el verano (Gobierno de Río Negro, 2025)'
+      url: https://rionegro.gov.ar/articulo/57058/playas-doradas-lista-para-una-nueva-temporada-de-verano
+    - title: 'Con ruta asfaltada y 1200 plazas, Playas Doradas mira con optimismo la próxima temporada (Gobierno de Río Negro, 2018)'
+      url: https://rionegro.gov.ar/articulo/27100/con-ruta-asfaltada-y-1200-plazas-disponibles-playas-doradas-mira-con-optimismo-la-proxima-temporada
 
 - id: balneario-el-condor
   name:
@@ -394,7 +395,6 @@
         title: 'Wikipedia: El Cóndor (Río Negro)',
         url: 'https://es.wikipedia.org/wiki/El_C%C3%B3ndor_(R%C3%ADo_Negro)',
       }
-  draft: true
 
 - id: punta-bermeja
   name:
@@ -406,11 +406,11 @@
   hours: 2
   appeal: { wildlife: 4, nature: 3, beach: 2 }
   crowd: [3, 3, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2]
-  access: paved
+  access: gravel
   car: needed
   about:
-    es: 'Una reserva provincial a unos 45 km de Viedma donde miles de lobos marinos de un pelo descansan al pie de acantilados rojizos. Se los mira desde arriba, y en las mismas paredes anidan loros barranqueros.'
-    en: 'A provincial reserve about 45 km from Viedma where thousands of South American sea lions haul out below reddish cliffs. You watch them from above, and burrowing parrots nest in the same walls.'
+    es: 'Una reserva provincial a unos 60 km de Viedma por la ruta provincial 1, donde miles de lobos marinos descansan al pie de acantilados rojizos. Se los mira desde arriba, y en la misma barranca anidan loros barranqueros.'
+    en: 'A provincial reserve about 60 km from Viedma on Provincial Route 1, where thousands of sea lions rest at the foot of reddish cliffs. You look down at them from above, and burrowing parrots nest in the same cliff.'
   todo:
     es:
       - 'Mirar la colonia desde los miradores del acantilado'
@@ -421,26 +421,27 @@
       - 'Call at the interpretation centre'
       - 'Go down to La Lobería beach, just before the reserve'
   tip:
-    es: 'Llevá binoculares: los lobos se ven desde arriba del acantilado, lejos.'
-    en: 'Bring binoculars: you see the sea lions from the cliff top, far below.'
+    es: 'Llevá binoculares: los lobos se ven desde lo alto del acantilado, lejos.'
+    en: 'Bring binoculars: the sea lions are seen from the top of the cliff, at a distance.'
   notes:
     - es: 'En 2022 la provincia contaba más de 4.000 lobos marinos y decía que la reproducción se protege de noviembre a marzo: preguntá en Viedma qué miradores están habilitados en esos meses.'
       en: 'In 2022 the province counted over 4,000 sea lions and said breeding is protected from November to March: ask in Viedma which lookouts are open in those months.'
       checked: '2026-12-24'
       url: https://rionegro.gov.ar/articulo/43443/mas-de-180-km-de-playa-del-camino-de-la-costa-invitan-a-disfrutar-el-avistaje-de-fauna-marina-y-costera
+    - es: 'Desde Viedma el camino es asfaltado casi hasta La Lobería; el acceso final a la reserva es corto y de ripio.'
+      en: 'From Viedma the road is paved almost up to La Lobería; the final access to the reserve is short and gravel.'
+      checked: '2026-12-24'
+      url: https://rionegro.gov.ar/programa/424/punta-bermeja---la-loberia
   photos:
     - 'Acantilados de la Loberia.jpg'
   wikipedia: 'Área natural protegida Punta Bermeja'
   sources:
-    - {
-        title: 'Wikipedia: Área natural protegida Punta Bermeja',
-        url: 'https://es.wikipedia.org/wiki/%C3%81rea_natural_protegida_Punta_Bermeja',
-      }
-    - {
-        title: 'Camino de la Costa (Gobierno de Río Negro, 2022)',
-        url: 'https://rionegro.gov.ar/articulo/43443/mas-de-180-km-de-playa-del-camino-de-la-costa-invitan-a-disfrutar-el-avistaje-de-fauna-marina-y-costera',
-      }
-  draft: true
+    - title: 'Wikipedia: Área natural protegida Punta Bermeja'
+      url: https://es.wikipedia.org/wiki/%C3%81rea_natural_protegida_Punta_Bermeja
+    - title: 'Camino de la Costa (Gobierno de Río Negro, 2022)'
+      url: https://rionegro.gov.ar/articulo/43443/mas-de-180-km-de-playa-del-camino-de-la-costa-invitan-a-disfrutar-el-avistaje-de-fauna-marina-y-costera
+    - title: 'Punta Bermeja, La Lobería (Gobierno de Río Negro)'
+      url: https://rionegro.gov.ar/programa/424/punta-bermeja---la-loberia
 
 - id: meseta-de-somuncura
   name:
@@ -456,17 +457,17 @@
   tour: { from: valcheta, hours: 10 }
   car: no
   about:
-    es: 'Una meseta de basalto a más de mil metros, del tamaño de un país chico y casi sin gente: conos volcánicos, lagunas temporarias y guanacos. En los manantiales tibios donde nace el arroyo Valcheta vive la mojarra desnuda, un pez que no existe en ningún otro lugar.'
-    en: 'A basalt plateau over a thousand metres up, the size of a small country and almost empty: volcanic cones, seasonal lagoons and guanacos. The warm springs where the Valcheta stream rises are home to the naked characin, a fish found nowhere else.'
+    es: 'Una meseta de basalto a más de mil metros, casi sin gente: conos volcánicos, lagunas temporarias y guanacos. En los manantiales tibios donde nace el arroyo Valcheta vive la mojarra desnuda, un pez que no existe en ningún otro lugar.'
+    en: 'A basalt plateau above a thousand metres, almost without people: volcanic cones, temporary lagoons and guanacos. In the warm springs where the Valcheta stream rises lives the mojarra desnuda, a fish found nowhere else.'
   todo:
     es:
-      - 'Subir con guía desde Valcheta, por Chipauquil'
+      - 'Subir con guía desde Valcheta'
       - 'Ver los manantiales del arroyo Valcheta'
       - 'Quedarse a ver el cielo de noche, si la salida incluye pernocte'
     en:
-      - 'Go up with a guide from Valcheta, via Chipauquil'
+      - 'Go up with a guide from Valcheta'
       - 'See the springs of the Valcheta stream'
-      - 'Stay for the night sky, if the trip includes an overnight'
+      - 'Stay to watch the night sky, if the trip includes an overnight'
   tip:
     es: 'No subas solo: el acceso es difícil y el clima, riguroso. En Valcheta, la municipalidad y el museo te contactan con guías y baqueanos.'
     en: 'Don’t go up alone: access is difficult and the climate harsh. In Valcheta, the town hall and the museum put you in touch with guides and local trackers.'
@@ -492,7 +493,6 @@
         title: 'Wikipedia: Meseta de Somuncurá',
         url: 'https://es.wikipedia.org/wiki/Meseta_de_Somuncur%C3%A1',
       }
-  draft: true
 
 - id: viedma
   name: { es: Viedma, en: Viedma }
