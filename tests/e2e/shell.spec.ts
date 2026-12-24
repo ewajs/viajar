@@ -183,6 +183,32 @@ test('says what’s ahead on the road', async ({ page, context }) => {
   await expect(page.locator('places-view')).toBeVisible();
 });
 
+test('a trip by hand: a stop, then its days, with a search', async ({ page }) => {
+  await page.goto('./');
+  await page.getByRole('button', { name: 'Nuevo viaje' }).click();
+  await page.getByRole('button', { name: 'Prefiero armarlo yo' }).click();
+  await page.getByLabel('Buscar dónde quedarte').fill('salta');
+  await page.getByRole('button', { name: 'Sumar Salta', exact: true }).click();
+  // Straight to what to do from there.
+  const days = page.locator('days-view .day');
+  await expect(days).toHaveCount(2);
+  await page.getByLabel('Buscar cualquier lugar').fill('purmamarca');
+  await page.getByRole('button', { name: 'Sumar Purmamarca' }).click();
+  await expect(days.first()).toContainText('Purmamarca');
+  // What goes well with it, in the same day.
+  await page.getByRole('button', { name: 'Sumar Tilcara' }).click();
+  await expect(days.first()).toContainText('Tilcara');
+  // Too far, and it says so; the day after gets filled for us.
+  await page.getByLabel('Buscar cualquier lugar').fill('ushuaia');
+  await expect(page.getByText('Más lejos de lo que elegiste')).toBeVisible();
+  await page.getByLabel('Buscar cualquier lugar').fill('');
+  await page.getByRole('button', { name: 'Llenar los días libres' }).click();
+  await expect(days.nth(1)).not.toContainText('Día libre');
+  await page.getByRole('button', { name: 'Listo' }).click();
+  await openStop(page);
+  await expect(page.locator('itinerary-view .days')).toContainText('Purmamarca y Tilcara');
+});
+
 test('keeps bookings and adds up the costs, and shares them only when asked', async ({ page }) => {
   await newTrip(page);
   await openStop(page);

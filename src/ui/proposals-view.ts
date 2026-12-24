@@ -264,7 +264,7 @@ export class ProposalsView extends ViajarElement {
         ${plan.stops.map((stop) => {
           const place = placeIn(ctx, stop.id);
           const { reasons } = fitOf(place, query);
-          const trips = stop.trips.map((id) => t(placeIn(ctx, id).name));
+          const trips = stop.trips.flat().map((id) => t(placeIn(ctx, id).name));
           return stop.overnight
             ? html`<li class="muted small">
                 <span class="bed">${icon('bed')}</span>${t({

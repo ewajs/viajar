@@ -186,3 +186,14 @@ open, and it's never stored or sent; the online map does ask for tiles of the ar
 
 A trip often comes back by the road it went out on, so the day's drive is the first guess and the
 traveller can say otherwise. Off the trip's roads, distances are straight lines plus 30 %.
+
+## 0030. A day is a list of places (2026-12-24)
+
+Each full day at a stop holds the places it visits, in order; an empty one is free
+(`src/core/planner/days.ts`). Before, a day was one place, so two villages twenty minutes apart took
+two days. Days are where they're put, not worked out when shown, so what one arranges stays put.
+Links and trips saved with the old shape are still read.
+
+What's offered depends on what the traveller asked for: hours one way, the day's driving in hours
+and kilometres, gravel, and twelve and a half hours for all of it. Searching finds the rest too, says
+why each isn't offered, and lets it be added anyway: it's their trip.

@@ -15,6 +15,9 @@ export function placeOf(world: World, id: string): Place {
   return place;
 }
 
+/** Hours it takes to see: what it says, the tour's, or a walk round a town. */
+export const visitHours = (place: Place): number => place.tour?.hours ?? place.hours ?? 2.5;
+
 /** Whether it has somewhere to sleep. */
 export const sleepable = (place: Place): boolean => place.role !== 'visit';
 
@@ -60,7 +63,7 @@ export const tripMonth = (query: TripQuery): number =>
 
 /** Every place a plan already uses. */
 export const usedIn = (plan: Plan): Set<string> =>
-  new Set([...plan.stops.flatMap((s) => [s.id, ...s.trips, ...s.via]), ...plan.homeVia]);
+  new Set([...plan.stops.flatMap((s) => [s.id, ...s.trips.flat(), ...s.via]), ...plan.homeVia]);
 
 /** How good a place is at something, 0 to 5, that month. */
 export function appealOf(place: Place, interest: Interest, month: number): number {

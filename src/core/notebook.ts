@@ -108,7 +108,10 @@ export const hasNotebook = (notes: Notes, budget: Budget): boolean =>
 /** The places one sleeps in, once each, and the ones visited, in the trip's order. */
 export function placesOf(plan: Plan): { stays: readonly string[]; visits: readonly string[] } {
   const stays = new Set(plan.stops.map((s) => s.id));
-  const visits = new Set([...plan.stops.flatMap((s) => [...s.via, ...s.trips]), ...plan.homeVia]);
+  const visits = new Set([
+    ...plan.stops.flatMap((s) => [...s.via, ...s.trips.flat()]),
+    ...plan.homeVia,
+  ]);
   return { stays: [...stays], visits: [...visits].filter((id) => !stays.has(id)) };
 }
 

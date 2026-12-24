@@ -4,7 +4,7 @@ import { stretchesOf, wazeTo } from './navigation.ts';
 
 it('splits the days into single drives, for navigators that take one destination', () => {
   const plan = {
-    stops: [{ id: 'peaks', nights: 2, trips: ['dome'], via: ['pond'] }],
+    stops: [{ id: 'peaks', nights: 2, trips: [['dome']], via: ['pond'] }],
     homeVia: [],
   };
   const drives = stretchesOf(WORLD, { ...QUERY, start: '2026-01-09' }, plan);

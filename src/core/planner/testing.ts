@@ -73,6 +73,7 @@ export const QUERY: TripQuery = {
   regions: [],
   maxHours: 8,
   maxKm: null,
+  tripHours: 2.5,
   bases: 2,
   gravel: 'avoid',
   pace: 'balanced',

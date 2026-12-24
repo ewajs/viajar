@@ -6,7 +6,15 @@
 import { isDate, nightsBetween } from './dates.ts';
 import { readBudget, readNotes } from './notebook.ts';
 import { REGIONS, type Region } from './places.ts';
-import { INTERESTS, type Plan, type Stop, type Trip, type TripQuery, type Weight } from './trip.ts';
+import {
+  INTERESTS,
+  type DayTrip,
+  type Plan,
+  type Stop,
+  type Trip,
+  type TripQuery,
+  type Weight,
+} from './trip.ts';
 
 const VERSION = 1;
 
@@ -29,7 +37,19 @@ const oneOf = <T extends string>(x: unknown, options: readonly T[]): x is T =>
 /** A query made of known fields only; `null` when anything is off. */
 export function readQuery(raw: unknown): TripQuery | null {
   if (!isObject(raw)) return null;
-  const { origin, start, end, regions, maxHours, maxKm, bases, gravel, pace, interests } = raw;
+  const {
+    origin,
+    start,
+    end,
+    regions,
+    maxHours,
+    maxKm,
+    tripHours,
+    bases,
+    gravel,
+    pace,
+    interests,
+  } = raw;
   if (!isId(origin) || !isDate(start) || !isDate(end)) return null;
   if (nightsBetween(start, end) < 1 || nightsBetween(start, end) > 120) return null;
   if (!Array.isArray(regions) || !regions.every((r) => typeof r === 'string' && r in REGIONS))
@@ -50,11 +70,21 @@ export function readQuery(raw: unknown): TripQuery | null {
     regions: regions as Region[],
     maxHours,
     maxKm: maxKm as number | null,
+    // Trips saved before it could be chosen went about this far.
+    tripHours:
+      typeof tripHours === 'number' && tripHours >= 0.5 && tripHours <= 6 ? tripHours : 2.5,
     bases: bases as number | null,
     gravel,
     pace,
     interests: Object.fromEntries(weights),
   };
+}
+
+/** The days at a stop. Until version 0.8 each day was one place, not a list. */
+function readDays(raw: unknown): DayTrip[] | null {
+  if (!Array.isArray(raw) || raw.length > 60) return null;
+  const days = raw.map((day: unknown) => (isId(day) ? [day] : day));
+  return days.every(isIds) ? days : null;
 }
 
 export function readPlan(raw: unknown): Plan | null {
@@ -63,8 +93,9 @@ export function readPlan(raw: unknown): Plan | null {
   const stops: Stop[] = [];
   for (const stop of raw.stops as unknown[]) {
     if (!isObject(stop) || !isId(stop.id) || !isInt(stop.nights, 1, 60)) return null;
-    if (!isIds(stop.trips) || !isIds(stop.via)) return null;
-    const { id, nights, trips, via } = stop;
+    const trips = readDays(stop.trips);
+    if (!trips || !isIds(stop.via)) return null;
+    const { id, nights, via } = stop;
     stops.push({ id, nights, trips, via, ...(stop.overnight === true && { overnight: true }) });
   }
   return { stops, homeVia: raw.homeVia };
@@ -104,7 +135,11 @@ export function keepKnown<T extends SharedTrip>(trip: T, known: (id: string) => 
       homeVia: trip.plan.homeVia.filter(known),
       stops: trip.plan.stops
         .filter((s) => known(s.id))
-        .map((s) => ({ ...s, trips: s.trips.filter(known), via: s.via.filter(known) })),
+        .map((s) => ({
+          ...s,
+          trips: s.trips.map((day) => day.filter(known)),
+          via: s.via.filter(known),
+        })),
     },
   };
 }

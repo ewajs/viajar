@@ -56,10 +56,13 @@ export interface Stretch {
 /** Everything one drives, day by day: visits on the way split a drive, tours aren't driven. */
 export function stretchesOf(world: World, query: TripQuery, plan: Plan): Stretch[] {
   const legs = legsOf(world, query, plan);
-  return daysOf(world, query, plan).flatMap((day) => {
+  return daysOf(query, plan).flatMap((day) => {
     const { date } = day;
-    if (day.trip && day.sleep)
-      return placeOf(world, day.trip).tour ? [] : [{ date, from: day.sleep, to: day.trip }];
+    if (day.trip && day.sleep) {
+      const { sleep, trip } = day;
+      if (trip.some((id) => placeOf(world, id).tour)) return [];
+      return trip.map((to, i) => ({ date, from: trip[i - 1] ?? sleep, to }));
+    }
     const leg = day.leg === undefined ? undefined : legs[day.leg];
     if (!leg || leg.noRoad) return [];
     const ids = [leg.from, ...leg.via, leg.to];

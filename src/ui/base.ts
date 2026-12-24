@@ -35,6 +35,8 @@ export type Screen =
   | { readonly name: 'trip'; readonly tab: TripTab }
   /** The map and every place, with no trip in between. */
   | { readonly name: 'explore' }
+  /** What to do from one stop, day by day. */
+  | { readonly name: 'days'; readonly stop: number; readonly day: number }
   /** What's ahead on the road, from where the phone is. */
   | { readonly name: 'near' };
 
@@ -59,6 +61,10 @@ export interface Context {
   dispatch(action: Action): void;
   /** Changes the open trip's plan, offering to undo it. */
   edit(plan: Plan, done: string): void;
+  /** Adds a place to stay and goes on to what to do from there. */
+  addStop(id: string): void;
+  /** A trip with no stops yet, to be put together by hand. */
+  fromScratch(query: TripQuery): void;
   go(screen: Screen): void;
   back(): void;
   showPlace(id: string | null): void;

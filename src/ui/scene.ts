@@ -100,14 +100,16 @@ function linesOf(world: World, query: TripQuery, plan: Plan, tone?: Tone): MapLi
       });
   });
   for (const stop of plan.stops)
-    for (const trip of stop.trips) {
-      const points = [...path([stop.id, trip])];
+    for (const [d, day] of stop.trips.entries()) {
+      if (!day.length) continue;
+      // Round, when there's more than one place; there and back is one line.
+      const points = path([stop.id, ...day, ...(day.length > 1 ? [stop.id] : [])]);
       // A tour has no road of its own: a straight line says enough.
-      const { tour, pos } = placeOf(world, trip);
+      const { tour, pos } = placeOf(world, day[0]!);
       if (tour) points.push(placeOf(world, tour.from).pos, pos);
       if (points.length)
         lines.push({
-          id: id(`trip-${stop.id}-${trip}`),
+          id: id(`trip-${stop.id}-${d}`),
           points,
           kind: 'trip',
           over: false,
