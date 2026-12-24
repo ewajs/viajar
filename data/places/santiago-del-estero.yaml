@@ -1,12 +1,36 @@
 - id: santiago-del-estero
   name: { es: Santiago del Estero, en: Santiago del Estero }
-  role: stopover
+  role: stay
   pos: [-27.7877, -64.2597]
-  tags: [city]
-  appeal: {}
-  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  tags: [city, culture]
+  nights: 1
+  appeal: { culture: 3, relax: 1 }
+  crowd: [1, 1, 2, 2, 2, 2, 3, 2, 2, 2, 2, 1]
   access: paved
   car: no
+  about:
+    es: 'Ciudad a orillas del río Dulce, fundada en 1553 y llamada Madre de Ciudades porque de ella salieron las expediciones que fundaron Córdoba, Salta y Tucumán. Es capital del folklore, con chacareras y peñas.'
+    en: 'A city on the Dulce river, founded in 1553 and called the Mother of Cities because the expeditions that founded Córdoba, Salta and Tucumán set out from it. It is a folklore capital, with chacareras and peñas.'
+  todo:
+    es:
+      - 'Caminar la plaza Libertad, el centro histórico'
+      - 'Ver la catedral y el Centro Cultural del Bicentenario'
+      - 'Pasear por la costanera del río Dulce'
+      - 'Ir a una peña a escuchar chacareras'
+    en:
+      - 'Walk Plaza Libertad, the historic centre'
+      - 'See the cathedral and the Centro Cultural del Bicentenario'
+      - 'Stroll the Dulce river waterfront'
+      - 'Go to a peña to hear chacareras'
+  tip:
+    es: 'En diciembre y enero se acerca a los 40 °C, y el récord es de 46,5 °C: planeá lo de afuera para la mañana.'
+    en: 'In December and January it nears 40 °C, and the record is 46.5 °C: plan outdoor things for the morning.'
+  wikipedia: 'Santiago del Estero (ciudad)'
+  sources:
+    - {
+        title: 'Wikipedia: Santiago del Estero (ciudad)',
+        url: 'https://es.wikipedia.org/wiki/Santiago_del_Estero_(ciudad)',
+      }
   draft: true
 
 - id: termas-de-rio-hondo
@@ -36,6 +60,8 @@
   tip:
     es: 'Es un destino de invierno: en verano hace demasiado calor para meterse en agua caliente.'
     en: 'It is a winter destination: in summer it is too hot to get into hot water.'
+  photos:
+    - 'Termas de Río Hondo desde el dique.JPG'
   wikipedia: 'Termas de Río Hondo'
   sources:
     - {
@@ -49,14 +75,73 @@
   draft: true
 
 - id: villa-ojo-de-agua
-  name: { es: Villa Ojo de Agua, en: Villa Ojo de Agua }
-  role: stopover
+  name:
+    es: 'Villa Ojo de Agua y sierras de Sumampa'
+    en: 'Villa Ojo de Agua and the Sumampa hills'
+  role: visit
   pos: [-29.5028, -63.695]
-  tags: [town]
-  appeal: {}
-  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  tags: [town, mountain, trek]
+  hours: 5
+  appeal: { nature: 2, trek: 2 }
+  crowd: [3, 2, 2, 2, 1, 1, 2, 1, 1, 2, 2, 3]
   access: paved
-  car: no
+  car: needed
+  about:
+    es: 'Pueblo sobre la ruta 9, a unos 209 km de la capital, al pie de las sierras de Sumampa, una reserva de unas 30.000 hectáreas. Cerca hay arroyos, cerros con pájaros y pinturas rupestres.'
+    en: 'A town on Route 9, about 209 km from the capital, at the foot of the Sumampa hills, a reserve of about 30,000 hectares. Nearby are streams, bird hills and rock paintings.'
+  todo:
+    es:
+      - 'Ir al cañón El Cajón, a 15 km, con pinturas en la roca'
+      - 'Caminar el arroyo Lascano, a 7 km'
+      - 'Ver los pictogramas de Inti Huasi, a 10 km'
+      - 'Bañarte o acampar en el embalse de Báez, a 7 km'
+    en:
+      - 'Go to the El Cajón canyon, 15 km away, with rock paintings'
+      - 'Hike the Lascano stream, 7 km away'
+      - 'See the Inti Huasi pictograms, 10 km away'
+      - 'Swim or camp at the Báez reservoir, 7 km away'
+  tip:
+    es: 'No pudimos confirmar el estado de los caminos a los parajes ni cuánto lleva cada uno: consultá en el pueblo antes de salir.'
+    en: 'We could not confirm the state of the roads to the sites nor how long each one takes: ask in town before you go.'
+  wikipedia: 'Villa Ojo de Agua'
+  sources:
+    - {
+        title: 'Wikipedia: Villa Ojo de Agua',
+        url: 'https://es.wikipedia.org/wiki/Villa_Ojo_de_Agua',
+      }
+    - {
+        title: 'Sierras de Sumampa (Argentina.travel)',
+        url: 'https://www.argentina.travel/actividades/sierras-de-sumampa',
+      }
+  draft: true
+
+- id: villa-la-punta
+  name: { es: Villa La Punta, en: Villa La Punta }
+  role: visit
+  pos: [-28.3697, -64.7946]
+  tags: [town, mountain, trek]
+  hours: 4
+  appeal: { relax: 1, nature: 2 }
+  crowd: [2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Villa serrana a 92 km de la capital por la ruta nacional 64 y la provincial 24, en las sierras de Guasayán. Tiene arroyos de agua clara, vertientes y caminos para caminar o andar a caballo.'
+    en: 'A hill village 92 km from the capital via national Route 64 and provincial Route 24, in the Guasayán hills. It has clear streams, springs and tracks for walking or riding.'
+  todo:
+    es:
+      - 'Caminar los senderos de las sierras de Guasayán'
+      - 'Recorrer a caballo o en bici'
+      - 'Ver la plaza, la iglesia y las artesanías del pueblo'
+    en:
+      - 'Walk the trails of the Guasayán hills'
+      - 'Go by horse or bike'
+      - 'See the square, the church and the village crafts'
+  sources:
+    - {
+        title: 'Villa La Punta (Argentina.travel)',
+        url: 'https://www.argentina.travel/actividades/villa-la-punta',
+      }
   draft: true
 
 - id: pinto

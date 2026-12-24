@@ -1,12 +1,39 @@
 - id: catamarca
   name: { es: San Fernando del Valle de Catamarca, en: San Fernando del Valle de Catamarca }
-  role: stopover
+  role: stay
   pos: [-28.4689, -65.779]
-  tags: [city]
-  appeal: {}
-  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  tags: [city, culture]
+  nights: 1
+  appeal: { culture: 3, relax: 1 }
+  crowd: [2, 2, 2, 2, 2, 2, 4, 2, 2, 2, 3, 4]
   access: paved
   car: no
+  about:
+    es: 'Capital provincial fundada en 1683, con la plaza 25 de Mayo y la basílica de la Virgen del Valle en el centro. Es la base para la Cuesta del Portezuelo y los pueblos del Ambato.'
+    en: 'The provincial capital, founded in 1683, with Plaza 25 de Mayo and the Virgen del Valle basilica in the centre. The base for the Cuesta del Portezuelo and the Ambato villages.'
+  todo:
+    es:
+      - 'Entrar a la basílica de la Virgen del Valle, monumento histórico nacional desde 1941'
+      - 'Caminar la plaza 25 de Mayo, armada entre 1859 y 1869'
+      - 'Recorrer el Museo Arqueológico Adán Quiroga en el complejo Esquiú'
+    en:
+      - 'Step into the Virgen del Valle basilica, a national historic monument since 1941'
+      - 'Walk Plaza 25 de Mayo, laid out between 1859 and 1869'
+      - 'See the Adán Quiroga Archaeological Museum in the Esquiú complex'
+  tip:
+    es: 'Es semiárida y calurosa: en verano las máximas rondan los 34 °C, y en octubre y noviembre sopla fuerte el viento del noreste.'
+    en: 'It is semi-arid and hot: summer highs are around 34 °C, and in October and November a strong north-east wind blows.'
+  notes:
+    - es: 'Las fiestas de la Virgen del Valle van del 29 de noviembre al 8 de diciembre, y en julio se hace la Fiesta del Poncho; en esas fechas la ciudad se llena.'
+      en: 'The Virgen del Valle celebrations run from 29 November to 8 December, and the Poncho Festival is held in July; the city fills up on those dates.'
+      checked: '2026-12-24'
+      url: https://es.wikipedia.org/wiki/San_Fernando_del_Valle_de_Catamarca
+  wikipedia: 'San Fernando del Valle de Catamarca'
+  sources:
+    - {
+        title: 'Wikipedia: San Fernando del Valle de Catamarca',
+        url: 'https://es.wikipedia.org/wiki/San_Fernando_del_Valle_de_Catamarca',
+      }
   draft: true
 
 - id: belen
@@ -29,15 +56,21 @@
       - 'Ver tejer y comprar ponchos belichos'
       - 'Visitar el museo arqueológico Cóndor Huasi'
       - 'Subir al mirador sobre la ciudad'
+      - 'Hacer una escapada a El Shincal, cerca de Londres, a unos 15 km'
     en:
       - 'Watch ponchos being woven, and buy one'
       - 'Visit the Cóndor Huasi archaeological museum'
       - 'Climb to the viewpoint above the town'
+      - 'Make a side trip to El Shincal, near Londres, about 15 km away'
   wikipedia: 'Belén (Catamarca)'
   sources:
     - {
         title: 'Wikipedia: Belén (Catamarca)',
         url: 'https://es.wikipedia.org/wiki/Bel%C3%A9n_(Catamarca)',
+      }
+    - {
+        title: 'Wikipedia: Londres (Catamarca)',
+        url: 'https://es.wikipedia.org/wiki/Londres_(Catamarca)',
       }
   draft: true
 
@@ -68,6 +101,8 @@
   tip:
     es: 'Llená el tanque antes de salir hacia la cordillera.'
     en: 'Fill the tank before you set off for the mountains.'
+  photos:
+    - 'Termas de Fiambalá Mirador.jpg'
   wikipedia: 'Fiambalá'
   sources:
     - { title: 'Wikipedia: Fiambalá', url: 'https://es.wikipedia.org/wiki/Fiambal%C3%A1' }
@@ -183,6 +218,8 @@
     en:
       - 'Walk among the white blocks'
       - 'See the Carachi Pampa lake and volcano'
+  photos:
+    - 'Campo de Piedra Pómez, Catamarca, Argentina - 5694205525.jpg'
   tip:
     es: 'El Peñón queda más cerca, a 35 km: si dormís ahí, la excursión es más corta.'
     en: 'El Peñón is closer, 35 km away: sleep there and the trip is shorter.'
@@ -224,4 +261,145 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
+  draft: true
+
+- id: el-shincal
+  name:
+    es: 'El Shincal de Quimivil'
+    en: 'El Shincal de Quimivil'
+  role: visit
+  pos: [-27.6885, -67.1828]
+  tags: [culture]
+  hours: 2
+  appeal: { culture: 4 }
+  crowd: [2, 2, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Centro administrativo inca sobre la ruta 40, a pocos kilómetros de Londres. Se ven la plaza con su plataforma ceremonial, cinco grandes salones, depósitos y un tramo del camino inca.'
+    en: 'An Inca administrative centre on Route 40, a few kilometres from Londres. You can see the plaza with its ceremonial platform, five large halls, storehouses and a stretch of the Inca road.'
+  todo:
+    es:
+      - 'Subir los nueve escalones de la plataforma ceremonial, el ushnu'
+      - 'Caminar entre los salones largos y los depósitos'
+      - 'Pasar por el museo de sitio, que funciona como centro de recepción'
+    en:
+      - 'Climb the nine steps of the ceremonial platform, the ushnu'
+      - 'Walk among the long halls and the storehouses'
+      - 'Stop at the site museum, which doubles as a reception centre'
+  tip:
+    es: 'El sitio ocupa unas 30 hectáreas y casi no tiene sombra: llevá agua y gorra.'
+    en: 'The site covers about 30 hectares and has hardly any shade: bring water and a hat.'
+  photos:
+    - 'Shincal de Quimivil.jpg'
+  sources:
+    - {
+        title: 'Wikipedia: Shincal de Quimivil',
+        url: 'https://en.wikipedia.org/wiki/Shincal_de_Quimivil',
+      }
+    - {
+        title: 'Wikipedia: Londres (Catamarca)',
+        url: 'https://es.wikipedia.org/wiki/Londres_(Catamarca)',
+      }
+  draft: true
+
+- id: cuesta-del-portezuelo
+  name:
+    es: 'Cuesta del Portezuelo'
+    en: 'Cuesta del Portezuelo'
+  role: visit
+  pos: [-28.482, -65.6105]
+  tags: [mountain]
+  hours: 2
+  appeal: { nature: 2 }
+  crowd: [2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Camino de la sierra de Ancasti, de casi 20 km, con más de 300 curvas que suben de unos 500 a 1.680 m. Se inauguró en 1939 y es patrimonio cultural provincial.'
+    en: 'A road through the Ancasti hills, just under 20 km, with over 300 bends climbing from about 500 to 1,680 m. It opened in 1939 and is provincial cultural heritage.'
+  todo:
+    es:
+      - 'Subir las curvas hasta el punto más alto, donde hay un monumento'
+      - 'Mirar a los que salen en parapente desde las alturas'
+    en:
+      - 'Climb the bends to the highest point, where there is a monument'
+      - 'Watch the paragliders launch from the heights'
+  tip:
+    es: 'No encontramos si el camino está del todo asfaltado ni su estado actual: averigualo antes de salir con auto bajo.'
+    en: 'We could not find whether the road is fully paved or its current state: check before setting out in a low car.'
+  sources:
+    - {
+        title: 'Wikipedia: Cuesta del Portezuelo',
+        url: 'https://es.wikipedia.org/wiki/Cuesta_del_Portezuelo',
+      }
+  draft: true
+
+- id: el-rodeo
+  name:
+    es: 'El Rodeo'
+    en: 'El Rodeo'
+  role: visit
+  pos: [-28.2125, -65.8774]
+  tags: [mountain, trek, town]
+  hours: 5
+  appeal: { relax: 2, nature: 2, trek: 2 }
+  crowd: [4, 3, 3, 2, 1, 1, 2, 1, 1, 2, 2, 3]
+  access: paved
+  car: needed
+  about:
+    es: 'Pueblo a 1.250 m al pie de la sierra de Ambato, a 39 km de la capital, cruzado por cinco ríos. Tiene un microclima fresco en verano y es base de caminatas y cabalgatas.'
+    en: 'A village at 1,250 m at the foot of the Ambato hills, 39 km from the capital, crossed by five rivers. It has a cool summer microclimate and is a base for walks and horse rides.'
+  todo:
+    es:
+      - 'Subir al cerro Huayco, con el Cristo Redentor'
+      - 'Pescar trucha en el río Ambato'
+      - 'Salir a caballo con un baqueano'
+    en:
+      - 'Climb Cerro Huayco, with the Christ the Redeemer monument'
+      - 'Fish for trout in the Ambato river'
+      - 'Go out riding with a local guide'
+  tip:
+    es: 'Algunos ríos crecen con las lluvias de verano: no acampes en sus orillas.'
+    en: 'Some rivers rise with the summer rains: don’t camp on their banks.'
+  sources:
+    - {
+        title: 'Wikipedia: El Rodeo (Catamarca)',
+        url: 'https://es.wikipedia.org/wiki/El_Rodeo_(Catamarca)',
+      }
+  draft: true
+
+- id: el-penon
+  name:
+    es: 'El Peñón'
+    en: 'El Peñón'
+  role: stay
+  pos: [-26.4754, -67.2653]
+  tags: [town, desert, sky]
+  nights: 1
+  appeal: { relax: 1, nature: 4, sky: 4 }
+  crowd: [2, 1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'Aldea de 263 habitantes a unos 3.420 m, a 63 km de Antofagasta de la Sierra y 221 km de Belén. Es el pueblo más cercano al Campo de Piedra Pómez y a la laguna Carachi Pampa.'
+    en: 'A hamlet of 263 people at about 3,420 m, 63 km from Antofagasta de la Sierra and 221 km from Belén. The closest village to the Campo de Piedra Pómez and Carachi Pampa lake.'
+  todo:
+    es:
+      - 'Salir a la excursión al Campo de Piedra Pómez'
+      - 'Sumar el volcán y la laguna Carachi Pampa'
+    en:
+      - 'Take the trip to the Campo de Piedra Pómez'
+      - 'Add the Carachi Pampa volcano and lake'
+  tip:
+    es: 'Estás a más de 3.400 m: dormí un par de noches en altura antes y no hagas esfuerzo el primer día.'
+    en: 'You are above 3,400 m: spend a couple of nights at altitude first and take it easy on day one.'
+  photos:
+    - 'El Peñón - panoramio.jpg'
+  wikipedia: 'El Peñón (Catamarca)'
+  sources:
+    - {
+        title: 'Wikipedia: El Peñón (Catamarca)',
+        url: 'https://es.wikipedia.org/wiki/El_Pe%C3%B1%C3%B3n_(Catamarca)',
+      }
   draft: true
