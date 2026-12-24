@@ -15,15 +15,15 @@
     en: 'A city on the Golfo Nuevo and the base for all the wildlife of the Chubut coast: whales, sea lions, penguins and Península Valdés. It has a town beach, a long seafront and the title of national diving capital.'
   todo:
     es:
-      - 'Ver ballenas desde la playa en El Doradillo (de junio a diciembre)'
+      - 'Ver ballenas desde la playa en El Doradillo, en temporada'
       - 'Pasar un día entero en la Península Valdés'
       - 'Hacer un bautismo de buceo en el golfo'
       - 'Caminar la costanera hasta el muelle'
     en:
-      - 'Watch whales from the beach at El Doradillo (June to December)'
-      - 'Spend a full day on Península Valdés'
+      - 'See whales from the beach at El Doradillo, in season'
+      - 'Spend a full day on the Valdés Peninsula'
       - 'Try a first dive in the gulf'
-      - 'Walk the seafront to the pier'
+      - 'Walk the waterfront to the pier'
   tip:
     es: 'La temporada alta acá es la de ballenas, no el verano: septiembre y octubre son los meses con más animales y más gente.'
     en: 'High season here is whale season, not summer: September and October have the most animals and the most people.'
@@ -37,7 +37,6 @@
         title: 'Calendario de fauna (Interpatagonia)',
         url: 'https://www.interpatagonia.com/calendario_fauna',
       }
-  draft: true
 
 - id: el-doradillo
   name:
@@ -49,11 +48,11 @@
   hours: 2
   appeal: { wildlife: 5, nature: 4, beach: 2, relax: 3 }
   crowd: [1, 1, 1, 1, 1, 2, 3, 3, 4, 4, 2, 2]
-  access: gravel
+  access: paved
   car: needed
   about:
-    es: 'Una playa protegida a 15 km de Puerto Madryn donde, en temporada, las ballenas francas nadan con sus crías a metros de la orilla. No hace falta barco ni entrada: te sentás en el canto rodado y mirás.'
-    en: 'A protected beach 15 km from Puerto Madryn where, in season, southern right whales swim with their calves a few metres from the shore. No boat or ticket needed: you sit on the pebbles and watch.'
+    es: 'Una playa protegida a unos 15 km de Puerto Madryn donde, en temporada, las ballenas francas nadan con sus crías a metros de la orilla. No hace falta barco: te sentás en el canto rodado y mirás.'
+    en: 'A sheltered beach about 15 km from Puerto Madryn where, in season, southern right whales swim with their calves a few metres from shore. No boat needed: you sit on the pebbles and watch.'
   todo:
     es:
       - 'Llegar con marea alta, cuando las ballenas se acercan más'
@@ -66,22 +65,23 @@
     en: 'Check the tide table before leaving: at low tide the whales stay far out.'
   notes:
     - es: 'Las ballenas francas llegan entre mayo y junio y se quedan hasta diciembre; septiembre y octubre suelen ser los meses con más ejemplares.'
-      en: 'The right whales arrive between May and June and stay until December; September and October usually have the most.'
+      en: 'The right whales arrive between May and June and stay until December; September and October are usually the months with most animals.'
       checked: '2026-12-24'
       url: https://www.interpatagonia.com/calendario_fauna
+    - es: 'En junio de 2026 se inauguró el asfalto de la ruta provincial 42 hasta el acceso a la playa.'
+      en: 'In June 2026 the paving of Provincial Route 42 up to the beach access was opened.'
+      checked: '2026-12-24'
+      url: https://cholilaonline.ar/2026/06/puerto-madryn-puerto-madryn-habilitaron-el-asfalto.html
   photos:
     - 'Doradilloballena.jpg'
   wikipedia: 'Playa El Doradillo'
   sources:
-    - {
-        title: 'Wikipedia: Playa El Doradillo',
-        url: 'https://es.wikipedia.org/wiki/Playa_El_Doradillo',
-      }
-    - {
-        title: 'Calendario de fauna (Interpatagonia)',
-        url: 'https://www.interpatagonia.com/calendario_fauna',
-      }
-  draft: true
+    - title: 'Wikipedia: Playa El Doradillo'
+      url: https://es.wikipedia.org/wiki/Playa_El_Doradillo
+    - title: 'Calendario de fauna (Interpatagonia)'
+      url: https://www.interpatagonia.com/calendario_fauna
+    - title: 'Habilitaron el asfalto a El Doradillo (Puerto Madryn, 2026)'
+      url: https://cholilaonline.ar/2026/06/puerto-madryn-puerto-madryn-habilitaron-el-asfalto.html
 
 - id: puerto-piramides
   name:
@@ -96,20 +96,20 @@
   access: paved
   car: needed
   about:
-    es: El único pueblo dentro de la Península Valdés, en una bahía del golfo Nuevo. De acá salen los barcos para ver ballenas francas y es el único punto de la península con hoteles, comida, nafta y cajero.
-    en: The only village inside Península Valdés, in a bay on the Golfo Nuevo. The whale-watching boats leave from here, and it is the only place on the peninsula with hotels, food, fuel and a cash machine.
+    es: 'El único pueblo dentro de la Península Valdés, en una bahía del golfo Nuevo. De acá salen los barcos para ver ballenas francas y tiene los hoteles, la comida y la nafta de la península.'
+    en: 'The only village on the Valdés Peninsula, on a bay of the Gulf Nuevo. The boats to see southern right whales leave from here, and it has the peninsula’s hotels, food and fuel.'
   todo:
     es:
-      - 'Embarcarse a ver ballenas (de junio a diciembre)'
+      - 'Embarcarse a ver ballenas, en temporada'
       - 'Mirar la lobería y el atardecer desde Punta Pirámide'
       - 'Salir temprano hacia Punta Norte y Caleta Valdés'
     en:
-      - 'Take a whale-watching boat (June to December)'
-      - 'See the sea lion colony and the sunset from Punta Pirámide'
-      - 'Leave early for Punta Norte and Caleta Valdés'
+      - 'Take a boat to see whales, in season'
+      - 'Watch the sea lion colony and the sunset from Punta Pirámide'
+      - 'Set out early for Punta Norte and Caleta Valdés'
   tip:
-    es: 'Es el único lugar de la península con nafta, cajero y comida: cargá el tanque antes de salir a los caminos de ripio.'
-    en: 'It is the only place on the peninsula with fuel, a cash machine and food: fill the tank before taking the gravel roads.'
+    es: 'Es el único lugar de la península con nafta y comida: cargá el tanque antes de salir a los caminos de ripio.'
+    en: 'It is the only place on the peninsula with fuel and food: fill the tank before heading out on the gravel roads.'
   photos:
     - 'Puerto Pirámides y Golfo Nuevo.jpg'
     - 'Peninsula Valdez Puerto Pirámides.jpg'
@@ -123,7 +123,6 @@
         title: 'Wikipedia: Puerto Pirámides',
         url: 'https://es.wikipedia.org/wiki/Puerto_Pir%C3%A1mides',
       }
-  draft: true
 
 - id: peninsula-valdes
   name:
@@ -237,8 +236,8 @@
   access: paved
   car: helps
   about:
-    es: 'El pueblo más galés del valle inferior del río Chubut, donde todavía se habla el idioma de los colonos. Se va a merendar a una casa de té: tetera sin fondo, torta negra y una mesa llena de tartas.'
-    en: 'The most Welsh town in the lower Chubut valley, where the settlers’ language is still spoken. You go for afternoon tea at a tea house: a bottomless pot, Welsh black cake and a table full of tarts.'
+    es: 'El pueblo más galés del valle inferior del río Chubut, a unos 15 km de Trelew, donde se mantienen las costumbres de los colonos de 1865. Se va a merendar a una casa de té: tetera sin fondo, torta negra y una mesa llena de tartas.'
+    en: 'The most Welsh town of the lower Chubut valley, some 15 km from Trelew, where the customs of the 1865 settlers live on. You go for tea at a tea house: a bottomless pot, black cake and a table full of tarts.'
   todo:
     es:
       - 'Tomar el té galés completo'
@@ -253,8 +252,8 @@
     - 'GaimanTunel.JPG'
   wikipedia: 'Gaiman'
   sources:
-    - { title: 'Wikipedia: Gaiman', url: 'https://es.wikipedia.org/wiki/Gaiman' }
-  draft: true
+    - title: 'Wikipedia: Gaiman'
+      url: https://es.wikipedia.org/wiki/Gaiman
 
 - id: dique-ameghino
   name:
@@ -269,28 +268,29 @@
   access: paved
   car: needed
   about:
-    es: 'Un dique sobre el río Chubut, en servicio desde 1963, encajado en una angostura de roca en plena meseta. Al pie del murallón hay una villa chica y verde junto al río: un respiro a mitad de la ruta 25.'
-    en: 'A dam on the Chubut river, in service since 1963, wedged into a rocky narrows in the middle of the plateau. Below the wall lies a small green village by the river: a breather halfway along Route 25.'
+    es: 'Un dique sobre el río Chubut, inaugurado en 1963, entre murallones rojizos de la meseta. Al pie hay una villa chica y verde junto al río, con cabañas y camping, a unos 12 km de la ruta 25.'
+    en: 'A dam on the Chubut river, opened in 1963, among reddish cliffs on the plateau. At its foot is a small green village by the river, with cabins and campsites, about 12 km off Route 25.'
   todo:
     es:
       - 'Bajar a la villa y mirar el murallón desde abajo'
+      - 'Caminar hasta los puntos panorámicos'
       - 'Almorzar a la sombra, junto al río'
     en:
-      - 'Drive down to the village and look up at the dam wall'
+      - 'Go down to the village and look at the wall from below'
+      - 'Walk to the viewpoints'
       - 'Have lunch in the shade by the river'
   tip:
-    es: 'La villa queda apartada de la ruta 25, al final de un desvío: calculá el ida y vuelta si venís justo de nafta.'
-    en: 'The village is off Route 25, at the end of a side road: allow for the round trip if you are low on fuel.'
+    es: 'El desvío sale de la ruta 25 en Las Chapas y son 12 km hasta el dique: calculá el ida y vuelta si venís justo de nafta.'
+    en: 'The turn-off leaves Route 25 at Las Chapas and it is 12 km to the dam: count the round trip if you are low on fuel.'
   photos:
     - 'AMGHNO01.jpg'
     - 'RIO CHUBUT AMEGHINO.jpg'
   wikipedia: 'Dique Florentino Ameghino'
   sources:
-    - {
-        title: 'Wikipedia: Dique Florentino Ameghino',
-        url: 'https://es.wikipedia.org/wiki/Dique_Florentino_Ameghino',
-      }
-  draft: true
+    - title: 'Wikipedia: Dique Florentino Ameghino'
+      url: https://es.wikipedia.org/wiki/Dique_Florentino_Ameghino
+    - title: 'Un oasis en la estepa (Interpatagonia)'
+      url: https://www.interpatagonia.com/trelew/dique-florentino-ameghino.html
 
 - id: los-altares
   name:
@@ -305,25 +305,22 @@
   access: paved
   car: needed
   about:
-    es: 'El tramo de la ruta 25 donde el río Chubut corre entre paredones que parecen altares o ruinas, en el centro de la provincia. No es un destino: es la razón para cruzar la meseta de día y no de noche.'
-    en: 'The stretch of Route 25 where the Chubut river runs between cliffs that look like altars or ruins, in the centre of the province. It is not a destination: it is the reason to cross the plateau by day rather than by night.'
+    es: 'El tramo de la ruta 25 donde el río Chubut corre entre paredones de estratos de colores, en el centro de la provincia. No es un destino: es la razón para cruzar la meseta de día y no de noche.'
+    en: 'The stretch of Route 25 where the Chubut river runs between walls of coloured strata, in the middle of the province. It is not a destination: it is the reason to cross the plateau by day, not by night.'
   todo:
     es:
-      - 'Parar en los miradores de la ruta a mirar los paredones'
-      - 'Estirar las piernas en el pueblo de Los Altares'
+      - 'Parar en la banquina a mirar los paredones'
+      - 'Cruzar el valle con la luz de la tarde'
     en:
-      - 'Pull over at the roadside lookouts to see the cliffs'
-      - 'Stretch your legs in the village of Los Altares'
+      - 'Pull over to look at the cliff walls'
+      - 'Cross the valley in the afternoon light'
   photos:
     - 'Valle de los Altares, desde la Ruta Nacional 25.jpg'
     - 'Valle de los Altares y río Chubut.jpg'
   wikipedia: 'Valle de Los Altares'
   sources:
-    - {
-        title: 'Wikipedia: Valle de Los Altares',
-        url: 'https://es.wikipedia.org/wiki/Valle_de_Los_Altares',
-      }
-  draft: true
+    - title: 'Wikipedia: Valle de Los Altares'
+      url: https://es.wikipedia.org/wiki/Valle_de_Los_Altares
 
 - id: camarones
   name:
@@ -385,8 +382,8 @@
   car: needed
   closedMonths: [5, 6, 7, 8, 9]
   about:
-    es: 'Un pueblo alguero fundado en 1953 que hoy funciona como estancia con alojamiento, solo frente a una bahía con pingüinos, lobos marinos y miles de aves. Las casas del viejo campamento son las habitaciones; alrededor no hay nada en decenas de kilómetros.'
-    en: 'A seaweed-harvesting village founded in 1953 that now works as an estancia with lodging, alone on a bay with penguins, sea lions and thousands of birds. The old camp’s houses are the rooms; there is nothing around for dozens of kilometres.'
+    es: 'Un antiguo pueblo alguero que hoy funciona como estancia con alojamiento, frente a una bahía con pingüinos, lobos marinos y aves. Se entra por la ruta 3 y son 35 km de ripio hasta la puerta.'
+    en: 'A former seaweed-harvesting village that now works as a lodge, facing a bay with penguins, sea lions and birds. You turn off Route 3 and it is 35 km of gravel to the door.'
   todo:
     es:
       - 'Salir con los guías a ver pingüinos y lobos marinos'
@@ -397,8 +394,8 @@
       - 'Walk the beaches at low tide'
       - 'Stay outside at night for the sky'
   tip:
-    es: 'Es un lugar privado y con pocas plazas: se va con reserva, no de paso. Dos kilómetros antes hay un camping agreste sobre la bahía.'
-    en: 'It is private, with few places: you go with a booking, not on the off chance. Two kilometres before it there is a basic campsite on the bay.'
+    es: 'Es un lugar privado y con pocas plazas: se va con reserva, no de paso.'
+    en: 'It is a private place with few beds: you go with a booking, not in passing.'
   notes:
     - es: 'La temporada va de octubre a abril. Se entra por la ruta 3 en el km 1674: desde ahí son 35 km de ripio por la ruta 28 hasta la puerta.'
       en: 'The season runs from October to April. You turn off Route 3 at km 1674: from there it is 35 km of gravel on Route 28 to the door.'
@@ -409,15 +406,10 @@
     - 'Área de Bahía Bustamante, Chubut - vista aérea.JPG'
   wikipedia: 'Bahía Bustamante'
   sources:
-    - {
-        title: 'Cuándo, dónde, por qué (Bahía Bustamante)',
-        url: 'https://www.bahiabustamante.com/en/cuando-donde-porque',
-      }
-    - {
-        title: 'Wikipedia: Bahía Bustamante',
-        url: 'https://es.wikipedia.org/wiki/Bah%C3%ADa_Bustamante',
-      }
-  draft: true
+    - title: 'Cuándo, dónde, por qué (Bahía Bustamante)'
+      url: https://www.bahiabustamante.com/en/cuando-donde-porque
+    - title: 'Wikipedia: Bahía Bustamante'
+      url: https://es.wikipedia.org/wiki/Bah%C3%ADa_Bustamante
 
 - id: sarmiento-chubut
   name:
@@ -437,24 +429,22 @@
   todo:
     es:
       - 'Ir al bosque petrificado, al sur del pueblo'
-      - 'Pasar la tarde en la playa del lago Musters'
+      - 'Salir a pescar o a remar en el lago Musters'
     en:
-      - 'Visit the petrified forest, south of town'
-      - 'Spend the afternoon on the beach at Lake Musters'
+      - 'Go to the petrified forest, south of town'
+      - 'Fish or paddle on Lake Musters'
   tip:
-    es: 'Parte bien el viaje entre Comodoro Rivadavia y la cordillera: después, hacia el oeste, los pueblos quedan lejos unos de otros.'
-    en: 'It breaks the drive between Comodoro Rivadavia and the Andes nicely: further west, the towns are far apart.'
+    es: 'Queda a 156 km de Comodoro Rivadavia. Si vas al bosque petrificado, salí desde acá: desde Esquel o Trelew es mucho más lejos.'
+    en: 'It is 156 km from Comodoro Rivadavia. If you are going to the petrified forest, set out from here: from Esquel or Trelew it is much further.'
   photos:
     - 'Muster playa.jpg'
     - 'Musters costa.jpg'
   wikipedia: 'Sarmiento (Chubut)'
   sources:
-    - {
-        title: 'Wikipedia: Sarmiento (Chubut)',
-        url: 'https://es.wikipedia.org/wiki/Sarmiento_(Chubut)',
-      }
-    - { title: 'Wikipedia: Lago Musters', url: 'https://es.wikipedia.org/wiki/Lago_Musters' }
-  draft: true
+    - title: 'Wikipedia: Sarmiento (Chubut)'
+      url: https://es.wikipedia.org/wiki/Sarmiento_(Chubut)
+    - title: 'Wikipedia: Lago Musters'
+      url: https://es.wikipedia.org/wiki/Lago_Musters
 
 - id: bosque-petrificado-sarmiento
   name:
@@ -469,23 +459,21 @@
   access: gravel
   car: needed
   about:
-    es: 'Troncos de coníferas de unos 65 millones de años, convertidos en piedra y desparramados sobre un paisaje de lomas de colores que parece otro planeta. Se recorre a pie por senderos cortos y fáciles.'
-    en: 'Conifer trunks some 65 million years old, turned to stone and scattered over a landscape of coloured hills that looks like another planet. You walk it on short, easy trails.'
+    es: 'Troncos de más de 65 millones de años, convertidos en piedra y desparramados sobre un paisaje de lomas de colores. Se recorre a pie por un circuito señalizado y de poca dificultad.'
+    en: 'Trunks more than 65 million years old, turned to stone and scattered over a landscape of coloured hills. You walk a marked circuit of low difficulty.'
   todo:
     es:
       - 'Caminar el circuito señalizado entre los troncos'
-      - 'Pasar por el centro de interpretación'
-      - 'Subir a los miradores'
+      - 'Subir a los miradores sobre el valle lunar'
     en:
-      - 'Walk the signposted circuit among the trunks'
-      - 'Call at the interpretation centre'
-      - 'Climb to the lookouts'
+      - 'Walk the marked circuit among the trunks'
+      - 'Climb to the lookouts over the lunar valley'
   tip:
     es: 'No te lleves ni una astilla. Llevá agua y algo para el viento, que no hay reparo.'
     en: 'Don’t take even a splinter. Bring water and a windproof layer, as there is no shelter.'
   notes:
-    - es: 'Desde Sarmiento son unos 30 km de ripio consolidado, bien señalizados: cerca de una hora de auto.'
-      en: 'It is about 30 km of graded gravel from Sarmiento, well signposted: close to an hour’s drive.'
+    - es: 'Desde Sarmiento son unos 28 km, cerca de una hora de auto por un camino bien señalizado. Se puede visitar todo el año.'
+      en: 'From Sarmiento it is about 28 km, close to an hour by car on a well-signposted road. It can be visited all year.'
       checked: '2026-12-24'
       url: https://www.rionegro.com.ar/?p=4090914
   photos:
@@ -500,7 +488,6 @@
         title: 'Wikipedia: Bosque petrificado Sarmiento',
         url: 'https://es.wikipedia.org/wiki/Bosque_petrificado_Sarmiento',
       }
-  draft: true
 
 - id: esquel
   name:
@@ -520,13 +507,11 @@
   todo:
     es:
       - 'Viajar en La Trochita, el tren de trocha angosta'
-      - 'Pasar el día en el Parque Nacional Los Alerces'
-      - 'Subir a la laguna La Zeta'
+      - 'Pasar el día en el Parque Nacional Los Alerces, a unos 30 km'
       - 'Esquiar en La Hoya en invierno'
     en:
       - 'Ride La Trochita, the narrow-gauge train'
-      - 'Spend a day in Los Alerces National Park'
-      - 'Go up to Laguna La Zeta'
+      - 'Spend a day in Los Alerces National Park, about 30 km away'
       - 'Ski at La Hoya in winter'
   photos:
     - 'PanoramicadeEsquel.jpg'
@@ -539,7 +524,6 @@
         title: 'Parque Nacional Los Alerces: horarios y cómo llegar (Parques Nacionales)',
         url: 'https://www.argentina.gob.ar/node/154136',
       }
-  draft: true
 
 - id: los-alerces
   name:
@@ -596,8 +580,8 @@
   access: paved
   car: needed
   about:
-    es: 'El "pueblo del molino" de los colonos galeses, en un valle ancho a 25 km de Esquel. En octubre un campo de tulipanes florece al pie de la cordillera; el resto del año quedan el té galés, las cascadas y los viñedos.'
-    en: 'The Welsh settlers’ "mill town", in a wide valley 25 km from Esquel. In October a tulip field blooms at the foot of the Andes; the rest of the year there is Welsh tea, waterfalls and vineyards.'
+    es: 'El “pueblo del molino” de los colonos galeses, en un valle ancho a unos 25 km de Esquel. Tiene un campo de tulipanes que florece en octubre, el té galés, la reserva Nant y Fall y los viñedos más australes del mundo.'
+    en: 'The “mill village” of the Welsh settlers, in a wide valley about 25 km from Esquel. It has a tulip field that blooms in October, Welsh tea, the Nant y Fall reserve and the world’s southernmost vineyards.'
   todo:
     es:
       - 'Ver el campo de tulipanes en flor (octubre)'
@@ -627,7 +611,6 @@
         url: 'https://www.argentina.travel/novedades/campos-de-tulipanes-en-trevelin-el-espectaculo-floral-de-la-primavera-patagonica',
       }
     - { title: 'Wikipedia: Trevelin', url: 'https://es.wikipedia.org/wiki/Trevelin' }
-  draft: true
 
 - id: piedra-parada
   name:
@@ -673,7 +656,6 @@
         title: 'Wikipedia: Piedra Parada (Chubut)',
         url: 'https://es.wikipedia.org/wiki/Piedra_Parada_(Chubut)',
       }
-  draft: true
 
 - id: lago-puelo
   name:
@@ -692,16 +674,16 @@
     en: 'A village of small farms next to a small national park, around a blue lake only 200 m above sea level. Being so low, it has a milder microclimate than the rest of the Andes and Valdivian forest plants not seen in other Argentine parks.'
   todo:
     es:
-      - 'Pasar el día en la playa de La Playita'
+      - 'Pasar el día en las playas del lago'
       - 'Caminar los senderos del parque nacional'
-      - 'Salir a navegar desde el muelle'
+      - 'Salir a navegar por el lago'
     en:
-      - 'Spend a day on the beach at La Playita'
-      - 'Walk the national park trails'
-      - 'Take a boat from the pier'
+      - 'Spend the day on the lake beaches'
+      - 'Walk the national park’s trails'
+      - 'Go out on the lake by boat'
   tip:
-    es: 'Está pegado a El Bolsón: podés dormir en uno y pasar el día en el otro.'
-    en: 'It is right next to El Bolsón: you can sleep in one and spend the day in the other.'
+    es: 'Está a unos 12 km de El Bolsón: podés dormir en uno y pasar el día en el otro.'
+    en: 'It is about 12 km from El Bolsón: you can sleep in one and spend the day in the other.'
   photos:
     - 'Lagopuelo 14-01-2023 18-17-04.jpg'
     - 'La playita 22 14-01-2023 17-58-20.jpg'
@@ -715,7 +697,6 @@
         title: 'Wikipedia: Lago Puelo (localidad)',
         url: 'https://es.wikipedia.org/wiki/Lago_Puelo_(localidad)',
       }
-  draft: true
 
 - id: cholila
   name:
@@ -730,8 +711,8 @@
   access: paved
   car: needed
   about:
-    es: 'Un pueblo ganadero en un cruce de valles anchos, rodeado de lagos: Rivadavia, Cholila, Lezana. Es la entrada norte, y la menos transitada, al Parque Nacional Los Alerces, y acá tuvo su rancho Butch Cassidy.'
-    en: 'A ranching village where wide valleys meet, surrounded by lakes: Rivadavia, Cholila, Lezana. It is the northern, least-used way into Los Alerces National Park, and Butch Cassidy had his ranch here.'
+    es: 'Un pueblo ganadero en un cruce de valles anchos, rodeado de lagos: Rivadavia, Cholila, Lezana. Es la entrada norte al Parque Nacional Los Alerces, y acá tuvo su rancho Butch Cassidy.'
+    en: 'A cattle town at a crossing of wide valleys, ringed by lakes: Rivadavia, Cholila, Lezana. It is the north gateway to Los Alerces National Park, and Butch Cassidy had his ranch here.'
   todo:
     es:
       - 'Entrar a Los Alerces por el lago Rivadavia'
@@ -742,18 +723,16 @@
       - 'See Butch Cassidy’s ranch'
       - 'Spend an afternoon at one of the lakes'
   tip:
-    es: 'La Portada Norte de Los Alerces está a 26 km. Si venís en verano, fijate la fecha de la Fiesta Nacional del Asado: ese fin de semana no queda una cama.'
-    en: 'The North Gate of Los Alerces is 26 km away. If you come in summer, check the date of the National Asado Festival: that weekend there is not a bed left.'
+    es: 'La Portada Norte de Los Alerces está a 26 km. La Fiesta Nacional del Asado es el primer fin de semana de febrero: ese fin de semana, reservá.'
+    en: 'The Los Alerces north entrance is 26 km away. The National Barbecue Festival is the first weekend of February: book for that weekend.'
   photos:
     - 'Ranchobutchcassidycholila.JPG'
   wikipedia: 'Cholila'
   sources:
-    - { title: 'Wikipedia: Cholila', url: 'https://es.wikipedia.org/wiki/Cholila' }
-    - {
-        title: 'Parque Nacional Los Alerces: horarios y cómo llegar (Parques Nacionales)',
-        url: 'https://www.argentina.gob.ar/node/154136',
-      }
-  draft: true
+    - title: 'Wikipedia: Cholila'
+      url: https://es.wikipedia.org/wiki/Cholila
+    - title: 'Parque Nacional Los Alerces: horarios y cómo llegar (Parques Nacionales)'
+      url: https://www.argentina.gob.ar/node/154136
 
 - id: trelew
   name: { es: Trelew, en: Trelew }
