@@ -238,6 +238,7 @@ async function create(container: HTMLElementLike, events: MapEvents): Promise<Ma
   // Or a few seconds after the map shows: long enough to be read, and one tap away after.
   map.once('load', () => setTimeout(foldCredits, CREDITS_MS));
 
+  let lastPadding = '';
   return {
     setMarkers: (markers: readonly MapMarker[]) => overlay.setMarkers(markers),
     setLines(next: readonly MapLine[]) {
@@ -251,6 +252,11 @@ async function create(container: HTMLElementLike, events: MapEvents): Promise<Ma
     },
     select: (id) => overlay.select(id),
     setPadding(padding: MapPadding) {
+      // Said again on every change of the page: moving the map for it would cut short a flight
+      // that's under way.
+      const said = Object.values(padding).join();
+      if (said === lastPadding) return;
+      lastPadding = said;
       // The same ground stays under the same pixels: only what counts as the middle moves.
       const middle: [number, number] = [
         (padding.left + root.clientWidth - padding.right) / 2,

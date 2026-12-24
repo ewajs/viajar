@@ -236,6 +236,8 @@ async function start() {
   const known = (id: string) => app.world.places.has(id);
   setState({
     ...state,
+    wishlist: state.wishlist.filter(known),
+    draft: state.draft && known(state.draft.origin) ? state.draft : null,
     trips: state.trips.filter((x) => known(x.query.origin)).map((x) => keepKnown(x, known)),
   });
   document.body.replaceChildren(app);

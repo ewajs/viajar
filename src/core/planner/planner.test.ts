@@ -163,6 +163,14 @@ describe('proposePlans', () => {
     expect(totals.bases).toBe(2);
     expect(best!.plan.stops.map((s) => s.id)).toContain('peaks');
   });
+  it('goes where it’s asked by name, however far', () => {
+    // Peaks wins on its own merits; hills and its pond, only when they're favourites.
+    const one = { ...QUERY, bases: 1 };
+    const first = (loved: string[]) => proposePlans(WORLD, one, loved)[0]!.plan;
+    expect(first([]).stops.some((s) => s.id === 'hills' && !s.overnight)).toBe(false);
+    expect(first(['hills']).stops.some((s) => s.id === 'hills' && !s.overnight)).toBe(true);
+    expect(first(['pond']).stops.flatMap((s) => s.trips)).toContain('pond');
+  });
   it('has nothing to propose without days', () => {
     expect(proposePlans(WORLD, { ...QUERY, end: QUERY.start })).toEqual([]);
   });

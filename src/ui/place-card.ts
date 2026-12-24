@@ -245,12 +245,12 @@ export class PlaceCard extends ViajarElement {
           <p class="muted">${PROVINCES[place.province].name} ${draftBadge(place.draft)}</p>
         </div>
         ${
-          ctx.trip && place.role !== 'stopover'
-            ? html`<p class="why">${why(fitOf(place, ctx.trip.query))}</p>`
+          place.role !== 'stopover'
+            ? html`<p class="why">${why(fitOf(place, ctx.query))}</p>`
             : nothing
         }
         ${place.about ? html`<p>${t(place.about)}</p>` : nothing}
-        ${ctx.trip ? this.#actions(place) : nothing}
+        ${ctx.trip ? this.#actions(place) : this.#explore(place)}
         ${
           place.todo
             ? html`<div>
@@ -439,16 +439,10 @@ export class PlaceCard extends ViajarElement {
     </div>`;
   }
 
-  // ---- In the trip
-
-  #actions(place: Place) {
+  #heart(place: Place) {
     const { ctx } = this;
-    const trip = ctx.trip!;
-    const { plan, query } = trip;
-    const name = t(place.name);
-    const added = t({ es: `Sumaste ${name}`, en: `Added ${name}` });
-    const loved = trip.loved.includes(place.id);
-    const heart = html`<button
+    const loved = ctx.loved.includes(place.id);
+    return html`<button
       class="button"
       aria-pressed=${loved}
       @click=${() => ctx.dispatch({ type: 'toggle-loved', place: place.id })}
@@ -459,6 +453,36 @@ export class PlaceCard extends ViajarElement {
           : t({ es: 'Favorito', en: 'Favourite' })
       }
     </button>`;
+  }
+
+  /** With no trip open: keep it for later, or start one with it. */
+  #explore(place: Place) {
+    const { ctx } = this;
+    if (place.role === 'stopover') return nothing;
+    return html`<div class="chips">
+      <button
+        class="button primary"
+        @click=${() => {
+          if (!ctx.loved.includes(place.id))
+            ctx.dispatch({ type: 'toggle-loved', place: place.id });
+          ctx.startTrip();
+        }}
+      >
+        ${icon('spark', 18)}${t({ es: 'Armar un viaje acá', en: 'Plan a trip here' })}
+      </button>
+      ${this.#heart(place)}
+    </div>`;
+  }
+
+  // ---- In the trip
+
+  #actions(place: Place) {
+    const { ctx } = this;
+    const trip = ctx.trip!;
+    const { plan, query } = trip;
+    const name = t(place.name);
+    const added = t({ es: `Sumaste ${name}`, en: `Added ${name}` });
+    const heart = this.#heart(place);
     if (place.id === query.origin) return nothing;
     const at = plan.stops.findIndex((s) => s.id === place.id && !s.overnight);
     if (at >= 0)

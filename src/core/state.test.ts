@@ -42,6 +42,12 @@ describe('reduce', () => {
     expect(next.trips[0]?.plan.stops).toEqual([]);
     expect(next.trips[1]).toBe(two.trips[1]);
   });
+  it('marks places in the open trip, or for the next one', () => {
+    const heart = { type: 'toggle-loved', place: 'peaks' } as const;
+    expect(currentTrip(reduce(add(), heart))?.loved).toEqual(['pond', 'peaks']);
+    expect(reduce(INITIAL, heart).wishlist).toEqual(['peaks']);
+    expect(reduce(reduce(INITIAL, heart), heart).wishlist).toEqual([]);
+  });
   it('closes a trip that’s deleted', () => {
     expect(reduce(add(), { type: 'delete-trip', id: 'a' })).toEqual(INITIAL);
   });
@@ -49,7 +55,7 @@ describe('reduce', () => {
 
 describe('readState', () => {
   it('reads what was saved', () => {
-    const state = add();
+    const state = reduce({ ...add(), wishlist: ['dome'] }, { type: 'set-draft', query: QUERY });
     expect(readState(JSON.parse(JSON.stringify(state)))).toEqual(state);
   });
   it('loses only the trip that’s broken', () => {

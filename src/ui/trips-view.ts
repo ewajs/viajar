@@ -10,7 +10,7 @@ import { BASE, thumb } from './parts.ts';
 
 /**
  * @component The first screen: the trips saved on this device, and how to start another.
- * Fires `new-trip` and `try-example`.
+ * Fires `try-example` and `delete-trip`.
  */
 @customElement('trips-view')
 export class TripsView extends ViajarElement {
@@ -112,8 +112,11 @@ export class TripsView extends ViajarElement {
               </p>`
         }
         <div class="chips">
-          <button class="button primary" @click=${() => this.dispatchEvent(new Event('new-trip'))}>
+          <button class="button primary" @click=${() => this.ctx.startTrip()}>
             ${icon('plus')}${t({ es: 'Nuevo viaje', en: 'New trip' })}
+          </button>
+          <button class="button" @click=${() => this.ctx.go({ name: 'explore' })}>
+            ${icon('map')}${t({ es: 'Explorar el mapa', en: 'Explore the map' })}
           </button>
           ${
             trips.length

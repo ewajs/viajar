@@ -2,7 +2,7 @@ import { css, html, nothing } from 'lit';
 import { customElement, property } from 'lit/decorators.js';
 import type { Proposal } from '../core/planner/propose.ts';
 import { issuesOf, totalsOf } from '../core/planner/read.ts';
-import { fitOf } from '../core/planner/world.ts';
+import { fitOf, usedIn } from '../core/planner/world.ts';
 import type { Level } from '../core/places.ts';
 import { t } from '../i18n/i18n.ts';
 import { placeIn, shared, ViajarElement, type Screen } from './base.ts';
@@ -83,6 +83,13 @@ export class ProposalsView extends ViajarElement {
       .button {
         margin-top: 10px;
       }
+      .note {
+        display: flex;
+        gap: 8px;
+        margin-top: 10px;
+        color: var(--color-warn);
+        font-size: 0.92rem;
+      }
       .empty {
         display: grid;
         gap: 12px;
@@ -112,7 +119,24 @@ export class ProposalsView extends ViajarElement {
           en: 'They all keep to your limits. Pick one, then change it as you like.',
         })}
       </p>
-      ${proposals.map((p, i) => this.#proposal(p, i))}`;
+      ${this.#missing()} ${proposals.map((p, i) => this.#proposal(p, i))}`;
+  }
+
+  /** Favourites that no plan reaches, so nobody has to find out by looking for them. */
+  #missing() {
+    const { ctx, screen } = this;
+    const reached = new Set(screen.proposals.flatMap(({ plan }) => [...usedIn(plan)]));
+    const missing = ctx.loved.filter((id) => !reached.has(id) && id !== screen.query.origin);
+    if (!missing.length) return nothing;
+    const names = list(missing.map((id) => t(placeIn(ctx, id).name)));
+    return html`<p class="note">
+      ${icon('info', 18)}<span
+        >${t({
+          es: `No entra en estos viajes: ${names}. Con más días o más horas por día, puede ser.`,
+          en: `Not in these trips: ${names}. With more days or more hours a day, maybe.`,
+        })}</span
+      >
+    </p>`;
   }
 
   #proposal({ plan, highlights }: Proposal, index: number) {

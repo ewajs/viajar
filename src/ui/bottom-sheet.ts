@@ -34,10 +34,22 @@ export class BottomSheet extends LitElement {
       display: none;
     }
     .scroll {
+      display: flex;
       flex: 1;
+      flex-direction: column;
       min-height: 0;
       overflow: hidden auto;
       overscroll-behavior: contain;
+      /* A scrollbar coming and going doesn't push the content sideways. */
+      scrollbar-gutter: stable;
+      scrollbar-width: thin;
+    }
+    ::slotted(*) {
+      flex: none;
+    }
+    /* What asks for it fills the sheet, so its footer stays at the bottom. */
+    ::slotted(.under) {
+      flex: 1 0 auto;
     }
     @media (max-width: 839.98px) {
       :host {
@@ -103,8 +115,26 @@ export class BottomSheet extends LitElement {
       <div class="scroll"><slot></slot></div>`;
   }
 
-  scrollToTop() {
-    this.renderRoot.querySelector('.scroll')?.scrollTo(0, 0);
+  /** How far down its content is, to come back to it later. */
+  get scrolled(): number {
+    return this.renderRoot.querySelector('.scroll')?.scrollTop ?? 0;
+  }
+
+  scrollTo(top: number): void;
+  scrollTo(options?: ScrollToOptions): void;
+  override scrollTo(to: number | ScrollToOptions = 0) {
+    this.renderRoot.querySelector('.scroll')?.scrollTo(typeof to === 'number' ? { top: to } : to);
+  }
+
+  /** New content comes in softly instead of all at once. */
+  appear() {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    this.renderRoot
+      .querySelector('.scroll')
+      ?.animate([{ opacity: 0, transform: 'translateY(8px)' }, {}], {
+        duration: 200,
+        easing: 'cubic-bezier(0.2, 0.7, 0.2, 1)',
+      });
   }
 
   #start(event: PointerEvent) {

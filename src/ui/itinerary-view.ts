@@ -72,6 +72,8 @@ const opensOn = ({ openDays }: Place, dates: readonly string[]): boolean =>
 export class ItineraryView extends ViajarElement {
   /** Which list of ideas is open: `trip-2`, `way-0`, `swap-1`, `stop`. One at a time. */
   @state() private ideas: string | null = null;
+  /** The drive or stop that's unfolded: `leg-0`, `stop-2`. One at a time keeps it short. */
+  @state() private open: string | null = null;
   @state() private reordering = false;
 
   static override styles = [
@@ -81,10 +83,11 @@ export class ItineraryView extends ViajarElement {
         padding: 12px 16px 32px;
       }
       .stats {
-        display: flex;
+        display: grid;
+        grid-template-columns: repeat(4, auto);
         justify-content: space-between;
         gap: 8px;
-        padding: 2px 2px 12px;
+        padding: 2px 2px 10px;
       }
       .stats b {
         display: block;
@@ -98,11 +101,10 @@ export class ItineraryView extends ViajarElement {
       .status {
         display: flex;
         align-items: center;
-        gap: 10px;
-        border-radius: var(--radius);
-        padding: 10px 14px;
-        background: color-mix(in srgb, var(--color-good) 12%, var(--color-surface));
+        gap: 8px;
+        padding: 0 2px;
         color: var(--color-good);
+        font-size: 0.92rem;
         font-weight: 600;
       }
       .issues {
@@ -191,14 +193,19 @@ export class ItineraryView extends ViajarElement {
         padding: 10px 0;
       }
       .leg {
-        padding: 10px 0;
+        padding: 2px 0;
       }
       .leg .facts {
         display: flex;
         flex-wrap: wrap;
         align-items: center;
         gap: 4px 10px;
-        min-height: 32px;
+        width: 100%;
+        min-height: 44px;
+        border: 0;
+        padding: 0 10px 0 0;
+        background: none;
+        text-align: left;
         color: var(--color-muted);
         font-size: 0.92rem;
       }
@@ -228,6 +235,52 @@ export class ItineraryView extends ViajarElement {
       }
       .stop-card {
         overflow: hidden;
+      }
+      .summary {
+        display: block;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+      .turn {
+        display: grid;
+        margin-left: auto;
+        color: var(--color-muted);
+        transition: transform var(--dur) var(--ease);
+      }
+      [aria-expanded='true'] > .turn {
+        transform: rotate(180deg);
+      }
+      /* Opens by growing from nothing, so what's below slides instead of jumping. */
+      .fold {
+        display: grid;
+        grid-template-rows: 1fr;
+        transition:
+          grid-template-rows calc(var(--dur) * 1.3) var(--ease),
+          opacity var(--dur) var(--ease);
+      }
+      @starting-style {
+        .fold {
+          grid-template-rows: 0fr;
+          opacity: 0;
+        }
+      }
+      .fold > div {
+        min-height: 0;
+        overflow: hidden;
+      }
+      .acts {
+        display: grid;
+        grid-auto-columns: 1fr;
+        grid-auto-flow: column;
+        border-top: 1px solid var(--color-line);
+      }
+      .acts .text-button {
+        flex-direction: column;
+        justify-content: center;
+        gap: 3px;
+        min-height: 54px;
+        font-size: 0.78rem;
       }
       .title {
         display: flex;
@@ -411,6 +464,9 @@ export class ItineraryView extends ViajarElement {
                 <button class="button" @click=${() => this.dispatchEvent(new Event('google-maps'))}>
                   ${icon('out')}${t({ es: 'Abrir en Google Maps', en: 'Open in Google Maps' })}
                 </button>
+                <button class="button" @click=${() => this.dispatchEvent(new Event('calendar'))}>
+                  ${icon('calendar')}${t({ es: 'Pasar al calendario', en: 'Add to calendar' })}
+                </button>
               </div>`
       }
     `;
@@ -561,37 +617,42 @@ export class ItineraryView extends ViajarElement {
 
   // ---- The line
 
+  #unfold(key: string) {
+    this.open = this.open === key ? null : key;
+    this.ideas = null;
+  }
+
   #leg(trip: Trip, leg: Leg, index: number) {
     const { ctx } = this;
-    const key = `way-${index}`;
-    const rough = leg.unpavedKm >= 1;
+    const key = `leg-${index}`;
+    const open = this.open === key;
     const { date } = daysOf(ctx.world, trip.query, trip.plan).find((d) => d.leg === index)!;
     const road = roadDay(ctx.world, trip.query, leg, date);
     const dry = Math.max(0, ...road.gaps.map((g) => g.km));
     return html`<li class="step leg ${leg.over || leg.noRoad ? 'over' : ''}">
       <span class="mark">${icon('car', 16)}</span>
       <div>
-        <p class="facts">
+        <button
+          class="facts"
+          aria-expanded=${open}
+          ?disabled=${leg.noRoad}
+          @click=${() => this.#unfold(key)}
+        >
           ${
             leg.noRoad
               ? html`<b>${t({ es: 'Sin camino', en: 'No road' })}</b>`
               : html`<b>${hours(leg.hours)}</b><span>${km(leg.km)}</span>`
           }
           ${
-            rough
+            leg.unpavedKm >= 1
               ? html`<span class="badge warn"
-                  >${km(leg.unpavedKm)} ${t({ es: 'de ripio', en: 'gravel' })}</span
+                  >${km(leg.unpavedKm)} ${t({ es: 'ripio', en: 'gravel' })}</span
                 >`
               : nothing
           }
-          ${
-            dry
-              ? html`<span class="badge warn"
-                  >${icon('fuel', 13)}${km(dry)} ${t({ es: 'sin nafta', en: 'without fuel' })}</span
-                >`
-              : nothing
-          }
-        </p>
+          ${dry ? html`<span class="badge warn">${icon('fuel', 13)}${km(dry)}</span>` : nothing}
+          <span class="turn">${icon('open', 18)}</span>
+        </button>
         ${leg.via.map(
           (id) =>
             html`<div class="via">
@@ -602,24 +663,30 @@ export class ItineraryView extends ViajarElement {
               ${this.#remove(id)}
             </div>`,
         )}
-        <div class="row" style="gap:18px">
-          ${this.#toggle(key, t({ es: 'Parar en el camino', en: 'Stop on the way' }))}
-          ${leg.noRoad ? nothing : this.#toggle(`road-${index}`, t({ es: 'Para la ruta', en: 'For the road' }), 'route')}
-        </div>
-        ${this.ideas === `road-${index}` ? this.#road(leg, road) : nothing}
         ${
-          this.ideas === key
-            ? this.#ideaList(
-                wayIdeas(ctx.world, trip.query, trip.plan, leg).map((i) => ({
-                  ...i,
-                  cost:
-                    i.extraHours < 0.05
-                      ? t({ es: 'sin desvío', en: 'no detour' })
-                      : t({ es: `${hours(i.extraHours)} más`, en: `${hours(i.extraHours)} more` }),
-                })),
-                (id) => addVia(trip.plan, leg.stop, id),
-                t({ es: 'No hay nada que valga el desvío.', en: 'Nothing worth the detour.' }),
-              )
+          open
+            ? html`<div class="fold">
+                <div>
+                  ${this.#road(leg, road)}
+                  <p class="small muted">
+                    ${t({ es: 'Para parar en el camino', en: 'To see on the way' })}
+                  </p>
+                  ${this.#ideaList(
+                    wayIdeas(ctx.world, trip.query, trip.plan, leg).map((i) => ({
+                      ...i,
+                      cost:
+                        i.extraHours < 0.05
+                          ? t({ es: 'sin desvío', en: 'no detour' })
+                          : t({
+                              es: `${hours(i.extraHours)} más`,
+                              en: `${hours(i.extraHours)} more`,
+                            }),
+                    })),
+                    (id) => addVia(trip.plan, leg.stop, id),
+                    t({ es: 'No hay nada que valga el desvío.', en: 'Nothing worth the detour.' }),
+                  )}
+                </div>
+              </div>`
             : nothing
         }
       </div>
@@ -748,116 +815,149 @@ export class ItineraryView extends ViajarElement {
     const { ctx } = this;
     const { plan, query } = trip;
     const place = placeIn(ctx, stop.id);
+    const key = `stop-${index}`;
+    const open = this.open === key;
     const mine = days.filter((d) => d.stop === index);
     const arrival = mine[0]!.date;
     const free = mine.filter((d) => d.kind === 'free').length;
     const dark = (query.interests.sky ?? 0) > 0 && mine.filter((d) => isDarkNight(d.date)).length;
     const nightsTo = (n: number) =>
       ctx.edit(setNights(plan, index, n), `${t(place.name)}: ${nights(n)}`);
+    const trips = stop.trips.map((id) => t(placeIn(ctx, id).name));
+    const summary = [
+      ...trips,
+      ...(free
+        ? [count(free, { es: 'día libre', en: 'free day' }, { es: 'días libres', en: 'free days' })]
+        : []),
+    ].join(' · ');
     return html`<li class="step">
       <span class="mark stop">${position}</span>
       <div class="card stop-card">
-        <button class="title" @click=${() => ctx.showPlace(stop.id)}>
+        <button class="title" aria-expanded=${open} @click=${() => this.#unfold(key)}>
           ${thumb(ctx, stop.id)}
           <span class="grow">
             <h3>${t(place.name)}</h3>
-            <span class="small muted">${range(arrival, addDays(arrival, stop.nights))}</span>
-            ${
-              dark
-                ? html`<br /><span class="badge"
-                      >${icon('moon', 13)}${count(dark, { es: 'noche oscura', en: 'dark night' }, { es: 'noches oscuras', en: 'dark nights' })}</span
-                    >`
-                : nothing
-            }
+            <span class="small muted"
+              >${range(arrival, addDays(arrival, stop.nights))} · ${nights(stop.nights)}</span
+            >
+            ${summary ? html`<span class="small muted summary">${summary}</span>` : nothing}
           </span>
-          ${icon('next')}
+          <span class="turn">${icon('open')}</span>
         </button>
-        <div class="nights">
-          <span class="grow small muted">${t({ es: 'Me quedo', en: 'Staying' })}</span>
-          <button
-            class="icon-button"
-            ?disabled=${stop.nights <= 1}
-            aria-label=${t({ es: 'Una noche menos', en: 'One night less' })}
-            @click=${() => nightsTo(stop.nights - 1)}
-          >
-            ${icon('minus')}
-          </button>
-          <b>${nights(stop.nights)}</b>
-          <button
-            class="icon-button"
-            aria-label=${t({ es: 'Una noche más', en: 'One night more' })}
-            @click=${() => nightsTo(stop.nights + 1)}
-          >
-            ${icon('plus')}
-          </button>
-        </div>
         ${
-          mine.length > 1
-            ? html`<ul class="days">
-                ${mine.slice(1).map((d) => this.#day(trip, stop, d))}
-              </ul>`
-            : nothing
-        }
-        <div class="row" style="padding:0 14px;border-top:1px solid var(--color-line)">
-          <span class="grow"
-            >${
-              free ? this.#toggle(`trip-${index}`, t({ es: 'Excursión', en: 'Day trip' })) : nothing
-            }</span
-          >
-          ${this.#toggle(`swap-${index}`, t({ es: 'Cambiar', en: 'Swap' }), 'swap')}
-          <button
-            class="text-button danger"
-            style="padding-left:12px"
-            @click=${() =>
-              ctx.edit(
-                removeStop(ctx.world, query, plan, index),
-                t({ es: `Sacaste ${t(place.name)}`, en: `Removed ${t(place.name)}` }),
-              )}
-          >
-            ${t({ es: 'Sacar', en: 'Remove' })}
-          </button>
-        </div>
-        ${
-          this.ideas === `trip-${index}`
-            ? this.#ideaList(
-                tripIdeas(ctx.world, query, stop.id, usedIn(plan))
-                  .slice(0, 5)
-                  .map((i) => ({
-                    ...i,
-                    closed: !opensOn(
-                      placeIn(ctx, i.id),
-                      mine.filter((d) => d.kind === 'free').map((d) => d.date),
-                    ),
-                    cost: placeIn(ctx, i.id).tour
-                      ? t({
-                          es: `excursión de ${hours(i.totalHours)}`,
-                          en: `${hours(i.totalHours)} tour`,
-                        })
-                      : t({
-                          es: `${hours(i.driveHours)} ida y vuelta`,
-                          en: `${hours(i.driveHours)} there and back`,
-                        }),
-                  })),
-                (id) => addTrip(plan, index, id),
-                t({ es: 'No tenemos más lugares cerca.', en: 'We have no more places nearby.' }),
-              )
-            : nothing
-        }
-        ${
-          this.ideas === `swap-${index}`
-            ? this.#ideaList(
-                swapIdeas(ctx.world, query, plan, index).map((i) => ({
-                  ...i,
-                  cost: this.#difference(i.extraHours),
-                })),
-                (id) => swapStop(ctx.world, query, plan, index, id),
-                t({ es: 'Nada parecido queda a mano.', en: 'Nothing similar is within reach.' }),
-                'swap',
-              )
+          open
+            ? html`<div class="fold">
+                <div>
+                  ${this.#stopDetails(trip, stop, index, mine, { free, dark: dark || 0, nightsTo })}
+                </div>
+              </div>`
             : nothing
         }
       </div>
     </li>`;
+  }
+
+  #stopDetails(
+    trip: Trip,
+    stop: Stop,
+    index: number,
+    mine: readonly Day[],
+    { free, dark, nightsTo }: { free: number; dark: number; nightsTo: (nights: number) => void },
+  ) {
+    const { ctx } = this;
+    const { plan, query } = trip;
+    const place = placeIn(ctx, stop.id);
+    return html`<div class="nights">
+        <span class="grow small muted"
+          >${
+            dark
+              ? html`${icon('moon', 14)}
+                ${count(dark, { es: 'noche oscura', en: 'dark night' }, { es: 'noches oscuras', en: 'dark nights' })}`
+              : t({ es: 'Me quedo', en: 'Staying' })
+          }</span
+        >
+        <button
+          class="icon-button"
+          ?disabled=${stop.nights <= 1}
+          aria-label=${t({ es: 'Una noche menos', en: 'One night less' })}
+          @click=${() => nightsTo(stop.nights - 1)}
+        >
+          ${icon('minus')}
+        </button>
+        <b>${nights(stop.nights)}</b>
+        <button
+          class="icon-button"
+          aria-label=${t({ es: 'Una noche más', en: 'One night more' })}
+          @click=${() => nightsTo(stop.nights + 1)}
+        >
+          ${icon('plus')}
+        </button>
+      </div>
+      ${
+        mine.length > 1
+          ? html`<ul class="days">
+              ${mine.slice(1).map((d) => this.#day(trip, stop, d))}
+            </ul>`
+          : nothing
+      }
+      <div class="acts">
+        <button class="text-button row" @click=${() => ctx.showPlace(place.id)}>
+          ${icon('info', 16)}${t({ es: 'Ver', en: 'See' })}
+        </button>
+        ${free ? this.#toggle(`trip-${index}`, t({ es: 'Excursión', en: 'Day trip' })) : nothing}
+        ${this.#toggle(`swap-${index}`, t({ es: 'Cambiar', en: 'Swap' }), 'swap')}
+        <button
+          class="text-button row danger"
+          @click=${() => {
+            this.open = null;
+            ctx.edit(
+              removeStop(ctx.world, query, plan, index),
+              t({ es: `Sacaste ${t(place.name)}`, en: `Removed ${t(place.name)}` }),
+            );
+          }}
+        >
+          ${icon('close', 16)}${t({ es: 'Sacar', en: 'Remove' })}
+        </button>
+      </div>
+      ${
+        this.ideas === `trip-${index}`
+          ? this.#ideaList(
+              tripIdeas(ctx.world, query, stop.id, usedIn(plan))
+                .slice(0, 5)
+                .map((i) => ({
+                  ...i,
+                  closed: !opensOn(
+                    placeIn(ctx, i.id),
+                    mine.filter((d) => d.kind === 'free').map((d) => d.date),
+                  ),
+                  cost: placeIn(ctx, i.id).tour
+                    ? t({
+                        es: `excursión de ${hours(i.totalHours)}`,
+                        en: `${hours(i.totalHours)} tour`,
+                      })
+                    : t({
+                        es: `${hours(i.driveHours)} ida y vuelta`,
+                        en: `${hours(i.driveHours)} there and back`,
+                      }),
+                })),
+              (id) => addTrip(plan, index, id),
+              t({ es: 'No tenemos más lugares cerca.', en: 'We have no more places nearby.' }),
+            )
+          : nothing
+      }
+      ${
+        this.ideas === `swap-${index}`
+          ? this.#ideaList(
+              swapIdeas(ctx.world, query, plan, index).map((i) => ({
+                ...i,
+                cost: this.#difference(i.extraHours),
+              })),
+              (id) => swapStop(ctx.world, query, plan, index, id),
+              t({ es: 'Nada parecido queda a mano.', en: 'Nothing similar is within reach.' }),
+              'swap',
+            )
+          : nothing
+      } `;
   }
 
   #day(trip: Trip, stop: Stop, d: Day) {

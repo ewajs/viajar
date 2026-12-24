@@ -24,9 +24,14 @@ const BEAM = 40;
 /** Points a drive costs per hour, and a night that's only a bed, when a perfect place is worth 100. */
 const HOUR = 4;
 const BED = 8;
-/** What a favourite adds: as a base, and as a day trip from one. */
-const LOVED_BASE = 60;
-const LOVED_TRIP = 30;
+/**
+ * What a favourite adds, as a base and as a day trip from one. Worth more than any drive: it's
+ * what the traveller asked for by name.
+ */
+const LOVED_BASE = 300;
+const LOVED_TRIP = 250;
+/** What each night short of two per base costs: enough to give up a favourite that doesn't fit. */
+const NIGHT_SHORT = 100;
 
 /** How many places to stay in, when the traveller leaves it to us: about four nights each. */
 export function suggestedBases(query: TripQuery): number {
@@ -140,7 +145,7 @@ export function proposePlans(
       for (let j = i + 1; j < route.length; j++)
         score -= Math.max(0, 2 - gap[route[i]! * size + route[j]!]!) * 28;
     // Fewer than two nights each isn't staying.
-    return score + Math.min(0, nights - sleeps - route.length * 2) * 40;
+    return score + Math.min(0, nights - sleeps - route.length * 2) * NIGHT_SHORT;
   };
   const drivingCost = (route: readonly number[]) => {
     let total = 0;
