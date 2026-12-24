@@ -1,0 +1,148 @@
+/**
+ * Chooses the legs of our road network and writes data/generated/roads.json:
+ *
+ *   scripts/roads/network.sh build && scripts/roads/network.sh up
+ *   npm run data:roads
+ *
+ * Between 300 places there are 45,000 routes; the app needs all their times, offline. So we
+ * keep only the legs that matter, a "greedy spanner": going through every pair from nearest
+ * to farthest, a pair gets its own leg only when chaining the ones already chosen would take
+ * clearly longer than the real route. What's left is the road map one would draw by hand.
+ *
+ * It's done twice, over the network with any road and over the one that prefers asphalt, so
+ * both kinds of driver find their way. See docs/guides/roads.md.
+ */
+import { mkdirSync, writeFileSync } from 'node:fs';
+import type { GravelTolerance, LatLng } from '../../src/core/providers.ts';
+import { createRoadTable, encodeLine, type RoadLeg } from '../../src/core/roads.ts';
+import { readPlaces } from '../data/places.ts';
+import { EXTRA_LEGS } from './extra.ts';
+
+const NETWORKS: { url: string; gravel: GravelTolerance }[] = [
+  { url: 'http://127.0.0.1:5056', gravel: 'avoid' },
+  { url: 'http://127.0.0.1:5055', gravel: 'any' },
+];
+/** How much slower than the real route a chain may be: 3 % and three minutes. */
+const STRETCH = 1.03;
+const SLACK_HOURS = 0.05;
+/** A place this far from any road isn't where we think it is, in metres. */
+const MAX_SNAP = 1500;
+/** Shapes are simplified to this, in degrees: about 200 m, less than a pixel at zoom 9. */
+const TOLERANCE = 0.002;
+
+interface TableAnswer {
+  code: string;
+  durations: (number | null)[][];
+  sources: { distance: number }[];
+}
+interface RouteAnswer {
+  code: string;
+  routes: {
+    distance: number;
+    duration: number;
+    geometry: { coordinates: [number, number][] };
+    legs: {
+      annotation: { distance: number[] };
+      steps: { intersections: { geometry_index?: number; classes?: string[] }[] }[];
+    }[];
+  }[];
+}
+
+const ask = async <T>(url: string): Promise<T> => {
+  const response = await fetch(url);
+  const answer = (await response.json()) as T & { code: string; message?: string };
+  if (answer.code !== 'Ok')
+    throw new Error(`${url.slice(0, 90)}: ${answer.code} ${answer.message}`);
+  return answer;
+};
+const coordinate = ([lat, lng]: LatLng) => `${lng.toFixed(5)},${lat.toFixed(5)}`;
+
+/** Ramer-Douglas-Peucker: drops the points a straight line nearly passes through. */
+function simplify(points: LatLng[]): LatLng[] {
+  if (points.length < 3) return points;
+  const [a, b] = [points[0]!, points.at(-1)!];
+  const [dy, dx] = [b[0] - a[0], b[1] - a[1]];
+  const length = Math.hypot(dx, dy);
+  let far = 0;
+  let at = 0;
+  points.forEach((p, i) => {
+    const d = length
+      ? Math.abs(dy * (p[1] - a[1]) - dx * (p[0] - a[0])) / length
+      : Math.hypot(p[0] - a[0], p[1] - a[1]);
+    if (d > far) [far, at] = [d, i];
+  });
+  if (far <= TOLERANCE) return [a, b];
+  return [...simplify(points.slice(0, at + 1)).slice(0, -1), ...simplify(points.slice(at))];
+}
+
+const places = readPlaces().filter((p) => !p.tour);
+const coordinates = places.map((p) => coordinate(p.pos));
+
+/** The route between two places in one network, measured and simplified. */
+async function legBetween(url: string, a: number, b: number): Promise<RoadLeg> {
+  const { routes } = await ask<RouteAnswer>(
+    `${url}/route/v1/driving/${coordinates[a]};${coordinates[b]}?overview=full&geometries=geojson&steps=true&annotations=distance`,
+  );
+  const route = routes[0]!;
+  // Each intersection says the class of the road after it; add up the metres until the next.
+  const metres = route.legs[0]!.annotation.distance;
+  const marks = route.legs[0]!.steps.flatMap((s) => s.intersections);
+  let unpaved = 0;
+  marks.forEach((mark, i) => {
+    if (!mark.classes?.includes('unpaved')) return;
+    const until = marks[i + 1]?.geometry_index ?? metres.length;
+    for (let m = mark.geometry_index ?? 0; m < until; m++) unpaved += metres[m] ?? 0;
+  });
+  const points = route.geometry.coordinates.map(([lng, lat]): LatLng => [lat, lng]);
+  return {
+    a: places[a]!.id,
+    b: places[b]!.id,
+    hours: Math.round(route.duration / 36) / 100,
+    km: Math.round(route.distance / 100) / 10,
+    unpavedKm: Math.round(unpaved / 100) / 10,
+    line: encodeLine(simplify(points)),
+  };
+}
+
+const index = new Map(places.map((p, i) => [p.id, i]));
+const legs: RoadLeg[] = EXTRA_LEGS.filter((l) => index.has(l.a) && index.has(l.b));
+const problems: string[] = [];
+for (const { url, gravel } of NETWORKS) {
+  const table = await ask<TableAnswer>(
+    `${url}/table/v1/driving/${coordinates.join(';')}?annotations=duration`,
+  );
+  if (gravel === 'any')
+    table.sources.forEach((s, i) => {
+      if (s.distance > MAX_SNAP)
+        problems.push(`${places[i]!.id} is ${Math.round(s.distance / 100) / 10} km from a road`);
+    });
+  const pairs: { a: number; b: number; hours: number }[] = [];
+  for (let a = 0; a < places.length; a++)
+    for (let b = a + 1; b < places.length; b++) {
+      const seconds = table.durations[a]![b];
+      if (seconds != null) pairs.push({ a, b, hours: seconds / 3600 });
+    }
+  pairs.sort((x, y) => x.hours - y.hours);
+  let chosen = createRoadTable(legs);
+  let added = 0;
+  for (const { a, b, hours } of pairs) {
+    const chain = chosen.route(places[a]!.id, places[b]!.id, gravel);
+    if (chain && chain.hours <= hours * STRETCH + SLACK_HOURS) continue;
+    legs.push(await legBetween(url, a, b));
+    chosen = createRoadTable(legs);
+    added++;
+  }
+  console.log(`${gravel}: ${pairs.length} pairs, ${added} legs`);
+}
+
+const out = new URL('../../data/generated/', import.meta.url);
+mkdirSync(out, { recursive: true });
+const date = process.env.OSM_DATE;
+if (!date) throw new Error('Set OSM_DATE to the day of the OpenStreetMap extract (YYYY-MM-DD).');
+const lines = legs
+  .toSorted((x, y) => `${x.a} ${x.b}`.localeCompare(`${y.a} ${y.b}`))
+  .map((l) => JSON.stringify(l));
+writeFileSync(new URL('roads.json', out), `{"date":"${date}","legs":[\n${lines.join(',\n')}\n]}\n`);
+const alone = places.filter((p) => !legs.some((l) => l.a === p.id || l.b === p.id));
+for (const p of alone) problems.push(`${p.id} has no road at all`);
+console.log(`${legs.length} legs. ${problems.length ? `Check:\n  ${problems.join('\n  ')}` : ''}`);

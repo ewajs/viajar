@@ -1,0 +1,262 @@
+/** Whole plans from a query: which places to stay in, in what order, for how long. */
+import { nightsBetween } from '../dates.ts';
+import { PROVINCES } from '../places.ts';
+import type { Plan, TripQuery } from '../trip.ts';
+import { EMPTY_PLAN, removeVisit, resplit, shareNights } from './edit.ts';
+import { fullDays, issuesOf, totalsOf } from './read.ts';
+import { splitDrive } from './split.ts';
+import { tripIdeas, type TripIdea } from './suggest.ts';
+import { drive, fitOf, openInMonth, placeOf, tooRough, tripMonth, type World } from './world.ts';
+
+/** Places compared at most: every set of four among them is tried. */
+const CANDIDATES = 22;
+/** Sets kept when growing past four bases. */
+const BEAM = 40;
+/** Points a drive costs per hour, and a night that's only a bed, when a perfect place is worth 100. */
+const HOUR = 4;
+const BED = 8;
+
+/** How many places to stay in, when the traveller leaves it to us: about four nights each. */
+export function suggestedBases(query: TripQuery): number {
+  const nights = nightsBetween(query.start, query.end);
+  const perBase = { calm: 4.5, balanced: 3.5, full: 2.7 }[query.pace];
+  return Math.max(1, Math.min(7, Math.round(nights / perBase)));
+}
+
+/** What a proposal has over the others. */
+export type Highlight = 'best-fit' | 'least-driving' | 'quietest' | 'most-to-see';
+
+export interface Proposal {
+  readonly plan: Plan;
+  readonly highlights: readonly Highlight[];
+}
+
+/** Every order of the numbers below `n`, the first and last ends being home. */
+function orders(n: number): number[][] {
+  const out: number[][] = [];
+  const pick = (done: number[], rest: number[]) => {
+    if (!rest.length) out.push(done);
+    rest.forEach((x, i) => pick([...done, x], rest.toSpliced(i, 1)));
+  };
+  pick([], [...Array(n).keys()]);
+  // A loop and its reverse cost the same.
+  return out.filter((o) => o[0]! <= o.at(-1)!);
+}
+
+interface Candidate {
+  readonly id: string;
+  readonly worth: number;
+  readonly trips: readonly TripIdea[];
+}
+
+interface Choice {
+  /** Indexes into the candidates, in driving order. */
+  readonly route: readonly number[];
+  readonly score: number;
+}
+
+/**
+ * Up to `count` different plans, best first.
+ *
+ * Each candidate is worth how well it fits plus the day trips it opens up. Each set of
+ * them, in its best order, is worth the sum less what the driving costs. Up to four bases,
+ * every set is tried; past that, the best sets grow one place at a time.
+ */
+export function proposePlans(
+  world: World,
+  query: TripQuery,
+  loved: readonly string[] = [],
+  count = 3,
+): Proposal[] {
+  const nights = nightsBetween(query.start, query.end);
+  const candidates = pickCandidates(world, query, new Set(loved));
+  const bases = Math.min(query.bases ?? suggestedBases(query), candidates.length, 7);
+  if (!bases || !nights) return [];
+
+  // Costs between candidates, home last, worked out once.
+  const home = candidates.length;
+  const ids = [...candidates.map((c) => c.id), query.origin];
+  const size = ids.length;
+  const cost = new Float64Array(size * size);
+  const beds = new Float64Array(size * size);
+  const gap = new Float64Array(size * size);
+  for (let a = 0; a < size; a++)
+    for (let b = a + 1; b < size; b++) {
+      const route = drive(world, query, [ids[a]!, ids[b]!]);
+      const chain = route && splitDrive(world, query, ids[a]!, ids[b]!);
+      const hours = !route || !chain ? 1000 : tooRough(route, query) ? 100 : route.hours;
+      const extra = chain?.length ?? 0;
+      for (const at of [a * size + b, b * size + a]) {
+        cost[at] = hours * HOUR + extra * BED;
+        beds[at] = extra;
+        gap[at] = hours;
+      }
+    }
+
+  const rate = (route: readonly number[]): number => {
+    let score = 0;
+    let sleeps = 0;
+    let before = home;
+    const seen = new Set(route.map((c) => ids[c]!));
+    for (const c of route) {
+      const { worth, trips } = candidates[c]!;
+      score += worth - cost[before * size + c]!;
+      sleeps += beds[before * size + c]!;
+      before = c;
+      let taken = 0;
+      for (const trip of trips) {
+        if (taken === 3) break;
+        if (seen.has(trip.id)) continue;
+        seen.add(trip.id);
+        taken++;
+        score += Math.max(0, trip.fit.score * 100 - trip.driveHours * 6) * 0.33;
+      }
+    }
+    score -= cost[before * size + home]!;
+    sleeps += beds[before * size + home]!;
+    // Two bases next to each other are really one.
+    for (let i = 0; i < route.length; i++)
+      for (let j = i + 1; j < route.length; j++)
+        score -= Math.max(0, 2 - gap[route[i]! * size + route[j]!]!) * 28;
+    // Fewer than two nights each isn't staying.
+    return score + Math.min(0, nights - sleeps - route.length * 2) * 40;
+  };
+  const drivingCost = (route: readonly number[]) => {
+    let total = 0;
+    let before = home;
+    for (const c of route) {
+      total += cost[before * size + c]!;
+      before = c;
+    }
+    return total + cost[before * size + home]!;
+  };
+
+  const exact = Math.min(bases, 4);
+  const byOrder = orders(exact);
+  let choices: Choice[] = [];
+  const choose = (from: number, set: number[]) => {
+    if (set.length === exact) {
+      let best = set;
+      let least = Infinity;
+      for (const order of byOrder) {
+        const route = order.map((i) => set[i]!);
+        const c = drivingCost(route);
+        if (c < least) [best, least] = [route, c];
+      }
+      choices.push({ route: best, score: rate(best) });
+      return;
+    }
+    for (let i = from; i < candidates.length; i++) choose(i + 1, [...set, i]);
+  };
+  choose(0, []);
+  const best = (list: Choice[]) => list.sort((x, y) => y.score - x.score);
+  best(choices);
+  for (let n = exact; n < bases; n++) {
+    const next = new Map<string, Choice>();
+    for (const { route } of choices.slice(0, BEAM))
+      candidates.forEach((_, c) => {
+        if (route.includes(c)) return;
+        const key = [...route, c].sort((x, y) => x - y).join();
+        if (next.has(key)) return;
+        let grown = route;
+        let least = Infinity;
+        for (let i = 0; i <= route.length; i++) {
+          const longer = route.toSpliced(i, 0, c);
+          const total = drivingCost(longer);
+          if (total < least) [grown, least] = [longer, total];
+        }
+        next.set(key, { route: grown, score: rate(grown) });
+      });
+    choices = best([...next.values()]);
+  }
+
+  // Each plan has to differ from the ones before in at least two places (or its only one).
+  const chosen: Choice[] = [];
+  for (const choice of choices) {
+    const different = chosen.every(
+      (c) => choice.route.filter((x) => !c.route.includes(x)).length >= Math.min(2, bases),
+    );
+    if (different) chosen.push(choice);
+    if (chosen.length === count) break;
+  }
+  const plans = chosen.map(({ route }) => {
+    const stops = route.map((c) => ({ id: ids[c]!, nights: 1, trips: [], via: [] }));
+    const plan = resplit(world, query, { ...EMPTY_PLAN, stops });
+    return fillTrips(world, query, shareNights(world, query, plan));
+  });
+  return withHighlights(world, query, plans);
+}
+
+/** The places worth comparing: by fit and what's around them, less the way there. */
+function pickCandidates(world: World, query: TripQuery, loved: ReadonlySet<string>): Candidate[] {
+  const month = tripMonth(query);
+  const found: (Candidate & { rank: number })[] = [];
+  for (const place of world.places.values()) {
+    if (place.role !== 'stay' || place.id === query.origin || !openInMonth(place, month)) continue;
+    const inRegion =
+      !query.regions.length || query.regions.includes(PROVINCES[place.province].region);
+    if (!inRegion && !loved.has(place.id)) continue;
+    const way = drive(world, query, [query.origin, place.id]);
+    if (!way || tooRough(way, query)) continue;
+    // There and back has to leave time to be there.
+    const days = (way.hours / query.maxHours) * 2;
+    if (days > nightsBetween(query.start, query.end) * 0.7) continue;
+    const trips = tripIdeas(world, query, place.id).slice(0, 6);
+    const around = trips
+      .slice(0, 3)
+      .reduce((sum, t) => sum + (loved.has(t.id) ? 20 : 0) + t.fit.score * 12, 0);
+    const worth = fitOf(place, query).score * 130 + (loved.has(place.id) ? 60 : 0);
+    found.push({ id: place.id, worth, trips, rank: worth + around - way.hours * 2.5 });
+  }
+  return found.sort((x, y) => y.rank - x.rank).slice(0, CANDIDATES);
+}
+
+/** Fills the days with the best day trips, leaving some free unless the pace is full. */
+export function fillTrips(world: World, query: TripQuery, plan: Plan): Plan {
+  const used = new Set(plan.stops.map((s) => s.id));
+  const free = { calm: 2, balanced: 4, full: Infinity }[query.pace];
+  const filled = {
+    ...plan,
+    stops: plan.stops.map((stop) => {
+      if (stop.overnight) return stop;
+      const days = fullDays(stop);
+      const room = days - Math.floor(days / free);
+      const trips = tripIdeas(world, query, stop.id, used)
+        .filter((t) => t.fit.score >= 0.4)
+        .slice(0, room)
+        .map((t) => t.id);
+      trips.forEach((id) => used.add(id));
+      return { ...stop, trips };
+    }),
+  };
+  // A place that's closed on every day we'd be near isn't an idea.
+  return issuesOf(world, query, filled).reduce<Plan>(
+    (left, issue) => (issue.kind === 'closed-day' ? removeVisit(left, issue.place) : left),
+    filled,
+  );
+}
+
+function withHighlights(world: World, query: TripQuery, plans: Plan[]): Proposal[] {
+  const totals = plans.map((p) => totalsOf(world, query, p));
+  const least = (of: (i: number) => number) =>
+    plans.reduce((best, _, i) => (of(i) < of(best) - 1e-6 ? i : best), 0);
+  const marks: [Highlight, number][] = [
+    ['best-fit', 0],
+    ['least-driving', least((i) => totals[i]!.hours)],
+    ['quietest', least((i) => totals[i]!.crowd)],
+    ['most-to-see', least((i) => -plans[i]!.stops.flatMap((s) => s.trips).length)],
+  ];
+  return plans.map((plan, i) => ({
+    plan,
+    highlights: plans.length > 1 ? marks.filter(([, at]) => at === i).map(([mark]) => mark) : [],
+  }));
+}
+
+/** The name a trip gets until the traveller gives it one: where it stays the longest. */
+export function planName(world: World, plan: Plan): readonly string[] {
+  return plan.stops
+    .filter((s) => !s.overnight)
+    .toSorted((x, y) => y.nights - x.nights)
+    .slice(0, 2)
+    .map((s) => placeOf(world, s.id).id);
+}
