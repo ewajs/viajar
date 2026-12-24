@@ -1,0 +1,396 @@
+- id: corrientes
+  name:
+    es: 'Corrientes'
+    en: 'Corrientes'
+  role: stay
+  pos: [-27.4687, -58.8312]
+  tags: [city, water, beach, culture]
+  nights: 1
+  appeal: { relax: 3, culture: 4, water: 3, beach: 3 }
+  crowd: [4, 4, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  about:
+    es: 'La ciudad más antigua del nordeste, fundada en 1588, con una costanera larga sobre el Paraná, playas de río y el puente a Resistencia de fondo. En enero es la capital del chamamé y en verano, también del carnaval.'
+    en: 'The oldest city in the north-east, founded in 1588, with a long promenade on the Paraná, river beaches and the bridge to Resistencia as a backdrop. In January it is the capital of chamamé music and in summer, of carnival too.'
+  todo:
+    es:
+      - 'Caminar la costanera y sus puntas al atardecer'
+      - 'Bajar a la playa Arazatí, al pie del puente'
+      - 'Recorrer el casco viejo: plaza 25 de Mayo, convento de San Francisco y Teatro Vera'
+      - 'Buscar los murales, hay más de 45'
+    en:
+      - 'Walk the promenade and its headlands at sunset'
+      - 'Go down to Arazatí beach, at the foot of the bridge'
+      - 'Wander the old centre: Plaza 25 de Mayo, San Francisco convent and Teatro Vera'
+      - 'Look for the murals, there are more than 45'
+  tip:
+    es: 'La Fiesta Nacional del Chamamé es en enero, en el anfiteatro Cocomarola: esos días la ciudad se llena y conviene reservar.'
+    en: 'The National Chamamé Festival is in January at the Cocomarola amphitheatre: the city fills up on those days, so book ahead.'
+  photos:
+    - 'Puente General Belgrano desde Playa Arazaty - Corrientes Capital.jpg'
+    - 'Costanera Correntina.JPG'
+  wikipedia: 'Corrientes (ciudad)'
+  sources:
+    - {
+        title: 'Wikipedia: Corrientes (ciudad)',
+        url: 'https://es.wikipedia.org/wiki/Corrientes_(ciudad)',
+      }
+  draft: true
+
+- id: paso-de-la-patria
+  name:
+    es: 'Paso de la Patria'
+    en: 'Paso de la Patria'
+  role: stay
+  pos: [-27.3173, -58.5726]
+  tags: [town, beach, water]
+  nights: 2
+  appeal: { relax: 4, beach: 4, water: 4, nature: 2 }
+  crowd: [5, 4, 2, 2, 1, 1, 2, 1, 2, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Villa de veraneo a unos 40 km de Corrientes, justo donde el río Paraguay entra en el Paraná. Playas de arena, casas de fin de semana y la pesca del dorado, que tiene acá su fiesta nacional desde 1963.'
+    en: 'A summer village about 40 km from Corrientes, right where the Paraguay river joins the Paraná. Sandy beaches, weekend houses and dorado fishing, which has had its national festival here since 1963.'
+  todo:
+    es:
+      - 'Pasar el día en la playa Pelícano'
+      - 'Salir a pescar con guía'
+      - 'Navegar hasta la confluencia de los dos ríos'
+    en:
+      - 'Spend the day at Pelícano beach'
+      - 'Go fishing with a guide'
+      - 'Take a boat to where the two rivers meet'
+  tip:
+    es: 'En enero está repleto; en otoño y primavera tenés las mismas playas casi para vos.'
+    en: 'It is packed in January; in autumn and spring you get the same beaches almost to yourself.'
+  photos:
+    - 'Playa Pelícano in Paso de la Patria.jpg'
+  wikipedia: 'Paso de la Patria'
+  sources:
+    - {
+        title: 'Wikipedia: Paso de la Patria',
+        url: 'https://es.wikipedia.org/wiki/Paso_de_la_Patria',
+      }
+  draft: true
+
+- id: parque-nacional-mburucuya
+  name:
+    es: 'Parque Nacional Mburucuyá'
+    en: 'Mburucuyá National Park'
+  role: visit
+  pos: [-28.0176, -58.0278]
+  tags: [wildlife, forest, water, trek]
+  hours: 4
+  appeal: { nature: 4, wildlife: 4, trek: 3, relax: 3 }
+  crowd: [1, 1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'Las estancias donde un botánico danés cuidó el monte durante medio siglo, hoy parque nacional: palmares de yatay, esteros y montes en el borde del Iberá, con más de 300 especies de aves. Es gratis y recibe muy poca gente.'
+    en: 'The ranches where a Danish botanist looked after the land for half a century, now a national park: yatay palm groves, marshes and woods on the edge of Iberá, with more than 300 bird species. It is free and sees very few visitors.'
+  todo:
+    es:
+      - 'Caminar el sendero Yatay hasta el estero Santa Lucía (6,6 km ida y vuelta)'
+      - 'Hacer el sendero Che Roga, 4,4 km ida y vuelta'
+      - 'Mirar aves alrededor del casco Santa Teresa, donde está el centro de visitantes'
+    en:
+      - 'Walk the Yatay trail to the Santa Lucía marsh (6.6 km return)'
+      - 'Do the Che Roga trail, 4.4 km return'
+      - 'Watch birds around the Santa Teresa homestead, where the visitor centre is'
+  tip:
+    es: 'Los últimos 25 km desde el pueblo de Mburucuyá son de ripio y arena, sin ningún comercio. Cargá nafta, agua y comida antes, y preguntá por el camino si llovió.'
+    en: 'The last 25 km from the village of Mburucuyá are gravel and sand, with no shops at all. Fill up on fuel, water and food first, and ask about the road if it has rained.'
+  notes:
+    - es: 'Abre todos los días de 7:30 a 20. En los senderos se puede estar hasta las 18 de mayo a septiembre y hasta las 19 el resto del año. La entrada es gratuita.'
+      en: 'Open daily 7:30 to 20. Trails must be left by 18 from May to September and by 19 the rest of the year. Entry is free.'
+      checked: '2026-12-24'
+      url: https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-mburucuya/horarios-como-llegar
+  photos:
+    - 'Estero Santa Lucia 01.jpg'
+  wikipedia: 'Parque nacional Mburucuyá'
+  sources:
+    - {
+        title: 'Horarios y cómo llegar (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-mburucuya/horarios-como-llegar',
+      }
+    - {
+        title: 'Actividades (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-mburucuya/actividades',
+      }
+    - {
+        title: 'Parque Nacional Mburucuyá (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/interior/ambiente/parquesnacionales/mburucuya',
+      }
+  draft: true
+
+- id: concepcion-del-yaguarete-cora
+  name:
+    es: 'Concepción del Yaguareté Corá'
+    en: 'Concepción del Yaguareté Corá'
+  role: stay
+  pos: [-28.393, -57.8868]
+  tags: [town, wildlife, water, culture]
+  nights: 2
+  appeal: { relax: 4, nature: 4, wildlife: 4, water: 3, culture: 3 }
+  crowd: [2, 2, 1, 2, 1, 1, 3, 2, 2, 2, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Pueblo de 1796 con casas viejas de galería, y la entrada oeste al Iberá: el portal Carambola queda a 27 km de ripio. Acá los esteros se recorren en canoa tirada por un caballo.'
+    en: 'A village from 1796 with old verandahed houses, and the western way into Iberá: the Carambola gateway is 27 km of gravel away. Here the marshes are crossed in a canoe pulled by a horse.'
+  todo:
+    es:
+      - 'Ir al portal Carambola y navegar en canoa tirada por caballos'
+      - 'Salir en kayak o en lancha con los guías del pueblo'
+      - 'Visitar el centro de interpretación del Iberá y el museo histórico'
+      - 'Caminar el pueblo a la hora de la siesta, cuando no pasa nadie'
+    en:
+      - 'Go to the Carambola gateway and ride a horse-drawn canoe'
+      - 'Head out by kayak or boat with the village guides'
+      - 'Visit the Iberá interpretation centre and the history museum'
+      - 'Walk the village at siesta time, when nobody is about'
+  tip:
+    es: 'En el portal no hay proveeduría: llevá agua y comida. Las excursiones al agua son con guía y conviene arreglarlas antes, en el pueblo.'
+    en: 'There is no shop at the gateway: bring water and food. Trips on the water need a guide and are best arranged beforehand, in the village.'
+  notes:
+    - es: 'El portal Carambola abre de 6:30 a 19:30 de octubre a marzo y de 7:30 a 18 el resto del año. El camino es transitable con cualquier vehículo salvo que haya llovido mucho en los días previos. Entrada gratuita.'
+      en: 'The Carambola gateway opens 6:30 to 19:30 from October to March and 7:30 to 18 the rest of the year. The road is fine for any vehicle unless it has rained hard in the days before. Free entry.'
+      checked: '2026-12-24'
+      url: https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-ibera/horarios-como-llegar
+  photos:
+    - 'YaguareteCora Church.jpg'
+  wikipedia: 'Concepción (Corrientes)'
+  sources:
+    - {
+        title: 'Wikipedia: Concepción (Corrientes)',
+        url: 'https://es.wikipedia.org/wiki/Concepci%C3%B3n_(Corrientes)',
+      }
+    - {
+        title: 'Portales y horarios del Iberá (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-ibera/horarios-como-llegar',
+      }
+    - {
+        title: 'Actividades en el Iberá (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-ibera/actividades',
+      }
+  draft: true
+
+- id: ituzaingo-corrientes
+  name:
+    es: 'Ituzaingó'
+    en: 'Ituzaingó'
+  role: stay
+  pos: [-27.5896, -56.6893]
+  tags: [town, beach, water, wildlife]
+  nights: 2
+  appeal: { relax: 4, beach: 4, water: 3, nature: 3, wildlife: 3 }
+  crowd: [4, 4, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Ciudad de playas y barrancas sobre el Paraná, al lado de la represa de Yacyretá, donde veranean posadeños y correntinos. Es también la puerta norte del Iberá: el camino al portal Cambyretá sale de la RN 12, 15 km al sur.'
+    en: 'A town of beaches and bluffs on the Paraná, next to the Yacyretá dam, where people from Posadas and Corrientes spend the summer. It is also the northern door to Iberá: the road to the Cambyretá gateway leaves RN 12 15 km to the south.'
+  todo:
+    es:
+      - 'Dedicar un día entero al portal Cambyretá'
+      - 'Bajar a las playas y caminar la costanera'
+      - 'Ver los corsos, a fines de enero y principios de febrero'
+    en:
+      - 'Give a whole day to the Cambyretá gateway'
+      - 'Go down to the beaches and walk the promenade'
+      - 'See the carnival parades, in late January and early February'
+  wikipedia: 'Ituzaingó (Corrientes)'
+  sources:
+    - {
+        title: 'Wikipedia: Ituzaingó (Corrientes)',
+        url: 'https://es.wikipedia.org/wiki/Ituzaing%C3%B3_(Corrientes)',
+      }
+    - {
+        title: 'Portales y horarios del Iberá (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-ibera/horarios-como-llegar',
+      }
+  draft: true
+
+- id: portal-cambyreta
+  name:
+    es: 'Iberá: portal Cambyretá'
+    en: 'Iberá: Cambyretá gateway'
+  role: visit
+  pos: [-27.8699, -56.8798]
+  tags: [wildlife, water, trek]
+  hours: 5
+  appeal: { nature: 4, wildlife: 5, trek: 2, relax: 3 }
+  crowd: [2, 2, 1, 2, 1, 1, 3, 2, 2, 2, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'La entrada norte al Parque Nacional Iberá y la más fácil de combinar con un viaje a Misiones: 29 km de ripio desde la RN 12, aptos para cualquier auto. Se recorre a pie o en bicicleta por senderos de dificultad baja y media, mirando aves y fauna de los esteros.'
+    en: 'The northern entrance to Iberá National Park and the easiest to combine with a trip to Misiones: 29 km of gravel from RN 12, fine for any car. You explore it on foot or by bike along easy to moderate trails, watching the birds and wildlife of the marshes.'
+  todo:
+    es:
+      - 'Manejar despacio el camino de acceso, parando a mirar fauna'
+      - 'Caminar o pedalear los senderos'
+      - 'Hacer picnic o acampar en el área agreste'
+    en:
+      - 'Drive the access road slowly, stopping to watch wildlife'
+      - 'Walk or cycle the trails'
+      - 'Picnic or camp at the basic campsite'
+  tip:
+    es: 'El desvío está en el km 1242 de la RN 12. No hay proveeduría ni transporte público: llevá agua y comida. El camino cruza campos privados, así que solo se baja del auto para abrir y cerrar la tranquera.'
+    en: 'The turn-off is at km 1242 on RN 12. There is no shop and no public transport: bring water and food. The road crosses private land, so you only get out of the car to open and close the gate.'
+  notes:
+    - es: 'Abre de 6:30 a 19:30 de octubre a marzo y de 7:30 a 18 el resto del año. Entrada gratuita, con registro al llegar. Después de varios días de lluvia, consultá el estado del camino.'
+      en: 'Open 6:30 to 19:30 from October to March and 7:30 to 18 the rest of the year. Free entry; you register on arrival. After several days of rain, ask about the road.'
+      checked: '2026-12-24'
+      url: https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-ibera/horarios-como-llegar
+  photos:
+    - '"Portal Cambyretá", Esteros del Iberá. Corrientes.jpg'
+  wikipedia: 'Parque nacional Iberá'
+  sources:
+    - {
+        title: 'Portales y horarios del Iberá (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-ibera/horarios-como-llegar',
+      }
+    - {
+        title: 'Actividades en el Iberá (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-ibera/actividades',
+      }
+    - {
+        title: 'Servicios en el Iberá (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-ibera/servicios',
+      }
+  draft: true
+
+- id: colonia-carlos-pellegrini
+  name:
+    es: 'Colonia Carlos Pellegrini (Iberá)'
+    en: 'Colonia Carlos Pellegrini (Iberá)'
+  role: stay
+  pos: [-28.5372, -57.1712]
+  tags: [town, wildlife, water]
+  nights: 3
+  appeal: { relax: 4, nature: 5, wildlife: 5, water: 4, sky: 3, trek: 2 }
+  crowd: [2, 2, 2, 3, 2, 2, 4, 3, 3, 3, 2, 2]
+  access: gravel
+  car: helps
+  about:
+    es: 'Un pueblo de unos mil habitantes en una península de la laguna Iberá, en el corazón de los esteros. Desde las posadas se sale en lancha entre yacarés, carpinchos y ciervos de los pantanos; hay más de 350 especies de aves.'
+    en: 'A village of about a thousand people on a peninsula in the Iberá lagoon, at the heart of the wetlands. From the lodges you go out by boat among caimans, capybaras and marsh deer; there are more than 350 bird species.'
+  todo:
+    es:
+      - 'Salir en lancha por la laguna, de día y otra vez al atardecer'
+      - 'Hacer la caminata nocturna en el portal Laguna Iberá'
+      - 'Caminar los senderos del monte buscando monos carayá'
+      - 'Remar en kayak o salir a caballo'
+    en:
+      - 'Take a boat out on the lagoon, by day and again at sunset'
+      - 'Join the night walk at the Laguna Iberá gateway'
+      - 'Walk the woodland trails looking for howler monkeys'
+      - 'Paddle a kayak or go riding'
+  tip:
+    es: 'Cargá nafta y sacá efectivo en Mercedes: en el camino no hay estaciones y en el pueblo hay un solo cajero. Después de lluvias fuertes, preguntá en tu alojamiento antes de salir.'
+    en: 'Fill up and get cash in Mercedes: there are no fuel stations on the way and the village has a single ATM. After heavy rain, ask your lodge before setting off.'
+  notes:
+    - es: 'Desde Mercedes son 120 km por la RP 40: 40 de asfalto y 80 de ripio y tierra. Parques Nacionales recomienda vehículo alto o 4x4 según las lluvias. Las caminatas nocturnas del portal son solo viernes, sábados, domingos y feriados.'
+      en: 'From Mercedes it is 120 km on RP 40: 40 paved and 80 of gravel and dirt. The national parks service recommends a high-clearance car or 4x4 depending on the rains. Night walks at the gateway run only on Fridays, weekends and holidays.'
+      checked: '2026-12-24'
+      url: https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-ibera/horarios-como-llegar
+  photos:
+    - 'The bridge at Colonia de Carlos Pellegrini, Corrientes, Argentina, Jan. 2011 - Flickr - PhillipC.jpg'
+    - 'Esteros del Iberá - Argentina 16.jpg'
+  wikipedia: 'Colonia Carlos Pellegrini'
+  sources:
+    - {
+        title: 'Wikipedia: Colonia Carlos Pellegrini',
+        url: 'https://es.wikipedia.org/wiki/Colonia_Carlos_Pellegrini',
+      }
+    - {
+        title: 'Portales y horarios del Iberá (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-ibera/horarios-como-llegar',
+      }
+    - {
+        title: 'Actividades en el Iberá (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-ibera/actividades',
+      }
+  draft: true
+
+- id: yapeyu
+  name:
+    es: 'Yapeyú'
+    en: 'Yapeyú'
+  role: visit
+  pos: [-29.4711, -56.8173]
+  tags: [town, culture, water]
+  hours: 2
+  appeal: { culture: 4, relax: 3, water: 1 }
+  crowd: [2, 1, 1, 1, 1, 1, 2, 3, 1, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'El pueblo donde nació San Martín, levantado sobre una reducción jesuítica de 1627 a orillas del río Uruguay. Un templete de 1938 guarda los restos de la casa natal, y el Regimiento de Granaderos tiene una sede en el pueblo.'
+    en: 'The village where San Martín was born, built over a Jesuit mission from 1627 on the banks of the Uruguay river. A 1938 shrine shelters the remains of his birthplace, and the Grenadiers regiment keeps a post in the village.'
+  todo:
+    es:
+      - 'Entrar al templete de la casa natal'
+      - 'Ver el museo jesuítico y los restos de la reducción'
+      - 'Bajar a la costa del río Uruguay'
+    en:
+      - 'Step into the shrine over the birthplace'
+      - 'See the Jesuit museum and the remains of the mission'
+      - 'Walk down to the Uruguay riverbank'
+  tip:
+    es: 'Está a pocos kilómetros de la RN 14: es el corte ideal entre Paso de los Libres y Santo Tomé.'
+    en: 'It is a few kilometres off RN 14: the ideal break between Paso de los Libres and Santo Tomé.'
+  photos:
+    - 'Casa natal de José de San Martín.jpg'
+    - 'Plaza San Martín (Yapeyú).jpg'
+  wikipedia: 'Yapeyú'
+  sources:
+    - { title: 'Wikipedia: Yapeyú', url: 'https://es.wikipedia.org/wiki/Yapey%C3%BA' }
+  draft: true
+
+- id: mercedes-corrientes
+  name: { es: Mercedes, en: Mercedes }
+  role: stopover
+  pos: [-29.1836, -58.08]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  draft: true
+
+- id: paso-de-los-libres
+  name: { es: Paso de los Libres, en: Paso de los Libres }
+  role: stopover
+  pos: [-29.7141, -57.0862]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  draft: true
+
+- id: santo-tome-corrientes
+  name: { es: Santo Tomé, en: Santo Tomé }
+  role: stopover
+  pos: [-28.5497, -56.0351]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  draft: true
+
+- id: goya
+  name: { es: Goya, en: Goya }
+  role: stopover
+  pos: [-29.1444, -59.265]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  draft: true

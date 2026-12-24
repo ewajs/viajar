@@ -1,5 +1,909 @@
+- id: san-clemente-del-tuyu
+  name:
+    es: San Clemente del Tuyú
+    en: San Clemente del Tuyú
+  role: stay
+  pos: [-36.3561, -56.7194]
+  tags: [beach, town, wildlife, spa]
+  nights: 2
+  appeal: { beach: 3, relax: 3, wildlife: 3, nature: 3, water: 2 }
+  crowd: &a1 [5, 4, 2, 2, 1, 1, 2, 1, 1, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: El balneario más al norte de la costa atlántica bonaerense, en la punta del cabo San Antonio y con la bahía de Samborombón a la espalda. Además de playa tiene un faro de 1892 y la reserva de Punta Rasa, donde paran las aves migratorias.
+    en: The northernmost resort on the Buenos Aires Atlantic coast, at the tip of Cape San Antonio with Samborombón Bay behind it. Besides the beach there is an 1892 lighthouse and the Punta Rasa reserve, a stopover for migratory birds.
+  todo:
+    es:
+      - Ir hasta Punta Rasa a mirar aves playeras
+      - Subir al faro San Antonio, de unos 58 m
+      - Pescar o caminar el muelle de 250 m
+      - Meterse en las piletas de agua salada de Termas Marinas
+    en:
+      - Drive out to Punta Rasa to watch shorebirds
+      - Go up the San Antonio lighthouse, about 58 m tall
+      - Fish from or stroll along the 250 m pier
+      - Soak in the salt-water pools at Termas Marinas
+  tip:
+    es: Con marea baja, unos 8 km al sur del centro, asoman las cuadernas de un barco que encalló en 1883.
+    en: At low tide, about 8 km south of the centre, the ribs of a ship that ran aground in 1883 show above the sand.
+  photos:
+    - San Clemente playa.jpg
+  wikipedia: San Clemente del Tuyú
+  sources:
+    - title: 'Wikipedia: San Clemente del Tuyú'
+      url: https://es.wikipedia.org/wiki/San_Clemente_del_Tuy%C3%BA
+  draft: true
+- id: pinamar
+  name:
+    es: Pinamar
+    en: Pinamar
+  role: stay
+  pos: [-37.11, -56.8539]
+  tags: [beach, forest, town]
+  nights: 3
+  appeal: { beach: 4, relax: 3, nature: 2, water: 2 }
+  crowd: *a1
+  access: paved
+  car: helps
+  about:
+    es: Ciudad balnearia de calles curvas, trazadas sobre médanos que se fijaron con pinos desde 1941. Hacia el sur siguen Ostende, Valeria del Mar y Cariló, cada vez con más bosque y menos edificios.
+    en: A beach town of curving streets laid out over dunes that were fixed with pines from 1941 on. Ostende, Valeria del Mar and Cariló follow to the south, each with more forest and fewer buildings.
+  todo:
+    es:
+      - Recorrer el bosque en auto o en bici hasta Cariló
+      - Hacer playa en Ostende o Valeria del Mar
+      - Salir en 4x4 o a caballo por los médanos
+    en:
+      - Drive or cycle through the forest to Cariló
+      - Spend a beach day in Ostende or Valeria del Mar
+      - Head into the dunes by 4x4 or on horseback
+  tip:
+    es: En enero el centro se llena. Ostende y Valeria del Mar tienen la misma playa con menos gente.
+    en: The centre is packed in January. Ostende and Valeria del Mar share the same beach with fewer people.
+  photos:
+    - Pinamar061.JPG
+  wikipedia: Pinamar
+  sources:
+    - title: 'Wikipedia: Pinamar'
+      url: https://es.wikipedia.org/wiki/Pinamar
+  draft: true
+- id: mar-de-las-pampas
+  name:
+    es: Mar de las Pampas
+    en: Mar de las Pampas
+  role: stay
+  pos: [-37.3266, -57.0241]
+  tags: [beach, forest, town]
+  nights: 3
+  appeal: { relax: 4, beach: 4, nature: 3 }
+  crowd: *a1
+  access: gravel
+  car: helps
+  about:
+    es: Pueblo de playa dentro de un bosque plantado sobre médanos, 8 km al sur de Villa Gesell. Las calles son de arena y esquivan los árboles; no hay costanera, y al mar se llega a pie por senderos entre las dunas.
+    en: A beach village inside a forest planted over dunes, 8 km south of Villa Gesell. The streets are sand and bend around the trees; there is no seafront road, and you reach the sea on foot along paths over the dunes.
+  todo:
+    es:
+      - Bajar a la playa caminando por los senderos
+      - Caminar o pedalear por el bosque hasta Las Gaviotas y Mar Azul
+      - Ir a la reserva del faro Querandí, unos kilómetros al sur
+    en:
+      - Walk down to the beach along the paths
+      - Walk or cycle through the forest to Las Gaviotas and Mar Azul
+      - Visit the Faro Querandí reserve, a few kilometres south
+  photos:
+    - Av. El Lucero y Querandíes - Mar de Las Pampas.jpg
+  wikipedia: Mar de las Pampas
+  sources:
+    - title: Mar de las Pampas (InterPatagonia)
+      url: https://www.interpatagonia.com/villagesell/mar-de-las-pampas-bosque-y-calles-de-arena.html
+    - title: 'Wikipedia: Mar de las Pampas'
+      url: https://es.wikipedia.org/wiki/Mar_de_las_Pampas
+  draft: true
+- id: albufera-mar-chiquita
+  name:
+    es: Albufera de Mar Chiquita
+    en: Mar Chiquita coastal lagoon
+  role: visit
+  pos: [-37.7463, -57.427]
+  tags: [water, wildlife, beach]
+  hours: 3
+  appeal: { nature: 4, wildlife: 4, water: 3, relax: 3, beach: 2 }
+  crowd: [3, 3, 2, 1, 1, 1, 1, 1, 1, 1, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: Laguna costera de unos 25 km de largo y poca profundidad, la única de su tipo en el país, que se comunica con el mar por una boca. Es reserva de biosfera de la Unesco desde 1996 y en la zona se registraron 168 especies de aves.
+    en: A shallow coastal lagoon about 25 km long, the only one of its kind in the country, joined to the sea by a single mouth. It has been a UNESCO biosphere reserve since 1996, and 168 bird species have been recorded in the area.
+  todo:
+    es:
+      - Mirar aves desde la orilla de la laguna
+      - 'Pescar en la boca: lenguado en verano, pejerrey en invierno'
+      - Hacer kitesurf o windsurf
+    en:
+      - Watch birds from the lagoon shore
+      - 'Fish at the mouth: flounder in summer, silverside in winter'
+      - Kitesurf or windsurf
+  tip:
+    es: 'En la boca no hay ningún servicio: llevá agua y comida.'
+    en: 'There are no services at the mouth: bring water and food.'
+  photos:
+    - Mar Chiquita 2007 03.jpg
+  wikipedia: Laguna de Mar Chiquita (albufera)
+  sources:
+    - title: 'Wikipedia: Mar Chiquita (Buenos Aires)'
+      url: https://es.wikipedia.org/wiki/Mar_Chiquita_(Buenos_Aires)
+    - title: 'Wikipedia: Laguna de Mar Chiquita (albufera)'
+      url: https://es.wikipedia.org/wiki/Laguna_de_Mar_Chiquita_(albufera)
+  draft: true
+- id: mar-del-plata
+  name:
+    es: Mar del Plata
+    en: Mar del Plata
+  role: stay
+  pos: [-37.9976, -57.5482]
+  tags: [beach, city, culture]
+  nights: 3
+  appeal: { beach: 4, culture: 3, relax: 2, water: 2, nature: 2 }
+  crowd: [5, 5, 3, 3, 2, 2, 3, 2, 2, 2, 3, 4]
+  access: paved
+  car: no
+  about:
+    es: 'La ciudad balnearia más grande del país: unos 644.000 habitantes (censo 2022) y playas en pleno centro, a 404 km de Buenos Aires por la autovía 2. Tiene lo que les falta a los otros balnearios: puerto pesquero, teatros y vida todo el año.'
+    en: 'The largest seaside city in the country: about 644,000 people (2022 census) and beaches right in the centre, 404 km from Buenos Aires along the Route 2 motorway. It has what other resorts lack: a fishing port, theatres and life all year round.'
+  todo:
+    es:
+      - Caminar la rambla del Casino y el Hotel Provincial, obra de Bustillo
+      - Seguir la costa hasta el Torreón del Monje, de 1904
+      - Comer pescado en el puerto
+      - Visitar Villa Victoria, una casa de madera traída de Inglaterra en 1912
+    en:
+      - Walk the promenade by the Casino and Hotel Provincial, designed by Bustillo
+      - Follow the coast to the Torreón del Monje, built in 1904
+      - Eat fish at the port
+      - Visit Villa Victoria, a wooden house shipped from England in 1912
+  tip:
+    es: 'Fuera de enero y febrero es otra ciudad: la misma costa, sin colas.'
+    en: 'Outside January and February it is a different city: the same coast without the queues.'
+  photos:
+    - VistadelTorreondelMonje.jpg
+    - Mar-del-plata.JPG
+  wikipedia: Mar del Plata
+  sources:
+    - title: 'Wikipedia: Mar del Plata'
+      url: https://es.wikipedia.org/wiki/Mar_del_Plata
+  draft: true
+- id: balcarce
+  name:
+    es: Balcarce
+    en: Balcarce
+  role: visit
+  pos: [-37.8481, -58.2551]
+  tags: [town, culture, mountain]
+  hours: 3
+  appeal: { culture: 3, nature: 2, trek: 1 }
+  crowd: [2, 2, 2, 2, 1, 1, 2, 1, 1, 1, 1, 2]
+  access: paved
+  car: needed
+  about:
+    es: La ciudad de Juan Manuel Fangio, al pie de la sierra La Barrosa. El museo del automovilismo, en pleno centro y a pocas cuadras de la casa donde nació, muestra sus autos y sus trofeos.
+    en: Juan Manuel Fangio's home town, at the foot of the La Barrosa hills. The motor racing museum, right in the centre and a few blocks from the house where he was born, shows his cars and trophies.
+  todo:
+    es:
+      - Recorrer el museo Fangio
+      - Subir al mirador de la sierra La Barrosa
+      - 'Ver las primeras obras de Salamone: el matadero, la plaza y el cementerio'
+    en:
+      - Tour the Fangio museum
+      - Go up to the lookout on the La Barrosa hills
+      - "See Salamone's earliest works: the slaughterhouse, the square and the cemetery"
+  tip:
+    es: Está sobre la ruta 226, de paso entre Mar del Plata y Tandil.
+    en: It sits on Route 226, on the way between Mar del Plata and Tandil.
+  wikipedia: Balcarce (ciudad)
+  sources:
+    - title: 'Wikipedia: Balcarce (ciudad)'
+      url: https://es.wikipedia.org/wiki/Balcarce_(ciudad)
+  draft: true
+- id: mar-del-sud
+  name:
+    es: Mar del Sud
+    en: Mar del Sud
+  role: stay
+  pos: [-38.341, -57.9947]
+  tags: [beach, town]
+  nights: 2
+  appeal: { relax: 4, beach: 3, nature: 2, culture: 2, water: 1 }
+  crowd: [3, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+  access: paved
+  car: needed
+  about:
+    es: Pueblo de mar 17 km al sur de Miramar, entre dos arroyos, donde termina el asfalto de la ruta 11. En 1886 se empezó a levantar acá un hotel de lujo para un balneario que no llegó a ser, porque el tren se quedó en Miramar; del Boulevard Atlántico queda el edificio.
+    en: A seaside village 17 km south of Miramar, between two streams, where the tarmac of Route 11 ends. In 1886 work began here on a luxury hotel for a resort that never happened, because the railway stopped at Miramar; the Boulevard Atlántico building is what remains.
+  todo:
+    es:
+      - Caminar hasta Rocas Negras, la playa del sur, con su espolón de piedra
+      - Ver el viejo hotel Boulevard Atlántico
+      - Pescar en el mar o en la laguna La Ballenera
+    en:
+      - Walk to Rocas Negras, the southern beach, with its spur of rock
+      - See the old Boulevard Atlántico hotel
+      - Fish in the sea or in La Ballenera lagoon
+  tip:
+    es: La avenida 100 es la única calle principal asfaltada; el resto es tierra.
+    en: Avenida 100 is the only paved main street; the rest are dirt.
+  photos:
+    - Mar del Sur view from Rocas Negras.jpg
+    - Frente del antiguo hotel Boulevard Atlántico.jpg
+  wikipedia: Mar del Sud
+  sources:
+    - title: 'Wikipedia: Mar del Sud'
+      url: https://es.wikipedia.org/wiki/Mar_del_Sud
+  draft: true
+- id: necochea
+  name:
+    es: Necochea
+    en: Necochea
+  role: stay
+  pos: [-38.5546, -58.7393]
+  tags: [beach, city, forest, water]
+  nights: 2
+  appeal: { beach: 4, relax: 3, nature: 3, water: 3, wildlife: 2 }
+  crowd: [4, 4, 2, 2, 1, 1, 2, 1, 1, 1, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: Ciudad con playas de más de 300 m de ancho en algunos tramos y un parque de 640 hectáreas de pinos y eucaliptos. En la desembocadura del río Quequén Grande está el puerto, con lobos marinos en la escollera.
+    en: A city with beaches more than 300 m wide in places and a 640-hectare park of pines and eucalyptus. The port sits at the mouth of the Quequén Grande river, with sea lions on the breakwater.
+  todo:
+    es:
+      - Pasar un día en el parque Miguel Lillo
+      - Ver los lobos marinos en la punta de la escollera sur
+      - Ir a Las Grutas, 6 km al sur, donde el mar cavó la roca
+      - Remontar el Quequén hasta Las Cascadas, a 16 km
+    en:
+      - Spend a day in Miguel Lillo park
+      - See the sea lions at the end of the south breakwater
+      - Go to Las Grutas, 6 km south, where the sea carved the rock
+      - Follow the Quequén upstream to Las Cascadas, 16 km away
+  tip:
+    es: 'La playa es tan ancha que hasta el agua hay una caminata: fijate dónde dejás el auto.'
+    en: 'The beach is so wide that the water is a walk away: choose where you park with that in mind.'
+  photos:
+    - Las-grutas.JPG
+    - Necochea Parque Miguel Lillo Buenos Aires Argentina.JPG
+  wikipedia: Necochea
+  sources:
+    - title: 'Wikipedia: Necochea'
+      url: https://es.wikipedia.org/wiki/Necochea
+  draft: true
+- id: claromeco
+  name:
+    es: Claromecó
+    en: Claromecó
+  role: stay
+  pos: [-38.8546, -60.0672]
+  tags: [beach, town, water]
+  nights: 3
+  appeal: { relax: 4, beach: 4, nature: 3, water: 2 }
+  crowd: &a2 [4, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+  access: paved
+  car: needed
+  about:
+    es: Balneario del partido de Tres Arroyos con unos 2.400 habitantes (censo 2022), 25 km de playa y un faro de 54 m. Un arroyo lo separa de Dunamar, un barrio entre pinos.
+    en: A resort in the Tres Arroyos district with about 2,400 residents (2022 census), 25 km of beach and a 54 m lighthouse. A stream separates it from Dunamar, a neighbourhood among pines.
+  todo:
+    es:
+      - Caminar por la playa hasta el faro
+      - Remar en kayak por el arroyo Claromecó
+      - Hacer el paseo de las siete cascadas, arroyo arriba
+      - Cruzar a Dunamar y recorrer el vivero dunícola
+    en:
+      - Walk along the beach to the lighthouse
+      - Kayak on the Claromecó stream
+      - Take the walk to the seven cascades, upstream
+      - Cross to Dunamar and wander the dune nursery
+  photos:
+    - Faro y Claromeco.jpg
+    - Playas desde el faro - panoramio.jpg
+  wikipedia: Claromecó
+  sources:
+    - title: 'Wikipedia: Claromecó'
+      url: https://es.wikipedia.org/wiki/Claromec%C3%B3
+  draft: true
+- id: monte-hermoso
+  name:
+    es: Monte Hermoso
+    en: Monte Hermoso
+  role: stay
+  pos: [-38.9836, -61.305]
+  tags: [beach, town, water]
+  nights: 3
+  appeal: { beach: 4, relax: 4, water: 3, nature: 2, culture: 1 }
+  crowd: *a1
+  access: paved
+  car: helps
+  about:
+    es: 'Balneario del sur bonaerense cuya costa corre de este a oeste: el sol sale y se pone sobre el mar. Tiene unos 32 km de playa y queda a 107 km de Bahía Blanca, con asfalto hasta la puerta.'
+    en: 'A resort in the south of the province whose coast runs east to west: the sun both rises and sets over the sea. It has about 32 km of beach and lies 107 km from Bahía Blanca, paved all the way.'
+  todo:
+    es:
+      - Ver el amanecer y el atardecer desde la misma playa
+      - Visitar el faro Recalada y su museo
+      - Ir a la laguna Sauce Grande, unos 10 km al norte
+      - Conocer El Pisadero, con pisadas humanas de unos 7.000 años
+    en:
+      - Watch sunrise and sunset from the same beach
+      - Visit the Recalada lighthouse and its museum
+      - Go to Sauce Grande lagoon, about 10 km north
+      - See El Pisadero, with human footprints some 7,000 years old
+  photos:
+    - Monte Hermoso, costanera central 05.jpg
+    - Atardecer en Monte Hermoso.jpg
+  wikipedia: Monte Hermoso
+  sources:
+    - title: 'Wikipedia: Monte Hermoso'
+      url: https://es.wikipedia.org/wiki/Monte_Hermoso
+  draft: true
+- id: pehuen-co
+  name:
+    es: Pehuen-Có
+    en: Pehuen-Có
+  role: stay
+  pos: [-38.9999, -61.5537]
+  tags: [beach, forest, town, culture]
+  nights: 2
+  appeal: { relax: 4, beach: 3, nature: 3, culture: 2 }
+  crowd: *a2
+  access: paved
+  car: needed
+  about:
+    es: Pueblo chico (681 habitantes en el censo 2010) con las calles bajo pinos y eucaliptos, a 81 km de Bahía Blanca. En la playa hay unos 3 km de huellas fósiles de megaterios, gliptodontes y otros animales extinguidos, de unos 12.000 años.
+    en: A small village (681 residents in the 2010 census) with streets under pines and eucalyptus, 81 km from Bahía Blanca. On the beach, about 3 km of fossil tracks left by giant ground sloths, glyptodonts and other extinct animals some 12,000 years ago.
+  todo:
+    es:
+      - Ver las huellas fósiles en la playa
+      - Caminar el Bosque Encantado, 105 hectáreas de pinos y cipreses
+      - Pasar por la Casa Barco
+    en:
+      - See the fossil tracks on the beach
+      - Walk the Bosque Encantado, 105 hectares of pines and cypresses
+      - Stop by the Casa Barco, a house shaped like a ship
+  photos:
+    - Vista del mar desde un médano, Pehuen Có.jpg
+    - Casa Barco en Pehuen-Có, Argentina.jpg
+  wikipedia: Balneario Pehuen-Có
+  sources:
+    - title: 'Wikipedia: Balneario Pehuen-Có'
+      url: https://es.wikipedia.org/wiki/Balneario_Pehuen-C%C3%B3
+  draft: true
+- id: bahia-san-blas
+  name:
+    es: Bahía San Blas
+    en: Bahía San Blas
+  role: stay
+  pos: [-40.5597, -62.2346]
+  tags: [beach, water, wildlife, town]
+  nights: 2
+  appeal: { relax: 4, water: 4, nature: 4, wildlife: 3, beach: 2 }
+  crowd: [3, 3, 2, 2, 1, 1, 1, 1, 1, 2, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: Pueblo de pescadores en la isla del Jabalí, en el extremo sur de la provincia, dentro de una reserva de islas, rías y humedales. Hay playas de arena y de canto rodado, y casi todos vienen a pescar.
+    en: A fishing village on Isla del Jabalí, at the southern end of the province, inside a reserve of islands, tidal channels and wetlands. There are sand and pebble beaches, and nearly everyone comes to fish.
+  todo:
+    es:
+      - Pescar desde la costa de canto rodado
+      - Recorrer la isla buscando flamencos y loros barranqueros
+      - Caminar la costanera
+    en:
+      - Fish from the pebble shore
+      - Explore the island looking for flamingos and burrowing parrots
+      - Walk the waterfront
+  notes:
+    - es: Se entra desde la ruta 3 por 57 km de ripio; calculá más de una hora y media para ese tramo. No encontramos un parte reciente de su estado.
+      en: You come in from Route 3 along 57 km of gravel; allow more than an hour and a half for that stretch. We found no recent report on its condition.
+      checked: 2026-12-24
+      url: https://www.ruta0.com/ruta/argentina/carmen-de-patagones-a-bahia-san-blas/
+  photos:
+    - CostaneraBahiaSanBlas.jpg
+  wikipedia: Bahía San Blas (Argentina)
+  sources:
+    - title: Carmen de Patagones a Bahía San Blas (Ruta0)
+      url: https://www.ruta0.com/ruta/argentina/carmen-de-patagones-a-bahia-san-blas/
+    - title: 'Wikipedia: Bahía San Blas (Argentina)'
+      url: https://es.wikipedia.org/wiki/Bah%C3%ADa_San_Blas_(Argentina)
+  draft: true
+- id: carmen-de-patagones
+  name:
+    es: Carmen de Patagones
+    en: Carmen de Patagones
+  role: stay
+  pos: [-40.7981, -62.9804]
+  tags: [town, culture, water]
+  nights: 1
+  appeal: { culture: 3, relax: 2, water: 2 }
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: La ciudad más austral de la provincia, fundada en 1779 sobre la barranca del río Negro, frente a Viedma. Su casco histórico es Poblado Histórico Nacional, y la iglesia guarda dos banderas tomadas a las tropas brasileñas que quisieron ocuparla en 1827.
+    en: The southernmost city in the province, founded in 1779 on the bluff above the Río Negro, facing Viedma. Its old quarter is a National Historic Town, and the church keeps two flags taken from the Brazilian troops who tried to seize it in 1827.
+  todo:
+    es:
+      - Caminar el casco histórico, barranca arriba y abajo
+      - Entrar a la iglesia del Carmen a ver las banderas
+      - Bajar a la costa del río Negro
+    en:
+      - Walk the old quarter, up and down the bluff
+      - Step into the church of El Carmen to see the flags
+      - Go down to the bank of the Río Negro
+  tip:
+    es: La Fiesta de la Soberanía Patagónica recuerda la batalla del 7 de marzo de 1827 con varias noches de música.
+    en: The Fiesta de la Soberanía Patagónica marks the battle of 7 March 1827 with several nights of music.
+  photos:
+    - Calle de Patagones.JPG
+  wikipedia: Carmen de Patagones
+  sources:
+    - title: 'Wikipedia: Carmen de Patagones'
+      url: https://es.wikipedia.org/wiki/Carmen_de_Patagones
+  draft: true
+- id: tandil
+  name:
+    es: Tandil
+    en: Tandil
+  role: stay
+  pos: [-37.3283, -59.1357]
+  tags: [mountain, city, trek, culture]
+  nights: 3
+  appeal: { relax: 3, nature: 3, trek: 3, culture: 3, water: 1 }
+  crowd: [3, 3, 2, 3, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: Ciudad entre sierras bajas de granito, formadas hace más de 2.000 millones de años, a unos 390 km de Buenos Aires. Se viene a caminar cerros, a comer salame con denominación de origen y a ver dónde se balanceaba la Piedra Movediza, que se cayó en 1912.
+    en: A city among low granite hills, formed more than 2,000 million years ago, about 390 km from Buenos Aires. People come to walk the hills, eat salami with a designation of origin and see where the Piedra Movediza, a rocking boulder, balanced until it fell in 1912.
+  todo:
+    es:
+      - Subir al cerro La Movediza, donde hay una réplica de la piedra desde 2007
+      - Caminar el Monte Calvario y su vía crucis
+      - Ir al cerro El Centinela, a 4 km del centro
+      - Dar la vuelta al Lago del Fuerte
+    en:
+      - Climb Cerro La Movediza, where a replica of the boulder has stood since 2007
+      - Walk Monte Calvario and its Stations of the Cross
+      - Go to Cerro El Centinela, 4 km from the centre
+      - Walk around Lago del Fuerte
+  tip:
+    es: 'En Semana Santa se llena por el Calvario: reservá con tiempo o elegí otra fecha.'
+    en: 'It fills up at Easter because of the Calvario: book early or pick another date.'
+  photos:
+    - Cerro El Centinela, Tandil 03.jpg
+    - Lago del fuerte (Tandil).jpg
+  wikipedia: Tandil
+  sources:
+    - title: 'Wikipedia: Piedra movediza de Tandil'
+      url: https://es.wikipedia.org/wiki/Piedra_movediza_de_Tandil
+    - title: 'Wikipedia: Tandil'
+      url: https://es.wikipedia.org/wiki/Tandil
+  draft: true
+- id: azul
+  name:
+    es: Azul
+    en: Azul
+  role: stay
+  pos: [-36.7775, -59.8634]
+  tags: [city, culture]
+  nights: 1
+  appeal: { culture: 3, relax: 2, nature: 1 }
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Ciudad sobre la ruta 3, a 300 km de Buenos Aires, con algunas de las obras más grandes de Francisco Salamone: el portal del cementerio, de 23 m de alto y con un arcángel de 5,5 m, y la plaza San Martín. Buena parada para partir el viaje al sur.'
+    en: "A city on Route 3, 300 km from Buenos Aires, with some of Francisco Salamone's largest works: the cemetery gate, 23 m high with a 5.5 m archangel, and Plaza San Martín. A good place to break the drive south."
+  todo:
+    es:
+      - Pararse frente al portal del cementerio, de 1938
+      - Cruzar la plaza San Martín, con su piso que marea y sus farolas futuristas
+      - Ver los Quijotes de la Casa Ronco
+      - Caminar el parque municipal, a orillas del arroyo Azul
+    en:
+      - Stand in front of the 1938 cemetery gate
+      - Cross Plaza San Martín, with its dizzying paving and futuristic lamps
+      - See the editions of Don Quixote at Casa Ronco
+      - Walk the municipal park beside the Azul stream
+  photos:
+    - AzulPlazaSanMartin.jpg
+  wikipedia: Azul (Argentina)
+  sources:
+    - title: El portal del cementerio de Azul (Billiken)
+      url: https://billiken.lat/mi-pais/cementerio-de-azul-cual-es-la-historia-del-portal-que-se-conserva-en-la-provincia-de-buenos-aires/
+    - title: 'Wikipedia: Azul (Argentina)'
+      url: https://es.wikipedia.org/wiki/Azul_(Argentina)
+  draft: true
+- id: sierra-de-la-ventana
+  name:
+    es: Sierra de la Ventana
+    en: Sierra de la Ventana
+  role: stay
+  pos: [-38.1385, -61.7932]
+  tags: [mountain, town, trek, water]
+  nights: 3
+  appeal: { relax: 4, nature: 4, trek: 4, water: 2 }
+  crowd: [3, 3, 2, 3, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: Pueblo de unos 2.700 habitantes (censo 2022) al pie de las sierras más altas de la provincia, a 125 km de Bahía Blanca. Es la base para caminar el parque Tornquist; cerca está el Tres Picos, de 1.239 m, el punto más alto de Buenos Aires.
+    en: A village of about 2,700 people (2022 census) at the foot of the highest hills in the province, 125 km from Bahía Blanca. It is the base for walking Tornquist park; nearby stands Tres Picos, at 1,239 m the highest point in Buenos Aires.
+  todo:
+    es:
+      - Hacer base para subir los cerros del parque Tornquist
+      - Pasar la tarde en el balneario San Bernardo
+      - Visitar el museo ferroviario de la vieja estación
+      - Ir hasta Villa Ventana, más chica y más cerca del parque
+    en:
+      - Use it as a base for the hills of Tornquist park
+      - Spend an afternoon at the San Bernardo bathing spot
+      - Visit the railway museum in the old station
+      - Drive to Villa Ventana, smaller and closer to the park
+  tip:
+    es: Villa Ventana queda a unos 5 km del parque y Sierra de la Ventana a 22, pero acá hay más lugares para dormir.
+    en: Villa Ventana is about 5 km from the park and Sierra de la Ventana 22, but there are more places to sleep here.
+  photos:
+    - Balneario San Bernardo.jpg
+    - Casa y montaña.jpg
+  wikipedia: Sierra de la Ventana
+  sources:
+    - title: Actividades guiadas en el Parque Provincial (Revista Aire Libre, 2024)
+      url: https://revista-airelibre.com/2024/06/12/fin-de-semana-largo-en-tornquist
+    - title: 'Wikipedia: Sierra de la Ventana'
+      url: https://es.wikipedia.org/wiki/Sierra_de_la_Ventana
+  draft: true
+- id: cerro-ventana
+  name:
+    es: Cerro Ventana y parque Tornquist
+    en: Cerro Ventana & Tornquist Park
+  role: visit
+  pos: [-38.0708, -62.0215]
+  tags: [mountain, trek, wildlife]
+  hours: 6
+  appeal: { trek: 4, nature: 4, wildlife: 2 }
+  crowd: [3, 3, 2, 3, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Parque provincial sobre la ruta 76 con el cerro que le da nombre a la sierra: 1.134 m y, cerca de la cumbre, un hueco en la roca de unos 8 m de alto por 5 de ancho. Acá vive la última manada de guanacos silvestres de la provincia.'
+    en: 'A provincial park on Route 76 with the hill the range is named after: 1,134 m and, near the summit, a hole in the rock about 8 m high and 5 m wide. The last wild herd of guanacos in the province lives here.'
+  todo:
+    es:
+      - 'Subir al cerro Ventana: unas 6 horas ida y vuelta, exigente'
+      - Subir al cerro Bahía Blanca, más corto y con vista al Ventana
+      - Caminar a la Garganta Olvidada, fácil, con cascada después de las lluvias
+    en:
+      - 'Climb Cerro Ventana: about 6 hours there and back, demanding'
+      - Climb Cerro Bahía Blanca, shorter and with a view of Ventana
+      - Walk to Garganta Olvidada, easy, with a waterfall after rain
+  tip:
+    es: Para el Ventana piden dos litros de agua por persona, vianda, calzado cerrado con cordones y abrigo.
+    en: For Ventana they ask for two litres of water each, a packed lunch, closed lace-up shoes and a warm layer.
+  notes:
+    - es: 'Al cerro Ventana se sube solo con guía habilitado, por orden de llegada y hasta completar el cupo: no se reserva. El parque abría de 8 a 17 y la entrada es paga; la subida se suspende con lluvia o nubes bajas. Datos de 2024: confirmá antes de ir.'
+      en: 'Cerro Ventana can only be climbed with an authorised guide, first come first served until the day is full: no bookings. The park opened 8 to 17 and charges an entry fee; the climb is called off in rain or low cloud. This is from 2024: confirm before you go.'
+      checked: 2026-12-24
+      url: https://revista-airelibre.com/2024/06/12/fin-de-semana-largo-en-tornquist
+  photos:
+    - Cerro ventana - mirador.JPG
+  wikipedia: Parque provincial Ernesto Tornquist
+  sources:
+    - title: Actividades guiadas en el Parque Provincial (Revista Aire Libre, 2024)
+      url: https://revista-airelibre.com/2024/06/12/fin-de-semana-largo-en-tornquist
+    - title: Cerro Ventana (InterPatagonia)
+      url: https://www.interpatagonia.com/sierradelaventana/cerro-ventana-subir-hasta-la-ventana-de-piedra.html
+    - title: 'Wikipedia: Parque provincial Ernesto Tornquist'
+      url: https://es.wikipedia.org/wiki/Parque_provincial_Ernesto_Tornquist
+  draft: true
+- id: saldungaray
+  name:
+    es: Saldungaray
+    en: Saldungaray
+  role: visit
+  pos: [-38.205, -61.7696]
+  tags: [town, culture]
+  hours: 1.5
+  appeal: { culture: 3, relax: 1 }
+  crowd: [2, 2, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: Pueblo a 9 km de Sierra de la Ventana donde Francisco Salamone dejó cinco obras, entre ellas el portal del cementerio, inaugurado en 1938. Está en el valle del río Sauce Grande, sobre la ruta 72.
+    en: A village 9 km from Sierra de la Ventana where Francisco Salamone left five works, among them the cemetery gate, inaugurated in 1938. It lies in the valley of the Sauce Grande river, on Route 72.
+  todo:
+    es:
+      - Ver el portal del cementerio
+      - Pasar por la delegación municipal y el mercado, también de 1938
+      - Buscar el sitio del fortín Pavón, de 1862, junto al río
+    en:
+      - See the cemetery gate
+      - Pass by the municipal office and the market, also from 1938
+      - Look for the site of Fortín Pavón, an 1862 fort by the river
+  photos:
+    - Entrada a Saldungaray.jpg
+  wikipedia: Saldungaray
+  sources:
+    - title: 'Wikipedia: Saldungaray'
+      url: https://es.wikipedia.org/wiki/Saldungaray
+  draft: true
+- id: carhue
+  name:
+    es: Carhué
+    en: Carhué
+  role: stay
+  pos: [-37.1795, -62.76]
+  tags: [spa, water, town, culture]
+  nights: 2
+  appeal: { relax: 4, water: 3, culture: 3, nature: 2, wildlife: 2 }
+  crowd: [3, 3, 2, 2, 1, 1, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: Ciudad a orillas del lago Epecuén, de agua tan salada que la comparan con la del Mar Muerto; los hoteles llenan con ella sus piletas termales. En la plaza está el palacio municipal de Salamone, con una torre de 36 m, y a 7 km, las ruinas de Villa Epecuén.
+    en: A town on the shore of Lake Epecuén, whose water is salty enough to be compared with the Dead Sea's; the hotels fill their thermal pools with it. On the square stands Salamone's town hall, with a 36 m tower, and 7 km away, the ruins of Villa Epecuén.
+  todo:
+    es:
+      - Flotar en una pileta con agua del lago
+      - Ver el atardecer sobre el Epecuén
+      - Mirar el palacio municipal y el Cristo del Lago, los dos de Salamone
+      - Ir a las ruinas de Villa Epecuén
+    en:
+      - Float in a pool filled with lake water
+      - Watch the sunset over Epecuén
+      - Look at the town hall and the Cristo del Lago, both Salamone's
+      - Visit the ruins of Villa Epecuén
+  photos:
+    - Vista al palacio municipal desde la plaza principal Tte. Gral. Nicolás Levalle..jpg
+    - Atardecer en el Lago Epecuen.jpg
+  wikipedia: Carhué
+  sources:
+    - title: El pueblo que resurgió del agua (El Cronista, 2025)
+      url: https://www.cronista.com/informacion-gral/el-pueblo-fantasma-que-resurgio-del-agua-y-hoy-es-un-destino-turistico-cerca-de-buenos-aires
+    - title: 'Wikipedia: Carhué'
+      url: https://es.wikipedia.org/wiki/Carhu%C3%A9
+  draft: true
+- id: villa-epecuen
+  name:
+    es: Villa Epecuén
+    en: Villa Epecuén
+  role: visit
+  pos: [-37.1325, -62.8087]
+  tags: [culture, water]
+  hours: 2.5
+  appeal: { culture: 4, nature: 2, wildlife: 2 }
+  crowd: [3, 3, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: Pueblo turístico fundado en 1921 que quedó bajo el agua el 10 de noviembre de 1985, cuando cedió el terraplén que lo separaba de la laguna. El agua bajó con los años y dejó a la vista calles, casas, hoteles, árboles muertos y autos oxidados.
+    en: A resort village founded in 1921 that went under water on 10 November 1985, when the embankment between it and the lake gave way. The water dropped over the years and left streets, houses, hotels, dead trees and rusted cars in view.
+  todo:
+    es:
+      - Caminar las calles del pueblo
+      - Ver el matadero de Salamone, también en ruinas
+      - Quedarse hasta el atardecer, cuando el sol pega en las ruinas
+    en:
+      - Walk the streets of the village
+      - See Salamone's slaughterhouse, also in ruins
+      - Stay until sunset, when the light falls on the ruins
+  tip:
+    es: El último vecino vivió entre las ruinas hasta enero de 2024; su familia cuida la casa y se puede visitar.
+    en: The last resident lived among the ruins until January 2024; his family looks after the house and it can be visited.
+  photos:
+    - Villa Epecuen (45).JPG
+    - Calle de Villa Epecuén.jpg
+  wikipedia: Villa Epecuén
+  sources:
+    - title: El pueblo que resurgió del agua (El Cronista, 2025)
+      url: https://www.cronista.com/informacion-gral/el-pueblo-fantasma-que-resurgio-del-agua-y-hoy-es-un-destino-turistico-cerca-de-buenos-aires
+    - title: 'Wikipedia: Villa Epecuén'
+      url: https://es.wikipedia.org/wiki/Villa_Epecu%C3%A9n
+  draft: true
+- id: chascomus
+  name:
+    es: Chascomús
+    en: Chascomús
+  role: stay
+  pos: [-35.5787, -58.0138]
+  tags: [water, town, culture]
+  nights: 1
+  appeal: { relax: 3, water: 3, culture: 2, nature: 2 }
+  crowd: [3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: Ciudad que nació como fortín en 1779 a orillas de una laguna de 3.000 hectáreas, a 125 km de Buenos Aires por la autovía 2. Sirve como primera o última noche de un viaje a la costa.
+    en: A town that began as a fort in 1779 on the shore of a 3,000-hectare lagoon, 125 km from Buenos Aires along the Route 2 motorway. It works as the first or last night of a trip to the coast.
+  todo:
+    es:
+      - Caminar o pedalear por la orilla de la laguna
+      - Entrar a la Capilla de los Negros
+      - Ver la municipalidad de Salamone y la catedral, de 1849
+      - Pescar pejerrey o salir a remar
+    en:
+      - Walk or cycle along the lagoon shore
+      - Step into the Capilla de los Negros
+      - See Salamone's town hall and the cathedral, built in 1849
+      - Fish for silverside or go paddling
+  photos:
+    - Chascomus2024.jpg
+    - Capilla de los Negros.jpg
+  wikipedia: Chascomús
+  sources:
+    - title: 'Wikipedia: Laguna de Chascomús'
+      url: https://es.wikipedia.org/wiki/Laguna_de_Chascom%C3%BAs
+    - title: 'Wikipedia: Chascomús'
+      url: https://es.wikipedia.org/wiki/Chascom%C3%BAs
+  draft: true
+- id: tigre
+  name:
+    es: Tigre y el Delta
+    en: Tigre & the Delta
+  role: visit
+  pos: [-34.4227, -58.5809]
+  tags: [water, town, culture]
+  hours: 5
+  appeal: { water: 4, nature: 3, relax: 3, culture: 3 }
+  crowd: [3, 3, 3, 3, 2, 2, 3, 2, 3, 3, 3, 3]
+  access: paved
+  car: no
+  about:
+    es: La puerta del delta del Paraná, al norte de Buenos Aires y con tren desde Retiro. De la estación fluvial salen las lanchas colectivas, el transporte público de las islas.
+    en: 'The gateway to the Paraná delta, north of Buenos Aires and reached by train from Retiro. The river station is where the lanchas colectivas leave from: the public transport of the islands.'
+  todo:
+    es:
+      - Tomar una lancha colectiva y bajarse en algún arroyo de las islas
+      - Recorrer el Puerto de Frutos
+      - Visitar el Museo de Arte Tigre, en el edificio del viejo Tigre Club
+      - Conocer la casa de Sarmiento, sobre el río que lleva su nombre
+    en:
+      - Take a public boat and get off on one of the island streams
+      - Browse the Puerto de Frutos market
+      - Visit the Museo de Arte Tigre, in the old Tigre Club building
+      - See Sarmiento's house, on the river named after him
+  tip:
+    es: 'Andá en tren: los fines de semana se llena y el auto no suma nada.'
+    en: 'Go by train: it fills up at weekends and a car adds nothing.'
+  photos:
+    - Museo de Arte Tigre.jpg
+  wikipedia: Tigre (ciudad)
+  sources:
+    - title: 'Wikipedia: Tigre (ciudad)'
+      url: https://es.wikipedia.org/wiki/Tigre_(ciudad)
+  draft: true
+- id: san-antonio-de-areco
+  name:
+    es: San Antonio de Areco
+    en: San Antonio de Areco
+  role: stay
+  pos: [-34.2437, -59.4734]
+  tags: [town, culture]
+  nights: 1
+  appeal: { culture: 4, relax: 3, nature: 1 }
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 4, 2]
+  access: paved
+  car: helps
+  about:
+    es: Pueblo de 1730 a 110 km de Buenos Aires por la ruta 8, centro de la tradición gauchesca y escenario de Don Segundo Sombra, la novela de Güiraldes. Conserva una pulpería, boliches viejos y talleres de platería.
+    en: A town dating from 1730, 110 km from Buenos Aires on Route 8, the heart of gaucho tradition and the setting of Güiraldes's novel Don Segundo Sombra. It keeps an old pulpería, vintage bars and silversmiths' workshops.
+  todo:
+    es:
+      - Cruzar el Puente Viejo hacia el Museo Gauchesco y la pulpería La Blanqueada
+      - Entrar a un taller de platería
+      - Tomar algo en uno de los boliches antiguos
+      - Pasar un día de campo en una estancia
+    en:
+      - Cross the Puente Viejo to the Gaucho Museum and the La Blanqueada pulpería
+      - Step into a silversmith's workshop
+      - Have a drink in one of the old bars
+      - Spend a day at an estancia
+  tip:
+    es: 'La Fiesta de la Tradición es en noviembre, el fin de semana cercano al 10: el pueblo se llena.'
+    en: 'The Fiesta de la Tradición is in November, on the weekend nearest the 10th: the town fills up.'
+  photos:
+    - San Antonio de Areco, Atardecer en Puente Viejo 02.jpg
+    - Calle típica de San Antonio de Areco, Buenos Aires.jpg
+  wikipedia: San Antonio de Areco
+  sources:
+    - title: 'Wikipedia: San Antonio de Areco'
+      url: https://es.wikipedia.org/wiki/San_Antonio_de_Areco
+  draft: true
+- id: carlos-keen
+  name:
+    es: Carlos Keen
+    en: Carlos Keen
+  role: visit
+  pos: [-34.4864, -59.2192]
+  tags: [town, culture]
+  hours: 3
+  appeal: { relax: 3, culture: 2 }
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: Pueblo ferroviario del partido de Luján que se volvió un polo de restaurantes de campo. Alrededor de la vieja estación queda un galpón de cereales, y parte del trazado es bien de interés histórico nacional desde 2007.
+    en: A railway village in the Luján district that turned into a cluster of country restaurants. A grain shed still stands by the old station, and part of the village has been a national historic site since 2007.
+  todo:
+    es:
+      - Almorzar en un restaurante de campo
+      - Recorrer la estación, el galpón y la feria de artesanos
+      - Revolver en las casas de antigüedades
+    en:
+      - Have lunch at a country restaurant
+      - Wander the station, the shed and the craft fair
+      - Rummage through the antique shops
+  tip:
+    es: Los restaurantes y los anticuarios abren los fines de semana.
+    en: The restaurants and antique shops open at weekends.
+  photos:
+    - Carlos Keen, calle San Carlos.jpg
+  wikipedia: Carlos Keen (Buenos Aires)
+  sources:
+    - title: 'Wikipedia: Carlos Keen (Buenos Aires)'
+      url: https://es.wikipedia.org/wiki/Carlos_Keen_(Buenos_Aires)
+  draft: true
+- id: uribelarrea
+  name:
+    es: Uribelarrea
+    en: Uribelarrea
+  role: visit
+  pos: [-35.1239, -58.8921]
+  tags: [town, culture]
+  hours: 3
+  appeal: { relax: 3, culture: 2 }
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: Colonia agrícola fundada en 1890 en el partido de Cañuelas, con una plaza octogonal y una iglesia de aire neogótico, las dos de Pedro Benoit. Hoy es una salida de fin de semana para comer quesos, embutidos y asado.
+    en: A farming colony founded in 1890 in the Cañuelas district, with an octagonal square and a neo-Gothic-flavoured church, both by Pedro Benoit. Today it is a weekend outing for cheese, cured meats and asado.
+  todo:
+    es:
+      - Dar la vuelta a la plaza Centenario y entrar a la iglesia
+      - Comer en El Palenque, un almacén de alrededor de 1890
+      - Visitar el museo de herramientas de la vieja estación
+    en:
+      - Walk round Plaza Centenario and step into the church
+      - Eat at El Palenque, a general store from around 1890
+      - Visit the tool museum in the old station
+  tip:
+    es: En la iglesia hay vitrales que donó Alan Parker después de filmar acá escenas de Evita.
+    en: The church has stained glass donated by Alan Parker after he shot scenes of Evita here.
+  photos:
+    - Uribelarrea plaza Uribe 01.JPG
+  wikipedia: Uribelarrea
+  sources:
+    - title: 'Wikipedia: Uribelarrea'
+      url: https://es.wikipedia.org/wiki/Uribelarrea
+  draft: true
+- id: la-plata
+  name:
+    es: La Plata
+    en: La Plata
+  role: stopover
+  pos: [-34.9207, -57.9538]
+  tags: [city]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  wikipedia: La Plata
+  draft: true
 - id: junin
-  name: { es: Junín, en: Junín }
+  name:
+    es: Junín
+    en: Junín
   role: stopover
   pos: [-34.585, -60.949]
   tags: [town]
@@ -7,3 +911,96 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
+  wikipedia: Junín (Buenos Aires)
+  draft: true
+- id: pergamino
+  name:
+    es: Pergamino
+    en: Pergamino
+  role: stopover
+  pos: [-33.8975, -60.5751]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  wikipedia: Pergamino (ciudad)
+  draft: true
+- id: pehuajo
+  name:
+    es: Pehuajó
+    en: Pehuajó
+  role: stopover
+  pos: [-35.8105, -61.8991]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  wikipedia: Pehuajó
+  draft: true
+- id: trenque-lauquen
+  name:
+    es: Trenque Lauquen
+    en: Trenque Lauquen
+  role: stopover
+  pos: [-35.9731, -62.7329]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  wikipedia: Trenque Lauquen
+  draft: true
+- id: general-villegas
+  name:
+    es: General Villegas
+    en: General Villegas
+  role: stopover
+  pos: [-35.0326, -63.0149]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  wikipedia: General Villegas
+  draft: true
+- id: bolivar
+  name:
+    es: Bolívar
+    en: Bolívar
+  role: stopover
+  pos: [-36.2302, -61.1143]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  wikipedia: San Carlos de Bolívar
+  draft: true
+- id: tres-arroyos
+  name:
+    es: Tres Arroyos
+    en: Tres Arroyos
+  role: stopover
+  pos: [-38.377, -60.2756]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  wikipedia: Tres Arroyos
+  draft: true
+- id: bahia-blanca
+  name:
+    es: Bahía Blanca
+    en: Bahía Blanca
+  role: stopover
+  pos: [-38.7177, -62.2655]
+  tags: [city]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  wikipedia: Bahía Blanca
+  draft: true

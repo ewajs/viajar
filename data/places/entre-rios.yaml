@@ -1,0 +1,376 @@
+- id: gualeguaychu
+  name:
+    es: 'Gualeguaychú'
+    en: 'Gualeguaychú'
+  role: stay
+  pos: [-33.0079, -58.511]
+  tags: [city, beach, water, spa, culture]
+  nights: 2
+  appeal: { relax: 4, beach: 3, water: 3, culture: 3, nature: 2 }
+  crowd: [5, 5, 3, 2, 1, 1, 2, 1, 1, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'La ciudad del carnaval más grande del país, a 230 km de Buenos Aires: los sábados de enero y febrero desfilan las comparsas en un corsódromo para unas 30.000 personas. El resto del año es río manso, playas, termas y parrilla.'
+    en: 'Home to the country’s biggest carnival, 230 km from Buenos Aires: on Saturdays in January and February the troupes parade in a stadium for about 30,000 people. The rest of the year it is a gentle river, beaches, hot springs and grilled meat.'
+  todo:
+    es:
+      - 'Ver una noche de carnaval en el corsódromo'
+      - 'Pasar el día en Ñandubaysal, la playa sobre el río Uruguay'
+      - 'Cruzar el puente al Parque Unzué y caminar la costanera'
+      - 'Meterse en alguna de las termas'
+    en:
+      - 'See a carnival night at the corsódromo'
+      - 'Spend the day at Ñandubaysal, the beach on the Uruguay river'
+      - 'Cross the bridge to Parque Unzué and walk the riverfront'
+      - 'Soak in one of the hot springs'
+  tip:
+    es: 'Los sábados de carnaval la ciudad se llena y los precios suben: reservá con tiempo o andá entre semana, cuando está tranquila.'
+    en: 'On carnival Saturdays the town fills up and prices rise: book early or come midweek, when it is quiet.'
+  wikipedia: 'Gualeguaychú'
+  sources:
+    - { title: 'Wikipedia: Gualeguaychú', url: 'https://es.wikipedia.org/wiki/Gualeguaych%C3%BA' }
+  draft: true
+
+- id: colon-entre-rios
+  name:
+    es: 'Colón'
+    en: 'Colón'
+  role: stay
+  pos: [-32.2183, -58.1356]
+  tags: [town, beach, water, spa]
+  nights: 3
+  appeal: { relax: 5, beach: 4, water: 4, nature: 3, culture: 2 }
+  crowd: [5, 4, 3, 3, 2, 2, 4, 2, 2, 3, 3, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Ciudad chica y arbolada sobre el río Uruguay, con cinco playas de arena, termas y un puerto viejo para caminar. Es la mejor base para el Palmar, Pueblo Liebig y el Palacio San José.'
+    en: 'A small, leafy town on the Uruguay river, with five sandy beaches, hot springs and an old port to stroll. It is the best base for El Palmar, Pueblo Liebig and the San José Palace.'
+  todo:
+    es:
+      - 'Bajar a las playas del río'
+      - 'Ir a las termas: más de diez piletas de 32 a 40 °C'
+      - 'Subir al Parque Quirós a mirar la costa'
+      - 'Ver el Molino Forclaz, un molino de viento de estilo holandés'
+    en:
+      - 'Go down to the river beaches'
+      - 'Visit the hot springs: more than ten pools at 32 to 40 °C'
+      - 'Climb Parque Quirós for the view of the coast'
+      - 'See Molino Forclaz, a Dutch-style windmill'
+  photos:
+    - 'Puerto viejo, Colón - 2.jpg'
+    - 'Parque Quirós, Colón - 1.jpg'
+  wikipedia: 'Colón (Entre Ríos)'
+  sources:
+    - {
+        title: 'Wikipedia: Colón (Entre Ríos)',
+        url: 'https://es.wikipedia.org/wiki/Col%C3%B3n_(Entre_R%C3%ADos)',
+      }
+  draft: true
+
+- id: parque-nacional-el-palmar
+  name:
+    es: 'Parque Nacional El Palmar'
+    en: 'El Palmar National Park'
+  role: visit
+  pos: [-31.8674, -58.2086]
+  tags: [forest, wildlife, water, trek]
+  hours: 5
+  appeal: { nature: 4, wildlife: 4, trek: 2, relax: 3, water: 2 }
+  crowd: [3, 3, 2, 3, 2, 2, 4, 2, 2, 3, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Más de 8.000 hectáreas de palmeras yatay sobre pastizal, hasta la costa del río Uruguay: uno de los palmares naturales más australes del mundo. Los carpinchos andan sueltos, y el atardecer entre las palmeras es la foto del lugar.'
+    en: 'More than 8,000 hectares of yatay palms over grassland, down to the Uruguay river: one of the southernmost natural palm groves in the world. Capybaras roam freely, and sunset among the palms is the picture to take.'
+  todo:
+    es:
+      - 'Manejar hasta los miradores de La Glorieta y del arroyo El Palmar'
+      - 'Caminar el sendero El Pastizal (4,2 km) o el de la Selva (3,5 km)'
+      - 'Bajar a la playa y a las ruinas de la Calera de Barquín'
+      - 'Quedarte hasta el atardecer'
+    en:
+      - 'Drive to the La Glorieta and El Palmar stream lookouts'
+      - 'Walk the El Pastizal trail (4.2 km) or the Selva trail (3.5 km)'
+      - 'Go down to the beach and the ruins of the Barquín lime kiln'
+      - 'Stay until sunset'
+  tip:
+    es: 'De la portada sobre la RN 14 (km 198) al centro de visitantes hay 12 km de ripio sin sombra. El pueblo más cercano es Ubajay, a 6 km de la portada: llegá con nafta.'
+    en: 'From the gate on RN 14 (km 198) to the visitor centre there are 12 km of gravel with no shade. The nearest village is Ubajay, 6 km from the gate: arrive with fuel.'
+  notes:
+    - es: 'Senderos y miradores se visitan de 8 a 18. Entrada desde junio de 2026: $25.000 general y $12.000 residentes argentinos.'
+      en: 'Trails and lookouts are open 8 to 18. Tickets since June 2026: ARS 25,000 general and ARS 12,000 for Argentine residents.'
+      checked: '2026-12-24'
+      url: https://www.argentina.gob.ar/parquesnacionales/tarifas
+  photos:
+    - 'Argentina - Entre Ríos - Parque Nacional El Palmar (atardecer).JPG'
+    - 'Atardecer Palmar.jpg'
+  wikipedia: 'Parque nacional El Palmar'
+  sources:
+    - {
+        title: 'Horarios y cómo llegar (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/centro/parque-nacional-el-palmar/horarios-como-llegar',
+      }
+    - {
+        title: 'Actividades (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/centro/parque-nacional-el-palmar/actividades',
+      }
+    - {
+        title: 'Tarifas (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/tarifas',
+      }
+    - {
+        title: 'Wikipedia: Parque nacional El Palmar',
+        url: 'https://es.wikipedia.org/wiki/Parque_nacional_El_Palmar',
+      }
+  draft: true
+
+- id: pueblo-liebig
+  name:
+    es: 'Pueblo Liebig'
+    en: 'Pueblo Liebig'
+  role: visit
+  pos: [-32.155, -58.1929]
+  tags: [town, culture, water]
+  hours: 2
+  appeal: { culture: 4, relax: 3, water: 1 }
+  crowd: [2, 2, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Un pueblo de fábrica: nació en 1903 alrededor del frigorífico angloalemán Liebig, que mandaba extracto de carne y corned beef a medio mundo. Quedan la fábrica frente al río, las casas de obreros y los chalets de los jefes, separados por una calle.'
+    en: 'A company town: it grew from 1903 around the Anglo-German Liebig meat plant, which shipped meat extract and corned beef across half the world. The factory by the river, the workers’ houses and the managers’ chalets are still there, split by one street.'
+  todo:
+    es:
+      - 'Caminar el paseo de La Manga, la calle que dividía obreros y jerárquicos'
+      - 'Sacarte la foto con la lata gigante de corned beef en la plaza'
+      - 'Preguntar por las visitas guiadas a la fábrica'
+    en:
+      - 'Walk the La Manga promenade, the street that divided workers and managers'
+      - 'Take your picture with the giant corned beef tin on the square'
+      - 'Ask about guided tours of the factory'
+  photos:
+    - 'Pueblo Liebig, Entre Ríos, Argentina.jpg'
+  wikipedia: 'Pueblo Liebig'
+  sources:
+    - { title: 'Wikipedia: Pueblo Liebig', url: 'https://es.wikipedia.org/wiki/Pueblo_Liebig' }
+    - {
+        title: 'Qué hacer en Liebig (Aire de Santa Fe)',
+        url: 'https://www.airedesantafe.com.ar/turismo/escapada-un-sorprendente-pueblo-escondido-frente-al-rio-que-nacio-como-un-frigorifico-n525388',
+      }
+  draft: true
+
+- id: palacio-san-jose
+  name:
+    es: 'Palacio San José'
+    en: 'San José Palace'
+  role: visit
+  pos: [-32.4266, -58.5239]
+  tags: [culture]
+  hours: 2
+  appeal: { culture: 5, relax: 2 }
+  crowd: [2, 2, 1, 2, 1, 1, 3, 1, 1, 2, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'La casa de Urquiza en medio del campo entrerriano: 38 habitaciones, tres patios, capilla y un lago artificial, levantados entre 1848 y 1860. Tuvo agua corriente desde 1856, y acá lo mataron en 1870.'
+    en: 'Urquiza’s house in the middle of the Entre Ríos countryside: 38 rooms, three courtyards, a chapel and an artificial lake, built between 1848 and 1860. It had running water from 1856, and he was killed here in 1870.'
+  todo:
+    es:
+      - 'Recorrer los patios y las salas del museo'
+      - 'Entrar a la capilla'
+      - 'Caminar los jardines hasta el lago'
+    en:
+      - 'Walk the courtyards and the museum rooms'
+      - 'Step into the chapel'
+      - 'Stroll the gardens down to the lake'
+  tip:
+    es: 'Está sobre la RP 39, unos 30 km al oeste de Concepción del Uruguay, sin nada alrededor: llevá agua y confirmá el horario antes de ir.'
+    en: 'It is on RP 39, about 30 km west of Concepción del Uruguay, with nothing around: bring water and check opening times before you go.'
+  photos:
+    - 'Patio de honor y torre del Palacio San Jose 3.jpg'
+    - 'Entrada principal del Palacio San Jose.jpg'
+  wikipedia: 'Palacio San José'
+  sources:
+    - {
+        title: 'Wikipedia: Palacio San José',
+        url: 'https://es.wikipedia.org/wiki/Palacio_San_Jos%C3%A9',
+      }
+  draft: true
+
+- id: federacion
+  name:
+    es: 'Federación'
+    en: 'Federación'
+  role: stay
+  pos: [-30.9857, -57.9194]
+  tags: [town, spa, water]
+  nights: 2
+  appeal: { relax: 5, water: 3, nature: 2, culture: 2 }
+  crowd: [3, 3, 3, 4, 3, 3, 5, 4, 3, 3, 3, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Una ciudad nueva: la vieja Federación quedó bajo el lago de Salto Grande en 1979 y la mudaron entera. Años después encontraron agua termal a 1.268 m de profundidad, que sale a 42 °C, y hoy la ciudad vive de sus termas.'
+    en: 'A new town: old Federación went under the Salto Grande reservoir in 1979 and was moved whole. Years later hot water was struck 1,268 m down, coming out at 42 °C, and today the town lives off its hot springs.'
+  todo:
+    es:
+      - 'Pasar el día en el parque termal'
+      - 'Visitar el Museo de los Asentamientos, sobre la ciudad que se inundó'
+      - 'Salir en kayak o a pescar al lago'
+    en:
+      - 'Spend the day at the thermal park'
+      - 'Visit the Museo de los Asentamientos, about the town that was flooded'
+      - 'Go kayaking or fishing on the lake'
+  tip:
+    es: 'Las termas rinden más con frío: en invierno y en fines de semana largos se llena, y en verano el agua caliente pesa.'
+    en: 'Hot springs are best in the cold: it fills up in winter and on long weekends, and in summer the hot water is heavy going.'
+  photos:
+    - 'VistaFederacion-jul2022-0024.jpg'
+    - 'Federación desde el aire IV.jpg'
+  wikipedia: 'Federación (Argentina)'
+  sources:
+    - {
+        title: 'Wikipedia: Federación (Argentina)',
+        url: 'https://es.wikipedia.org/wiki/Federaci%C3%B3n_(Argentina)',
+      }
+  draft: true
+
+- id: parana
+  name:
+    es: 'Paraná'
+    en: 'Paraná'
+  role: stay
+  pos: [-31.733, -60.5299]
+  tags: [city, water, culture]
+  nights: 1
+  appeal: { relax: 3, culture: 3, water: 3, nature: 2 }
+  crowd: [3, 2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  about:
+    es: 'La capital de Entre Ríos, subida a las barrancas del río que le da nombre. El Parque Urquiza baja en terrazas hasta la costanera, y a Santa Fe se cruza por debajo del río, por un túnel de 1969.'
+    en: 'The capital of Entre Ríos, perched on the bluffs of the river it is named after. Parque Urquiza steps down in terraces to the riverfront, and you cross to Santa Fe under the river, through a 1969 tunnel.'
+  todo:
+    es:
+      - 'Bajar caminando por el Parque Urquiza hasta la costanera'
+      - 'Mirar el atardecer sobre el río desde la costanera alta'
+      - 'Ver la plaza, la catedral y el teatro 3 de Febrero'
+    en:
+      - 'Walk down through Parque Urquiza to the riverfront'
+      - 'Watch the sunset over the river from the upper promenade'
+      - 'See the square, the cathedral and the 3 de Febrero theatre'
+  photos:
+    - 'Perfil de Paraná.JPG'
+    - 'Vista del Rio Parana.jpg'
+  wikipedia: 'Paraná (Argentina)'
+  sources:
+    - {
+        title: 'Wikipedia: Paraná (Argentina)',
+        url: 'https://es.wikipedia.org/wiki/Paran%C3%A1_(Argentina)',
+      }
+  draft: true
+
+- id: parque-nacional-pre-delta
+  name:
+    es: 'Parque Nacional Pre-Delta'
+    en: 'Pre-Delta National Park'
+  role: visit
+  pos: [-32.1215, -60.6337]
+  tags: [water, wildlife, forest]
+  hours: 2.5
+  appeal: { nature: 3, wildlife: 3, relax: 3, trek: 1 }
+  crowd: [2, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Donde empieza el delta del Paraná: islas bajas, lagunas con irupés y bosque de sauces y ceibos, a 4,5 km de Diamante. Es un parque chico, de senderos cortos, con más de 240 especies de aves.'
+    en: 'Where the Paraná delta begins: low islands, lagoons with giant water lilies and woods of willow and ceibo, 4.5 km from Diamante. A small park with short trails and more than 240 bird species.'
+  todo:
+    es:
+      - 'Caminar el sendero de Las Lagunas (1 km) hasta los miradores'
+      - 'Hacer el sendero Laguna Curiyú, accesible, de 400 m'
+      - 'Hacer picnic en el área de La Jaula'
+    en:
+      - 'Walk the Las Lagunas trail (1 km) to the lookouts'
+      - 'Do the accessible 400 m Laguna Curiyú trail'
+      - 'Picnic at the La Jaula area'
+  tip:
+    es: 'Es media mañana desde Paraná, a 45 km.'
+    en: 'It is a half-morning trip from Paraná, 45 km away.'
+  notes:
+    - es: 'Abre todos los días: de 8 a 19 del 21 de marzo al 20 de septiembre y de 7 a 20 el resto del año.'
+      en: 'Open daily: 8 to 19 from 21 March to 20 September and 7 to 20 the rest of the year.'
+      checked: '2026-12-24'
+      url: https://www.argentina.gob.ar/parquesnacionales/centro/parque-nacional-pre-delta/horarios-como-llegar
+  wikipedia: 'Parque nacional Pre-Delta'
+  sources:
+    - {
+        title: 'Horarios y cómo llegar (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/centro/parque-nacional-pre-delta/horarios-como-llegar',
+      }
+    - {
+        title: 'Actividades (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/centro/parque-nacional-pre-delta/actividades',
+      }
+  draft: true
+
+- id: victoria-entre-rios
+  name:
+    es: 'Victoria'
+    en: 'Victoria'
+  role: stay
+  pos: [-32.6218, -60.1577]
+  tags: [town, culture, spa, water]
+  nights: 2
+  appeal: { relax: 4, culture: 3, water: 2, nature: 2 }
+  crowd: [3, 3, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Ciudad de lomadas y rejas de hierro, a 60 km de Rosario por el puente que cruza el Paraná y sus islas. Tiene una abadía benedictina de 1899 donde los monjes venden lo que hacen, termas, balneario y costanera.'
+    en: 'A town of low hills and wrought-iron grilles, 60 km from Rosario over the bridge that crosses the Paraná and its islands. It has an 1899 Benedictine abbey where the monks sell what they make, hot springs, a river beach and a waterfront.'
+  todo:
+    es:
+      - 'Ir a la Abadía del Niño Dios y comprar quesos, dulces o licor'
+      - 'Caminar el centro mirando las rejas de las casas viejas'
+      - 'Pasar la tarde en las termas'
+      - 'Subir al cerro La Matanza'
+    en:
+      - 'Go to the Niño Dios Abbey and buy cheese, preserves or liqueur'
+      - 'Walk the centre looking at the ironwork on the old houses'
+      - 'Spend the afternoon at the hot springs'
+      - 'Climb the La Matanza hill'
+  photos:
+    - 'Victoria Abadia.jpg'
+    - 'Balneario Victoria.jpg'
+  wikipedia: 'Victoria (Entre Ríos)'
+  sources:
+    - {
+        title: 'Wikipedia: Victoria (Entre Ríos)',
+        url: 'https://es.wikipedia.org/wiki/Victoria_(Entre_R%C3%ADos)',
+      }
+  draft: true
+
+- id: concordia
+  name: { es: Concordia, en: Concordia }
+  role: stopover
+  pos: [-31.3973, -58.0173]
+  tags: [city]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  draft: true
+
+- id: la-paz-entre-rios
+  name: { es: La Paz, en: La Paz }
+  role: stopover
+  pos: [-30.7423, -59.6439]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  draft: true
