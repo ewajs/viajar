@@ -1,0 +1,778 @@
+- id: san-martin-de-los-andes
+  name:
+    es: 'San Martín de los Andes'
+    en: 'San Martín de los Andes'
+  role: stay
+  pos: [-40.1569, -71.3526]
+  tags: [mountain, water, forest, town, trek]
+  nights: 3
+  appeal: { relax: 4, nature: 5, trek: 4, water: 4, beach: 2, culture: 2 }
+  crowd: [5, 4, 3, 2, 1, 2, 4, 3, 2, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Ciudad de montaña en la punta este del lago Lácar, sede del Parque Nacional Lanín. Tiene bosque y playas de lago a pocos minutos del centro, el cerro Chapelco para esquiar y el arranque norte del camino de los Siete Lagos.'
+    en: 'A mountain town at the eastern tip of Lake Lácar and the seat of Lanín National Park. Forest and lake beaches are minutes from the centre, Chapelco is the ski hill, and the Seven Lakes road starts here.'
+  todo:
+    es:
+      - 'Subir al mirador Bandurrias para ver el pueblo y el lago'
+      - 'Pasar el día en Quila Quina, del otro lado del Lácar'
+      - 'Manejar los Siete Lagos hasta Villa La Angostura'
+      - 'Esquiar o caminar en el cerro Chapelco'
+    en:
+      - 'Walk up to the Bandurrias lookout over the town and the lake'
+      - 'Spend a day at Quila Quina, across Lake Lácar'
+      - 'Drive the Seven Lakes road to Villa La Angostura'
+      - 'Ski or hike on Cerro Chapelco'
+  tip:
+    es: 'En enero y en vacaciones de invierno se llena: reservá con tiempo. Marzo y abril tienen el bosque en colores y la mitad de gente.'
+    en: 'January and the July school holidays fill up: book ahead. March and April bring autumn colours and half the people.'
+  photos:
+    - 'Mirador bandurrias panorama.jpg'
+    - 'SAN MARTIN DE LOS ANDES LACAR.JPG'
+  wikipedia: 'San Martín de los Andes'
+  sources:
+    - {
+        title: 'Wikipedia: San Martín de los Andes',
+        url: 'https://es.wikipedia.org/wiki/San_Mart%C3%ADn_de_los_Andes',
+      }
+    - {
+        title: 'Parque Nacional Lanín (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/lanin',
+      }
+  draft: true
+
+- id: villa-la-angostura
+  name:
+    es: 'Villa La Angostura'
+    en: 'Villa La Angostura'
+  role: stay
+  pos: [-40.7621, -71.6472]
+  tags: [mountain, water, forest, town, trek]
+  nights: 3
+  appeal: { relax: 5, nature: 5, trek: 4, water: 4, beach: 2, culture: 1 }
+  crowd: [5, 4, 3, 2, 1, 2, 4, 3, 2, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Pueblo de madera y piedra sobre la costa norte del Nahuel Huapi, dentro del parque nacional. Desde sus dos bahías salen el sendero y los barcos al bosque de arrayanes, y el cerro Bayo queda al lado.'
+    en: 'A timber-and-stone village on the north shore of Lake Nahuel Huapi, inside the national park. The trail and the boats to the arrayán forest leave from its two bays, and Cerro Bayo is next door.'
+  todo:
+    es:
+      - 'Caminar o pedalear la península de Quetrihué hasta el bosque de arrayanes'
+      - 'Bajar a las bahías Mansa y Brava'
+      - 'Subir al cerro Bayo: esquí en invierno, miradores en verano'
+      - 'Salir por los Siete Lagos hacia San Martín de los Andes'
+    en:
+      - 'Walk or cycle the Quetrihué peninsula to the arrayán forest'
+      - 'Go down to the Mansa and Brava bays'
+      - 'Go up Cerro Bayo: skiing in winter, lookouts in summer'
+      - 'Take the Seven Lakes road towards San Martín de los Andes'
+  tip:
+    es: 'El centro comercial (El Cruce) y la zona del puerto (La Villa) son dos núcleos separados: fijate en cuál queda tu alojamiento antes de reservar.'
+    en: 'The shopping centre (El Cruce) and the port area (La Villa) are two separate clusters: check which one your lodging is in before you book.'
+  photos:
+    - 'Bahía Brava Villa La Angostura.png'
+    - 'VillaLaAngostura180.JPG'
+  wikipedia: 'Villa La Angostura'
+  sources:
+    - {
+        title: 'Wikipedia: Villa La Angostura',
+        url: 'https://es.wikipedia.org/wiki/Villa_La_Angostura',
+      }
+    - {
+        title: 'Parque Nacional Los Arrayanes (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/node/153942',
+      }
+  draft: true
+
+- id: villa-traful
+  name:
+    es: 'Villa Traful'
+    en: 'Villa Traful'
+  role: stay
+  pos: [-40.6531, -71.4018]
+  tags: [water, forest, mountain, town, trek]
+  nights: 2
+  appeal: { relax: 5, nature: 5, trek: 3, water: 4, beach: 2 }
+  crowd: [4, 3, 2, 1, 1, 1, 2, 1, 1, 1, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Un caserío estirado sobre la costa del lago Traful, a mitad de un camino de ripio que une la ruta 237 con la de los Siete Lagos. Se va por el silencio, el mirador sobre el acantilado y un bosque sumergido en el lago.'
+    en: 'A hamlet strung along the shore of Lake Traful, halfway down a gravel road that links Route 237 with the Seven Lakes road. People come for the quiet, the cliff-top lookout and a forest sunk in the lake.'
+  todo:
+    es:
+      - 'Asomarse al mirador del Viento, sobre el paredón del lago'
+      - 'Navegar hasta el bosque sumergido'
+      - 'Caminar a las cascadas del arroyo Coa Co'
+    en:
+      - 'Look out from the Mirador del Viento, on the cliff above the lake'
+      - 'Take a boat to the sunken forest'
+      - 'Walk to the waterfalls on the Coa Co stream'
+  tip:
+    es: 'Hay pocas camas y casi nada abierto fuera del verano: llegá con reserva, nafta y efectivo.'
+    en: 'There are few beds and very little open outside summer: arrive with a booking, fuel and cash.'
+  notes:
+    - es: 'La ruta provincial 65 tiene 61 km y es de ripio en casi todo su largo; el asfalto cubre solo unos 8 km alrededor de la villa. Había un contrato firmado para pavimentarla en 2021: preguntá cómo está antes de ir.'
+      en: 'Provincial Route 65 is 61 km long and gravel for almost all of it; only some 8 km around the village are paved. A contract to pave it was signed in 2021: ask about its state before you go.'
+      checked: '2026-12-24'
+      url: https://es.wikipedia.org/wiki/Villa_Traful
+  photos:
+    - 'LAGO TRAFUL,MIRADOR DEL VIENTO - panoramio.jpg'
+    - 'Villa Traful Muelle.JPG'
+  wikipedia: 'Villa Traful'
+  sources:
+    - { title: 'Wikipedia: Villa Traful', url: 'https://es.wikipedia.org/wiki/Villa_Traful' }
+  draft: true
+
+- id: junin-de-los-andes
+  name:
+    es: 'Junín de los Andes'
+    en: 'Junín de los Andes'
+  role: stay
+  pos: [-39.9509, -71.0709]
+  tags: [town, water, mountain]
+  nights: 2
+  appeal: { relax: 3, nature: 4, trek: 3, water: 4, culture: 2 }
+  crowd: [3, 3, 2, 1, 1, 1, 2, 1, 1, 1, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Pueblo tranquilo sobre el río Chimehuin y la ruta 40, donde la estepa empieza a volverse bosque. Es la base más cercana al lago Huechulafquen y al volcán Lanín, y la capital argentina de la pesca de truchas.'
+    en: 'A quiet town on the Chimehuin river and Route 40, where the steppe starts turning into forest. It is the closest base for Lake Huechulafquen and the Lanín volcano, and the country’s trout-fishing capital.'
+  todo:
+    es:
+      - 'Pasar el día en el lago Huechulafquen, al pie del Lanín'
+      - 'Pescar con mosca en el Chimehuin (con permiso y en temporada)'
+      - 'Caminar la costanera del río al atardecer'
+    en:
+      - 'Spend a day at Lake Huechulafquen, at the foot of Lanín'
+      - 'Fly-fish the Chimehuin (with a licence, in season)'
+      - 'Walk the riverside at sunset'
+  photos:
+    - 'Río Chimehuín en Junín de los Andes.JPG'
+    - 'JUNÍN DE LOS ANDES.JPG'
+  wikipedia: 'Junín de los Andes'
+  sources:
+    - {
+        title: 'Wikipedia: Junín de los Andes',
+        url: 'https://es.wikipedia.org/wiki/Jun%C3%ADn_de_los_Andes',
+      }
+    - {
+        title: 'Lagos Huechulafquen y Paimún (Diario Río Negro, 2021)',
+        url: 'https://www.rionegro.com.ar/?p=2007762',
+      }
+  draft: true
+
+- id: lago-huechulafquen
+  name:
+    es: 'Lago Huechulafquen y volcán Lanín'
+    en: 'Lake Huechulafquen & Lanín volcano'
+  role: visit
+  pos: [-39.7524, -71.5014]
+  tags: [water, mountain, forest, trek]
+  hours: 6
+  appeal: { relax: 4, nature: 5, trek: 4, water: 4, beach: 2 }
+  crowd: [4, 3, 2, 1, 1, 1, 1, 1, 1, 1, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Un lago largo del Parque Nacional Lanín, con el cono nevado del volcán encima durante todo el camino. La ruta termina en Puerto Canoa, de donde salen el catamarán y la senda a la cara sur.'
+    en: 'A long lake in Lanín National Park, with the volcano’s snowy cone above you the whole way. The road ends at Puerto Canoa, where the catamaran and the trail to the south face start.'
+  todo:
+    es:
+      - 'Parar en las playas del camino a mirar el Lanín'
+      - 'Navegar en catamarán desde Puerto Canoa'
+      - 'Caminar hacia la base del volcán por la cara sur (con registro)'
+    en:
+      - 'Stop at the beaches along the road to look at Lanín'
+      - 'Take the catamaran from Puerto Canoa'
+      - 'Hike towards the base of the volcano by the south face (register first)'
+  tip:
+    es: 'Los campings de la costa los atienden comunidades mapuches que comanejan el área con el parque: llevá efectivo.'
+    en: 'The lakeside campsites are run by Mapuche communities that co-manage the area with the park: bring cash.'
+  notes:
+    - es: 'Desde Junín son unos 116 km ida y vuelta: 4 km por la ruta 40 y después la provincial 61, de ripio y con tramos de cornisa, que en 2021 estaba en mal estado. Para subir por la cara sur hay que registrarse en el centro de informes de Puerto Canoa.'
+      en: 'It is about 116 km there and back from Junín: 4 km on Route 40 and then Provincial Route 61, gravel with ledge stretches, in poor shape in 2021. To climb by the south face you must register at the information centre in Puerto Canoa.'
+      checked: '2026-12-24'
+      url: https://www.rionegro.com.ar/?p=2007762
+  photos:
+    - 'UNION LAGOS HUECHULAFQUEN Y EPULAFQUEN.JPG'
+    - '2006 0220Huechulaufquen0037.JPG'
+  wikipedia: 'Lago Huechulafquen'
+  sources:
+    - {
+        title: 'Lagos Huechulafquen y Paimún (Diario Río Negro, 2021)',
+        url: 'https://www.rionegro.com.ar/?p=2007762',
+      }
+    - {
+        title: 'Wikipedia: Lago Huechulafquen',
+        url: 'https://es.wikipedia.org/wiki/Lago_Huechulafquen',
+      }
+  draft: true
+
+- id: siete-lagos
+  name:
+    es: 'Camino de los Siete Lagos'
+    en: 'Seven Lakes road'
+  role: visit
+  pos: [-40.4434, -71.5396]
+  tags: [water, forest, mountain]
+  hours: 5
+  appeal: { relax: 3, nature: 5, trek: 2, water: 4, beach: 2 }
+  crowd: [5, 4, 3, 2, 1, 1, 3, 2, 2, 2, 2, 3]
+  access: paved
+  car: needed
+  about:
+    es: 'El tramo de la ruta 40 entre San Martín de los Andes y Villa La Angostura, entre bosque de coihues y un lago atrás de otro. Se maneja en dos horas, pero el plan es tardar todo el día.'
+    en: 'The stretch of Route 40 between San Martín de los Andes and Villa La Angostura, through coihue forest with one lake after another. It can be driven in two hours, but the point is to take all day.'
+  todo:
+    es:
+      - 'Parar en los miradores de los lagos Machónico, Falkner y Villarino'
+      - 'Bajar a la playa del Falkner a almorzar'
+      - 'Seguir hasta los lagos Espejo y Correntoso'
+    en:
+      - 'Stop at the lookouts over lakes Machónico, Falkner and Villarino'
+      - 'Go down to the beach on Lake Falkner for lunch'
+      - 'Carry on to lakes Espejo and Correntoso'
+  tip:
+    es: 'Parando en cada mirador se va el día entero: salí temprano y llevá comida.'
+    en: 'Stopping at every lookout takes the whole day: leave early and bring food.'
+  photos:
+    - 'CAMINO DE LOS SIETE LAGOS.JPG'
+    - 'FLKNR.jpeg'
+  wikipedia: 'Camino de los Siete Lagos'
+  sources:
+    - {
+        title: 'Wikipedia: Camino de los Siete Lagos',
+        url: 'https://es.wikipedia.org/wiki/Camino_de_los_Siete_Lagos',
+      }
+    - {
+        title: 'Cómo llegar al Nahuel Huapi (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/regionpatagonia/parque-nacional-nahuel-huapi/horarios-como-llegar',
+      }
+  draft: true
+
+- id: bosque-de-arrayanes
+  name:
+    es: 'Bosque de Arrayanes'
+    en: 'Arrayanes forest'
+  role: visit
+  pos: [-40.7826, -71.6603]
+  tags: [forest, water, trek]
+  hours: 6
+  appeal: { relax: 3, nature: 5, trek: 4, water: 3 }
+  crowd: [5, 4, 3, 2, 1, 1, 3, 2, 2, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Un bosque de arrayanes de corteza dorada en la punta de la península de Quetrihué, protegido por un parque nacional propio. Se llega caminando o en bici por un sendero de 12 km desde Villa La Angostura, o en barco.'
+    en: 'A forest of golden-barked arrayán trees at the tip of the Quetrihué peninsula, with a national park of its own. You get there on foot or by bike along a 12 km trail from Villa La Angostura, or by boat.'
+  todo:
+    es:
+      - 'Caminar los 12 km del sendero y volver en barco'
+      - 'Hacerlo en bici: unas tres horas ida y vuelta'
+      - 'Subir a los miradores del arranque, sobre las dos bahías'
+    en:
+      - 'Walk the 12 km trail and come back by boat'
+      - 'Do it by bike: about three hours there and back'
+      - 'Climb to the lookouts near the start, above the two bays'
+  tip:
+    es: 'Si vas a volver en barco, comprá el pasaje antes de entrar al sendero: te lo piden en el ingreso.'
+    en: 'If you plan to return by boat, buy the ticket before starting the trail: it is asked for at the entrance.'
+  notes:
+    - es: 'El ingreso al sendero tiene hora límite. Del 1 de noviembre al 15 de marzo: hasta las 14 a pie y hasta las 15 en bici (ida y vuelta). Del 16 de marzo al 31 de octubre: hasta las 11 a pie y hasta las 12 en bici.'
+      en: 'There is a cut-off time to enter the trail. From 1 November to 15 March: 14:00 on foot and 15:00 by bike (round trip). From 16 March to 31 October: 11:00 on foot and 12:00 by bike.'
+      checked: '2026-12-24'
+      url: https://www.argentina.gob.ar/node/153942
+  photos:
+    - 'Parque Nacional Los Arrayanes.jpg'
+    - 'Istmo de Quetrihué.JPG'
+  wikipedia: 'Parque nacional Los Arrayanes'
+  sources:
+    - {
+        title: 'Parque Nacional Los Arrayanes (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/node/153942',
+      }
+    - {
+        title: 'Wikipedia: Parque nacional Los Arrayanes',
+        url: 'https://es.wikipedia.org/wiki/Parque_nacional_Los_Arrayanes',
+      }
+  draft: true
+
+- id: villa-pehuenia
+  name:
+    es: 'Villa Pehuenia'
+    en: 'Villa Pehuenia'
+  role: stay
+  pos: [-38.8813, -71.174]
+  tags: [water, forest, mountain, town, trek]
+  nights: 3
+  appeal: { relax: 5, nature: 5, trek: 3, water: 4, beach: 3 }
+  crowd: [4, 3, 2, 1, 1, 2, 3, 2, 1, 1, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Aldea de montaña a 1.200 metros sobre las penínsulas del lago Aluminé, rodeada de araucarias. Es la cordillera de Neuquén sin la multitud del sur: playas de lago, un volcán con laguna en el cráter y Moquehue a un paso.'
+    en: 'A mountain village at 1,200 m on the peninsulas of Lake Aluminé, surrounded by monkey-puzzle trees. This is the Neuquén Andes without the crowds further south: lake beaches, a volcano with a crater lagoon and Moquehue next door.'
+  todo:
+    es:
+      - 'Recorrer las penínsulas y bajar a las playas del lago Aluminé'
+      - 'Subir al volcán Batea Mahuida'
+      - 'Seguir hasta Moquehue, sobre el lago vecino'
+    en:
+      - 'Tour the peninsulas and go down to the beaches on Lake Aluminé'
+      - 'Go up the Batea Mahuida volcano'
+      - 'Carry on to Moquehue, on the neighbouring lake'
+  tip:
+    es: 'Las cabañas están repartidas por las penínsulas, lejos unas de otras: conviene tener auto.'
+    en: 'Cabins are spread over the peninsulas, far from one another: a car is worth having.'
+  photos:
+    - 'Villa Pehuenia Neuquén.JPG'
+    - 'Paisaje Villa Pehuenia 3.jpg'
+  wikipedia: 'Villa Pehuenia'
+  sources:
+    - { title: 'Wikipedia: Villa Pehuenia', url: 'https://es.wikipedia.org/wiki/Villa_Pehuenia' }
+    - {
+        title: 'Volcán Batea Mahuida (La Nación, 2009, actualizado en 2020)',
+        url: 'https://www.lanacion.com.ar/turismo/volcan-batea-mahuida-ascenso-al-crater-y-esqui-nid1963276',
+      }
+  draft: true
+
+- id: batea-mahuida
+  name:
+    es: 'Volcán Batea Mahuida'
+    en: 'Batea Mahuida volcano'
+  role: visit
+  pos: [-38.8192, -71.1922]
+  tags: [mountain, water, trek, culture]
+  hours: 3
+  appeal: { nature: 4, trek: 3, water: 2, culture: 2 }
+  crowd: [3, 3, 2, 1, 1, 2, 3, 3, 2, 1, 1, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Un volcán apagado en la frontera con Chile, con una laguna verde en el cráter a unos 1.900 metros. Desde arriba se ven los lagos Aluminé y Moquehue y una fila de volcanes: Icalma, Sollipulli, Villarrica y, lejos, el Lanín.'
+    en: 'An extinct volcano on the border with Chile, with a green lagoon in its crater at about 1,900 m. From the top you see lakes Aluminé and Moquehue and a row of volcanoes: Icalma, Sollipulli, Villarrica and, far off, Lanín.'
+  todo:
+    es:
+      - 'Subir en auto en verano y caminar el borde del cráter'
+      - 'Mirar los dos lagos y los volcanes chilenos desde el filo'
+      - 'En invierno, esquiar en el parque de nieve de la comunidad Puel'
+    en:
+      - 'Drive up in summer and walk the crater rim'
+      - 'Take in both lakes and the Chilean volcanoes from the ridge'
+      - 'In winter, ski at the Puel community’s snow park'
+  tip:
+    es: 'El cerro está en tierras de la comunidad mapuche Puel, que maneja el parque de nieve y cobra el ingreso por vehículo.'
+    en: 'The mountain is on the land of the Puel Mapuche community, which runs the snow park and charges entry per vehicle.'
+  notes:
+    - es: 'El acceso está a unos 6 km de Villa Pehuenia. En auto se sube solo en verano; hay nieve de junio a mediados de octubre.'
+      en: 'The turn-off is about 6 km from Villa Pehuenia. Cars can drive up only in summer; there is snow from June to mid-October.'
+      checked: '2026-12-24'
+      url: https://www.lanacion.com.ar/turismo/volcan-batea-mahuida-ascenso-al-crater-y-esqui-nid1963276
+  photos:
+    - 'Boca Volcán Batea Mahuida.jpg'
+    - 'Lago Aluminé desde Batea Mahuida.JPG'
+  wikipedia: 'Volcán Batea Mahuida'
+  sources:
+    - {
+        title: 'Volcán Batea Mahuida (La Nación, 2009, actualizado en 2020)',
+        url: 'https://www.lanacion.com.ar/turismo/volcan-batea-mahuida-ascenso-al-crater-y-esqui-nid1963276',
+      }
+    - {
+        title: 'Wikipedia: Volcán Batea Mahuida',
+        url: 'https://es.wikipedia.org/wiki/Volc%C3%A1n_Batea_Mahuida',
+      }
+  draft: true
+
+- id: caviahue
+  name:
+    es: 'Caviahue'
+    en: 'Caviahue'
+  role: stay
+  pos: [-37.8692, -71.054]
+  tags: [mountain, water, forest, spa, trek, town]
+  nights: 3
+  appeal: { relax: 4, nature: 5, trek: 4, water: 3 }
+  crowd: [3, 3, 2, 1, 1, 2, 4, 3, 2, 1, 1, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Un pueblo chico sobre el lago Caviahue, dentro de una caldera con araucarias y con el volcán Copahue de fondo. En verano es base para cascadas y termas; en invierno, centro de esquí.'
+    en: 'A small village on Lake Caviahue, inside a caldera dotted with monkey-puzzle trees, with the Copahue volcano behind it. In summer it is a base for waterfalls and hot springs; in winter, a ski resort.'
+  todo:
+    es:
+      - 'Caminar el circuito de las cascadas del río Agrio'
+      - 'Ir hasta el Salto del Agrio'
+      - 'Subir a las termas de Copahue (de diciembre a abril)'
+      - 'Esquiar entre araucarias en invierno'
+    en:
+      - 'Walk the circuit of waterfalls on the Agrio river'
+      - 'Drive out to the Salto del Agrio'
+      - 'Go up to the Copahue hot springs (December to April)'
+      - 'Ski among monkey-puzzle trees in winter'
+  photos:
+    - 'Pino h 2007 038.jpg'
+    - 'Caviahue.JPG'
+  wikipedia: 'Caviahue-Copahue'
+  sources:
+    - {
+        title: 'Wikipedia: Caviahue-Copahue',
+        url: 'https://es.wikipedia.org/wiki/Caviahue-Copahue',
+      }
+    - {
+        title: 'Wikipedia: Parque provincial Copahue',
+        url: 'https://es.wikipedia.org/wiki/Parque_provincial_Copahue',
+      }
+  draft: true
+
+- id: copahue
+  name:
+    es: 'Termas de Copahue'
+    en: 'Copahue hot springs'
+  role: visit
+  pos: [-37.8188, -71.0987]
+  tags: [spa, mountain]
+  hours: 4
+  appeal: { relax: 4, nature: 4, trek: 2 }
+  crowd: [4, 4, 3, 2, 1, 1, 1, 1, 1, 1, 1, 3]
+  access: gravel
+  car: needed
+  closedMonths: [6, 7, 8, 9, 10, 11]
+  about:
+    es: 'Una villa termal al pie del volcán Copahue, entre fumarolas y vapor de azufre. Solo funciona en verano: el resto del año queda enterrada bajo metros de nieve.'
+    en: 'A spa village at the foot of the Copahue volcano, among fumaroles and sulphur steam. It only works in summer: the rest of the year it lies under metres of snow.'
+  todo:
+    es:
+      - 'Tomar un baño en el complejo termal'
+      - 'Caminar entre las fumarolas de Las Maquinitas'
+      - 'Meterse en la laguna del Chancho'
+    en:
+      - 'Take a bath at the thermal complex'
+      - 'Walk among the fumaroles at Las Maquinitas'
+      - 'Soak in the Laguna del Chancho'
+  notes:
+    - es: 'La temporada 2026/2027 abrió el 1 de diciembre de 2026. Suele cerrar entre abril y mayo; el camino desde Caviahue suele despejarse de nieve a principios de noviembre.'
+      en: 'The 2026/2027 season opened on 1 December 2026. It usually closes between April and May; the road from Caviahue is usually cleared of snow in early November.'
+      checked: '2026-12-24'
+      url: https://www.noticiasnqn.com.ar/amp/noticias/2026/11/27/362475-copahue-abre-la-temporada-de-verano-este-1-de-diciembre-con-banos-termales-gratuitos
+  photos:
+    - 'Copahue-Las Maquinitas.jpg'
+  wikipedia: 'Copahue (localidad)'
+  sources:
+    - {
+        title: 'Copahue abre la temporada (Noticias NQN, 2026)',
+        url: 'https://www.noticiasnqn.com.ar/amp/noticias/2026/11/27/362475-copahue-abre-la-temporada-de-verano-este-1-de-diciembre-con-banos-termales-gratuitos',
+      }
+    - {
+        title: 'Copahue prepara la apertura entre la nieve (Diario Río Negro, 2023)',
+        url: 'https://www.rionegro.com.ar/voy-turismo/termas-de-copahue-prepara-la-apertura-la-dificil-mision-de-renacer-entre-la-nieve-3273839/',
+      }
+    - {
+        title: 'Wikipedia: Copahue (localidad)',
+        url: 'https://es.wikipedia.org/wiki/Copahue_(localidad)',
+      }
+  draft: true
+
+- id: salto-del-agrio
+  name:
+    es: 'Salto del Agrio'
+    en: 'Salto del Agrio'
+  role: visit
+  pos: [-37.8102, -70.9235]
+  tags: [water, mountain]
+  hours: 1.5
+  appeal: { nature: 4, water: 2, trek: 1 }
+  crowd: [3, 3, 2, 1, 1, 1, 2, 2, 1, 1, 1, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'El río Agrio cae de golpe a una olla redonda de basalto, de tonos dorados y de varios colores por los minerales de la roca. Queda a pocos kilómetros de Caviahue y se mira desde arriba.'
+    en: 'The Agrio river drops straight into a round basalt bowl, golden and many-coloured from the minerals in the rock. It is a few kilometres from Caviahue and you look at it from above.'
+  todo:
+    es:
+      - 'Mirar el salto desde el mirador'
+      - 'Caminar por el borde del cañadón, pasando los saltos menores'
+    en:
+      - 'See the falls from the lookout'
+      - 'Walk along the rim of the gorge, past the smaller falls'
+  tip:
+    es: 'En invierno solo se llega si la nieve y la huella lo permiten: preguntá en la oficina de turismo de Caviahue antes de salir.'
+    en: 'In winter you only get there if the snow and the track allow: ask at the tourist office in Caviahue before setting out.'
+  photos:
+    - 'Salto Agrio.JPG'
+  wikipedia: 'Río Agrio'
+  sources:
+    - {
+        title: 'Hacia el Salto del Agrio (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/caviahue/salto-del-agrio.html',
+      }
+    - { title: 'Wikipedia: Río Agrio', url: 'https://es.wikipedia.org/wiki/R%C3%ADo_Agrio' }
+  draft: true
+
+- id: chos-malal
+  name:
+    es: 'Chos Malal'
+    en: 'Chos Malal'
+  role: stay
+  pos: [-37.3785, -70.2719]
+  tags: [town, culture, mountain]
+  nights: 1
+  appeal: { relax: 2, nature: 3, culture: 3, trek: 2 }
+  crowd: [2, 2, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'La primera capital del Territorio del Neuquén, hasta 1904, nacida de un fortín entre los ríos Neuquén y Curi Leuvú. Hoy es la parada con servicios de la ruta 40 y la puerta del norte neuquino.'
+    en: 'The first capital of the Neuquén Territory, until 1904, grown out of a fort between the Neuquén and Curi Leuvú rivers. Today it is the service stop on Route 40 and the gateway to northern Neuquén.'
+  todo:
+    es:
+      - 'Subir al Torreón, el mirador del viejo fortín'
+      - 'Caminar la costanera del Curi Leuvú'
+      - 'Cargar nafta y provisiones antes de entrar al norte por la ruta 43'
+    en:
+      - 'Climb to the Torreón, the old fort’s lookout'
+      - 'Walk the Curi Leuvú riverside'
+      - 'Fill up and stock up before heading north on Route 43'
+  tip:
+    es: 'Es el último lugar con todos los servicios antes de Varvarco: bancos, talleres y supermercado.'
+    en: 'It is the last place with full services before Varvarco: banks, garages and a supermarket.'
+  photos:
+    - 'Torreon de Chos Malal.JPG'
+    - 'Chos Malal.jpg'
+  wikipedia: 'Chos Malal'
+  sources:
+    - { title: 'Wikipedia: Chos Malal', url: 'https://es.wikipedia.org/wiki/Chos_Malal' }
+  draft: true
+
+- id: varvarco
+  name:
+    es: 'Varvarco'
+    en: 'Varvarco'
+  role: stay
+  pos: [-36.8478, -70.6773]
+  tags: [mountain, town, trek, spa]
+  nights: 2
+  appeal: { relax: 3, nature: 5, trek: 4, water: 2, sky: 3 }
+  crowd: [3, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Un pueblito donde se juntan los ríos Neuquén y Varvarco, sobre la ruta provincial 43. Es la base para el volcán Domuyo, sus arroyos termales y las formaciones de Los Bolillos.'
+    en: 'A small village where the Neuquén and Varvarco rivers meet, on Provincial Route 43. It is the base for the Domuyo volcano, its hot streams and the rock formations of Los Bolillos.'
+  todo:
+    es:
+      - 'Bañarse en el arroyo termal de Aguas Calientes'
+      - 'Desviarse a las formaciones de Los Bolillos'
+      - 'Caminar hasta la unión de los dos ríos'
+    en:
+      - 'Bathe in the hot stream at Aguas Calientes'
+      - 'Detour to the Los Bolillos formations'
+      - 'Walk to where the two rivers meet'
+  tip:
+    es: 'Hay alojamiento, camping y proveeduría, pero poco de cada cosa. Llegá con el tanque lleno desde Chos Malal y manejá despacio: es camino de arrieros.'
+    en: 'There is lodging, a campsite and a general store, but little of each. Arrive with a full tank from Chos Malal and drive slowly: this is a drovers’ road.'
+  wikipedia: 'Varvarco'
+  sources:
+    - {
+        title: 'Norte neuquino: cascadas, lagunas y volcanes (Diario Río Negro, 2022)',
+        url: 'https://www.rionegro.com.ar/?p=2126897',
+      }
+    - { title: 'Wikipedia: Varvarco', url: 'https://es.wikipedia.org/wiki/Varvarco' }
+  draft: true
+
+- id: domuyo-aguas-calientes
+  name:
+    es: 'Aguas Calientes del Domuyo'
+    en: 'Domuyo hot streams'
+  role: visit
+  pos: [-36.677, -70.6049]
+  tags: [mountain, spa, trek]
+  hours: 5
+  appeal: { relax: 3, nature: 5, trek: 3 }
+  crowd: [3, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Al pie del Domuyo, el volcán que muchos dan por el más alto de la Patagonia, un arroyo baja caliente entre pozones y cascaditas. Un poco más arriba, Los Tachos largan chorros de vapor y agua hirviendo.'
+    en: 'At the foot of Domuyo, the volcano many call the highest in Patagonia, a stream runs hot through pools and small falls. A little higher up, Los Tachos shoot out steam and boiling water.'
+  todo:
+    es:
+      - 'Meterse en los pozones del arroyo, a pocos pasos del estacionamiento'
+      - 'Caminar hasta las fumarolas de Los Tachos'
+      - 'Seguir unos kilómetros hasta la capilla de Ailinco'
+    en:
+      - 'Soak in the stream’s pools, a short walk from the car park'
+      - 'Hike to the fumaroles at Los Tachos'
+      - 'Carry on a few kilometres to the chapel at Ailinco'
+  tip:
+    es: 'El agua sale muy caliente: probá antes de meterte y no te quedes mucho rato. Cerca de las surgencias, quema.'
+    en: 'The water comes out very hot: test it before getting in and don’t stay long. Near the vents, it scalds.'
+  sources:
+    - {
+        title: 'Norte neuquino: cascadas, lagunas y volcanes (Diario Río Negro, 2022)',
+        url: 'https://www.rionegro.com.ar/?p=2126897',
+      }
+    - { title: 'Wikipedia: Volcán Domuyo', url: 'https://es.wikipedia.org/wiki/Volc%C3%A1n_Domuyo' }
+  wikipedia: 'Volcán Domuyo'
+  draft: true
+
+- id: lagunas-de-epulafquen
+  name:
+    es: 'Lagunas de Epulafquen'
+    en: 'Epulafquen lagoons'
+  role: visit
+  pos: [-36.821, -71.0644]
+  tags: [water, forest, mountain, trek]
+  hours: 4
+  appeal: { relax: 4, nature: 4, trek: 3, water: 3 }
+  crowd: [3, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Dos lagunas de montaña unidas por un arroyo, en el bosque andino más al norte de la Argentina: robles pellín, lengas y ñires donde alrededor todo es estepa. Quedan a unos 40 km de Las Ovejas.'
+    en: 'Two mountain lagoons joined by a stream, in the northernmost Andean forest in Argentina: pellín oak, lenga and ñire where everything around is steppe. They are about 40 km from Las Ovejas.'
+  todo:
+    es:
+      - 'Caminar por el bosque de robles entre las dos lagunas'
+      - 'Pescar en la laguna inferior, la más abierta'
+      - 'Almorzar a la sombra en la laguna superior'
+    en:
+      - 'Walk through the oak forest between the two lagoons'
+      - 'Fish in the lower lagoon, the more open one'
+      - 'Have lunch in the shade at the upper lagoon'
+  tip:
+    es: 'Si querés acampar, hablá antes con los guardafaunas: el sector de la laguna superior suele ser solo para pasar el día.'
+    en: 'If you want to camp, talk to the wardens first: the upper lagoon area is usually day-use only.'
+  photos:
+    - 'Laguna Superior de Epulaufquen.jpg'
+  wikipedia: 'Lagunas de Epulafquen'
+  sources:
+    - {
+        title: 'Norte neuquino: cascadas, lagunas y volcanes (Diario Río Negro, 2022)',
+        url: 'https://www.rionegro.com.ar/?p=2126897',
+      }
+    - {
+        title: 'Wikipedia: Lagunas de Epulafquen',
+        url: 'https://es.wikipedia.org/wiki/Lagunas_de_Epulafquen',
+      }
+  draft: true
+
+- id: villa-el-chocon
+  name:
+    es: 'Villa El Chocón'
+    en: 'Villa El Chocón'
+  role: visit
+  pos: [-39.2606, -68.7838]
+  tags: [culture, water, desert, town]
+  hours: 2.5
+  appeal: { culture: 4, nature: 3, water: 2, beach: 1 }
+  crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Una villa que nació con la represa sobre el río Limay y se hizo famosa por un hallazgo de 1993: el Giganotosaurus carolinii, uno de los carnívoros más grandes que se conocen. Está sobre la ruta 237, a mitad de camino entre el valle y la cordillera.'
+    en: 'A village born with the dam on the Limay river and made famous by a 1993 find: Giganotosaurus carolinii, one of the largest meat-eating dinosaurs known. It sits on Route 237, halfway between the valley and the Andes.'
+  todo:
+    es:
+      - 'Ver el Giganotosaurus en el museo Ernesto Bachmann'
+      - 'Tomar unos mates frente al lago Ezequiel Ramos Mexía'
+      - 'Preguntar en el museo cómo llegar a las huellas de dinosaurio de la costa'
+    en:
+      - 'See Giganotosaurus at the Ernesto Bachmann museum'
+      - 'Take a break by Lake Ezequiel Ramos Mexía'
+      - 'Ask at the museum how to reach the dinosaur footprints on the shore'
+  tip:
+    es: 'Es una buena parada para cortar el viaje de Neuquén a Bariloche: el museo se ve en una hora.'
+    en: 'It makes a good break on the drive from Neuquén to Bariloche: the museum takes an hour.'
+  photos:
+    - 'Villa el Chocón, Neuquén.jpg'
+    - 'Villaelchocon.JPG'
+  wikipedia: 'Villa El Chocón'
+  sources:
+    - {
+        title: 'Wikipedia: Villa El Chocón',
+        url: 'https://es.wikipedia.org/wiki/Villa_El_Choc%C3%B3n',
+      }
+    - {
+        title: 'Escapada a El Chocón (Diario Río Negro, 2023)',
+        url: 'https://www.rionegro.com.ar/?p=2927113',
+      }
+  draft: true
+
+- id: laguna-blanca-neuquen
+  name:
+    es: 'Parque Nacional Laguna Blanca'
+    en: 'Laguna Blanca National Park'
+  role: visit
+  pos: [-39.0256, -70.3612]
+  tags: [wildlife, water, desert]
+  hours: 2
+  appeal: { nature: 3, wildlife: 4, relax: 2 }
+  crowd: [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Una laguna en plena estepa, cerca de Zapala, con una de las poblaciones más grandes de cisnes de cuello negro del país y muchas otras aves acuáticas. Es un desvío corto y silencioso para quien viaja entre Zapala y la cordillera.'
+    en: 'A lagoon in open steppe near Zapala, home to one of the country’s largest populations of black-necked swans and many other water birds. A short, silent detour for anyone travelling between Zapala and the Andes.'
+  todo:
+    es:
+      - 'Pasar por el centro de visitantes, en el km 25 de la ruta provincial 46'
+      - 'Mirar los cisnes y las otras aves acuáticas desde la costa, con binoculares'
+    en:
+      - 'Call at the visitor centre, at km 25 of Provincial Route 46'
+      - 'Watch the swans and other water birds from the shore, with binoculars'
+  tip:
+    es: 'Es estepa abierta, sin sombra ni reparo: llevá abrigo incluso en verano.'
+    en: 'It is open steppe, with no shade or shelter: bring a jacket even in summer.'
+  photos:
+    - 'PN Laguna Blanca, Neuquen.jpg'
+  wikipedia: 'Parque nacional Laguna Blanca'
+  sources:
+    - {
+        title: 'Parque Nacional Laguna Blanca (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/lagunablanca',
+      }
+    - {
+        title: 'Wikipedia: Parque nacional Laguna Blanca',
+        url: 'https://es.wikipedia.org/wiki/Parque_nacional_Laguna_Blanca',
+      }
+  draft: true
+
+- id: neuquen
+  name: { es: Neuquén, en: Neuquén }
+  role: stopover
+  pos: [-38.952, -68.0592]
+  tags: [city]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  wikipedia: 'Neuquén (ciudad)'
+  draft: true
+
+- id: zapala
+  name: { es: Zapala, en: Zapala }
+  role: stopover
+  pos: [-38.9006, -70.0669]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  wikipedia: 'Zapala'
+  draft: true
+
+- id: piedra-del-aguila
+  name: { es: Piedra del Águila, en: Piedra del Águila }
+  role: stopover
+  pos: [-40.0486, -70.0752]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  wikipedia: 'Piedra del Águila'
+  draft: true
