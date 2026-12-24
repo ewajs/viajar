@@ -9,29 +9,36 @@
   access: paved
   car: no
   about:
-    es: 'Ciudad a orillas del río Dulce, fundada en 1553 y llamada Madre de Ciudades porque de ella salieron las expediciones que fundaron Córdoba, Salta y Tucumán. Es capital del folklore, con chacareras y peñas.'
-    en: 'A city on the Dulce river, founded in 1553 and called the Mother of Cities because the expeditions that founded Córdoba, Salta and Tucumán set out from it. It is a folklore capital, with chacareras and peñas.'
+    es: 'Ciudad a orillas del río Dulce, fundada en 1553 y declarada por ley Madre de Ciudades y Cuna del Folclore: de ella salieron expediciones que fundaron Tucumán, Córdoba, Salta y otras. En sus peñas se escuchan chacareras.'
+    en: 'A city on the Dulce river, founded in 1553 and named by law Mother of Cities and Cradle of Folklore: expeditions set out from it that founded Tucumán, Córdoba, Salta and others. Its peñas play chacareras.'
   todo:
     es:
       - 'Caminar la plaza Libertad, el centro histórico'
-      - 'Ver la catedral y el Centro Cultural del Bicentenario'
+      - 'Ver la catedral y el Centro Cultural del Bicentenario, en el ex Cabildo'
       - 'Pasear por la costanera del río Dulce'
       - 'Ir a una peña a escuchar chacareras'
     en:
       - 'Walk Plaza Libertad, the historic centre'
-      - 'See the cathedral and the Centro Cultural del Bicentenario'
+      - 'See the cathedral and the Centro Cultural del Bicentenario, in the former Cabildo'
       - 'Stroll the Dulce river waterfront'
       - 'Go to a peña to hear chacareras'
   tip:
-    es: 'En diciembre y enero se acerca a los 40 °C, y el récord es de 46,5 °C: planeá lo de afuera para la mañana.'
-    en: 'In December and January it nears 40 °C, and the record is 46.5 °C: plan outdoor things for the morning.'
+    es: 'En diciembre y enero la máxima promedio ronda los 34 °C y hay muchos días de 35 o más: planeá lo de afuera para la mañana.'
+    en: 'In December and January the average high is around 34 °C and many days reach 35 or more: plan outdoor things for the morning.'
   wikipedia: 'Santiago del Estero (ciudad)'
   sources:
+    - {
+        title: 'Santiago del Estero (argentina.travel)',
+        url: 'https://www.argentina.travel/actividades/santiago-del-estero',
+      }
     - {
         title: 'Wikipedia: Santiago del Estero (ciudad)',
         url: 'https://es.wikipedia.org/wiki/Santiago_del_Estero_(ciudad)',
       }
-  draft: true
+    - {
+        title: 'Open-Meteo: datos históricos (2019-2024)',
+        url: 'https://open-meteo.com/en/docs/historical-weather-api',
+      }
 
 - id: termas-de-rio-hondo
   name:
@@ -46,33 +53,32 @@
   access: paved
   car: helps
   about:
-    es: 'El principal centro termal del país: la ciudad está parada sobre una napa de agua caliente mineralizada que abarca 12 km a la redonda. Queda a orillas del río Dulce, junto al embalse de Río Hondo, y tiene un autódromo internacional.'
-    en: 'The country’s main hot-spring resort: the town stands on a layer of hot mineral water that extends 12 km around. It lies on the Dulce river, beside the Río Hondo reservoir, and has an international racing circuit.'
+    es: 'Centro termal a orillas del río Dulce, a 68 km de la capital provincial, sobre una gran terma mineralizada que cubre unos 12 km a la redonda. Tiene más de 170 hoteles y un autódromo internacional, sede del MotoGP desde 2014.'
+    en: 'A hot-spring resort on the Dulce river, 68 km from the provincial capital, over a large mineralised thermal body that spreads about 12 km around. It has over 170 hotels and an international racing circuit, host of MotoGP since 2014.'
   todo:
     es:
-      - 'Elegir un hotel con pileta termal propia'
-      - 'Caminar por el dique frontal del embalse'
+      - 'Bañarte en aguas termales'
+      - 'Practicar deportes náuticos o pescar en el dique Frontal y el embalse'
       - 'Pasar por el autódromo'
     en:
-      - 'Pick a hotel with its own thermal pool'
-      - 'Walk along the reservoir’s dam'
+      - 'Bathe in thermal water'
+      - 'Do water sports or fish at the Frontal dam and the reservoir'
       - 'Drop by the racing circuit'
   tip:
-    es: 'Es un destino de invierno: en verano hace demasiado calor para meterse en agua caliente.'
-    en: 'It is a winter destination: in summer it is too hot to get into hot water.'
+    es: 'La mejor época es de marzo a noviembre: en verano es temporada de lluvias.'
+    en: 'The best time is March to November: summer is the rainy season.'
   photos:
     - 'Termas de Río Hondo desde el dique.JPG'
   wikipedia: 'Termas de Río Hondo'
   sources:
     - {
+        title: 'Termas de Río Hondo (argentina.travel)',
+        url: 'https://www.argentina.travel/actividades/termas-de-rio-hondo',
+      }
+    - {
         title: 'Wikipedia: Termas de Río Hondo',
         url: 'https://es.wikipedia.org/wiki/Termas_de_R%C3%ADo_Hondo',
       }
-    - {
-        title: 'Wikipedia: Embalse de Río Hondo',
-        url: 'https://es.wikipedia.org/wiki/Embalse_de_R%C3%ADo_Hondo',
-      }
-  draft: true
 
 - id: villa-ojo-de-agua
   name:
@@ -87,33 +93,30 @@
   access: paved
   car: needed
   about:
-    es: 'Pueblo sobre la ruta 9, a unos 209 km de la capital, al pie de las sierras de Sumampa, una reserva de unas 30.000 hectáreas. Cerca hay arroyos, cerros con pájaros y pinturas rupestres.'
-    en: 'A town on Route 9, about 209 km from the capital, at the foot of the Sumampa hills, a reserve of about 30,000 hectares. Nearby are streams, bird hills and rock paintings.'
+    es: 'Pueblo sobre la ruta 9, a unos 206 km de la capital, al pie de las sierras de Sumampa, un área protegida de unas 30.000 hectáreas. Hay arroyos, el dique de Báez y pinturas rupestres.'
+    en: 'A town on route 9, about 206 km from the capital, at the foot of the Sumampa hills, a protected area of about 30,000 hectares. There are streams, the Báez dam and rock paintings.'
   todo:
     es:
-      - 'Ir al cañón El Cajón, a 15 km, con pinturas en la roca'
-      - 'Caminar el arroyo Lascano, a 7 km'
-      - 'Ver los pictogramas de Inti Huasi, a 10 km'
-      - 'Bañarte o acampar en el embalse de Báez, a 7 km'
+      - 'Ir al arroyo El Cajón'
+      - 'Acercarte al dique de Báez'
+      - 'Preguntar en el pueblo por las pinturas rupestres'
     en:
-      - 'Go to the El Cajón canyon, 15 km away, with rock paintings'
-      - 'Hike the Lascano stream, 7 km away'
-      - 'See the Inti Huasi pictograms, 10 km away'
-      - 'Swim or camp at the Báez reservoir, 7 km away'
+      - 'Go to the El Cajón stream'
+      - 'Visit the Báez dam'
+      - 'Ask in town about the rock paintings'
   tip:
-    es: 'No pudimos confirmar el estado de los caminos a los parajes ni cuánto lleva cada uno: consultá en el pueblo antes de salir.'
-    en: 'We could not confirm the state of the roads to the sites nor how long each one takes: ask in town before you go.'
+    es: 'Las lluvias de diciembre a marzo complican el acceso a las sierras: la época recomendada es de abril a noviembre. Consultá en el pueblo cómo están los caminos a cada paraje.'
+    en: 'Rains from December to March make the hills hard to reach: the recommended season is April to November. Ask in town about the roads to each site.'
   wikipedia: 'Villa Ojo de Agua'
   sources:
+    - {
+        title: 'Sierras de Sumampa (argentina.travel)',
+        url: 'https://www.argentina.travel/actividades/sierras-de-sumampa',
+      }
     - {
         title: 'Wikipedia: Villa Ojo de Agua',
         url: 'https://es.wikipedia.org/wiki/Villa_Ojo_de_Agua',
       }
-    - {
-        title: 'Sierras de Sumampa (Argentina.travel)',
-        url: 'https://www.argentina.travel/actividades/sierras-de-sumampa',
-      }
-  draft: true
 
 - id: villa-la-punta
   name: { es: Villa La Punta, en: Villa La Punta }
@@ -126,23 +129,25 @@
   access: paved
   car: needed
   about:
-    es: 'Villa serrana a 92 km de la capital por la ruta nacional 64 y la provincial 24, en las sierras de Guasayán. Tiene arroyos de agua clara, vertientes y caminos para caminar o andar a caballo.'
-    en: 'A hill village 92 km from the capital via national Route 64 and provincial Route 24, in the Guasayán hills. It has clear streams, springs and tracks for walking or riding.'
+    es: 'Villa serrana a 92 km de la capital por la ruta nacional 64 y la provincial 24, en las sierras de Guasayán. Tiene arroyos de agua clara, vertientes y una plaza con su parroquia.'
+    en: 'A hill village 92 km from the capital via national route 64 and provincial route 24, in the Guasayán hills. It has clear streams, springs and a square with its parish church.'
   todo:
     es:
       - 'Caminar los senderos de las sierras de Guasayán'
-      - 'Recorrer a caballo o en bici'
-      - 'Ver la plaza, la iglesia y las artesanías del pueblo'
+      - 'Recorrer la zona a caballo o en bici'
+      - 'Ver la plaza, la parroquia y las artesanías del pueblo'
     en:
       - 'Walk the trails of the Guasayán hills'
       - 'Go by horse or bike'
-      - 'See the square, the church and the village crafts'
+      - 'See the square, the parish church and the village crafts'
+  tip:
+    es: 'La zona pide sol fuerte: llevá ropa liviana, protector solar y gorra.'
+    en: 'The sun is strong here: bring light clothes, sunscreen and a cap.'
   sources:
     - {
-        title: 'Villa La Punta (Argentina.travel)',
+        title: 'Villa La Punta (argentina.travel)',
         url: 'https://www.argentina.travel/actividades/villa-la-punta',
       }
-  draft: true
 
 - id: pinto
   name: { es: Pinto, en: Pinto }
@@ -153,4 +158,3 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
-  draft: true
