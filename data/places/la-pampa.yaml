@@ -43,19 +43,19 @@
   access: paved
   car: needed
   about:
-    es: Reserva de 7.600 hectáreas de bosque de caldén, 35 km al sur de Santa Rosa por la ruta 35, que a principios del siglo XX fue un coto de caza privado. Quedan el castillo de 1911, hoy museo, y los ciervos colorados que se trajeron en 1909, que braman en marzo y abril.
-    en: A 7,600-hectare reserve of caldén woodland, 35 km south of Santa Rosa on Route 35, which was a private hunting estate in the early 1900s. What remains is the 1911 mansion, now a museum, and the red deer brought over in 1909, which rut in March and April.
+    es: Reserva de 7.600 hectáreas de bosque de caldén, a unos 35 km al sur de Santa Rosa por la ruta 35. Quedan el castillo, hoy museo, y los ciervos colorados, que braman en marzo y abril.
+    en: A 7,600-hectare reserve of caldén forest, about 35 km south of Santa Rosa on route 35. The castle, now a museum, and the red deer remain; the deer roar in March and April.
   todo:
     es:
-      - Visitar el castillo y la sala de carruajes
+      - Visitar el castillo, el tambo y la sala de carruajes
       - Caminar entre caldenes
       - Escuchar la brama de los ciervos, en marzo y abril
-      - 'Buscar aves: hay unas 160 especies'
+      - 'Buscar aves: hay más de 160 especies'
     en:
-      - Visit the mansion and the carriage room
+      - Visit the castle, the dairy and the carriage hall
       - Walk among the caldén trees
-      - Listen to the deer rut, in March and April
-      - 'Look for birds: there are about 160 species'
+      - Listen to the red deer roar, in March and April
+      - 'Look for birds: there are over 160 species'
   photos:
     - Castillo del "Parque Luro" lugar histórico, por ser el coto de caza, mas grande del mundo, en su época.JPG
   wikipedia: Reserva natural Parque Luro
@@ -64,7 +64,6 @@
       url: https://www.argentina.travel/actividades/reserva-provincial-parque-luro
     - title: 'Wikipedia: Reserva natural Parque Luro'
       url: https://es.wikipedia.org/wiki/Reserva_natural_Parque_Luro
-  draft: true
 - id: salinas-grandes-de-hidalgo
   name:
     es: Salinas Grandes de Hidalgo
@@ -93,8 +92,10 @@
       checked: 2026-12-24
       url: https://bairessecreta.com/en/it-looks-like-a-landscape-from-another-planet-but-is-just-a-few-hours-from-buenos-aires-where-is-this-field-of-pink-salt-and-flamingos-and-how-to-visit-it/
   sources:
-    - title: Salinas Grandes de Hidalgo (Buenos Aires Secreta, 2026)
+    - title: Salinas Grandes de Hidalgo (Baires Secreta)
       url: https://bairessecreta.com/en/it-looks-like-a-landscape-from-another-planet-but-is-just-a-few-hours-from-buenos-aires-where-is-this-field-of-pink-salt-and-flamingos-and-how-to-visit-it/
+    - title: Las imponentes salinas que no quedan en el NOA (El Cronista)
+      url: https://www.cronista.com/clase/break/las-imponentes-salinas-que-no-quedan-en-el-noa-y-seguro-no-sabias-que-existian
   draft: true
 - id: guatrache
   name:
@@ -207,26 +208,26 @@
   access: gravel
   car: needed
   about:
-    es: Parque nacional de unas 32.500 hectáreas alrededor de unas sierras bajas que cortan la llanura seca del sur pampeano; la más alta llega a 589 m. Las sierras tienen su propio microclima, más húmedo, y hay guanacos, maras y pinturas rupestres.
-    en: A national park of about 32,500 hectares around a group of low hills that break the dry plain of southern La Pampa; the highest reaches 589 m. The hills have their own, wetter microclimate, with guanacos, maras and rock paintings.
+    es: Parque nacional de más de 32.000 hectáreas alrededor de unas sierras bajas que cortan la llanura seca del sur pampeano; la más alta llega a unos 590 m. Hay guanacos, maras y pinturas rupestres.
+    en: A national park of over 32,000 hectares around low hills that cut across the dry plain of southern La Pampa; the highest reaches about 590 m. There are guanacos, maras and rock paintings.
   todo:
     es:
-      - 'Subir al cerro de la Sociedad Científica desde el camping: unos 45 minutos'
+      - 'Subir al cerro de la Sociedad Científica Argentina desde el camping: unos 45 minutos, sin dificultad'
       - 'Ir al Valle de las Pinturas: 21 km de ripio ida y vuelta y 600 m a pie hasta el alero'
       - Visitar el casco de la vieja estancia Santa María
-      - Quedarse a dormir en el camping del parque
+      - Quedarse a dormir en el camping, junto a la oficina de guardaparques
     en:
-      - 'Climb Cerro de la Sociedad Científica from the campsite: about 45 minutes'
-      - 'Go to Valle de las Pinturas: a 21 km gravel round trip and 600 m on foot to the rock shelter'
-      - Visit the house of the old Santa María estancia
-      - Stay the night at the park campsite
+      - 'Climb Cerro de la Sociedad Científica Argentina from the campsite: about 45 minutes, not hard'
+      - 'Go to the Valle de las Pinturas: 21 km of gravel round trip and 600 m on foot to the rock shelter'
+      - Visit the main house of the old Santa María estancia
+      - Stay at the campsite, next to the rangers’ office
   tip:
-    es: 'El pueblo más cercano es Puelches, a 35 km, y General Acha queda a 120: llegá con el tanque lleno, agua y comida.'
-    en: 'The nearest village is Puelches, 35 km away, and General Acha is 120 km off: arrive with a full tank, water and food.'
+    es: 'El pueblo más cercano es Puelches, a unos 35 km, y General Acha queda a unos 120: llegá con el tanque lleno, agua y comida.'
+    en: 'The nearest village is Puelches, about 35 km away, and General Acha is about 120: arrive with a full tank, water and food.'
   notes:
-    - es: La entrada al parque es gratuita.
-      en: Entry to the park is free.
-      checked: 2026-12-24
+    - es: El acceso es gratuito. Para consultar por el camping, la intendencia atiende en General Acha de lunes a viernes de 7:30 a 15:30 (tel. 02952-416213, lihuecalel@apn.gob.ar).
+      en: Entry is free. For questions about the campsite, the park office in General Acha is open Monday to Friday, 7:30 to 15:30 (tel. 02952-416213, lihuecalel@apn.gob.ar).
+      checked: '2026-12-24'
       url: https://www.argentina.gob.ar/interior/ambiente/parquesnacionales/lihuecalel
   photos:
     - Parque Nacional Lihué Calel.jpg
@@ -235,11 +236,10 @@
   sources:
     - title: Parque Nacional Lihué Calel (Parques Nacionales)
       url: https://www.argentina.gob.ar/interior/ambiente/parquesnacionales/lihuecalel
-    - title: Lihué Calel (InterPatagonia)
+    - title: Lihué Calel National Park (InterPatagonia)
       url: https://www.interpatagonia.com/santarosa/lihuel-calel-national-park.html
-    - title: 'Wikipedia: Parque nacional Lihué Calel'
-      url: https://es.wikipedia.org/wiki/Parque_nacional_Lihu%C3%A9_Calel
-  draft: true
+    - title: Parque Nacional Lihué Calel (Welcome Argentina)
+      url: https://www.welcomeargentina.com/santarosa/parque-nacional-lihuel-calel.html
 - id: chacharramendi
   name:
     es: Chacharramendi
@@ -316,7 +316,6 @@
   access: paved
   car: no
   wikipedia: Realicó
-  draft: true
 - id: casa-de-piedra
   name:
     es: Casa de Piedra
@@ -329,4 +328,3 @@
   access: paved
   car: no
   wikipedia: Casa de Piedra (La Pampa)
-  draft: true
