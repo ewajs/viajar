@@ -14,14 +14,19 @@ Branch from `main` (`feat/`, `fix/`, `docs/`, `data/`, `chore/`), conventional c
 purpose per pull request. `npm run check` must pass, and UI changes are tried in a browser at
 390×844 and on desktop. A change that makes a doc wrong fixes the doc.
 
-| Command               | Does                                                            |
-| --------------------- | --------------------------------------------------------------- |
-| `npm run dev`         | Dev server at `/viajar/`; append `-- --host` to try a phone     |
-| `npm run check`       | Format, lint, types, catalogue and unit tests: what CI runs     |
-| `npm run data`        | Checks `data/` and compiles it into `public/data/`              |
-| `npm run data:photos` | Fetches the photos the catalogue names, with author and licence |
-| `npm run e2e`         | Builds, then the browser tests on two phones and a desktop      |
-| `npm run icons`       | Redraws the icon                                                |
+| Command                   | Does                                                            |
+| ------------------------- | --------------------------------------------------------------- |
+| `npm run dev`             | Dev server at `/viajar/`; append `-- --host` to try a phone     |
+| `npm run check`           | Format, lint, types, catalogue and unit tests: what CI runs     |
+| `npm run data`            | Checks `data/` and compiles it into `public/data/`              |
+| `npm run data:photos`     | Fetches the photos the catalogue names, with author and licence |
+| `npm run data:climate`    | Fetches each place's monthly climate; resumable over days       |
+| `npm run data:popularity` | Fetches each place's Wikipedia page views                       |
+| `npm run e2e`             | Builds, then the browser tests on two phones and a desktop      |
+| `npm run icons`           | Redraws the icon                                                |
+
+The three `data:*` scripts use the network and are run by hand:
+see [the pipelines guide](docs/guides/pipelines.md).
 
 Code, comments and docs are in English. TypeScript is strict, with no `any`; check outside
 data where it enters. A new dependency must remove real complexity: say in the PR what it

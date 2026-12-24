@@ -31,4 +31,5 @@ returns the new state, it is saved, and the views are given it.
 - `data/places/<province>.yaml`: written by hand. The contract is `Place` in
   [`src/core/places.ts`](../src/core/places.ts); [the data guide](guides/data.md) explains it.
 - `data/generated/`: written by scripts and committed, so a build needs no network.
+  [The pipelines guide](guides/pipelines.md) covers photos, climate and popularity.
 - `public/data/`: compiled by `npm run data`, not committed.

@@ -1,0 +1,123 @@
+/**
+ * Everything the app remembers and the only way it changes: `reduce(state, action)`, pure.
+ * Plans are edited with core/planner and arrive here whole, so undo is just the plan before.
+ */
+import { readName, readPlan, readQuery, type SharedTrip } from './share.ts';
+import type { Plan, Trip, TripQuery } from './trip.ts';
+
+export const THEMES = ['argento', 'yerba', 'quebrada'] as const;
+export type Theme = (typeof THEMES)[number];
+export type Mode = 'auto' | 'light' | 'dark';
+
+export interface Settings {
+  readonly theme: Theme;
+  readonly mode: Mode;
+  /** `null` follows the browser. */
+  readonly language: 'es' | 'en' | null;
+}
+
+export interface State {
+  readonly trips: readonly Trip[];
+  /** The trip on screen; `null` shows the list of trips. */
+  readonly current: string | null;
+  readonly settings: Settings;
+}
+
+export const INITIAL: State = {
+  trips: [],
+  current: null,
+  settings: { theme: 'argento', mode: 'auto', language: null },
+};
+
+export type Action =
+  /** `id` and `now` come from the edge: core has no randomness or clock. */
+  | {
+      readonly type: 'add-trip';
+      readonly id: string;
+      readonly now: number;
+      readonly trip: SharedTrip;
+    }
+  | { readonly type: 'open-trip'; readonly id: string | null }
+  | { readonly type: 'delete-trip'; readonly id: string }
+  | { readonly type: 'rename-trip'; readonly id: string; readonly name: string }
+  | { readonly type: 'set-plan'; readonly now: number; readonly plan: Plan }
+  | {
+      readonly type: 'set-query';
+      readonly now: number;
+      readonly query: TripQuery;
+      readonly plan: Plan;
+    }
+  | { readonly type: 'toggle-loved'; readonly place: string }
+  | { readonly type: 'set-settings'; readonly settings: Partial<Settings> };
+
+export const currentTrip = (state: State): Trip | undefined =>
+  state.trips.find((t) => t.id === state.current);
+
+export function reduce(state: State, action: Action): State {
+  const change = (id: string | null, edit: (trip: Trip) => Trip): State => ({
+    ...state,
+    trips: state.trips.map((t) => (t.id === id ? edit(t) : t)),
+  });
+  switch (action.type) {
+    case 'add-trip': {
+      const trip: Trip = { ...action.trip, id: action.id, updated: action.now };
+      return { ...state, trips: [trip, ...state.trips], current: trip.id };
+    }
+    case 'open-trip':
+      return { ...state, current: action.id };
+    case 'delete-trip':
+      return {
+        ...state,
+        trips: state.trips.filter((t) => t.id !== action.id),
+        current: state.current === action.id ? null : state.current,
+      };
+    case 'rename-trip':
+      return change(action.id, (t) => ({ ...t, name: readName(action.name) || t.name }));
+    case 'set-plan':
+      return change(state.current, (t) => ({ ...t, plan: action.plan, updated: action.now }));
+    case 'set-query':
+      return change(state.current, (t) => ({
+        ...t,
+        query: action.query,
+        plan: action.plan,
+        updated: action.now,
+      }));
+    case 'toggle-loved':
+      return change(state.current, (t) => ({
+        ...t,
+        loved: t.loved.includes(action.place)
+          ? t.loved.filter((id) => id !== action.place)
+          : [...t.loved, action.place],
+      }));
+    case 'set-settings':
+      return { ...state, settings: { ...state.settings, ...action.settings } };
+  }
+}
+
+type Raw = Record<string, unknown>;
+const isObject = (x: unknown): x is Raw => typeof x === 'object' && x !== null && !Array.isArray(x);
+
+/** What was saved, keeping every trip that can still be read: one bad trip loses only itself. */
+export function readState(raw: unknown): State {
+  if (!isObject(raw)) return INITIAL;
+  const trips = (Array.isArray(raw.trips) ? (raw.trips as unknown[]) : []).flatMap((t): Trip[] => {
+    if (!isObject(t) || typeof t.id !== 'string') return [];
+    const query = readQuery(t.query);
+    const plan = readPlan(t.plan);
+    if (!query || !plan) return [];
+    const loved = Array.isArray(t.loved) ? t.loved.filter((x) => typeof x === 'string') : [];
+    const updated = typeof t.updated === 'number' ? t.updated : 0;
+    return [{ id: t.id, name: readName(t.name), query, plan, loved, updated }];
+  });
+  const saved = isObject(raw.settings) ? raw.settings : {};
+  const { theme, mode, language } = saved;
+  return {
+    trips,
+    current: trips.some((t) => t.id === raw.current) ? (raw.current as string) : null,
+    settings: {
+      theme: THEMES.find((x) => x === theme) ?? INITIAL.settings.theme,
+      mode: mode === 'light' || mode === 'dark' ? mode : 'auto',
+      language: language === 'es' || language === 'en' ? language : null,
+    },
+  };
+}

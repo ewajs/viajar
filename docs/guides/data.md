@@ -42,7 +42,8 @@ place it leaves from. `car` says whether you need your own.
 ## Photos
 
 File names on Wikimedia Commons, without `File:`, best first, one or two. Landscape, sharp, and
-of the place itself. `npm run data:photos` fetches them with their credits.
+of the place itself. `npm run data:photos` fetches them with their credits, and refuses
+licences we can't use: see [the pipelines guide](pipelines.md).
 
 ## Drafts
 
