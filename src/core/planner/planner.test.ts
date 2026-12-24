@@ -1,4 +1,6 @@
 import { describe, expect, it } from 'vitest';
+import type { Place } from '../places.ts';
+import { createRoadTable } from '../roads.ts';
 import type { Plan, Stop } from '../trip.ts';
 import {
   addStop,
@@ -14,8 +16,9 @@ import {
 import { proposePlans, suggestedBases } from './propose.ts';
 import { daysOf, issuesOf, legsOf, totalsOf } from './read.ts';
 import { splitDrive } from './split.ts';
-import { tripIdeas, wayIdeas } from './suggest.ts';
-import { place, QUERY, WORLD } from './testing.ts';
+import { fillDays, joinIdeas, outingOf, seatDays, tripIdeas, whyNot } from './days.ts';
+import { wayIdeas } from './suggest.ts';
+import { place, QUERY, road, WORLD } from './testing.ts';
 import { fitOf } from './world.ts';
 
 const stop = (id: string, nights: number, more: Partial<Stop> = {}): Stop => ({
@@ -66,12 +69,12 @@ describe('splitDrive', () => {
 describe('reading a plan', () => {
   const trip = plan(
     stop('t2', 1, { overnight: true }),
-    stop('peaks', 4, { trips: ['glacier', 'dome'] }),
+    stop('peaks', 4, { trips: [['glacier'], ['dome']] }),
     stop('t1', 1, { overnight: true }),
   );
   it('gives every day its place, and weekend sights a weekend', () => {
-    const days = daysOf(WORLD, { ...QUERY, start: '2026-01-07' }, trip);
-    expect(days.map((d) => d.trip ?? d.kind)).toEqual([
+    const days = daysOf({ ...QUERY, start: '2026-01-07' }, trip);
+    expect(days.map((d) => d.trip?.join() ?? d.kind)).toEqual([
       'drive',
       'drive',
       'glacier',
@@ -89,10 +92,10 @@ describe('reading a plan', () => {
   });
   it('warns about gravel, closed days and nights that don’t add up', () => {
     expect(kinds(trip)).toEqual(expect.arrayContaining(['trip-gravel', 'nights-under']));
-    const early = plan(stop('peaks', 2, { trips: ['dome'] }));
+    const early = plan(stop('peaks', 2, { trips: [['dome']] }));
     expect(kinds(early)).toContain('closed-day');
     expect(kinds(plan(stop('peaks', 30)))).toContain('nights-over');
-    expect(kinds(plan(stop('peaks', 2, { trips: ['dome', 'glacier'] })))).toContain(
+    expect(kinds(plan(stop('peaks', 2, { trips: [['dome'], ['glacier']] })))).toContain(
       'too-many-trips',
     );
     expect(kinds(plan(stop('island', 2)))).toContain('no-road');
@@ -118,7 +121,7 @@ describe('editing', () => {
   });
   it('keeps a place in one spot only', () => {
     let p = plan(stop('hills', 3), stop('peaks', 3));
-    p = addTrip(p, 0, 'pond');
+    p = addTrip(WORLD, QUERY, p, 0, 'pond');
     p = addVia(p, 1, 'pond');
     expect(p.stops.map((s) => [s.trips, s.via])).toEqual([
       [[], []],
@@ -136,6 +139,76 @@ describe('editing', () => {
   it('makes a base of a bed with more than one night', () => {
     const p = setNights(plan(stop('t1', 1, { overnight: true })), 0, 2);
     expect(shape(p)).toBe('t1');
+  });
+});
+
+describe('days out', () => {
+  // Two lakes and a village around an inn: the lakes are next to each other.
+  const near = (id: string, more: Partial<Place> = {}) =>
+    place(id, { role: 'visit', hours: 2, appeal: { nature: 5 }, ...more });
+  const base = place('inn');
+  const places = [
+    base,
+    near('lake'),
+    near('falls'),
+    near('mine', { hours: 9 }),
+    near('museum', { openDays: [3] }),
+    near('far'),
+    near('tour', { access: 'tour', tour: { from: 'inn', hours: 6 } }),
+  ];
+  const world = {
+    places: new Map(places.map((p) => [p.id, p])),
+    table: createRoadTable([
+      road('inn', 'lake', 1.5),
+      road('lake', 'falls', 0.25),
+      road('inn', 'mine', 1),
+      road('inn', 'museum', 1),
+      road('inn', 'far', 3),
+    ]),
+  };
+  const query = { ...QUERY, origin: 'inn', pace: 'full' } as const;
+  // Four full days from Tuesday 6 January.
+  const inn = stop('inn', 5);
+  const first = '2026-01-06';
+
+  it('says why a place isn’t offered', () => {
+    expect(whyNot(world, query, 'inn', 'lake')).toBeNull();
+    expect(whyNot(world, query, 'inn', 'far')).toBe('far');
+    expect(whyNot(world, { ...query, tripHours: 3.5 }, 'inn', 'far')).toBeNull();
+    // The traveller's kilometres count here too: 270 there and back.
+    expect(whyNot(world, { ...query, maxKm: 200 }, 'inn', 'lake')).toBe('long');
+    expect(whyNot(WORLD, QUERY, 'peaks', 'glacier')).toBe('gravel');
+  });
+  it('joins what’s close together, in the shortest order', () => {
+    const [idea] = joinIdeas(world, query, 'inn', ['falls']);
+    expect(idea?.id).toBe('lake');
+    expect(idea?.extraHours).toBeCloseTo(0);
+    // The mine takes the whole day, and nothing goes with a tour.
+    expect(joinIdeas(world, query, 'inn', ['mine'])).toEqual([]);
+    expect(joinIdeas(world, query, 'inn', ['tour'])).toEqual([]);
+    expect(outingOf(world, query, 'inn', ['lake', 'falls'])?.totalHours).toBeCloseTo(7.5);
+  });
+  it('fills the days, joining, and leaves alone what’s there', () => {
+    const filled = fillDays(world, query, { ...inn, trips: [[], ['mine']] }, first, new Set());
+    expect(filled.trips[1]).toEqual(['mine']);
+    const together = filled.trips.find((day) => day.includes('lake'));
+    expect([...together!].sort()).toEqual(['falls', 'lake']);
+    // Wednesday was taken, so the museum has no day.
+    expect(filled.trips.flat()).not.toContain('museum');
+  });
+  it('seats a day when what it visits is open', () => {
+    const seated = seatDays(world, { ...inn, trips: [['museum'], ['lake']] }, first);
+    expect(seated.trips.findIndex((day) => day.includes('museum'))).toBe(1);
+  });
+  it('adds to the day that’s asked, or to the first free one', () => {
+    let p = plan({ ...inn, trips: [['lake']] });
+    p = addTrip(world, query, p, 0, 'falls', 0);
+    p = addTrip(world, query, p, 0, 'mine');
+    expect(p.stops[0]!.trips.map((day) => day.length)).toEqual([2, 1]);
+    // Fewer nights: what no longer has a day is told, not lost.
+    const short = setNights(p, 0, 2);
+    expect(short.stops[0]!.trips.flat()).toHaveLength(3);
+    expect(issuesOf(world, query, short).map((i) => i.kind)).toContain('too-many-trips');
   });
 });
 
@@ -169,7 +242,11 @@ describe('proposePlans', () => {
     const first = (loved: string[]) => proposePlans(WORLD, one, loved)[0]!.plan;
     expect(first([]).stops.some((s) => s.id === 'hills' && !s.overnight)).toBe(false);
     expect(first(['hills']).stops.some((s) => s.id === 'hills' && !s.overnight)).toBe(true);
-    expect(first(['pond']).stops.flatMap((s) => s.trips)).toContain('pond');
+    expect(
+      first(['pond'])
+        .stops.flatMap((s) => s.trips)
+        .flat(),
+    ).toContain('pond');
   });
   it('has nothing to propose without days', () => {
     expect(proposePlans(WORLD, { ...QUERY, end: QUERY.start })).toEqual([]);

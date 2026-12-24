@@ -253,6 +253,17 @@ export class SetupView extends ViajarElement {
                 </button>`
           }
         </div>
+        ${
+          this.edit
+            ? nothing
+            : html`<button
+                class="button quiet wide"
+                ?disabled=${problem !== null}
+                @click=${() => this.ctx.fromScratch(draft)}
+              >
+                ${t({ es: 'Prefiero armarlo yo', en: 'I’d rather build it myself' })}
+              </button>`
+        }
       </footer>
     `;
   }
@@ -481,6 +492,25 @@ export class SetupView extends ViajarElement {
               </button>`,
           )}
         </div>
+      </div>
+      <div class="group">
+        <label>
+          <span class="row"
+            ><span class="grow"
+              >${t({ es: 'Para una excursión, como mucho', en: 'For a day trip, at most' })}</span
+            ><span class="value">${hours(draft.tripHours)}</span
+            ><span class="small muted">${t({ es: 'de ida', en: 'each way' })}</span></span
+          >
+          <input
+            type="range"
+            min="0.5"
+            max="5"
+            step="0.5"
+            .value=${String(draft.tripHours)}
+            @input=${(e: Event) =>
+              this.#set({ tripHours: Number((e.target as HTMLInputElement).value) })}
+          />
+        </label>
       </div>
       ${
         this.more || draft.maxKm !== null

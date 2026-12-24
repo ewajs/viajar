@@ -1,7 +1,8 @@
 /** Changing a plan. Every function returns a new one. */
-import { nightsBetween } from '../dates.ts';
+import { addDays, nightsBetween } from '../dates.ts';
 import type { Plan, Stop, TripQuery } from '../trip.ts';
-import { fullDays } from './read.ts';
+import { fullDays, seatDays, shortestDay, squeezeDays, trimmed } from './days.ts';
+import { issuesOf } from './read.ts';
 import { splitDrive } from './split.ts';
 import { bestPosition } from './suggest.ts';
 import { drive, fitOf, placeOf, type World } from './world.ts';
@@ -52,9 +53,10 @@ export function shareNights(world: World, query: TripQuery, plan: Plan): Plan {
   const stops = plan.stops.map((s) => ({ ...s }));
   const bases = stops.filter((s) => !s.overnight);
   if (!bases.length) return plan;
+  const outs = (s: Stop) => s.trips.filter((day) => day.length).length;
   const wanted = (s: Stop) => {
     const place = placeOf(world, s.id);
-    return (place.nights ?? 1) + s.trips.length * 0.6 + fitOf(place, query).score * 1.5;
+    return (place.nights ?? 1) + outs(s) * 0.6 + fitOf(place, query).score * 1.5;
   };
   let left = nightsBetween(query.start, query.end) - stops.reduce((sum, s) => sum + s.nights, 0);
   const pick = (list: typeof bases, value: (s: Stop) => number) =>
@@ -63,28 +65,55 @@ export function shareNights(world: World, query: TripQuery, plan: Plan): Plan {
   for (; left < 0; left++) {
     const spare = bases.filter((s) => s.nights > 1);
     if (!spare.length) break;
-    pick(spare, (s) => (fullDays(s) > s.trips.length ? 10 : 0) + s.nights / wanted(s)).nights--;
+    pick(spare, (s) => (fullDays(s) > outs(s) ? 10 : 0) + s.nights / wanted(s)).nights--;
   }
-  return { ...plan, stops };
+  return { ...plan, stops: stops.map(squeezeDays) };
 }
+
+/** Takes nights from the other stops when there are too many; leaves any that are left over. */
+export const makeRoom = (world: World, query: TripQuery, plan: Plan): Plan =>
+  plan.stops.reduce((sum, s) => sum + s.nights, 0) > nightsBetween(query.start, query.end)
+    ? shareNights(world, query, plan)
+    : plan;
 
 /** Drops the day trips that no longer have a day, the weakest first. */
 export function trimTrips(world: World, query: TripQuery, plan: Plan): Plan {
-  const score = (id: string) => fitOf(placeOf(world, id), query).score;
+  const score = (day: readonly string[]) =>
+    Math.max(...day.map((id) => fitOf(placeOf(world, id), query).score));
   return {
     ...plan,
     stops: plan.stops.map((stop) => {
-      const keep = new Set(
-        [...stop.trips].sort((x, y) => score(y) - score(x)).slice(0, fullDays(stop)),
-      );
-      return { ...stop, trips: stop.trips.filter((id) => keep.has(id)) };
+      const count = fullDays(stop);
+      const squeezed = squeezeDays(stop);
+      if (squeezed.trips.length <= count) return squeezed;
+      const keep = new Set([...squeezed.trips].sort((x, y) => score(y) - score(x)).slice(0, count));
+      return { ...stop, trips: squeezed.trips.filter((day) => keep.has(day)) };
     }),
   };
 }
 
+/** Moves days out to when what they visit is open, at the stops where something isn't. */
+function reseat(world: World, query: TripQuery, plan: Plan): Plan {
+  const shut = new Set(
+    issuesOf(world, query, plan).flatMap((i) => (i.kind === 'closed-day' ? [i.place] : [])),
+  );
+  if (!shut.size) return plan;
+  let date = query.start;
+  const stops = plan.stops.map((stop) => {
+    const first = addDays(date, 1);
+    date = addDays(date, stop.nights);
+    return stop.trips.flat().some((id) => shut.has(id)) ? seatDays(world, stop, first) : stop;
+  });
+  return { ...plan, stops };
+}
+
 /** Makes a plan hold: beds where drives are too long, as many nights as the dates give. */
 export const fixPlan = (world: World, query: TripQuery, plan: Plan): Plan =>
-  trimTrips(world, query, shareNights(world, query, resplit(world, query, plan)));
+  reseat(
+    world,
+    query,
+    trimTrips(world, query, shareNights(world, query, resplit(world, query, plan))),
+  );
 
 export function addStop(world: World, query: TripQuery, plan: Plan, id: string): Plan {
   if (plan.stops.some((s) => s.id === id && !s.overnight)) return plan;
@@ -100,7 +129,11 @@ function forget(plan: Plan, id: string): Plan {
   const without = (list: readonly string[]) => list.filter((x) => x !== id);
   return {
     homeVia: without(plan.homeVia),
-    stops: plan.stops.map((s) => ({ ...s, trips: without(s.trips), via: without(s.via) })),
+    stops: plan.stops.map((s) => ({
+      ...s,
+      trips: trimmed(s.trips.map(without)),
+      via: without(s.via),
+    })),
   };
 }
 
@@ -148,12 +181,34 @@ export const setOvernight = (plan: Plan, index: number, overnight: boolean): Pla
 /** More than one night makes it a base. */
 export function setNights(plan: Plan, index: number, nights: number): Plan {
   const next = Math.max(1, Math.min(60, Math.round(nights)));
-  const changed = withStop(plan, index, (s) => ({ ...s, nights: next }));
+  const changed = withStop(plan, index, (s) => squeezeDays({ ...s, nights: next }));
   return next > 1 ? setOvernight(changed, index, false) : changed;
 }
 
-export const addTrip = (plan: Plan, index: number, id: string): Plan =>
-  withStop(forget(plan, id), index, (s) => ({ ...s, trips: [...s.trips, id] }));
+/**
+ * Visits a place on a day at a stop, along with what that day already has, in the shortest
+ * order; or, when no day is said, on the first free one.
+ */
+export function addTrip(
+  world: World,
+  query: TripQuery,
+  plan: Plan,
+  index: number,
+  id: string,
+  day?: number,
+): Plan {
+  return withStop(forget(plan, id), index, (stop) => {
+    const count = fullDays(stop);
+    const free = Array.from({ length: count }, (_, d) => d).find((d) => !stop.trips[d]?.length);
+    const at = day ?? free ?? Math.max(count, stop.trips.length);
+    const trips = Array.from(
+      { length: Math.max(at + 1, stop.trips.length) },
+      (_, d) => stop.trips[d] ?? [],
+    );
+    trips[at] = shortestDay(world, query, stop.id, [...trips[at]!, id]);
+    return { ...stop, trips };
+  });
+}
 
 /** Takes a place out of wherever it's visited, on a day trip or on the way. */
 export const removeVisit = (plan: Plan, id: string): Plan => forget(plan, id);

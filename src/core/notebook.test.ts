@@ -6,7 +6,7 @@ import type { Plan } from './trip.ts';
 const plan: Plan = {
   stops: [
     { id: 't2', nights: 1, trips: [], via: [], overnight: true },
-    { id: 'hills', nights: 3, trips: ['pond'], via: [] },
+    { id: 'hills', nights: 3, trips: [['pond']], via: [] },
     { id: 't2', nights: 1, trips: [], via: [], overnight: true },
   ],
   homeVia: [],

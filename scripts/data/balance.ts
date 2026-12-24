@@ -65,6 +65,7 @@ for (const [traveller, interests] of Object.entries(TRAVELLERS)) {
           regions: [],
           maxHours: 8,
           maxKm: null,
+          tripHours: 2.5,
           bases: null,
           gravel: 'avoid',
           pace: 'balanced',

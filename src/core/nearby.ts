@@ -187,7 +187,7 @@ function driveAt(
   today: string,
   chosen?: number,
 ) {
-  const day = daysOf(world, query, plan).find((d) => d.date === today)?.leg;
+  const day = daysOf(query, plan).find((d) => d.date === today)?.leg;
   const on = legsOf(world, query, plan).flatMap((leg, index) => {
     if (leg.noRoad) return [];
     const line = measureLine(lineOf(world, query, leg));

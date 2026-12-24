@@ -1,8 +1,18 @@
 /** Reading a plan: its drives, its days, its totals and what's wrong with it. */
 import { addDays, monthOf, nightsBetween, weekdayOf } from '../dates.ts';
 import type { Route } from '../providers.ts';
-import type { Plan, Stop, TripQuery } from '../trip.ts';
-import { drive, openInMonth, placeOf, tooLong, tooRough, tripMonth, type World } from './world.ts';
+import type { DayTrip, Plan, TripQuery } from '../trip.ts';
+import { DAY_OUT_HOURS, fullDays, outingOf } from './days.ts';
+import {
+  drive,
+  openInMonth,
+  placeOf,
+  tooLong,
+  tooRough,
+  tripMonth,
+  visitHours,
+  type World,
+} from './world.ts';
 
 export interface Leg extends Route {
   readonly from: string;
@@ -40,77 +50,31 @@ export function legsOf(world: World, query: TripQuery, plan: Plan): Leg[] {
   });
 }
 
-/** A day trip there and back, or a tour from its base. */
-export interface Outing {
-  /** At the wheel. */
-  readonly driveHours: number;
-  readonly km: number;
-  readonly unpavedKm: number;
-  /** All of it, the visit or the tour included. */
-  readonly totalHours: number;
-}
-
-/** What a day trip takes; `null` when there's no road. */
-export function outingOf(world: World, query: TripQuery, base: string, id: string): Outing | null {
-  const place = placeOf(world, id);
-  const there = drive(world, query, [base, id]);
-  if (!there) return null;
-  const driveHours = there.hours * 2;
-  return {
-    driveHours,
-    km: there.km * 2,
-    unpavedKm: there.unpavedKm * 2,
-    totalHours: driveHours + (place.tour?.hours ?? place.hours ?? 4),
-  };
-}
-
 export interface Day {
   readonly date: string;
   readonly kind: 'drive' | 'trip' | 'free';
   /** For `drive`: which of {@link legsOf}. */
   readonly leg?: number;
-  /** For `trip`: where to. */
-  readonly trip?: string;
+  /** For `trip`: what it visits, in order. */
+  readonly trip?: DayTrip;
   /** Where the night is spent; `null` on the way home. */
   readonly sleep: string | null;
   /** The stop the day belongs to; `null` on the way home. */
   readonly stop: number | null;
 }
 
-/** Days at a stop without a drive to it. */
-export const fullDays = (stop: Stop): number => Math.max(0, stop.nights - 1);
-
-/** The places a stop's day trips fall on, one per full day; `null` for a free day. */
-function tripsByDay(world: World, stop: Stop, firstFullDay: string): (string | null)[] {
-  const slots: (string | null)[] = Array.from({ length: fullDays(stop) }, () => null);
-  const flexible: string[] = [];
-  // Places that don't open every day choose first.
-  for (const id of stop.trips) {
-    const open = placeOf(world, id).openDays;
-    const slot = open
-      ? slots.findIndex((s, i) => s === null && open.includes(weekdayOf(addDays(firstFullDay, i))))
-      : -1;
-    if (slot >= 0) slots[slot] = id;
-    else flexible.push(id);
-  }
-  for (const id of flexible) {
-    const slot = slots.indexOf(null);
-    if (slot >= 0) slots[slot] = id;
-  }
-  return slots;
-}
-
 /** The trip day by day. */
-export function daysOf(world: World, query: TripQuery, plan: Plan): Day[] {
+export function daysOf(query: TripQuery, plan: Plan): Day[] {
   if (!plan.stops.length) return [];
   const days: Day[] = [];
   let date = query.start;
   plan.stops.forEach((stop, i) => {
     days.push({ date, kind: 'drive', leg: i, sleep: stop.id, stop: i });
     date = addDays(date, 1);
-    for (const trip of tripsByDay(world, stop, date)) {
+    for (let d = 0; d < fullDays(stop); d++) {
+      const trip = stop.trips[d];
       days.push(
-        trip
+        trip?.length
           ? { date, kind: 'trip', trip, sleep: stop.id, stop: i }
           : { date, kind: 'free', sleep: stop.id, stop: i },
       );
@@ -142,7 +106,7 @@ export interface Totals {
 export function totalsOf(world: World, query: TripQuery, plan: Plan): Totals {
   const legs = legsOf(world, query, plan);
   const outings = plan.stops.flatMap((s) =>
-    s.trips.map((id) => outingOf(world, query, s.id, id)).filter((o) => o !== null),
+    s.trips.map((day) => outingOf(world, query, s.id, day)).filter((o) => o !== null),
   );
   const sum = <T>(list: readonly T[], of: (item: T) => number) =>
     list.reduce((total, item) => total + of(item), 0);
@@ -169,6 +133,8 @@ export type Issue = { readonly level: 'bad' | 'warn' | 'info' } & (
   | { readonly kind: 'too-many-trips'; readonly stop: number; readonly extra: number }
   | { readonly kind: 'closed-day'; readonly place: string; readonly date: string }
   | { readonly kind: 'closed-month'; readonly place: string }
+  /** A day out that's too much: more driving than asked for, or longer than the light. */
+  | { readonly kind: 'long-trip'; readonly date: string; readonly hours: number }
   | { readonly kind: 'trip-gravel'; readonly place: string; readonly km: number }
   | { readonly kind: 'book-ahead'; readonly places: readonly string[] }
 );
@@ -183,7 +149,7 @@ export function issuesOf(world: World, query: TripQuery, plan: Plan): Issue[] {
     if (leg.noRoad) issues.push({ level: 'bad', kind: 'no-road', leg });
     else if (leg.over) issues.push({ level: 'bad', kind: 'too-long', leg });
     else {
-      const visits = leg.via.reduce((h, id) => h + (placeOf(world, id).hours ?? 2), 0);
+      const visits = leg.via.reduce((h, id) => h + visitHours(placeOf(world, id)), 0);
       if (visits && leg.hours + visits > LONG_DAY)
         issues.push({ level: 'warn', kind: 'long-day', leg });
     }
@@ -195,21 +161,26 @@ export function issuesOf(world: World, query: TripQuery, plan: Plan): Issue[] {
     if (nights < 0) issues.push({ level: 'warn', kind: 'nights-under', nights: -nights });
   }
   plan.stops.forEach((stop, i) => {
-    const extra = stop.trips.length - fullDays(stop);
+    const extra = stop.trips.filter((day, d) => day.length && d >= fullDays(stop)).length;
     if (extra > 0) issues.push({ level: 'warn', kind: 'too-many-trips', stop: i, extra });
-    for (const id of stop.trips) {
-      const outing = outingOf(world, query, stop.id, id);
-      if (outing && tooRough({ ...outing, hours: 0, unpavedKm: outing.unpavedKm / 2 }, query))
-        issues.push({ level: 'warn', kind: 'trip-gravel', place: id, km: outing.unpavedKm / 2 });
+    for (const id of stop.trips.flat()) {
+      const there = drive(world, query, [stop.id, id]);
+      if (there && tooRough(there, query))
+        issues.push({ level: 'warn', kind: 'trip-gravel', place: id, km: there.unpavedKm });
     }
   });
-  for (const day of daysOf(world, query, plan)) {
-    if (!day.trip) continue;
-    const place = placeOf(world, day.trip);
-    if (!openInMonth(place, monthOf(day.date)))
-      issues.push({ level: 'warn', kind: 'closed-month', place: place.id });
-    else if (place.openDays && !place.openDays.includes(weekdayOf(day.date)))
-      issues.push({ level: 'warn', kind: 'closed-day', place: place.id, date: day.date });
+  for (const day of daysOf(query, plan)) {
+    if (!day.trip || !day.sleep) continue;
+    const outing = outingOf(world, query, day.sleep, day.trip);
+    if (outing && (outing.totalHours > DAY_OUT_HOURS || outing.driveHours > query.maxHours + 0.01))
+      issues.push({ level: 'warn', kind: 'long-trip', date: day.date, hours: outing.totalHours });
+    for (const id of day.trip) {
+      const place = placeOf(world, id);
+      if (!openInMonth(place, monthOf(day.date)))
+        issues.push({ level: 'warn', kind: 'closed-month', place: id });
+      else if (place.openDays && !place.openDays.includes(weekdayOf(day.date)))
+        issues.push({ level: 'warn', kind: 'closed-day', place: id, date: day.date });
+    }
   }
   const month = tripMonth(query);
   const full = plan.stops.filter((s) => {

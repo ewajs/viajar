@@ -25,6 +25,8 @@ export interface TripQuery {
   /** The longest drive in a day, in hours; and in km, when that matters too. */
   readonly maxHours: number;
   readonly maxKm: number | null;
+  /** How far a day trip may go, in hours one way. */
+  readonly tripHours: number;
   /** How many places to stay in; `null` lets the planner decide. */
   readonly bases: number | null;
   readonly gravel: GravelTolerance;
@@ -33,11 +35,14 @@ export interface TripQuery {
   readonly interests: Readonly<Partial<Record<Interest, Weight>>>;
 }
 
+/** The places one day visits, in order; none on a free day. */
+export type DayTrip = readonly string[];
+
 export interface Stop {
   readonly id: string;
   readonly nights: number;
-  /** Day trips from here, in order. */
-  readonly trips: readonly string[];
+  /** What each full day here is for, the first being the day after arriving. */
+  readonly trips: readonly DayTrip[];
   /** Places visited on the way here. */
   readonly via: readonly string[];
   /** Only a bed on the way: the planner may move it. */

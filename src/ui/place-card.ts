@@ -1,18 +1,13 @@
 import { css, html, nothing } from 'lit';
 import { customElement, property, state } from 'lit/decorators.js';
-import {
-  addStop,
-  addTrip,
-  addVia,
-  removeStop,
-  removeVisit,
-  shareNights,
-} from '../core/planner/edit.ts';
+import { addTrip, addVia, removeStop, removeVisit } from '../core/planner/edit.ts';
 import { daysOf, legsOf } from '../core/planner/read.ts';
-import { tripIdeas, wayIdeas } from '../core/planner/suggest.ts';
-import { drive, fitOf, tripMonth, usedIn } from '../core/planner/world.ts';
+import { fullDays, joinIdeas, whyNot } from '../core/planner/days.ts';
+import { wayIdeas } from '../core/planner/suggest.ts';
+import { hoursBetween, drive, fitOf, tripMonth, usedIn } from '../core/planner/world.ts';
 import { PROVINCES, type Place } from '../core/places.ts';
 import type { DayForecast } from '../core/providers.ts';
+import type { Stop } from '../core/trip.ts';
 import { language, t } from '../i18n/i18n.ts';
 import { placeIn, shared, ViajarElement } from './base.ts';
 import { count, day, hours, km, monthName, nights } from './format.ts';
@@ -433,8 +428,8 @@ export class PlaceCard extends ViajarElement {
     const trip = ctx.trip;
     const there = new Set(
       trip
-        ? daysOf(ctx.world, trip.query, trip.plan)
-            .filter((d) => d.sleep === place.id || d.trip === place.id)
+        ? daysOf(trip.query, trip.plan)
+            .filter((d) => d.sleep === place.id || d.trip?.includes(place.id))
             .map((d) => d.date)
         : [],
     );
@@ -456,6 +451,48 @@ export class PlaceCard extends ViajarElement {
         >
       </p>
     </div>`;
+  }
+
+  /** A day trip from a base: on a free day, or joined to a day that passes near. */
+  #fromBase(place: Place, index: number, stop: Stop, far: number) {
+    const { ctx } = this;
+    const { plan, query } = ctx.trip!;
+    const base = t(placeIn(ctx, stop.id).name);
+    const used = usedIn(plan);
+    const free = Array.from({ length: fullDays(stop) }, (_, d) => d).some(
+      (d) => !stop.trips[d]?.length,
+    );
+    // The day where it's the least trouble, if it's little.
+    const joins = stop.trips
+      .flatMap((day, d) => {
+        const idea = joinIdeas(ctx.world, query, stop.id, day, used).find((x) => x.id === place.id);
+        return idea ? [{ d, day, extra: idea.extraHours }] : [];
+      })
+      .sort((x, y) => x.extra - y.extra);
+    const near = joins.find((j) => j.extra <= 1 || !free);
+    const add = (day?: number) =>
+      ctx.edit(
+        addTrip(ctx.world, query, plan, index, place.id, day),
+        t({ es: `Sumaste ${t(place.name)}`, en: `Added ${t(place.name)}` }),
+      );
+    return html`${
+      near
+        ? html`<button class="button" @click=${() => add(near.d)}>
+            ${icon('plus')}${t({
+              es: `El mismo día que ${t(placeIn(ctx, near.day[0]!).name)}`,
+              en: `Same day as ${t(placeIn(ctx, near.day[0]!).name)}`,
+            })}
+          </button>`
+        : nothing
+    }
+    ${
+      free || !near
+        ? html`<button class="button" @click=${() => add()}>
+            ${icon('plus')}${t({ es: `Un día desde ${base}`, en: `A day from ${base}` })}
+            <span class="muted small">${hours(far)}</span>
+          </button>`
+        : nothing
+    }`;
   }
 
   #heart(place: Place) {
@@ -529,15 +566,16 @@ export class PlaceCard extends ViajarElement {
         ${heart}
       </div>`;
 
-    // Where it fits: from the bases within a day trip, and on the drives that pass nearby.
+    // From the closest bases, on a free day or along with what goes well with it.
     const bases = plan.stops
       .map((stop, i) => ({
         i,
         stop,
-        idea: tripIdeas(ctx.world, query, stop.id).find((x) => x.id === place.id),
+        far: hoursBetween(ctx.world, query, stop.id, place.id),
+        reason: whyNot(ctx.world, query, stop.id, place.id),
       }))
-      .filter((b) => b.idea && !b.stop.overnight)
-      .sort((x, y) => x.idea!.driveHours - y.idea!.driveHours)
+      .filter((b) => !b.stop.overnight && Number.isFinite(b.far))
+      .sort((x, y) => x.far - y.far)
       .slice(0, 2);
     const ways = legsOf(ctx.world, query, plan)
       .map((leg) => ({
@@ -549,28 +587,12 @@ export class PlaceCard extends ViajarElement {
     return html`<div class="actions">
       ${
         place.role !== 'visit'
-          ? html`<button
-              class="button primary"
-              @click=${() =>
-                ctx.edit(
-                  shareNights(ctx.world, query, addStop(ctx.world, query, plan, place.id)),
-                  added,
-                )}
-            >
+          ? html`<button class="button primary" @click=${() => ctx.addStop(place.id)}>
               ${icon('bed')}${t({ es: 'Quedarme acá', en: 'Stay here' })}
             </button>`
           : nothing
       }
-      ${bases.map(
-        ({ i, stop, idea }) =>
-          html`<button class="button" @click=${() => ctx.edit(addTrip(plan, i, place.id), added)}>
-            ${icon('plus')}${t({
-              es: `Excursión desde ${t(placeIn(ctx, stop.id).name)}`,
-              en: `Day trip from ${t(placeIn(ctx, stop.id).name)}`,
-            })}
-            <span class="muted small">${hours(idea!.driveHours)}</span>
-          </button>`,
-      )}
+      ${bases.filter((b) => !b.reason).map(({ i, stop, far }) => this.#fromBase(place, i, stop, far))}
       ${ways.map(
         ({ leg }) =>
           html`<button
@@ -584,13 +606,31 @@ export class PlaceCard extends ViajarElement {
           </button>`,
       )}
       ${
-        place.role === 'visit' && !bases.length && !ways.length
+        place.role === 'visit' && bases.every((b) => b.reason) && !ways.length
           ? html`<p class="small muted">
-              ${t({
-                es: 'Queda lejos de tus paradas. Guardalo en favoritos y pedí propuestas nuevas: lo vamos a tener en cuenta.',
-                en: 'It’s far from your stops. Add it to your favourites and ask for new plans: we’ll take it into account.',
-              })}
-            </p>`
+                ${
+                  bases[0]
+                    ? t({
+                        es: `Queda a ${hours(bases[0].far)} de ${t(placeIn(ctx, bases[0].stop.id).name)}, tu parada más cercana: no entra como excursión con lo que pediste.`,
+                        en: `It’s ${hours(bases[0].far)} from ${t(placeIn(ctx, bases[0].stop.id).name)}, your closest stop: it doesn’t work as a day trip with what you asked for.`,
+                      })
+                    : t({
+                        es: 'Sumá primero un lugar donde quedarte cerca.',
+                        en: 'Add a place to stay nearby first.',
+                      })
+                }
+              </p>
+              ${
+                bases[0] && bases[0].reason !== 'no-road'
+                  ? html`<button
+                      class="button"
+                      @click=${() =>
+                        ctx.edit(addTrip(ctx.world, query, plan, bases[0]!.i, place.id), added)}
+                    >
+                      ${icon('plus')}${t({ es: 'Sumarlo igual', en: 'Add it anyway' })}
+                    </button>`
+                  : nothing
+              }`
           : nothing
       }
       <div class="chips">${heart}</div>

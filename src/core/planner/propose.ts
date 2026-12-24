@@ -1,11 +1,11 @@
 /** Whole plans from a query: which places to stay in, in what order, for how long. */
-import { nightsBetween } from '../dates.ts';
+import { addDays, nightsBetween } from '../dates.ts';
 import { PROVINCES } from '../places.ts';
 import type { Plan, TripQuery } from '../trip.ts';
-import { EMPTY_PLAN, fixPlan, removeVisit, resplit, shareNights } from './edit.ts';
-import { fullDays, issuesOf, totalsOf } from './read.ts';
+import { fillDays, fullDays, seatDays, tripIdeas, type TripIdea } from './days.ts';
+import { EMPTY_PLAN, fixPlan, resplit, shareNights } from './edit.ts';
+import { totalsOf } from './read.ts';
 import { splitDrive } from './split.ts';
-import { tripIdeas, type TripIdea } from './suggest.ts';
 import {
   drivable,
   drive,
@@ -243,7 +243,7 @@ function pickCandidates(world: World, query: TripQuery, loved: ReadonlySet<strin
 const lovedFirst = (ideas: TripIdea[], loved: ReadonlySet<string>): TripIdea[] =>
   ideas.toSorted((x, y) => Number(loved.has(y.id)) - Number(loved.has(x.id)));
 
-/** Fills the days with the best day trips, leaving some free unless the pace is full. */
+/** Fills the days with the best around, leaving some free unless the pace is full. */
 export function fillTrips(
   world: World,
   query: TripQuery,
@@ -252,25 +252,17 @@ export function fillTrips(
 ): Plan {
   const used = new Set(plan.stops.map((s) => s.id));
   const free = { calm: 2, balanced: 4, full: Infinity }[query.pace];
-  const filled = {
-    ...plan,
-    stops: plan.stops.map((stop) => {
-      if (stop.overnight) return stop;
-      const days = fullDays(stop);
-      const room = days - Math.floor(days / free);
-      const trips = lovedFirst(tripIdeas(world, query, stop.id, used), loved)
-        .filter((t) => loved.has(t.id) || t.fit.score >= 0.4)
-        .slice(0, room)
-        .map((t) => t.id);
-      trips.forEach((id) => used.add(id));
-      return { ...stop, trips };
-    }),
-  };
-  // A place that's closed on every day we'd be near isn't an idea.
-  return issuesOf(world, query, filled).reduce<Plan>(
-    (left, issue) => (issue.kind === 'closed-day' ? removeVisit(left, issue.place) : left),
-    filled,
-  );
+  let date = query.start;
+  const stops = plan.stops.map((stop) => {
+    const first = addDays(date, 1);
+    date = addDays(date, stop.nights);
+    if (stop.overnight) return stop;
+    const days = fullDays(stop);
+    const filled = fillDays(world, query, stop, first, used, loved, days - Math.floor(days / free));
+    filled.trips.flat().forEach((id) => used.add(id));
+    return seatDays(world, filled, first);
+  });
+  return { ...plan, stops };
 }
 
 function withHighlights(world: World, query: TripQuery, plans: Plan[]): Proposal[] {
@@ -287,7 +279,7 @@ function withHighlights(world: World, query: TripQuery, plans: Plan[]): Proposal
     ['best-fit', least((i) => -fit(plans[i]!))],
     ['least-driving', least((i) => totals[i]!.hours)],
     ['quietest', least((i) => totals[i]!.crowd)],
-    ['most-to-see', least((i) => -plans[i]!.stops.flatMap((s) => s.trips).length)],
+    ['most-to-see', least((i) => -plans[i]!.stops.flatMap((s) => s.trips.flat()).length)],
   ];
   return plans.map((plan, i) => ({
     plan,

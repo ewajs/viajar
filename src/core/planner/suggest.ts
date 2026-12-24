@@ -1,6 +1,7 @@
 /** What could be added or changed, each with what it costs and why it's worth it. */
+import { PROVINCES } from '../places.ts';
 import type { Plan, TripQuery } from '../trip.ts';
-import { legsOf, outingOf, type Leg, type Outing } from './read.ts';
+import { legsOf, type Leg } from './read.ts';
 import {
   drivable,
   drive,
@@ -14,40 +15,6 @@ import {
   type Fit,
   type World,
 } from './world.ts';
-
-/** The longest one-way drive for a day trip, in hours. */
-const DAY_TRIP_HOURS = 2.6;
-/** The longest day out, visit included, in hours. */
-const DAY_OUT_HOURS = 12.5;
-
-export interface TripIdea extends Outing {
-  readonly id: string;
-  readonly fit: Fit;
-}
-
-/** Day trips from a place, best first: how well they fit, less the hours at the wheel. */
-export function tripIdeas(
-  world: World,
-  query: TripQuery,
-  base: string,
-  used: ReadonlySet<string> = new Set(),
-): TripIdea[] {
-  const month = tripMonth(query);
-  const limit = Math.min(DAY_TRIP_HOURS, query.maxHours / 2);
-  const ideas: TripIdea[] = [];
-  for (const place of world.places.values()) {
-    if (place.id === base || used.has(place.id) || place.role === 'stopover') continue;
-    if (place.id === query.origin || !openInMonth(place, month) || !drivable(place, query))
-      continue;
-    const there = drive(world, query, [base, place.id]);
-    if (!there || there.hours > (place.tour ? 0.75 : limit) || tooRough(there, query)) continue;
-    const outing = outingOf(world, query, base, place.id)!;
-    if (outing.totalHours > DAY_OUT_HOURS) continue;
-    ideas.push({ id: place.id, fit: fitOf(place, query), ...outing });
-  }
-  const worth = (i: TripIdea) => i.fit.score - i.driveHours * 0.05;
-  return ideas.sort((x, y) => worth(y) - worth(x));
-}
 
 export interface WayIdea {
   readonly id: string;
@@ -132,13 +99,16 @@ export function swapIdeas(world: World, query: TripQuery, plan: Plan, index: num
 /** Places to stay that would add the most to a plan for the driving they take. */
 export function stopIdeas(world: World, query: TripQuery, plan: Plan): StopIdea[] {
   const used = usedIn(plan);
-  const worth = (i: StopIdea) => i.fit.score - Math.max(0, i.extraHours) * 0.06;
+  // The first one sets where the trip goes: getting there is most of any trip's driving.
+  const hour = plan.stops.some((s) => !s.overnight) ? 0.06 : 0.015;
+  const worth = (i: StopIdea) => i.fit.score - Math.max(0, i.extraHours) * hour;
   return [...world.places.values()]
     .filter(
       (p) =>
         p.role === 'stay' &&
         !used.has(p.id) &&
         p.id !== query.origin &&
+        (!query.regions.length || query.regions.includes(PROVINCES[p.province].region)) &&
         openInMonth(p, tripMonth(query)) &&
         drivable(p, query),
     )
@@ -149,7 +119,7 @@ export function stopIdeas(world: World, query: TripQuery, plan: Plan): StopIdea[
     }))
     .filter((i) => Number.isFinite(i.extraHours))
     .sort((x, y) => worth(y) - worth(x))
-    .slice(0, 4);
+    .slice(0, 6);
 }
 
 /** The drives that break the limits. */

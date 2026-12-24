@@ -3,7 +3,7 @@ import type { LatLng } from '../providers.ts';
 import { sunOn } from '../sky.ts';
 import type { TripQuery } from '../trip.ts';
 import type { Leg } from './read.ts';
-import { placeOf, type World } from './world.ts';
+import { placeOf, visitHours, type World } from './world.ts';
 
 /** A stretch without fuel worth a warning, in km. */
 export const LONG_GAP_KM = 120;
@@ -32,7 +32,7 @@ const nodeOf = (world: World, id: string) => placeOf(world, id).tour?.from ?? id
 
 export function roadDay(world: World, query: TripQuery, leg: Leg, date: string): RoadDay {
   const sunset = sunOn(date, placeOf(world, leg.to).pos)?.set ?? null;
-  const visits = leg.via.reduce((sum, id) => sum + (placeOf(world, id).hours ?? 2), 0);
+  const visits = leg.via.reduce((sum, id) => sum + visitHours(placeOf(world, id)), 0);
   const leaveBy = sunset === null ? null : sunset - leg.hours * (1 + REST) - visits;
   return { leaveBy, sunset, gaps: fuelGaps(world, query, leg) };
 }

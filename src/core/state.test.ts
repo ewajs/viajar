@@ -6,7 +6,7 @@ import { currentTrip, INITIAL, readState, reduce } from './state.ts';
 const trip: SharedTrip = {
   name: 'Sierras',
   query: QUERY,
-  plan: { stops: [{ id: 'hills', nights: 3, trips: ['pond'], via: [] }], homeVia: ['dome'] },
+  plan: { stops: [{ id: 'hills', nights: 3, trips: [['pond']], via: [] }], homeVia: ['dome'] },
   loved: ['pond'],
 };
 const add = (state = INITIAL, id = 'a') => reduce(state, { type: 'add-trip', id, now: 1, trip });
@@ -14,6 +14,18 @@ const add = (state = INITIAL, id = 'a') => reduce(state, { type: 'add-trip', id,
 describe('sharing', () => {
   it('survives the way there', () => {
     expect(unpackTrip(packTrip(trip))).toEqual(trip);
+  });
+  it('reads links and trips from when a day was one place', () => {
+    const old = JSON.stringify({
+      v: 1,
+      ...trip,
+      query: { ...QUERY, tripHours: undefined },
+      plan: { stops: [{ id: 'hills', nights: 3, trips: ['pond'], via: [] }], homeVia: [] },
+    });
+    expect(unpackTrip(old)).toMatchObject({
+      query: { tripHours: 2.5 },
+      plan: { stops: [{ trips: [['pond']] }] },
+    });
   });
   it('refuses what isn’t a trip', () => {
     const bad = (change: object) => unpackTrip(JSON.stringify({ v: 1, ...trip, ...change }));
@@ -25,7 +37,7 @@ describe('sharing', () => {
   });
   it('drops places that no longer exist', () => {
     const kept = keepKnown(trip, (id) => id !== 'pond');
-    expect(kept.plan.stops[0]?.trips).toEqual([]);
+    expect(kept.plan.stops[0]?.trips).toEqual([[]]);
     expect(kept.loved).toEqual([]);
   });
 });

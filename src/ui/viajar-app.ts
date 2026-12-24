@@ -1,8 +1,9 @@
 import { css, html, LitElement, nothing } from 'lit';
 import { customElement, property, query, state } from 'lit/decorators.js';
 import { calendarFile, type CalendarEntry } from '../core/calendar.ts';
-import { addDays, nightsBetween, weekdayOf } from '../core/dates.ts';
-import { EMPTY_PLAN, fixPlan } from '../core/planner/edit.ts';
+import { addDays, monthOf, nightsBetween, weekdayOf } from '../core/dates.ts';
+import { addStop, EMPTY_PLAN, fixPlan, makeRoom } from '../core/planner/edit.ts';
+import { tripIdeas } from '../core/planner/days.ts';
 import { planName, proposePlans, type Proposal } from '../core/planner/propose.ts';
 import { daysOf } from '../core/planner/read.ts';
 import type { World } from '../core/planner/world.ts';
@@ -14,7 +15,7 @@ import type { Plan, Trip, TripQuery } from '../core/trip.ts';
 import { onLanguageChange, t } from '../i18n/i18n.ts';
 import { placeIn, shared, type Context, type Photo, type Screen, type TripTab } from './base.ts';
 import type { BottomSheet, SheetSize } from './bottom-sheet.ts';
-import { count, list, range } from './format.ts';
+import { count, list, monthName, range } from './format.ts';
 import { icon } from './icons.ts';
 import { BASE } from './parts.ts';
 import { googleMapsLink } from './navigation.ts';
@@ -28,6 +29,7 @@ import './bottom-sheet.ts';
 import './budget-view.ts';
 import './itinerary-view.ts';
 import './link-dialog.ts';
+import './days-view.ts';
 import './near-view.ts';
 import './place-card.ts';
 import './places-view.ts';
@@ -44,6 +46,9 @@ const UNDO_MS = 7_000;
 
 /** From this width, in px, the panel sits beside the map instead of over it (as in the CSS). */
 const WIDE = 840;
+
+/** Screens with a button at the bottom, which a notice mustn't cover. */
+const FOOTED: readonly Screen['name'][] = ['setup', 'proposals', 'explore', 'days'];
 
 interface Toast {
   readonly text: string;
@@ -227,6 +232,7 @@ export class ViajarApp extends LitElement {
         flex-direction: column;
       }
       .under > proposals-view,
+      .under > days-view,
       .under > setup-view,
       .under > places-view {
         flex: 1;
@@ -258,6 +264,11 @@ export class ViajarApp extends LitElement {
         color: var(--color-bg);
         box-shadow: var(--shadow);
         animation: rise var(--dur) var(--ease);
+      }
+      @media (max-width: 839.98px) {
+        .toast.above {
+          bottom: calc(84px + env(safe-area-inset-bottom));
+        }
       }
       .toast .button {
         border: 0;
@@ -356,7 +367,8 @@ export class ViajarApp extends LitElement {
     // A link opened while the app is open changes the hash and carries no entry.
     if (!entry) return;
     const lost =
-      (entry.screen.name === 'trip' || editing(entry.screen)) && !currentTrip(this.state);
+      (['trip', 'days'].includes(entry.screen.name) || editing(entry.screen)) &&
+      !currentTrip(this.state);
     const closing = this.place !== null && entry.place === null;
     this.screen = lost ? { name: 'trips' } : entry.screen;
     this.place = entry.place;
@@ -419,6 +431,8 @@ export class ViajarApp extends LitElement {
       showPlace: (id) => this.#show(id),
       propose: (query, edit) => void this.#propose(query, edit),
       startTrip: () => this.#go({ name: 'setup', edit: false, query: this.#newQuery() }),
+      addStop: (id) => this.#addStop(id),
+      fromScratch: (query) => this.#fromScratch(query),
       addTrip: (shared) => this.#add(shared),
       share: (shared) => void this.shareDialog.open(shared),
       toast: (text) => this.notify(text),
@@ -439,6 +453,25 @@ export class ViajarApp extends LitElement {
       if (currentTrip(this.state)?.id === before.id)
         this.#dispatch({ type: 'set-plan', now: Date.now(), plan: before.plan });
     });
+  }
+
+  /** A new place to stay, then straight on to what to do from there. */
+  #addStop(id: string) {
+    const trip = currentTrip(this.state);
+    if (!trip) return;
+    const { query } = trip;
+    const plan = makeRoom(this.world, query, addStop(this.world, query, trip.plan, id));
+    const name = t(this.world.places.get(id)!.name);
+    this.#edit(plan, t({ es: `Sumaste ${name}`, en: `Added ${name}` }));
+    const stop = plan.stops.findIndex((s) => s.id === id && !s.overnight);
+    this.#go(stop >= 0 ? { name: 'days', stop, day: 0 } : { name: 'trip', tab: 'plan' });
+  }
+
+  #fromScratch(query: TripQuery) {
+    const month = monthName(monthOf(query.start));
+    const name = t({ es: `Viaje de ${month}`, en: `${month} trip` });
+    this.#add({ name, query, plan: EMPTY_PLAN, loved: this.state.wishlist });
+    this.#dispatch({ type: 'clear-wishlist' });
   }
 
   #add(trip: SharedTrip) {
@@ -500,6 +533,7 @@ export class ViajarApp extends LitElement {
         regions: [],
         maxHours: 8,
         maxKm: null,
+        tripHours: 2.5,
         bases: null,
         gravel: 'avoid',
         pace: 'balanced',
@@ -588,7 +622,10 @@ export class ViajarApp extends LitElement {
       </div>
       ${
         this.toast
-          ? html`<div class="toast" role="status">
+          ? html`<div
+              class="toast ${FOOTED.includes(this.screen.name) && !this.place ? 'above' : ''}"
+              role="status"
+            >
               ${this.toast.text}
               ${
                 this.toast.undo
@@ -664,15 +701,20 @@ export class ViajarApp extends LitElement {
         <span class="title"
           ><b
             >${
-              screen.name === 'near'
-                ? t({ es: 'Cerca mío', en: 'Near me' })
-                : screen.name === 'explore'
-                  ? t({ es: 'Explorar', en: 'Explore' })
-                  : screen.name === 'proposals'
-                    ? t({ es: 'Propuestas', en: 'Plans' })
-                    : editing(screen)
-                      ? t({ es: 'Cambiar el pedido', en: 'Change the request' })
-                      : t({ es: 'Nuevo viaje', en: 'New trip' })
+              screen.name === 'days' && trip?.plan.stops[screen.stop]
+                ? t({
+                    es: `Días en ${t(placeIn(ctx, trip.plan.stops[screen.stop]!.id).name)}`,
+                    en: `Days in ${t(placeIn(ctx, trip.plan.stops[screen.stop]!.id).name)}`,
+                  })
+                : screen.name === 'near'
+                  ? t({ es: 'Cerca mío', en: 'Near me' })
+                  : screen.name === 'explore'
+                    ? t({ es: 'Explorar', en: 'Explore' })
+                    : screen.name === 'proposals'
+                      ? t({ es: 'Propuestas', en: 'Plans' })
+                      : editing(screen)
+                        ? t({ es: 'Cambiar el pedido', en: 'Change the request' })
+                        : t({ es: 'Nuevo viaje', en: 'New trip' })
             }</b
           ></span
         >${settings}
@@ -739,6 +781,12 @@ export class ViajarApp extends LitElement {
           ${icon('check')}${t({ es: 'Elegir este viaje', en: 'Choose this trip' })}
         </button>
       </div>`;
+    if (screen.name === 'days')
+      return html`<div slot="foot" class="foot">
+        <button class="button primary wide" @click=${() => this.#go({ name: 'trip', tab: 'plan' })}>
+          ${icon('check')}${t({ es: 'Listo', en: 'Done' })}
+        </button>
+      </div>`;
     if (screen.name === 'explore' && ctx.loved.length)
       return html`<div slot="foot" class="foot">
         <button class="button primary wide" @click=${() => ctx.startTrip()}>
@@ -783,6 +831,8 @@ export class ViajarApp extends LitElement {
           .ctx=${ctx}
           @places-shown=${(e: CustomEvent<string[]>) => (this.listed = e.detail)}
         ></places-view>`;
+      case 'days':
+        return html`<days-view .ctx=${ctx} .stop=${screen.stop} .day=${screen.day}></days-view>`;
       case 'near':
         return html`<near-view .ctx=${ctx} .at=${this.at} .stations=${this.stations}></near-view>`;
       case 'trip':
@@ -809,8 +859,9 @@ export class ViajarApp extends LitElement {
       entries.push({ start: date, end: until, title: name(stop.id) });
       date = until;
     }
-    for (const d of daysOf(this.world, query, plan))
-      if (d.trip) entries.push({ start: d.date, end: addDays(d.date, 1), title: name(d.trip) });
+    for (const d of daysOf(query, plan))
+      if (d.trip)
+        entries.push({ start: d.date, end: addDays(d.date, 1), title: list(d.trip.map(name)) });
     const file = calendarFile(trip.id, entries, new Date());
     const link = document.createElement('a');
     link.href = URL.createObjectURL(new Blob([file], { type: 'text/calendar' }));
@@ -913,7 +964,15 @@ export class ViajarApp extends LitElement {
       framing = `trip ${trip.id} ${plan.stops.map((s) => s.id).join()}`;
     } else others = (screen.name === 'explore' ? this.listed : null) ?? everything;
     const photos = `${BASE}photos/`;
-    const scene =
+    // The base, its days, and everything within reach of it.
+    const base = screen.name === 'days' && trip ? trip.plan.stops[screen.stop] : undefined;
+    if (base && trip) {
+      ({ query, plan } = trip);
+      others = tripIdeas(world, query, base.id).map((i) => i.id);
+      framing = `days ${base.id}`;
+    }
+    const around = base && [base.id, ...others].map((id) => world.places.get(id)!.pos);
+    const drawn =
       screen.name === 'proposals' && screen.proposals.length > 1
         ? compareScene(
             world,
@@ -924,6 +983,7 @@ export class ViajarApp extends LitElement {
             screen.shown,
           )
         : sceneOf(world, this.photos, photos, query, plan, others);
+    const scene = around ? { ...drawn, frame: around } : drawn;
     const phone = innerWidth < WIDE;
     const height = this.renderRoot.querySelector('.area')?.clientHeight ?? 0;
     const covered = { peek: 118, half: height * 0.52, full: height * 0.52 }[this.size];
