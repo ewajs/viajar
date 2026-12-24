@@ -15,11 +15,11 @@
     es:
       - 'Entrar a la basílica de la Virgen del Valle, monumento histórico nacional desde 1941'
       - 'Caminar la plaza 25 de Mayo, armada entre 1859 y 1869'
-      - 'Recorrer el Museo Arqueológico Adán Quiroga en el complejo Esquiú'
+      - 'Ver en la iglesia de San Francisco el corazón de Fray Mamerto Esquiú'
     en:
       - 'Step into the Virgen del Valle basilica, a national historic monument since 1941'
       - 'Walk Plaza 25 de Mayo, laid out between 1859 and 1869'
-      - 'See the Adán Quiroga Archaeological Museum in the Esquiú complex'
+      - 'See Fray Mamerto Esquiú’s heart in the church of San Francisco'
   tip:
     es: 'Es semiárida y calurosa: en verano las máximas rondan los 34 °C, y en octubre y noviembre sopla fuerte el viento del noreste.'
     en: 'It is semi-arid and hot: summer highs are around 34 °C, and in October and November a strong north-east wind blows.'
@@ -34,7 +34,6 @@
         title: 'Wikipedia: San Fernando del Valle de Catamarca',
         url: 'https://es.wikipedia.org/wiki/San_Fernando_del_Valle_de_Catamarca',
       }
-  draft: true
 
 - id: belen
   name:
@@ -55,13 +54,13 @@
     es:
       - 'Ver tejer y comprar ponchos belichos'
       - 'Visitar el museo arqueológico Cóndor Huasi'
-      - 'Subir al mirador sobre la ciudad'
-      - 'Hacer una escapada a El Shincal, cerca de Londres, a unos 15 km'
+      - 'Subir al monumento a la Virgen de Belén, que es el mirador de la ciudad'
+      - 'Hacer una escapada a El Shincal, cerca de Londres, a unos 20 km'
     en:
       - 'Watch ponchos being woven, and buy one'
       - 'Visit the Cóndor Huasi archaeological museum'
-      - 'Climb to the viewpoint above the town'
-      - 'Make a side trip to El Shincal, near Londres, about 15 km away'
+      - 'Climb to the Virgin of Belén monument, which is the town’s viewpoint'
+      - 'Make a side trip to El Shincal, near Londres, about 20 km away'
   wikipedia: 'Belén (Catamarca)'
   sources:
     - {
@@ -72,7 +71,6 @@
         title: 'Wikipedia: Londres (Catamarca)',
         url: 'https://es.wikipedia.org/wiki/Londres_(Catamarca)',
       }
-  draft: true
 
 - id: fiambala
   name:
@@ -110,7 +108,6 @@
         title: 'Termas de Fiambalá (Todo Jujuy, 2025)',
         url: 'https://www.todojujuy.com/pais/el-maravilloso-lugar-termas-catamarca-que-no-podes-dejar-visitar-n271973',
       }
-  draft: true
 
 - id: ruta-de-los-seismiles
   name:
@@ -125,8 +122,8 @@
   access: paved
   car: needed
   about:
-    es: 'Los 201 km de la ruta 60 entre Fiambalá y el paso de San Francisco: asfalto que sube de unos 1.500 a 4.726 m entre volcanes de más de seis mil metros. El punto del mapa es Cortaderas, en el km 100 y a 3.300 m, donde hay una hostería.'
-    en: 'The 201 km of Route 60 between Fiambalá and the San Francisco pass: tarmac that climbs from about 1,500 to 4,726 m between volcanoes over six thousand metres high. The point on the map is Cortaderas, at km 100 and 3,300 m, where there is an inn.'
+    es: 'Los 201 km de la ruta 60 entre Fiambalá y el paso de San Francisco: asfalto que sube más de 3.000 m hasta los 4.726 m del paso, entre volcanes de más de seis mil metros. El punto del mapa es Cortaderas, en el km 100 y a 3.300 m, donde hay una hostería.'
+    en: 'The 201 km of Route 60 between Fiambalá and the San Francisco pass: tarmac that climbs more than 3,000 m to the pass at 4,726 m, between volcanoes over six thousand metres high. The point on the map is Cortaderas, at km 100 and 3,300 m, where there is an inn.'
   todo:
     es:
       - 'Parar en Cortaderas y decidir si seguís subiendo'
@@ -151,7 +148,6 @@
         title: 'Wikipedia: Paso de San Francisco',
         url: 'https://es.wikipedia.org/wiki/Paso_de_San_Francisco',
       }
-  draft: true
 
 - id: antofagasta-de-la-sierra
   name:
@@ -161,7 +157,7 @@
   pos: [-26.0592, -67.4066]
   tags: [town, desert, mountain, sky]
   nights: 2
-  appeal: { relax: 2, nature: 5, trek: 2, sky: 5 }
+  appeal: { relax: 2, nature: 5, trek: 2, sky: 4 }
   crowd: [2, 2, 1, 2, 1, 1, 2, 1, 1, 2, 1, 1]
   access: gravel
   car: needed
@@ -193,7 +189,6 @@
         title: 'Campo de Piedra Pómez (Cadena 3, 2022)',
         url: 'https://www.cadena3.com/noticia/argentina/un-paraiso-de-roca-blanca-para-descubrir-en-catamarca_330510',
       }
-  draft: true
 
 - id: campo-de-piedra-pomez
   name:
@@ -218,6 +213,11 @@
     en:
       - 'Walk among the white blocks'
       - 'See the Carachi Pampa lake and volcano'
+  notes:
+    - es: 'Una nota de 2022 dice que solo se recorre con guía y 4x4, en una excursión de día completo que empieza en la laguna y el volcán Carachi Pampa. No encontramos una fuente más nueva: preguntá en Antofagasta o en El Peñón.'
+      en: 'A 2022 article says it can only be visited with a guide and a 4x4, on a full-day trip that starts at the Carachi Pampa lake and volcano. We found no newer source: ask in Antofagasta or El Peñón.'
+      checked: '2026-12-24'
+      url: https://www.cadena3.com/noticia/argentina/un-paraiso-de-roca-blanca-para-descubrir-en-catamarca_330510
   photos:
     - 'Campo de Piedra Pómez, Catamarca, Argentina - 5694205525.jpg'
   tip:
@@ -228,7 +228,6 @@
         title: 'Campo de Piedra Pómez (Cadena 3, 2022)',
         url: 'https://www.cadena3.com/noticia/argentina/un-paraiso-de-roca-blanca-para-descubrir-en-catamarca_330510',
       }
-  draft: true
 
 - id: tinogasta
   name: { es: Tinogasta, en: Tinogasta }
@@ -239,7 +238,6 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
-  draft: true
 
 - id: santa-maria-catamarca
   name: { es: Santa María, en: Santa María }
@@ -250,7 +248,6 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
-  draft: true
 
 - id: recreo
   name: { es: Recreo, en: Recreo }
@@ -261,7 +258,6 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
-  draft: true
 
 - id: el-shincal
   name:
@@ -276,20 +272,20 @@
   access: paved
   car: needed
   about:
-    es: 'Centro administrativo inca sobre la ruta 40, a pocos kilómetros de Londres. Se ven la plaza con su plataforma ceremonial, cinco grandes salones, depósitos y un tramo del camino inca.'
-    en: 'An Inca administrative centre on Route 40, a few kilometres from Londres. You can see the plaza with its ceremonial platform, five large halls, storehouses and a stretch of the Inca road.'
+    es: 'Centro administrativo inca a unos 7 km de Londres, con una plaza, una plataforma ceremonial, cinco grandes salones y unos veinte depósitos. Un acueducto de piedra de unos 3 km le traía agua del río Quimivil.'
+    en: 'An Inca administrative centre about 7 km from Londres, with a plaza, a ceremonial platform, five large halls and some twenty storehouses. A stone aqueduct about 3 km long brought it water from the Quimivil river.'
   todo:
     es:
       - 'Subir los nueve escalones de la plataforma ceremonial, el ushnu'
       - 'Caminar entre los salones largos y los depósitos'
-      - 'Pasar por el museo de sitio, que funciona como centro de recepción'
+      - 'Pasar por el museo de sitio, en la entrada'
     en:
       - 'Climb the nine steps of the ceremonial platform, the ushnu'
       - 'Walk among the long halls and the storehouses'
-      - 'Stop at the site museum, which doubles as a reception centre'
+      - 'Stop at the site museum, at the entrance'
   tip:
-    es: 'El sitio ocupa unas 30 hectáreas y casi no tiene sombra: llevá agua y gorra.'
-    en: 'The site covers about 30 hectares and has hardly any shade: bring water and a hat.'
+    es: 'Es un sitio abierto de más de 20 hectáreas: llevá agua y gorra.'
+    en: 'It is an open site of over 20 hectares: bring water and a hat.'
   photos:
     - 'Shincal de Quimivil.jpg'
   sources:
@@ -328,6 +324,11 @@
   tip:
     es: 'No encontramos si el camino está del todo asfaltado ni su estado actual: averigualo antes de salir con auto bajo.'
     en: 'We could not find whether the road is fully paved or its current state: check before setting out in a low car.'
+  notes:
+    - es: 'La cuesta tuvo cortes por obras y por accidentes entre 2025 y 2026, incluido un corte total de una mañana en febrero de 2026. Mirá el estado antes de ir.'
+      en: 'The road had closures for works and accidents between 2025 and 2026, including a full closure for one morning in February 2026. Check its state before going.'
+      checked: '2026-12-24'
+      url: https://www.elancasti.com.ar/cuesta-del-portezuelo-a16240
   sources:
     - {
         title: 'Wikipedia: Cuesta del Portezuelo',
@@ -348,16 +349,16 @@
   access: paved
   car: needed
   about:
-    es: 'Pueblo a 1.250 m al pie de la sierra de Ambato, a 39 km de la capital, cruzado por cinco ríos. Tiene un microclima fresco en verano y es base de caminatas y cabalgatas.'
-    en: 'A village at 1,250 m at the foot of the Ambato hills, 39 km from the capital, crossed by five rivers. It has a cool summer microclimate and is a base for walks and horse rides.'
+    es: 'Pueblo a 1.250 m al pie de la sierra de Ambato, a 39 km de la capital. Tiene un microclima fresco en verano y es base de caminatas y cabalgatas.'
+    en: 'A village at 1,250 m at the foot of the Ambato hills, 39 km from the capital. It has a cool summer microclimate and is a base for walks and horse rides.'
   todo:
     es:
-      - 'Subir al cerro Huayco, con el Cristo Redentor'
-      - 'Pescar trucha en el río Ambato'
+      - 'Subir al cerro Huayco, con el Cristo Redentor de 1966'
+      - 'Pescar en los ríos de la zona'
       - 'Salir a caballo con un baqueano'
     en:
-      - 'Climb Cerro Huayco, with the Christ the Redeemer monument'
-      - 'Fish for trout in the Ambato river'
+      - 'Climb Cerro Huayco, with the Christ the Redeemer monument from 1966'
+      - 'Fish in the local rivers'
       - 'Go out riding with a local guide'
   tip:
     es: 'Algunos ríos crecen con las lluvias de verano: no acampes en sus orillas.'
@@ -382,8 +383,8 @@
   access: gravel
   car: needed
   about:
-    es: 'Aldea de 263 habitantes a unos 3.420 m, a 63 km de Antofagasta de la Sierra y 221 km de Belén. Es el pueblo más cercano al Campo de Piedra Pómez y a la laguna Carachi Pampa.'
-    en: 'A hamlet of 263 people at about 3,420 m, 63 km from Antofagasta de la Sierra and 221 km from Belén. The closest village to the Campo de Piedra Pómez and Carachi Pampa lake.'
+    es: 'Aldea de 263 habitantes en la Puna, a 63 km de Antofagasta de la Sierra y 221 km de Belén. Es el pueblo más cercano al Campo de Piedra Pómez y a la laguna Carachi Pampa.'
+    en: 'A hamlet of 263 people on the Puna, 63 km from Antofagasta de la Sierra and 221 km from Belén. The closest village to the Campo de Piedra Pómez and Carachi Pampa lake.'
   todo:
     es:
       - 'Salir a la excursión al Campo de Piedra Pómez'
@@ -392,8 +393,8 @@
       - 'Take the trip to the Campo de Piedra Pómez'
       - 'Add the Carachi Pampa volcano and lake'
   tip:
-    es: 'Estás a más de 3.400 m: dormí un par de noches en altura antes y no hagas esfuerzo el primer día.'
-    en: 'You are above 3,400 m: spend a couple of nights at altitude first and take it easy on day one.'
+    es: 'Estás en plena Puna, a más de 3.000 m: dormí un par de noches en altura antes y no hagas esfuerzo el primer día.'
+    en: 'You are deep in the Puna, above 3,000 m: spend a couple of nights at altitude first and take it easy on day one.'
   photos:
     - 'El Peñón - panoramio.jpg'
   wikipedia: 'El Peñón (Catamarca)'
@@ -402,4 +403,3 @@
         title: 'Wikipedia: El Peñón (Catamarca)',
         url: 'https://es.wikipedia.org/wiki/El_Pe%C3%B1%C3%B3n_(Catamarca)',
       }
-  draft: true
