@@ -14,7 +14,7 @@
  */
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import type { GravelTolerance, LatLng } from '../../src/core/providers.ts';
-import { createRoadTable, encodeLine, type RoadLeg } from '../../src/core/roads.ts';
+import { createRoadTable, encodeLine, thinMarks, type RoadLeg } from '../../src/core/roads.ts';
 import { readPlaces } from '../data/places.ts';
 import { EXTRA_LEGS } from './extra.ts';
 
@@ -112,9 +112,7 @@ function fuelAlong(points: [number, number][]): number[] {
     }
     metres += length;
   });
-  // In a town there may be ten: only the first and the last matter.
-  const all = [...marks].sort((x, y) => x - y);
-  return all.filter((km, i) => !(km - (all[i - 1] ?? -99) < 8 && (all[i + 1] ?? 1e9) - km < 8));
+  return thinMarks([...marks].sort((x, y) => x - y));
 }
 
 const places = readPlaces().filter((p) => !p.tour);

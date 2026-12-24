@@ -78,6 +78,25 @@ interface Step {
   readonly leg: RoadLeg;
 }
 
+/** Marks closer than this say nothing new, in km. */
+const MARKS_KM = 10;
+
+/**
+ * Leaves out the marks that sit between two others close to each other. No stretch without
+ * marks ever looks longer than it is by more than {@link MARKS_KM}.
+ * @param marks In order.
+ */
+export function thinMarks(marks: readonly number[]): number[] {
+  const kept: number[] = [];
+  marks.forEach((mark, i) => {
+    const before = kept.at(-1);
+    const after = marks[i + 1];
+    if (before !== undefined && after !== undefined && after - before <= MARKS_KM) return;
+    kept.push(mark);
+  });
+  return kept;
+}
+
 /** Travel times over a set of legs, both ways alike. Answers are kept, so asking again is free. */
 export function createRoadTable(legs: readonly RoadLeg[]): TravelTable {
   const near = new Map<string, RoadLeg[]>();
