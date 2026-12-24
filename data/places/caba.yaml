@@ -31,8 +31,9 @@
     - CABA - Avenida 9 de Julio.jpg
   wikipedia: Buenos Aires
   sources:
+    - title: 'Turismo Buenos Aires: Avenida de Mayo'
+      url: https://turismo.buenosaires.gob.ar/es/circuitos-avenida-de-mayo
+    - title: 'Turismo Buenos Aires: Puente de la Mujer'
+      url: https://turismo.buenosaires.gob.ar/es/atractivo/puente-de-la-mujer
     - title: Turismo Buenos Aires
       url: https://turismo.buenosaires.gob.ar/es
-    - title: 'Wikipedia: Buenos Aires'
-      url: https://es.wikipedia.org/wiki/Buenos_Aires
-  draft: true
