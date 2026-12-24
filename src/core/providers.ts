@@ -118,6 +118,8 @@ export interface MapView {
   /** Frames all of the points. */
   fit(points: readonly LatLng[], animate?: boolean): void;
   flyTo(pos: LatLng, zoom?: number): void;
+  /** Zooms in (positive) or out by that many levels: the buttons are the UI's. */
+  zoomBy(delta: number): void;
   setDark(dark: boolean): void;
   destroy(): void;
 }

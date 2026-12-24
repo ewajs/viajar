@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Viajar: the map, on its own</title>
+    <style>
+      html,
+      body,
+      #map {
+        height: 100%;
+        margin: 0;
+      }
+      #panel {
+        position: fixed;
+        left: 8px;
+        top: 8px;
+        z-index: 3;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px;
+        max-width: calc(100% - 16px);
+      }
+      #panel button {
+        min-height: 32px;
+        padding: 0 10px;
+        border: 1px solid var(--color-line);
+        border-radius: var(--radius-small);
+        background: var(--color-surface);
+        color: var(--color-text);
+        font: 600 0.75rem var(--font-ui);
+      }
+      #sheet {
+        position: fixed;
+        z-index: 2;
+        border-radius: var(--radius);
+        background: var(--color-surface);
+        box-shadow: var(--shadow);
+        opacity: 0.92;
+      }
+    </style>
+    <script type="module" src="./map.ts"></script>
+  </head>
+  <body>
+    <div id="map"></div>
+    <div id="panel"></div>
+    <div id="sheet" hidden></div>
+  </body>
+</html>
