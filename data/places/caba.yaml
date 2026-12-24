@@ -1,9 +1,38 @@
 - id: buenos-aires
-  name: { es: Buenos Aires, en: Buenos Aires }
-  role: stopover
-  pos: [-34.6118, -58.4173]
-  tags: [city]
-  appeal: {}
-  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  name:
+    es: Buenos Aires
+    en: Buenos Aires
+  role: stay
+  pos: [-34.6096, -58.3888]
+  tags: [city, culture]
+  nights: 3
+  appeal: { culture: 5, relax: 2, nature: 1, water: 1 }
+  crowd: [2, 2, 3, 3, 3, 2, 3, 2, 3, 3, 3, 3]
   access: paved
   car: no
+  about:
+    es: 'La capital: 48 barrios y unos 3,1 millones de habitantes (censo 2022) a orillas del Río de la Plata. Casi todos los viajes salen de acá, y vale quedarse unos días antes de agarrar la ruta para caminar sus barrios y ver sus teatros y edificios.'
+    en: 'The capital: 48 neighbourhoods and about 3.1 million people (2022 census) on the shore of the Río de la Plata. Almost every trip starts here, and it is worth staying a few days before hitting the road to walk its neighbourhoods and see its theatres and buildings.'
+  todo:
+    es:
+      - Caminar de la Casa Rosada al Congreso por la Avenida de Mayo
+      - Entrar al Teatro Colón
+      - Ir a Caminito, en La Boca
+      - Cruzar el Puente de la Mujer, en Puerto Madero
+    en:
+      - Walk from the Casa Rosada to Congress along Avenida de Mayo
+      - Step inside the Teatro Colón
+      - Go to Caminito, in La Boca
+      - Cross the Puente de la Mujer, in Puerto Madero
+  tip:
+    es: 'En la ciudad el auto estorba: movete en subte, colectivo o a pie, y sacalo recién el día que salís.'
+    en: 'A car is a nuisance in the city: get around by underground, bus or on foot, and only take it out the day you leave.'
+  photos:
+    - CABA - Avenida 9 de Julio.jpg
+  wikipedia: Buenos Aires
+  sources:
+    - title: Turismo Buenos Aires
+      url: https://turismo.buenosaires.gob.ar/es
+    - title: 'Wikipedia: Buenos Aires'
+      url: https://es.wikipedia.org/wiki/Buenos_Aires
+  draft: true
