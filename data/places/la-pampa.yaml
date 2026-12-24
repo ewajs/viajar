@@ -1,5 +1,313 @@
+- id: santa-rosa
+  name:
+    es: Santa Rosa
+    en: Santa Rosa
+  role: stay
+  pos: [-36.6204, -64.2906]
+  tags: [city, culture]
+  nights: 1
+  appeal: { culture: 2, relax: 2, nature: 1 }
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: Capital de La Pampa, con unos 116.000 habitantes (censo 2022), en el cruce de las rutas 5 y 35. Sirve para dormir a mitad de camino y como base para Parque Luro, 35 km al sur.
+    en: The capital of La Pampa, with about 116,000 people (2022 census), where Routes 5 and 35 cross. It works as a night halfway along a long drive and as a base for Parque Luro, 35 km south.
+  todo:
+    es:
+      - Caminar el parque de la laguna Don Tomás al atardecer
+      - Ver el Centro Cívico, de Clorindo Testa
+      - Visitar el museo de historia natural
+    en:
+      - Walk the park around Don Tomás lagoon at sunset
+      - See Clorindo Testa's Centro Cívico
+      - Visit the natural history museum
+  photos:
+    - Santa Rosa y Laguna Santo Tomás.jpg
+    - Santa Rosa, La Pampa Province, Argentina - panoramio (5).jpg
+  wikipedia: Santa Rosa (La Pampa)
+  sources:
+    - title: 'Wikipedia: Santa Rosa (La Pampa)'
+      url: https://es.wikipedia.org/wiki/Santa_Rosa_(La_Pampa)
+  draft: true
+- id: parque-luro
+  name:
+    es: Parque Luro
+    en: Parque Luro
+  role: visit
+  pos: [-36.9016, -64.2842]
+  tags: [forest, wildlife, culture]
+  hours: 4
+  appeal: { nature: 4, wildlife: 4, culture: 3, relax: 3, trek: 1 }
+  crowd: [2, 2, 3, 3, 2, 1, 2, 1, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: Reserva de 7.600 hectáreas de bosque de caldén, 35 km al sur de Santa Rosa por la ruta 35, que a principios del siglo XX fue un coto de caza privado. Quedan el castillo de 1911, hoy museo, y los ciervos colorados que se trajeron en 1909, que braman en marzo y abril.
+    en: A 7,600-hectare reserve of caldén woodland, 35 km south of Santa Rosa on Route 35, which was a private hunting estate in the early 1900s. What remains is the 1911 mansion, now a museum, and the red deer brought over in 1909, which rut in March and April.
+  todo:
+    es:
+      - Visitar el castillo y la sala de carruajes
+      - Caminar entre caldenes
+      - Escuchar la brama de los ciervos, en marzo y abril
+      - 'Buscar aves: hay unas 160 especies'
+    en:
+      - Visit the mansion and the carriage room
+      - Walk among the caldén trees
+      - Listen to the deer rut, in March and April
+      - 'Look for birds: there are about 160 species'
+  photos:
+    - Castillo del "Parque Luro" lugar histórico, por ser el coto de caza, mas grande del mundo, en su época.JPG
+  wikipedia: Reserva natural Parque Luro
+  sources:
+    - title: Reserva Provincial Parque Luro (Argentina.travel)
+      url: https://www.argentina.travel/actividades/reserva-provincial-parque-luro
+    - title: 'Wikipedia: Reserva natural Parque Luro'
+      url: https://es.wikipedia.org/wiki/Reserva_natural_Parque_Luro
+  draft: true
+- id: salinas-grandes-de-hidalgo
+  name:
+    es: Salinas Grandes de Hidalgo
+    en: Salinas Grandes de Hidalgo
+  role: visit
+  pos: [-37.2059, -63.58]
+  tags: [desert, wildlife]
+  hours: 2
+  appeal: { nature: 3, wildlife: 3 }
+  crowd: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: Salina en explotación a unos 15 km de Macachín, con lagunas que se ponen rosadas por la artemia, un crustáceo microscópico que también les da el color a los flamencos que viven ahí. De La Pampa sale más del 40 % de la sal del país.
+    en: A working salt flat about 15 km from Macachín, with lagoons turned pink by brine shrimp, a microscopic crustacean that also gives the resident flamingos their colour. La Pampa produces more than 40% of the salt in the country.
+  todo:
+    es:
+      - Caminar por los sectores permitidos de la salina
+      - Buscar flamencos en las lagunas
+    en:
+      - Walk the parts of the salt flat that are open
+      - Look for flamingos on the lagoons
+  notes:
+    - es: 'La entrada es gratis, pero hay que registrarse al llegar. Como la salina trabaja, el acceso cambia según el día: para ir entre semana, coordiná antes con la fábrica de sal del acceso a Macachín, sobre la ruta provincial 1.'
+      en: 'Entry is free, but you have to register on arrival. Because the flat is being worked, access varies by day: for a weekday visit, arrange it first with the salt factory at the Macachín turn-off, on Provincial Route 1.'
+      checked: 2026-12-24
+      url: https://bairessecreta.com/en/it-looks-like-a-landscape-from-another-planet-but-is-just-a-few-hours-from-buenos-aires-where-is-this-field-of-pink-salt-and-flamingos-and-how-to-visit-it/
+  sources:
+    - title: Salinas Grandes de Hidalgo (Buenos Aires Secreta, 2026)
+      url: https://bairessecreta.com/en/it-looks-like-a-landscape-from-another-planet-but-is-just-a-few-hours-from-buenos-aires-where-is-this-field-of-pink-salt-and-flamingos-and-how-to-visit-it/
+  draft: true
+- id: guatrache
+  name:
+    es: Guatraché
+    en: Guatraché
+  role: stay
+  pos: [-37.667, -63.5378]
+  tags: [town, spa, water, culture]
+  nights: 1
+  appeal: { relax: 3, culture: 3, water: 2, nature: 2 }
+  crowd: [2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+  access: paved
+  car: needed
+  about:
+    es: Pueblo del sudeste pampeano, a 171 km de Santa Rosa, con una laguna protegida a la que se llega por 12 km de asfalto y termas de agua muy salada, que brota a 32 °C desde 240 m de profundidad. Es la base para visitar la colonia menonita Nueva Esperanza.
+    en: A town in the south-east of La Pampa, 171 km from Santa Rosa, with a protected lagoon reached by 12 km of paved road and thermal baths of very salty water that rises at 32 °C from 240 m down. It is the base for visiting the Nueva Esperanza Mennonite colony.
+  todo:
+    es:
+      - Meterse en las termas, que abren en verano
+      - Ir a la laguna de Guatraché
+      - Visitar la colonia menonita
+    en:
+      - Soak in the thermal baths, open in summer
+      - Go out to Guatraché lagoon
+      - Visit the Mennonite colony
+  photos:
+    - Estación Guatraché.JPG
+  wikipedia: Guatraché
+  sources:
+    - title: 'Wikipedia: Guatraché'
+      url: https://es.wikipedia.org/wiki/Guatrach%C3%A9
+  draft: true
+- id: colonia-menonita-nueva-esperanza
+  name:
+    es: Colonia menonita Nueva Esperanza
+    en: Nueva Esperanza Mennonite colony
+  role: visit
+  pos: [-37.5816, -63.8926]
+  tags: [culture]
+  hours: 3
+  appeal: { culture: 4 }
+  crowd: [2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: Colonia de unos 1.500 menonitas, instalada a mediados de los 80 por familias llegadas de México, Paraguay y Bolivia, que viven sin electricidad, autos ni teléfonos. Trabajan el campo, hacen quesos, muebles y silos, y reciben visitas.
+    en: A colony of about 1,500 Mennonites, settled in the mid-1980s by families from Mexico, Paraguay and Bolivia, who live without electricity, cars or phones. They farm, make cheese, furniture and silos, and receive visitors.
+  todo:
+    es:
+      - Recorrer la colonia en una visita guiada
+      - Entrar a una quesería y a una carpintería
+      - Comprar en el almacén de ramos generales
+    en:
+      - Tour the colony on a guided visit
+      - Step into a dairy and a carpentry shop
+      - Shop at the general store
+  tip:
+    es: 'Es el lugar donde vive una comunidad, no un parque temático: pedí permiso antes de sacar fotos.'
+    en: 'This is where a community lives, not a theme park: ask before taking photos.'
+  sources:
+    - title: Colonia menonita en La Pampa (Argentina.travel)
+      url: https://www.argentina.travel/actividades/colonia-menonita-en-la-pampa
+    - title: La Pampa abrió al turismo la colonia menonita (Noticias NQN, 2025)
+      url: https://www.noticiasnqn.com.ar/noticias/2025/04/23/312460-la-pampa-abrio-al-turismo-la-colonia-menonita-nueva-esperanza
+    - title: 'Wikipedia: Guatraché'
+      url: https://es.wikipedia.org/wiki/Guatrach%C3%A9
+  draft: true
+- id: general-acha
+  name:
+    es: General Acha
+    en: General Acha
+  role: stay
+  pos: [-37.3782, -64.6043]
+  tags: [town, water]
+  nights: 1
+  appeal: { relax: 2, water: 2, nature: 2, culture: 1 }
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: Primera capital del territorio de La Pampa, entre 1884 y 1900, y parada casi obligada en el camino de Buenos Aires al Alto Valle y la cordillera. Es la ciudad más cercana al parque Lihué Calel, 120 km al sudoeste.
+    en: The first capital of the La Pampa territory, from 1884 to 1900, and an almost unavoidable stop on the road from Buenos Aires to the Alto Valle and the Andes. It is the nearest town to Lihué Calel park, 120 km to the south-west.
+  todo:
+    es:
+      - Bañarse en la laguna de Utracán, a 16 km por asfalto
+      - Caminar su sendero de 750 m entre salitral, chañares y caldenes
+      - Hacer noche antes de seguir al sur
+    en:
+      - Swim at Utracán lagoon, 16 km away on a paved road
+      - Walk its 750 m trail through salt flat, chañar scrub and caldén trees
+      - Spend the night before driving on south
+  photos:
+    - Paseo Yrigoyen General Acha.jpg
+    - Hotel paris - panoramio.jpg
+  wikipedia: General Acha
+  sources:
+    - title: 'Wikipedia: General Acha'
+      url: https://es.wikipedia.org/wiki/General_Acha
+  draft: true
+- id: lihue-calel
+  name:
+    es: Lihué Calel
+    en: Lihué Calel
+  role: visit
+  pos: [-38.0042, -65.5948]
+  tags: [mountain, trek, wildlife, desert, culture]
+  hours: 5
+  appeal: { nature: 4, trek: 3, wildlife: 3, sky: 3, relax: 3, culture: 2 }
+  crowd: [1, 1, 2, 2, 1, 1, 2, 1, 2, 2, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: Parque nacional de unas 32.500 hectáreas alrededor de unas sierras bajas que cortan la llanura seca del sur pampeano; la más alta llega a 589 m. Las sierras tienen su propio microclima, más húmedo, y hay guanacos, maras y pinturas rupestres.
+    en: A national park of about 32,500 hectares around a group of low hills that break the dry plain of southern La Pampa; the highest reaches 589 m. The hills have their own, wetter microclimate, with guanacos, maras and rock paintings.
+  todo:
+    es:
+      - 'Subir al cerro de la Sociedad Científica desde el camping: unos 45 minutos'
+      - 'Ir al Valle de las Pinturas: 21 km de ripio ida y vuelta y 600 m a pie hasta el alero'
+      - Visitar el casco de la vieja estancia Santa María
+      - Quedarse a dormir en el camping del parque
+    en:
+      - 'Climb Cerro de la Sociedad Científica from the campsite: about 45 minutes'
+      - 'Go to Valle de las Pinturas: a 21 km gravel round trip and 600 m on foot to the rock shelter'
+      - Visit the house of the old Santa María estancia
+      - Stay the night at the park campsite
+  tip:
+    es: 'El pueblo más cercano es Puelches, a 35 km, y General Acha queda a 120: llegá con el tanque lleno, agua y comida.'
+    en: 'The nearest village is Puelches, 35 km away, and General Acha is 120 km off: arrive with a full tank, water and food.'
+  notes:
+    - es: La entrada al parque es gratuita.
+      en: Entry to the park is free.
+      checked: 2026-12-24
+      url: https://www.argentina.gob.ar/interior/ambiente/parquesnacionales/lihuecalel
+  photos:
+    - Parque Nacional Lihué Calel.jpg
+    - Paisaje Parque Nacional Lihué Calel.jpg
+  wikipedia: Parque nacional Lihué Calel
+  sources:
+    - title: Parque Nacional Lihué Calel (Parques Nacionales)
+      url: https://www.argentina.gob.ar/interior/ambiente/parquesnacionales/lihuecalel
+    - title: Lihué Calel (InterPatagonia)
+      url: https://www.interpatagonia.com/santarosa/lihuel-calel-national-park.html
+    - title: 'Wikipedia: Parque nacional Lihué Calel'
+      url: https://es.wikipedia.org/wiki/Parque_nacional_Lihu%C3%A9_Calel
+  draft: true
+- id: chacharramendi
+  name:
+    es: Chacharramendi
+    en: Chacharramendi
+  role: visit
+  pos: [-37.3288, -65.6513]
+  tags: [culture, town]
+  hours: 1
+  appeal: { culture: 3 }
+  crowd: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Paraje de 374 habitantes (censo 2022) casi en el centro de La Pampa, nacido en 1901 alrededor de una pulpería que hoy está restaurada como era a principios del siglo XX. Sus paredes tienen troneras para disparar desde adentro y rejas de hierro: así se defendía de los bandidos.'
+    en: 'A hamlet of 374 people (2022 census) near the centre of La Pampa, born in 1901 around a general store that has been restored to how it looked in the early 1900s. Its walls have loopholes for shooting from inside and iron grilles: that is how it held off bandits.'
+  todo:
+    es:
+      - Entrar a la pulpería, hoy centro cultural
+      - Buscar las troneras en las paredes
+    en:
+      - Step into the old store, now a cultural centre
+      - Look for the loopholes in the walls
+  tip:
+    es: Es una parada corta sobre la ruta 143, a 202 km de Santa Rosa.
+    en: It is a short stop on Route 143, 202 km from Santa Rosa.
+  photos:
+    - Acceso Chacharramendi.jpg
+  wikipedia: Chacharramendi
+  sources:
+    - title: 'Wikipedia: Chacharramendi'
+      url: https://es.wikipedia.org/wiki/Chacharramendi
+  draft: true
+- id: victorica
+  name:
+    es: Victorica
+    en: Victorica
+  role: stay
+  pos: [-36.2165, -65.4371]
+  tags: [town, culture, forest]
+  nights: 1
+  appeal: { culture: 2, relax: 2, nature: 2 }
+  crowd: [1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: El primer pueblo fundado en lo que hoy es La Pampa, en 1882, a 159 km de Santa Rosa. Está en pleno caldenal, el bosque de caldenes del oeste, y en la zona donde Mansilla se encontró con el cacique ranquel Mariano Rosas en 1870.
+    en: The first town founded in what is now La Pampa, in 1882, 159 km from Santa Rosa. It sits in the caldenal, the caldén woodland of the west, and in the area where Mansilla met the Ranquel chief Mariano Rosas in 1870.
+  todo:
+    es:
+      - Ver la plaza Héroes de Cochicó y su obelisco
+      - Pasear por el parque Los Pisaderos
+      - Buscar el monumento a las dinastías ranqueles
+    en:
+      - See Plaza Héroes de Cochicó and its obelisk
+      - Stroll through Los Pisaderos park
+      - Look for the monument to the Ranquel dynasties
+  tip:
+    es: 'La primera semana de febrero es la Fiesta Nacional de la Ganadería: ocho noches en la plaza.'
+    en: 'The first week of February brings the Fiesta Nacional de la Ganadería: eight nights on the square.'
+  wikipedia: Victorica
+  sources:
+    - title: 'Wikipedia: Victorica'
+      url: https://es.wikipedia.org/wiki/Victorica
+  draft: true
 - id: realico
-  name: { es: Realicó, en: Realicó }
+  name:
+    es: Realicó
+    en: Realicó
   role: stopover
   pos: [-35.036, -64.244]
   tags: [town]
@@ -7,3 +315,18 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
+  wikipedia: Realicó
+  draft: true
+- id: casa-de-piedra
+  name:
+    es: Casa de Piedra
+    en: Casa de Piedra
+  role: stopover
+  pos: [-38.1525, -67.1569]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  wikipedia: Casa de Piedra (La Pampa)
+  draft: true
