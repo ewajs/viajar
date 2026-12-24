@@ -151,6 +151,24 @@ test('explores without a trip, and starts one from the favourites', async ({ pag
   await expect(page.locator('proposals-view h2').first()).toContainText('Tilcara');
 });
 
+test('compares the plans, all of them on the map', async ({ page }) => {
+  await page.goto('./');
+  await page.getByRole('button', { name: 'Nuevo viaje' }).click();
+  await page.getByRole('button', { name: 'Ver propuestas' }).click();
+  const columns = page.locator('proposals-view thead button');
+  await expect(columns).toHaveCount(3);
+  const heading = page.locator('proposals-view h2');
+  const first = await heading.innerText();
+  await columns.nth(1).click();
+  await expect(columns.nth(1)).toHaveAttribute('aria-pressed', 'true');
+  await expect(heading).not.toHaveText(first);
+  const second = await heading.innerText();
+  await page.getByRole('button', { name: 'Elegir este viaje' }).click();
+  // The trip is the one that was looked at.
+  const start = second.split(/,| y /)[0]!;
+  await expect(page.locator('itinerary-view h3').first()).toHaveText(start);
+});
+
 test('keeps bookings and adds up the costs, and shares them only when asked', async ({ page }) => {
   await newTrip(page);
   await openStop(page);

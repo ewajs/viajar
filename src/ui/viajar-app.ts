@@ -18,7 +18,7 @@ import type { BottomSheet, SheetSize } from './bottom-sheet.ts';
 import { count, list, range } from './format.ts';
 import { icon } from './icons.ts';
 import { BASE } from './parts.ts';
-import { googleMapsLink, sceneOf, type Scene } from './scene.ts';
+import { compareScene, googleMapsLink, sceneOf, type Scene } from './scene.ts';
 import type { SettingsDialog } from './settings-dialog.ts';
 import type { LinkDialog } from './link-dialog.ts';
 import type { ShareDialog } from './share-dialog.ts';
@@ -221,13 +221,12 @@ export class ViajarApp extends LitElement {
         display: flex;
         flex-direction: column;
       }
+      .under > proposals-view,
       .under > setup-view,
       .under > places-view {
         flex: 1;
       }
-      .picked {
-        position: sticky;
-        bottom: 0;
+      .foot {
         padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
         border-top: 1px solid var(--color-line);
         background: var(--color-surface);
@@ -375,7 +374,8 @@ export class ViajarApp extends LitElement {
     if (map && !same) this.size = 'peek';
     else if (this.size === 'peek') this.size = 'half';
     history[same ? 'replaceState' : 'pushState'](this.#entry(), '');
-    this.sheet?.scrollTo(0);
+    // Looking at another plan keeps the comparison where it is.
+    if (!(same && screen.name === 'proposals')) this.sheet?.scrollTo(0);
   }
 
   #show(id: string | null) {
@@ -708,7 +708,35 @@ export class ViajarApp extends LitElement {
               <place-card .ctx=${ctx} .place=${place}></place-card>`
           : this.#tabs()
       }
-      <div class="under" ?hidden=${place !== null}>${this.#screen(ctx)}</div>`;
+      <div class="under" ?hidden=${place !== null}>${this.#screen(ctx)}</div>
+      ${place ? nothing : this.#foot(ctx)}`;
+  }
+
+  /** The one thing to do next, where the thumb is. */
+  #foot(ctx: Context) {
+    const { screen } = this;
+    const proposal = screen.name === 'proposals' ? screen.proposals[screen.shown] : undefined;
+    if (screen.name === 'proposals' && proposal)
+      return html`<div slot="foot" class="foot">
+        <button
+          class="button primary wide"
+          @click=${() => this.#choose(screen.query, proposal, screen.edit)}
+        >
+          ${icon('check')}${t({ es: 'Elegir este viaje', en: 'Choose this trip' })}
+        </button>
+      </div>`;
+    if (screen.name === 'explore' && ctx.loved.length)
+      return html`<div slot="foot" class="foot">
+        <button class="button primary wide" @click=${() => ctx.startTrip()}>
+          ${icon('spark')}${t({ es: 'Armar viaje con', en: 'Plan a trip with' })}
+          ${count(
+            ctx.loved.length,
+            { es: 'favorito', en: 'favourite' },
+            { es: 'favoritos', en: 'favourites' },
+          )}
+        </button>
+      </div>`;
+    return nothing;
   }
 
   #screen(ctx: Context) {
@@ -735,26 +763,12 @@ export class ViajarApp extends LitElement {
           }}
         ></setup-view>`;
       case 'proposals':
-        return html`<proposals-view
-          .ctx=${ctx}
-          .screen=${screen}
-          @choose=${(e: CustomEvent<Proposal>) => this.#choose(screen.query, e.detail, screen.edit)}
-        ></proposals-view>`;
+        return html`<proposals-view .ctx=${ctx} .screen=${screen}></proposals-view>`;
       case 'explore':
         return html`<places-view
-            .ctx=${ctx}
-            @places-shown=${(e: CustomEvent<string[]>) => (this.listed = e.detail)}
-          ></places-view>
-          ${
-            ctx.loved.length
-              ? html`<div class="picked">
-                  <button class="button primary wide" @click=${() => ctx.startTrip()}>
-                    ${icon('spark')}${t({ es: 'Armar viaje con', en: 'Plan a trip with' })}
-                    ${count(ctx.loved.length, { es: 'favorito', en: 'favourite' }, { es: 'favoritos', en: 'favourites' })}
-                  </button>
-                </div>`
-              : nothing
-          }`;
+          .ctx=${ctx}
+          @places-shown=${(e: CustomEvent<string[]>) => (this.listed = e.detail)}
+        ></places-view>`;
       case 'trip':
         return ctx.trip ? this.#trip(ctx, ctx.trip, screen.tab) : nothing;
     }
@@ -865,7 +879,7 @@ export class ViajarApp extends LitElement {
     if (screen.name === 'proposals') {
       query = screen.query;
       plan = screen.proposals[screen.shown]?.plan;
-      framing = `proposal ${screen.shown}`;
+      framing = `proposals ${screen.proposals.map((p) => p.plan.stops.map((s) => s.id).join()).join()}`;
     } else if (screen.name === 'trip' && trip) {
       ({ query, plan } = trip);
       // Around the trip's own regions, unless the places tab says otherwise.
@@ -879,7 +893,18 @@ export class ViajarApp extends LitElement {
       // Framed again when the route changes, not when a tab does.
       framing = `trip ${trip.id} ${plan.stops.map((s) => s.id).join()}`;
     } else others = (screen.name === 'explore' ? this.listed : null) ?? everything;
-    const scene = sceneOf(world, this.photos, `${BASE}photos/`, query, plan, others);
+    const photos = `${BASE}photos/`;
+    const scene =
+      screen.name === 'proposals' && screen.proposals.length > 1
+        ? compareScene(
+            world,
+            this.photos,
+            photos,
+            screen.query,
+            screen.proposals.map((p) => p.plan),
+            screen.shown,
+          )
+        : sceneOf(world, this.photos, photos, query, plan, others);
     const phone = innerWidth < WIDE;
     const height = this.renderRoot.querySelector('.area')?.clientHeight ?? 0;
     const covered = { peek: 118, half: height * 0.52, full: height * 0.52 }[this.size];

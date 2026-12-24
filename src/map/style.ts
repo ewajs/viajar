@@ -28,6 +28,8 @@ import type { MapPalette } from './palette.ts';
 /** Design tokens the map paints with, already resolved to a colour for the current mode. */
 export interface Tokens {
   readonly route: string;
+  /** The colors of the plans being compared. */
+  readonly plans: readonly [string, string, string];
   readonly danger: string;
   readonly surface: string;
 }
@@ -178,7 +180,23 @@ export function baseLayers(
 
   /** The trip's lines, once for the finished ones and once for those being drawn on. */
   const trip = [LINES, DRAWING].flatMap((source): LayerSpecification[] => {
-    const color: ExpressionSpecification = ['case', ['get', 'over'], tokens.danger, tokens.route];
+    const color: ExpressionSpecification = [
+      'case',
+      ['get', 'over'],
+      tokens.danger,
+      [
+        'match',
+        ['get', 'tone'],
+        1,
+        tokens.plans[0],
+        2,
+        tokens.plans[1],
+        3,
+        tokens.plans[2],
+        tokens.route,
+      ],
+    ];
+    const opacity: ExpressionSpecification = ['case', ['get', 'faded'], 0.5, 1];
     const round = { 'line-join': 'round', 'line-cap': 'round' } as const;
     return [
       {
@@ -204,7 +222,12 @@ export function baseLayers(
         filter: ['==', ['get', 'kind'], 'trip'],
         layout: round,
         // A dash this short with round ends is a dot.
-        paint: { 'line-color': color, 'line-width': 2.6, 'line-dasharray': [0.01, 2.1] },
+        paint: {
+          'line-color': color,
+          'line-width': 2.6,
+          'line-dasharray': [0.01, 2.1],
+          'line-opacity': opacity,
+        },
       },
       {
         id: `${source}-leg`,
@@ -212,7 +235,11 @@ export function baseLayers(
         source,
         filter: ['==', ['get', 'kind'], 'leg'],
         layout: round,
-        paint: { 'line-color': color, 'line-width': zoom(4, 3.2, 10, 4.6) },
+        paint: {
+          'line-color': color,
+          'line-width': zoom(4, 3.2, 10, 4.6),
+          'line-opacity': opacity,
+        },
       },
     ];
   });

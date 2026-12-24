@@ -7,6 +7,8 @@ import { t } from '../i18n/i18n.ts';
 import type { Photo } from './base.ts';
 import { hours } from './format.ts';
 
+type Tone = NonNullable<MapLine['tone']>;
+
 export interface Scene {
   readonly markers: readonly MapMarker[];
   readonly lines: readonly MapLine[];
@@ -22,6 +24,8 @@ export function sceneOf(
   plan: Plan | undefined,
   /** Places to offer besides the plan's own. */
   others: readonly string[],
+  /** Which one of several plans it is, when they're compared. */
+  tone?: Tone,
 ): Scene {
   const markers: MapMarker[] = [];
   const add = (id: string, kind: MapMarker['kind'], rank: number, number?: number) => {
@@ -60,32 +64,7 @@ export function sceneOf(
         shown.add(id);
         add(id, 'trip', 60);
       }
-    const node = (id: string) => placeOf(world, id).tour?.from ?? id;
-    const path = (ids: readonly string[]) =>
-      ids.slice(1).flatMap((id, i) => {
-        const [from, to] = [node(ids[i]!), node(id)];
-        return from === to ? [] : world.table.line(from, to, query.gravel);
-      });
-    legsOf(world, query, plan).forEach((leg, i) => {
-      const points = path([leg.from, ...leg.via, leg.to]);
-      if (points.length)
-        lines.push({
-          id: `leg-${i}`,
-          points,
-          kind: 'leg',
-          over: leg.over,
-          label: hours(leg.hours),
-        });
-    });
-    for (const stop of plan.stops)
-      for (const trip of stop.trips) {
-        const points = [...path([stop.id, trip])];
-        // A tour has no road of its own: a straight line says enough.
-        const { tour, pos } = placeOf(world, trip);
-        if (tour) points.push(placeOf(world, tour.from).pos, pos);
-        if (points.length)
-          lines.push({ id: `trip-${stop.id}-${trip}`, points, kind: 'trip', over: false });
-      }
+    lines.push(...linesOf(world, query, plan, tone));
   }
   for (const id of others) {
     if (used.has(id) || id === query?.origin) continue;
@@ -96,6 +75,85 @@ export function sceneOf(
     ? lines.filter((l) => l.kind === 'leg').flatMap((l) => l.points)
     : markers.map((m) => m.pos);
   return { markers, lines, frame };
+}
+
+/** A plan's drives and day trips. */
+function linesOf(world: World, query: TripQuery, plan: Plan, tone?: Tone): MapLine[] {
+  const lines: MapLine[] = [];
+  const id = (name: string) => (tone ? `${tone} ${name}` : name);
+  const node = (place: string) => placeOf(world, place).tour?.from ?? place;
+  const path = (ids: readonly string[]) =>
+    ids.slice(1).flatMap((place, i) => {
+      const [from, to] = [node(ids[i]!), node(place)];
+      return from === to ? [] : world.table.line(from, to, query.gravel);
+    });
+  legsOf(world, query, plan).forEach((leg, i) => {
+    const points = path([leg.from, ...leg.via, leg.to]);
+    if (points.length)
+      lines.push({
+        id: id(`leg-${i}`),
+        points,
+        kind: 'leg',
+        over: leg.over,
+        label: hours(leg.hours),
+        ...(tone && { tone }),
+      });
+  });
+  for (const stop of plan.stops)
+    for (const trip of stop.trips) {
+      const points = [...path([stop.id, trip])];
+      // A tour has no road of its own: a straight line says enough.
+      const { tour, pos } = placeOf(world, trip);
+      if (tour) points.push(placeOf(world, tour.from).pos, pos);
+      if (points.length)
+        lines.push({
+          id: id(`trip-${stop.id}-${trip}`),
+          points,
+          kind: 'trip',
+          over: false,
+          ...(tone && { tone }),
+        });
+    }
+  return lines;
+}
+
+/** Several plans at once: the one that's looked at whole, over the others' routes. */
+export function compareScene(
+  world: World,
+  photos: Readonly<Record<string, readonly Photo[]>>,
+  photoBase: string,
+  query: TripQuery,
+  plans: readonly Plan[],
+  shown: number,
+): Scene {
+  const toneOf = (i: number) => (i + 1) as Tone;
+  const bases = plans.flatMap((p) => p.stops.filter((s) => !s.overnight).map((s) => s.id));
+  const scene = sceneOf(
+    world,
+    photos,
+    photoBase,
+    query,
+    plans[shown],
+    [...new Set(bases)],
+    toneOf(shown),
+  );
+  const others = plans.flatMap((plan, i) =>
+    i === shown
+      ? []
+      : linesOf(world, query, plan, toneOf(i))
+          .filter((line) => line.kind === 'leg')
+          .map(({ id, points, kind, over, tone }) => ({
+            id,
+            points,
+            kind,
+            over,
+            ...(tone && { tone }),
+            faded: true,
+          })),
+  );
+  const lines = [...others, ...scene.lines];
+  // The same frame whichever is looked at, so the map stays still.
+  return { ...scene, lines, frame: lines.flatMap((l) => (l.kind === 'leg' ? l.points : [])) };
 }
 
 /** The trip in Google Maps, for driving it there. It takes nine points on the way at most. */

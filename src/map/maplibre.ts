@@ -85,8 +85,9 @@ function readTokens(el: HTMLElement, dark: boolean): Tokens {
     probe.style.color = `var(${token})`;
     return getComputedStyle(probe).color;
   };
-  const tokens = {
+  const tokens: Tokens = {
     route: read('--color-route'),
+    plans: [read('--color-plan-1'), read('--color-plan-2'), read('--color-plan-3')],
     danger: read('--color-danger'),
     surface: read('--color-surface'),
   };

@@ -12,7 +12,8 @@ const FLICK = 0.5;
  *
  * Properties: `size`; `locked`, always full and without a handle (screens with no map).
  * Events: `resized` (detail: the new size), after a drag or a tap on the handle.
- * Slots: `head`, which also drags; the default one scrolls.
+ * Slots: `head`, which also drags; `foot`, always in sight at the bottom (don't use a sticky
+ * element for that: over the map, Chrome stops painting some of it); the default one scrolls.
  */
 @customElement('bottom-sheet')
 export class BottomSheet extends LitElement {
@@ -46,6 +47,9 @@ export class BottomSheet extends LitElement {
     }
     ::slotted(*) {
       flex: none;
+    }
+    :host([size='peek']) slot[name='foot'] {
+      display: none;
     }
     /* What asks for it fills the sheet, so its footer stays at the bottom. */
     ::slotted(.under) {
@@ -112,7 +116,8 @@ export class BottomSheet extends LitElement {
         <button class="handle" aria-label="↕" @click=${this.#cycle}></button>
         <slot name="head"></slot>
       </div>
-      <div class="scroll"><slot></slot></div>`;
+      <div class="scroll"><slot></slot></div>
+      <slot name="foot"></slot>`;
   }
 
   /** How far down its content is, to come back to it later. */

@@ -1,7 +1,8 @@
 import { css, html, nothing } from 'lit';
 import { customElement, property } from 'lit/decorators.js';
-import type { Proposal } from '../core/planner/propose.ts';
-import { issuesOf, totalsOf } from '../core/planner/read.ts';
+import { planName, type Proposal } from '../core/planner/propose.ts';
+import { comparePlans, type Measure } from '../core/planner/compare.ts';
+import { issuesOf } from '../core/planner/read.ts';
 import { fitOf, usedIn } from '../core/planner/world.ts';
 import type { Level } from '../core/places.ts';
 import { t } from '../i18n/i18n.ts';
@@ -9,14 +10,14 @@ import { placeIn, shared, ViajarElement, type Screen } from './base.ts';
 import { hours, km, list, nights } from './format.ts';
 import { icon } from './icons.ts';
 import { thumb } from './parts.ts';
-import { CROWD_WORD, HIGHLIGHT_TEXT, REASON_TEXT } from './texts.ts';
+import { CROWD_WORD, HIGHLIGHT_TEXT, MEASURE_TEXT, REASON_TEXT } from './texts.ts';
 
 /**
- * @component The plans found for a query, side by side in the same terms. The one that's open
- * is on the map.
+ * @component The plans found for a query, compared in columns. All are on the map, each in its
+ * color; the one that's looked at stands out there and is told in full here.
  *
- * Properties: `screen`, the proposals screen being shown.
- * Fires `choose` (detail: the proposal).
+ * Properties: `screen`, the proposals screen being shown. The button to choose one is the
+ * sheet's footer, in the root.
  */
 @customElement('proposals-view')
 export class ProposalsView extends ViajarElement {
@@ -26,43 +27,78 @@ export class ProposalsView extends ViajarElement {
     shared,
     css`
       :host {
-        padding: 12px 16px 28px;
+        display: flex;
+        flex-direction: column;
+        padding: 6px 16px 0;
       }
-      .card {
-        margin-top: 12px;
-        overflow: hidden;
-        transition: border-color var(--dur) var(--ease);
+      table {
+        width: 100%;
+        margin-top: 10px;
+        border-collapse: separate;
+        border-spacing: 0;
+        table-layout: fixed;
       }
-      .card.on {
-        border-color: var(--color-accent-strong);
-        box-shadow: 0 0 0 1px var(--color-accent-strong);
-      }
-      .head {
+      thead button {
         display: grid;
+        align-content: start;
         gap: 6px;
         width: 100%;
+        height: 100%;
+        min-height: 74px;
         border: 0;
-        padding: 14px;
+        padding: 8px 6px;
         background: none;
-        text-align: left;
+        font: 700 0.86rem/1.2 var(--font-display);
+        overflow-wrap: anywhere;
+        text-align: center;
       }
-      .facts {
-        display: grid;
-        grid-template-columns: repeat(4, auto);
-        justify-content: space-between;
-        gap: 4px 10px;
-        margin-top: 4px;
+      thead i {
+        width: 34px;
+        height: 6px;
+        margin: 0 auto;
+        border-radius: 3px;
+        background: var(--tone);
       }
-      .facts b {
-        display: block;
-        font: 700 1.05rem var(--font-display);
+      thead th {
+        height: 1px;
+        padding: 0;
+        vertical-align: top;
       }
-      .facts span {
+      thead .on {
+        border-radius: 12px 12px 0 0;
+      }
+      .on {
+        background: var(--color-surface);
+      }
+      tbody:last-child .on {
+        border-radius: 0 0 12px 12px;
+      }
+      .what th {
+        padding: 7px 0 0;
+        border-top: 1px solid var(--color-line);
         color: var(--color-muted);
-        font-size: 0.78rem;
+        font-size: 0.74rem;
+        font-weight: 500;
+        text-align: center;
       }
-      .body {
-        padding: 0 14px 14px;
+      td {
+        padding: 2px 4px 7px;
+        font-size: 0.98rem;
+        font-weight: 600;
+        text-align: center;
+      }
+      td .icon {
+        margin: 0 3px -2px 0;
+      }
+      .best {
+        color: var(--color-good);
+      }
+      article {
+        flex: 1;
+        padding: 20px 0 14px;
+      }
+      article .chips {
+        margin: 8px 0;
       }
       li {
         display: flex;
@@ -80,9 +116,6 @@ export class ProposalsView extends ViajarElement {
         width: 52px;
         color: var(--color-muted);
       }
-      .button {
-        margin-top: 10px;
-      }
       .note {
         display: flex;
         gap: 8px;
@@ -99,7 +132,8 @@ export class ProposalsView extends ViajarElement {
   ];
 
   override render() {
-    const { proposals, query, edit } = this.screen;
+    const { screen } = this;
+    const { proposals, query, edit } = screen;
     if (!proposals.length)
       return html`<div class="empty">
         <h2>${t({ es: 'No encontramos un viaje así', en: 'We found no trip like that' })}</h2>
@@ -113,13 +147,79 @@ export class ProposalsView extends ViajarElement {
           ${icon('back')}${t({ es: 'Cambiar el pedido', en: 'Change the request' })}
         </button>
       </div>`;
-    return html`<p class="muted">
-        ${t({
-          es: 'Todas respetan tus límites. Elegí una y después la cambiás a gusto.',
-          en: 'They all keep to your limits. Pick one, then change it as you like.',
-        })}
+    const shown = proposals[screen.shown] ?? proposals[0]!;
+    return html`<p class="muted small">
+        ${
+          proposals.length > 1
+            ? t({
+                es: 'Todas respetan tus límites. Tocá cada una para verla en el mapa.',
+                en: 'They all keep to your limits. Tap each to see it on the map.',
+              })
+            : t({ es: 'Respeta tus límites.', en: 'It keeps to your limits.' })
+        }
       </p>
-      ${this.#missing()} ${proposals.map((p, i) => this.#proposal(p, i))}`;
+      ${this.#missing()} ${proposals.length > 1 ? this.#table() : nothing} ${this.#proposal(shown)}`;
+  }
+
+  /** The plans in columns: what each is like, and which does best. */
+  #table() {
+    const { ctx, screen } = this;
+    const { proposals, query } = screen;
+    const rows = comparePlans(
+      ctx.world,
+      query,
+      proposals.map((p) => p.plan),
+    );
+    return html`<table>
+      <thead>
+        <tr>
+          ${proposals.map(({ plan }, i) => {
+            const names = planName(ctx.world, plan).map((id) => t(placeIn(ctx, id).name));
+            return html`<th scope="col" class=${i === screen.shown ? 'on' : ''}>
+              <button
+                style="--tone:var(--color-plan-${i + 1})"
+                aria-pressed=${i === screen.shown}
+                @click=${() => ctx.go({ ...screen, shown: i })}
+              >
+                <i></i>${list(names)}
+              </button>
+            </th>`;
+          })}
+        </tr>
+      </thead>
+      ${rows.map(
+        ({ measure, values, best }) =>
+          html`<tbody>
+            <tr class="what">
+              <th colspan=${proposals.length} scope="colgroup">${t(MEASURE_TEXT[measure])}</th>
+            </tr>
+            <tr>
+              ${values.map(
+                (value, i) =>
+                  html`<td
+                    class="${i === screen.shown ? 'on' : ''} ${best.includes(i) ? 'best' : ''}"
+                  >
+                    ${best.includes(i) ? icon('check', 15) : nothing}${this.#value(measure, value)}
+                  </td>`,
+              )}
+            </tr>
+          </tbody>`,
+      )}
+    </table>`;
+  }
+
+  #value(measure: Measure, value: number): string {
+    switch (measure) {
+      case 'hours':
+      case 'longest':
+        return hours(value);
+      case 'gravel':
+        return value < 1 ? t({ es: 'Nada', en: 'None' }) : km(value);
+      case 'crowd':
+        return t(CROWD_WORD[Math.round(value) as Level]);
+      default:
+        return String(value);
+    }
   }
 
   /** Favourites that no plan reaches, so nobody has to find out by looking for them. */
@@ -139,91 +239,54 @@ export class ProposalsView extends ViajarElement {
     </p>`;
   }
 
-  #proposal({ plan, highlights }: Proposal, index: number) {
+  #proposal({ plan, highlights }: Proposal) {
     const { ctx, screen } = this;
     const { query } = screen;
-    const totals = totalsOf(ctx.world, query, plan);
-    const open = index === screen.shown;
     const bases = plan.stops.filter((s) => !s.overnight);
     const bad = issuesOf(ctx.world, query, plan).some((i) => i.level === 'bad');
-    const names = list(bases.map((s) => t(placeIn(ctx, s.id).name)));
-    return html`<article class="card ${open ? 'on' : ''}">
-      <button
-        class="head"
-        aria-expanded=${open}
-        @click=${() => ctx.go({ ...screen, shown: index })}
-      >
-        <h2>${names}</h2>
-        ${
-          highlights.length || bad
-            ? html`<span class="chips">
-                ${highlights.map((h) => html`<span class="badge">${t(HIGHLIGHT_TEXT[h])}</span>`)}
-                ${
-                  bad
-                    ? html`<span class="badge warn"
-                        >${t({ es: 'No cumple todo', en: 'Breaks a limit' })}</span
-                      >`
-                    : nothing
-                }
-              </span>`
-            : nothing
-        }
-        <span class="facts">
-          <span><b>${hours(totals.hours)}</b>${t({ es: 'de manejo', en: 'driving' })}</span>
-          <span><b>${km(totals.km)}</b>${t({ es: 'entre paradas', en: 'between stops' })}</span>
-          <span
-            ><b>${hours(totals.longestHours)}</b
-            >${t({ es: 'el día más largo', en: 'longest day' })}</span
-          >
-          <span
-            ><b>${t(CROWD_WORD[Math.round(totals.crowd) as Level])}</b
-            >${t({ es: 'gente', en: 'people' })}</span
-          >
-        </span>
-      </button>
+    return html`<article>
+      <h2>${list(bases.map((s) => t(placeIn(ctx, s.id).name)))}</h2>
       ${
-        open
-          ? html`<div class="body">
-              <ol>
-                ${plan.stops.map((stop) => {
-                  const place = placeIn(ctx, stop.id);
-                  const { reasons } = fitOf(place, query);
-                  const trips = stop.trips.map((id) => t(placeIn(ctx, id).name));
-                  return stop.overnight
-                    ? html`<li class="muted small">
-                        <span class="bed">${icon('bed')}</span>${t({
-                          es: `Noche de paso en ${t(place.name)}`,
-                          en: `Overnight in ${t(place.name)}`,
-                        })}
-                      </li>`
-                    : html`<li>
-                        ${thumb(ctx, stop.id)}
-                        <div>
-                          <b>${t(place.name)}</b> <span class="muted">· ${nights(stop.nights)}</span
-                          ><br />
-                          <span class="small muted"
-                            >${
-                              trips.length
-                                ? t({ es: `Cerca: ${list(trips)}`, en: `Nearby: ${list(trips)}` })
-                                : list(reasons.map((r) => t(REASON_TEXT[r])))
-                            }</span
-                          >
-                        </div>
-                      </li>`;
-                })}
-              </ol>
-              <button
-                class="button primary wide"
-                @click=${() =>
-                  this.dispatchEvent(
-                    new CustomEvent<Proposal>('choose', { detail: { plan, highlights } }),
-                  )}
-              >
-                ${icon('check')}${t({ es: 'Elegir este viaje', en: 'Choose this trip' })}
-              </button>
-            </div>`
+        highlights.length || bad
+          ? html`<p class="chips">
+              ${highlights.map((h) => html`<span class="badge">${t(HIGHLIGHT_TEXT[h])}</span>`)}
+              ${
+                bad
+                  ? html`<span class="badge warn"
+                      >${t({ es: 'No cumple todo', en: 'Breaks a limit' })}</span
+                    >`
+                  : nothing
+              }
+            </p>`
           : nothing
       }
+      <ol>
+        ${plan.stops.map((stop) => {
+          const place = placeIn(ctx, stop.id);
+          const { reasons } = fitOf(place, query);
+          const trips = stop.trips.map((id) => t(placeIn(ctx, id).name));
+          return stop.overnight
+            ? html`<li class="muted small">
+                <span class="bed">${icon('bed')}</span>${t({
+                  es: `Noche de paso en ${t(place.name)}`,
+                  en: `Overnight in ${t(place.name)}`,
+                })}
+              </li>`
+            : html`<li>
+                ${thumb(ctx, stop.id)}
+                <div>
+                  <b>${t(place.name)}</b> <span class="muted">· ${nights(stop.nights)}</span><br />
+                  <span class="small muted"
+                    >${
+                      trips.length
+                        ? t({ es: `Cerca: ${list(trips)}`, en: `Nearby: ${list(trips)}` })
+                        : list(reasons.map((r) => t(REASON_TEXT[r])))
+                    }</span
+                  >
+                </div>
+              </li>`;
+        })}
+      </ol>
     </article>`;
   }
 }

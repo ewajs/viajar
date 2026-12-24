@@ -170,3 +170,10 @@ leave all of this out unless asked, each time, since anyone with a link can read
 An installed app isn't opened by links on every phone (never on an iPhone), and there it doesn't
 share storage with the browser. So "Abrir un link" takes whatever was copied, and a shared trip
 opened in a browser offers to copy itself for the app.
+
+## 0028. Plans are compared in the same terms (2026-12-24)
+
+Proposals are columns of one table (`src/core/planner/compare.ts`), and all their routes are on the
+map, each in a color that's the same in every theme. What's best in a row is ticked, unless the
+difference is too small to choose by. The number of places to stay in is never ticked: more isn't
+better, it's a taste.

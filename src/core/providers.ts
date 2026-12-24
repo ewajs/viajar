@@ -101,6 +101,10 @@ export interface MapLine {
   readonly over: boolean;
   /** Shown halfway ("4 h 10"). */
   readonly label?: string;
+  /** Which of several plans it belongs to, when they're compared: each has its color. */
+  readonly tone?: 1 | 2 | 3;
+  /** One of the plans that aren't being looked at. */
+  readonly faded?: boolean;
 }
 
 /** Pixels the panels cover at each edge: the map frames things in what's left. */
