@@ -62,6 +62,7 @@ test('a shared link adds a trip and leaves the others alone', async ({ page, bro
   await title(page).press('Enter');
   await catchLinks(page);
   await page.getByRole('button', { name: 'Compartir' }).click();
+  await page.getByRole('button', { name: 'Mandar el link' }).click();
   await expect(page).toHaveTitle(/#viaje=/);
   const link = await page.title();
 
@@ -205,7 +206,7 @@ test('keeps bookings and adds up the costs, and shares them only when asked', as
   const shared = async (all: boolean) => {
     await page.getByRole('button', { name: 'Compartir', exact: true }).first().click();
     if (all) await page.getByRole('checkbox').check();
-    await page.locator('share-dialog').getByRole('button', { name: 'Compartir' }).click();
+    await page.getByRole('button', { name: 'Mandar el link' }).click();
     await expect(page).toHaveTitle(/#viaje=/);
     const link = await page.title();
     await page.evaluate(() => (document.title = 'Viajar'));
@@ -215,12 +216,27 @@ test('keeps bookings and adds up the costs, and shares them only when asked', as
   expect(withAll.length).toBeGreaterThan(without.length);
 });
 
+test('opens the trip and each drive in the navigators', async ({ page }) => {
+  await newTrip(page);
+  await page.getByRole('button', { name: 'Compartir' }).click();
+  const dialog = page.locator('share-dialog');
+  await expect(dialog.getByRole('link', { name: 'Todo el viaje en Google Maps' })).toHaveAttribute(
+    'href',
+    /google\.com\/maps\/dir\/.*waypoints=/,
+  );
+  await expect(dialog.getByRole('link', { name: /^Waze/ }).first()).toHaveAttribute(
+    'href',
+    /waze\.com\/ul\?ll=-?\d.*navigate=yes/,
+  );
+});
+
 test('a pasted link opens in the app', async ({ page, browser }) => {
   await newTrip(page);
   await title(page).fill('Mi viaje');
   await title(page).press('Enter');
   await catchLinks(page);
   await page.getByRole('button', { name: 'Compartir' }).click();
+  await page.getByRole('button', { name: 'Mandar el link' }).click();
   await expect(page).toHaveTitle(/#viaje=/);
   const link = await page.title();
 

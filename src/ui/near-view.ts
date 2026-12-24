@@ -10,6 +10,7 @@ import { t } from '../i18n/i18n.ts';
 import { placeIn, shared, ViajarElement } from './base.ts';
 import { clock, hours, km } from './format.ts';
 import { icon } from './icons.ts';
+import { googleMapsTo, wazeTo } from './navigation.ts';
 import { thumb, why } from './parts.ts';
 
 /** Where the phone is, or why it isn't known yet. */
@@ -228,13 +229,22 @@ export class NearView extends ViajarElement {
                 })
         }
       </p>
-      <a
-        class="button"
-        href="https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=${placeIn(ctx, leg.to).pos.join(',')}"
-        target="_blank"
-        rel="noopener"
-        >${icon('out', 18)}${t({ es: 'Navegar con Google Maps', en: 'Navigate with Google Maps' })}</a
-      >
+      <div class="row">
+        <a
+          class="button grow"
+          href=${googleMapsTo(ctx.world, leg.via[0] ?? leg.to)}
+          target="_blank"
+          rel="noopener"
+          >Google Maps</a
+        >
+        <a
+          class="button grow"
+          href=${wazeTo(ctx.world, leg.via[0] ?? leg.to)}
+          target="_blank"
+          rel="noopener"
+          >Waze</a
+        >
+      </div>
       ${legs.length > 1 ? pick : nothing}
     </div>`;
   }

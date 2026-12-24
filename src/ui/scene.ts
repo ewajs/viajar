@@ -155,33 +155,3 @@ export function compareScene(
   // The same frame whichever is looked at, so the map stays still.
   return { ...scene, lines, frame: lines.flatMap((l) => (l.kind === 'leg' ? l.points : [])) };
 }
-
-/** The trip in Google Maps, for driving it there. It takes nine points on the way at most. */
-export function googleMapsLink(world: World, query: TripQuery, plan: Plan): string {
-  const at = (id: string) => placeOf(world, id).pos.join(',');
-  const middle = plan.stops.flatMap((s) => [...s.via, s.id]).concat(plan.homeVia);
-  // Past nine, beds on the way and visits go first.
-  const bases = new Set(plan.stops.filter((s) => !s.overnight).map((s) => s.id));
-  const kept = middle.length > 9 ? middle.filter((id) => bases.has(id)).slice(0, 9) : middle;
-  const params = new URLSearchParams({
-    api: '1',
-    travelmode: 'driving',
-    origin: at(query.origin),
-    destination: at(query.origin),
-    ...(kept.length && { waypoints: kept.map(at).join('|') }),
-  });
-  return `https://www.google.com/maps/dir/?${params}`;
-}
-
-/** One drive in Google Maps, through `ids` in order. */
-export function googleMapsLeg(world: World, ids: readonly string[]): string {
-  const at = (id: string) => placeOf(world, id).pos.join(',');
-  const params = new URLSearchParams({
-    api: '1',
-    travelmode: 'driving',
-    origin: at(ids[0]!),
-    destination: at(ids.at(-1)!),
-    ...(ids.length > 2 && { waypoints: ids.slice(1, -1).map(at).join('|') }),
-  });
-  return `https://www.google.com/maps/dir/?${params}`;
-}
