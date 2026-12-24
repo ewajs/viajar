@@ -11,15 +11,15 @@
   access: paved
   car: helps
   about:
-    es: 'La capital de provincia más al norte del país, a 1.259 m, justo antes de que la ruta 9 entre a la Quebrada de Humahuaca. Sirve para cortar el viaje y como base para las yungas de Calilegua, que quedan del otro lado.'
-    en: "The country's northernmost provincial capital, at 1,259 m, just before Route 9 enters the Quebrada de Humahuaca. A good place to break the drive and a base for the Calilegua cloud forest, which lies the other way."
+    es: 'Es la capital provincial más alta (1.259 m) y más al norte del país, justo antes de que la ruta 9 entre en la Quebrada de Humahuaca. Sirve para cortar el viaje y de base para ir a las yungas de Calilegua.'
+    en: "It is the country's highest and northernmost provincial capital (1,259 m), just before Route 9 enters the Quebrada de Humahuaca. A good place to break the drive and a base for the Calilegua cloud forest."
   todo:
     es:
-      - 'Ver el púlpito tallado de la catedral, frente a la plaza Belgrano'
+      - 'Ver el púlpito de la catedral, tallado en madera, frente a la plaza Belgrano'
       - 'Ir a las Termas de Reyes, a 19 km'
       - 'Salir temprano hacia Calilegua o hacia Purmamarca'
     en:
-      - 'See the carved pulpit in the cathedral, on Plaza Belgrano'
+      - 'See the carved wooden pulpit in the cathedral, on Plaza Belgrano'
       - 'Go to the Termas de Reyes hot springs, 19 km away'
       - 'Leave early for Calilegua or for Purmamarca'
   photos:
@@ -31,7 +31,6 @@
         url: 'https://es.wikipedia.org/wiki/San_Salvador_de_Jujuy',
       }
     - { title: 'Wikipedia: Termas de Reyes', url: 'https://es.wikipedia.org/wiki/Termas_de_Reyes' }
-  draft: true
 
 - id: purmamarca
   name:
@@ -46,20 +45,20 @@
   access: paved
   car: helps
   about:
-    es: 'Pueblo de adobe al pie del cerro de los Siete Colores, con una iglesia de 1648 frente a la plaza. De acá sale la cuesta de Lipán, el camino asfaltado que sube a las Salinas Grandes.'
-    en: 'An adobe village at the foot of the Hill of Seven Colours, with a church from 1648 on the square. The Lipán climb, the paved road up to the Salinas Grandes, starts here.'
+    es: 'Pueblo de adobe al pie del cerro de los Siete Colores, con una iglesia de 1648 en la plaza, monumento histórico nacional. De acá arranca la cuesta de Lipán, el camino asfaltado que sube a las Salinas Grandes.'
+    en: 'An adobe village at the foot of the Hill of Seven Colours, with a church from 1648 on the square, a national historic monument. The Lipán climb, the paved road up to the Salinas Grandes, starts here.'
   todo:
     es:
-      - 'Caminar el paseo de los Colorados, la vuelta por detrás del cerro'
+      - 'Caminar el paseo de los Colorados, entre los cerros rojos'
       - 'Subir la cuesta de Lipán hasta las Salinas Grandes'
-      - 'Recorrer la plaza y la iglesia cuando se van las excursiones'
+      - 'Recorrer la plaza y la iglesia'
     en:
-      - 'Walk the Paseo de los Colorados, the loop behind the hill'
+      - 'Walk the Paseo de los Colorados, among the red hills'
       - 'Drive the Lipán climb up to the Salinas Grandes'
-      - 'Wander the square and the church once the day tours leave'
+      - 'Wander the square and the church'
   tip:
-    es: 'Al mediodía se llena de micros de excursión que vienen de Salta y de Jujuy. El pueblo se disfruta temprano y al caer la tarde: por eso conviene dormir acá.'
-    en: 'At midday it fills with tour coaches from Salta and Jujuy. The village is at its best early and late in the day, which is the reason to sleep here.'
+    es: 'El pueblo está a unos 2.200 m: si venís del llano, el primer día andá tranquilo y tomá agua.'
+    en: 'The village is at about 2,200 m: if you come from the lowlands, take the first day easy and drink water.'
   photos:
     - 'Purmamarca - Argentina (34150485881).jpg'
     - 'Calle de purmamarca.jpg'
@@ -70,7 +69,6 @@
         title: 'Wikipedia: Cuesta de Lipán',
         url: 'https://es.wikipedia.org/wiki/Cuesta_de_Lip%C3%A1n',
       }
-  draft: true
 
 - id: tilcara
   name:
@@ -85,20 +83,20 @@
   access: paved
   car: helps
   about:
-    es: 'El pueblo con más movimiento de la Quebrada de Humahuaca, en el medio, entre Purmamarca y Humahuaca. Tiene un pucará reconstruido sobre un morro, varios museos y caminatas que salen del propio pueblo.'
-    en: 'The liveliest town in the Quebrada de Humahuaca, in the middle, between Purmamarca and Humahuaca. It has a rebuilt pre-Hispanic fortress on a hilltop, several museums and walks that start in town.'
+    es: 'Queda en el medio de la Quebrada de Humahuaca, entre Purmamarca y Humahuaca. Tiene un pucará reconstruido sobre un morro a 1 km del centro, varios museos y paseos que salen del pueblo.'
+    en: 'It sits in the middle of the Quebrada de Humahuaca, between Purmamarca and Humahuaca. It has a rebuilt pre-Hispanic fortress on a hilltop 1 km from the centre, several museums and walks that start in town.'
   todo:
     es:
-      - 'Subir al Pucará, a 1 km del pueblo, y a su jardín botánico de altura'
-      - 'Caminar hasta la Garganta del Diablo, el salto del río Huasamayo'
-      - 'Usarlo de base para Purmamarca, Humahuaca y el Hornocal'
+      - 'Subir al Pucará, sobre un morro de 80 m'
+      - 'Caminar hasta la Garganta del Diablo, la caída de agua del río Huasamayo'
+      - 'Recorrer los museos: el arqueológico Eduardo Casanova y los de pintura'
     en:
-      - 'Climb to the Pucará, 1 km from town, and its high-altitude botanical garden'
+      - 'Climb to the Pucará, on an 80 m hillock'
       - 'Walk to the Garganta del Diablo, the waterfall on the Huasamayo river'
-      - 'Use it as a base for Purmamarca, Humahuaca and the Hornocal'
+      - 'Visit the museums: the Eduardo Casanova archaeological one and the painting ones'
   tip:
-    es: 'En carnaval y en Semana Santa, con la peregrinación a Punta Corral, no queda una cama. Reservá con mucha anticipación o elegí otra fecha.'
-    en: 'At carnival and at Easter, with the pilgrimage to Punta Corral, there is not a bed left. Book well ahead or pick another date.'
+    es: 'En Semana Santa, con la peregrinación a Punta Corral, y en carnaval el pueblo se llena. Reservá con mucha anticipación o elegí otra fecha.'
+    en: 'At Easter, with the pilgrimage to Punta Corral, and at carnival the town fills up. Book well ahead or pick another date.'
   photos:
     - 'Calle de Tilcara, Jujuy, Argentina.jpg'
     - 'Pucará de Tilcara 01.JPG'
@@ -109,7 +107,6 @@
         title: 'Wikipedia: Pucará de Tilcara',
         url: 'https://es.wikipedia.org/wiki/Pucar%C3%A1_de_Tilcara',
       }
-  draft: true
 
 - id: humahuaca
   name:
@@ -124,15 +121,15 @@
   access: paved
   car: helps
   about:
-    es: 'Pueblo de calles angostas empedradas y casas bajas de adobe, fundado en 1594, a 2.939 m sobre la ruta 9. Dormir acá deja el Hornocal a mano para la tarde y a Iruya para el día siguiente.'
-    en: 'A town of narrow cobbled streets and low adobe houses, founded in 1594, at 2,939 m on Route 9. Sleeping here puts the Hornocal within reach for the afternoon and Iruya for the next day.'
+    es: 'Pueblo de calles angostas y casas bajas de adobe, fundado en 1594, a 2.939 m sobre la ruta 9. Dormir acá deja el Hornocal a 25 km para la tarde y el camino a Iruya, que sale 26 km más al norte, para el día siguiente.'
+    en: 'A town of narrow streets and low adobe houses, founded in 1594, at 2,939 m on Route 9. Sleeping here puts the Hornocal, 25 km away, within reach for the afternoon, and the road to Iruya, which leaves 26 km further north, for the next day.'
   todo:
     es:
-      - 'Subir la escalinata del Monumento a los Héroes de la Independencia'
+      - 'Subir al Monumento a los Héroes de la Independencia'
       - 'Caminar el centro: la plaza, la iglesia y el cabildo'
       - 'Ir al Hornocal después del mediodía'
     en:
-      - 'Climb the steps of the Monument to the Heroes of Independence'
+      - 'Climb to the Monument to the Heroes of Independence'
       - 'Walk the centre: the square, the church and the town hall'
       - 'Go to the Hornocal after midday'
   tip:
@@ -144,7 +141,7 @@
   wikipedia: 'Humahuaca'
   sources:
     - { title: 'Wikipedia: Humahuaca', url: 'https://es.wikipedia.org/wiki/Humahuaca' }
-  draft: true
+    - { title: 'Wikipedia: Iruya', url: 'https://es.wikipedia.org/wiki/Iruya' }
 
 - id: hornocal
   name:
@@ -159,36 +156,40 @@
   access: gravel
   car: helps
   about:
-    es: 'Una sierra de capas de roca en zigzag, de muchos colores, que se mira de frente desde un mirador a más de 4.000 m. Se llega desde Humahuaca por unos 25 km de ripio de la ruta provincial 73, siempre en subida.'
-    en: 'A range of zigzag rock layers in many colours, seen head-on from a viewpoint above 4,000 m. You get there from Humahuaca on about 25 km of gravel on Provincial Route 73, climbing all the way.'
+    es: 'Una sierra de capas de roca de muchos colores, cortadas en diagonal, que se mira de frente desde un mirador a unos 4.350 m. Está a unos 25 km de Humahuaca, por un camino de ripio que sube todo el tiempo.'
+    en: 'A range of rock layers in many colours, sliced at an angle, seen head-on from a viewpoint at about 4,350 m. It is some 25 km from Humahuaca, on a gravel road that climbs all the way.'
   todo:
     es:
-      - 'Mirar la sierra desde el estacionamiento'
-      - 'Bajar caminando al mirador más cercano, sabiendo que la vuelta es en subida y a más de 4.000 m'
+      - 'Mirar la sierra de frente desde el mirador'
+      - 'Combinarlo con una tarde en Humahuaca'
     en:
-      - 'Take in the range from the car park'
-      - 'Walk down to the nearer viewpoint, knowing the way back is uphill and above 4,000 m'
+      - 'Take in the range head-on from the viewpoint'
+      - 'Pair it with an afternoon in Humahuaca'
   tip:
-    es: 'Andá a la tarde, cuando el sol le da de lleno a la ladera. Llevá abrigo, que arriba hace frío, y manejá despacio en el ripio. Si no querés subir con tu auto, en Humahuaca hay camionetas que llevan.'
-    en: 'Go in the afternoon, when the sun is full on the slope. Take warm clothes, it is cold up there, and drive slowly on the gravel. If you would rather not take your own car up, pickups in Humahuaca will drive you.'
+    es: 'Salí de Humahuaca cerca de las 14, así llegás con el sol de tarde sobre la ladera. Son 24 km de ripio con serrucho y curvas: en seco sube un auto común, despacio. Si preferís no llevar el tuyo, en Humahuaca salen camionetas. Llevá abrigo.'
+    en: 'Leave Humahuaca around 2 pm to reach the slope with the afternoon sun on it. It is 24 km of washboard gravel and bends: in dry weather an ordinary car makes it, slowly. If you would rather not take yours, pickups leave from Humahuaca. Take warm clothes.'
+  notes:
+    - es: 'Después de lluvias fuertes, la policía turística pidió no subir en autos particulares. Preguntá en Humahuaca antes de salir.'
+      en: 'After heavy rain, the tourist police have asked people not to go up in private cars. Ask in Humahuaca before you leave.'
+      checked: '2026-12-24'
+      url: https://www.todojujuy.com/por-las-lluvias-piden-no-subir-autos-particulares-al-hornocal-n228568
   photos:
     - 'Hornocal.JPG'
     - 'Inmensidad en colores.jpg'
   wikipedia: 'Serranía de Hornocal'
   sources:
     - {
-        title: 'Serranías del Hornocal (Todo Jujuy, 2019)',
-        url: 'https://www.todojujuy.com/jujuy/serranias-del-hornocal-una-maravilla-sello-jujeno-que-tenes-que-conocer-n117195',
-      }
-    - {
-        title: 'Hornocal (Welcome Argentina)',
-        url: 'https://welcomeargentina.com/humahuaca/hornocal-mountain-range.html',
+        title: 'Serranías del Hornocal (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/purmamarca/serranias-del-hornocal-el-cerro-de-los-14-colores-desde-purmamarca-las-serranias-del-hornocal.html',
       }
     - {
         title: 'Wikipedia: Serranía de Hornocal',
         url: 'https://es.wikipedia.org/wiki/Serran%C3%ADa_de_Hornocal',
       }
-  draft: true
+    - {
+        title: 'Serranías del Hornocal (Todo Jujuy)',
+        url: 'https://www.todojujuy.com/jujuy/serranias-del-hornocal-una-maravilla-sello-jujeno-que-tenes-que-conocer-n117195',
+      }
 
 - id: salinas-grandes-jujuy
   name:
@@ -203,20 +204,20 @@
   access: paved
   car: helps
   about:
-    es: 'Un salar de 212 km² a unos 3.450 m, blanco hasta el horizonte, que la ruta 52 cruza por el medio. Se llega desde Purmamarca, a 66 km, por la cuesta de Lipán: asfalto que trepa de 2.192 a 4.170 m en el abra de Potrerillos.'
-    en: 'A 212 km² salt flat at about 3,450 m, white to the horizon, with Route 52 running across it. You reach it from Purmamarca, 66 km away, on the Lipán climb: tarmac that rises from 2,192 to 4,170 m at the Potrerillos pass.'
+    es: 'Un salar de 212 km² a unos 3.450 m, blanco hasta el horizonte, con la costra de sal de unos 30 cm de espesor. Se llega desde Purmamarca por la ruta 52, que trepa por la cuesta de Lipán hasta los 4.170 m del abra de Potrerillos y baja al salar.'
+    en: 'A 212 km² salt flat at about 3,450 m, white to the horizon, with a salt crust some 30 cm thick. You reach it from Purmamarca on Route 52, which climbs the Lipán slope to the 4,170 m Potrerillos pass and drops to the flat.'
   todo:
     es:
-      - 'Parar en los miradores de la cuesta de Lipán'
+      - 'Parar en el mirador de la cuesta de Lipán'
       - 'Caminar sobre la costra de sal'
-      - 'Ver los piletones donde se cosecha la sal'
+      - 'Frenar en el abra de Potrerillos, el punto más alto del camino'
     en:
-      - 'Stop at the viewpoints on the Lipán climb'
+      - 'Stop at the viewpoint on the Lipán climb'
       - 'Walk on the salt crust'
-      - 'See the pools where the salt is harvested'
+      - 'Pull over at the Potrerillos pass, the highest point of the road'
   tip:
-    es: 'El reflejo quema: anteojos de sol, protector y gorro. La subida es de casi 2.000 m en pocos kilómetros, así que si venís del llano dejala para el segundo o tercer día.'
-    en: 'The glare burns: sunglasses, sunscreen and a hat. The climb is almost 2,000 m in a few kilometres, so if you have come from the lowlands leave it for your second or third day.'
+    es: 'El reflejo quema: anteojos de sol, protector y gorro. La subida desde Purmamarca gana casi 2.000 m en unos 17 km, así que si venís del llano dejala para el segundo o tercer día.'
+    en: 'The glare burns: sunglasses, sunscreen and a hat. The climb from Purmamarca gains almost 2,000 m in about 17 km, so if you have come from the lowlands leave it for your second or third day.'
   photos:
     - 'Salinas Grandes 052.JPG'
     - 'Salinas Grandes.jpg'
@@ -230,7 +231,6 @@
         title: 'Wikipedia: Cuesta de Lipán',
         url: 'https://es.wikipedia.org/wiki/Cuesta_de_Lip%C3%A1n',
       }
-  draft: true
 
 - id: calilegua
   name:
@@ -245,23 +245,23 @@
   access: gravel
   car: needed
   about:
-    es: 'El parque nacional más extenso del noroeste: 76.306 hectáreas de yungas, la selva de montaña, sobre la sierra de Calilegua. La ruta provincial 83, de ripio consolidado y con cornisa, lo cruza durante 23 km, y de ella salen todos los senderos.'
-    en: 'The largest national park in the north-west: 76,306 hectares of yungas, the mountain cloud forest, on the Calilegua range. Provincial Route 83, compacted gravel along a ledge, crosses it for 23 km, and every trail starts from it.'
+    es: 'Es el parque nacional más extenso del noroeste: 76.306 hectáreas de yungas, la selva de montaña. La ruta provincial 83, de ripio consolidado y en cornisa, sale de la ruta 34, llega al ingreso a unos 8 km y cruza el parque por 23 km; de ella salen los senderos.'
+    en: 'It is the largest national park in the north-west: 76,306 hectares of yungas, the mountain cloud forest. Provincial Route 83, compacted gravel along a ledge, leaves Route 34, reaches the park entrance after about 8 km and crosses the park for 23 km; the trails start from it.'
   todo:
     es:
-      - 'Pasar por el centro de visitantes de Aguas Negras, a 8 km del comienzo de la ruta 83'
+      - 'Pasar por el centro de visitantes de Aguas Negras'
       - 'Caminar un sendero de dificultad media, como La Lagunita (2 horas)'
-      - 'Seguir en auto por la ruta 83, despacio: hay curvas cerradas y fauna en el camino'
+      - 'Seguir en auto por la ruta 83, despacio: hay curvas cerradas y animales en el camino'
     en:
-      - 'Call at the Aguas Negras visitor centre, 8 km from the start of Route 83'
+      - 'Call at the Aguas Negras visitor centre'
       - 'Walk a medium trail such as La Lagunita (2 hours)'
       - 'Drive on along Route 83, slowly: sharp bends and wildlife on the road'
   tip:
-    es: 'Es selva: repelente, manga larga y agua. A primera hora se ven y se escuchan más animales.'
-    en: 'It is forest: repellent, long sleeves and water. You see and hear more wildlife first thing in the morning.'
+    es: 'Es selva: llevá repelente, manga larga y agua.'
+    en: 'It is forest: take repellent, long sleeves and water.'
   notes:
-    - es: 'Abre todos los días de 8 a 18 y el centro de visitantes de Aguas Negras atiende de 8 a 19. La entrada es gratis.'
-      en: 'Open every day from 8 to 18; the Aguas Negras visitor centre is staffed from 8 to 19. Entry is free.'
+    - es: 'El horario del parque cambia con la estación: de abril a noviembre de 8:30 a 18:30 y de diciembre a marzo de 8 a 19:30. El centro de visitantes de Aguas Negras atiende de 8 a 19. La entrada es gratis.'
+      en: 'Park hours change with the season: April to November 8:30 to 18:30, December to March 8 to 19:30. The Aguas Negras visitor centre is staffed from 8 to 19. Entry is free.'
       checked: '2026-12-24'
       url: https://www.argentina.gob.ar/parquesnacionales/calilegua/como-llegar
   photos:
@@ -280,7 +280,6 @@
         title: 'Wikipedia: Parque nacional Calilegua',
         url: 'https://es.wikipedia.org/wiki/Parque_nacional_Calilegua',
       }
-  draft: true
 
 - id: laguna-de-pozuelos
   name:
@@ -295,17 +294,17 @@
   access: gravel
   car: needed
   about:
-    es: 'Una laguna de la Puna protegida como monumento natural, donde se juntan flamencos de a miles y otras aves de altura. Queda a 50 km de ripio de Abra Pampa por la ruta provincial 7, y llega muy poca gente.'
-    en: 'A lake on the high plateau, protected as a natural monument, where flamingos gather in their thousands along with other high-altitude birds. It is 50 km of gravel from Abra Pampa on Provincial Route 7, and very few people make it.'
+    es: 'Una laguna de la Puna, entre los 3.400 y los 3.800 m, protegida como monumento natural. Viven allí unos 25.000 flamencos, además de otras aves acuáticas. Se llega desde Abra Pampa por 50 km de ripio de la ruta provincial 7.'
+    en: 'A lake on the high plateau, between 3,400 and 3,800 m, protected as a natural monument. Around 25,000 flamingos live there, along with other water birds. You get there from Abra Pampa on 50 km of gravel on Provincial Route 7.'
   todo:
     es:
-      - 'Registrarte en la seccional Río Cincel: es obligatorio al entrar y al salir'
+      - 'Registrarte en la seccional de guardaparques Río Cincel: es obligatorio al entrar y al salir'
       - 'Seguir la huella de tierra de 7 km hasta el estacionamiento y caminar unos 2 km hasta la laguna'
-      - 'Llevar binoculares: las aves están lejos de la orilla'
+      - 'Llevar binoculares'
     en:
       - 'Register at the Río Cincel ranger station: compulsory on the way in and out'
       - 'Follow the 7 km dirt track to the car park and walk about 2 km to the lake'
-      - 'Bring binoculars: the birds keep far from the shore'
+      - 'Bring binoculars'
   tip:
     es: 'Cargá nafta en Abra Pampa y llevá agua, comida y abrigo. Con lluvia, el ripio y sobre todo la huella final piden mucho cuidado.'
     en: 'Fill up in Abra Pampa and take water, food and warm clothes. In rain the gravel, and above all the final track, need great care.'
@@ -326,7 +325,6 @@
         title: 'Wikipedia: Monumento natural Laguna de los Pozuelos',
         url: 'https://es.wikipedia.org/wiki/Monumento_natural_Laguna_de_los_Pozuelos',
       }
-  draft: true
 
 - id: yavi
   name:
@@ -336,35 +334,30 @@
   pos: [-22.1307, -65.4625]
   tags: [town, culture, desert]
   nights: 1
-  appeal: { relax: 3, nature: 2, sky: 3, culture: 4 }
+  appeal: { relax: 3, nature: 2, sky: 3, culture: 3 }
   crowd: [2, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
   access: paved
   car: needed
   about:
-    es: 'Un caserío de adobe a 3.516 m, a 16 km de asfalto de La Quiaca, que fue cabecera del único marquesado que existió en lo que hoy es la Argentina. Quedan la iglesia, de 1690, con púlpito y retablos cubiertos de oro, y la casa del marqués, hoy museo.'
-    en: 'An adobe hamlet at 3,516 m, 16 km of tarmac from La Quiaca, once the seat of the only marquisate that ever existed in what is now Argentina. The church of 1690, with a gilded pulpit and altarpieces, still stands, and so does the house of the marquis, now a museum.'
+    es: 'Un caserío de adobe a 3.516 m, a 16 km de asfalto de La Quiaca por la ruta provincial 5, que fue cabecera del único marquesado que hubo en lo que hoy es la Argentina. Quedan la iglesia de San Francisco, consagrada en 1680, con tres retablos tallados cubiertos de pan de oro, y la Casa de los Marqueses.'
+    en: 'An adobe hamlet at 3,516 m, 16 km of tarmac from La Quiaca on Provincial Route 5, once the seat of the only marquisate that ever existed in what is now Argentina. The church of San Francisco, consecrated in 1680, with three carved altarpieces covered in gold leaf, still stands, and so does the Casa de los Marqueses.'
   todo:
     es:
       - 'Entrar a la iglesia de San Francisco'
-      - 'Visitar la casa del marqués de Tojo'
-      - 'Acercarte a La Quiaca y al puente a Villazón, en Bolivia'
+      - 'Buscar la Casa de los Marqueses, a la que la iglesia servía de capilla'
+      - 'Acercarte a La Quiaca y al paso a Villazón, en Bolivia'
     en:
       - 'Go inside the church of San Francisco'
-      - 'Visit the house of the Marquis of Tojo'
-      - 'Drive over to La Quiaca and the bridge to Villazón, in Bolivia'
+      - 'Find the Casa de los Marqueses, whose chapel the church once was'
+      - 'Drive over to La Quiaca and the crossing to Villazón, in Bolivia'
   tip:
-    es: 'Es muy chico: llegá con nafta, efectivo y lugar reservado. A esta altura las noches son frías todo el año.'
-    en: 'It is tiny: arrive with fuel, cash and a bed booked. At this altitude nights are cold all year.'
+    es: 'Es muy chico: llegá con nafta y efectivo, y con el alojamiento reservado.'
+    en: 'It is tiny: arrive with fuel and cash, and with a bed booked.'
   photos:
     - 'Pueblo de Yavi.JPG'
   wikipedia: 'Yavi'
   sources:
-    - {
-        title: 'Pueblo de Yavi (Welcome Argentina)',
-        url: 'https://www.welcomeargentina.com/laquiaca/pueblo-de-yavi.html',
-      }
     - { title: 'Wikipedia: Yavi', url: 'https://es.wikipedia.org/wiki/Yavi' }
-  draft: true
 
 - id: la-quiaca
   name: { es: La Quiaca, en: La Quiaca }
@@ -375,7 +368,6 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
-  draft: true
 
 - id: susques
   name: { es: Susques, en: Susques }
@@ -386,7 +378,6 @@
   crowd: [1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
   access: paved
   car: no
-  draft: true
 
 - id: libertador-general-san-martin
   name: { es: Libertador General San Martín, en: Libertador General San Martín }
@@ -397,4 +388,3 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
-  draft: true
