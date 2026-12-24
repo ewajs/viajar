@@ -2,11 +2,20 @@
 import { nightsBetween } from '../dates.ts';
 import { PROVINCES } from '../places.ts';
 import type { Plan, TripQuery } from '../trip.ts';
-import { EMPTY_PLAN, removeVisit, resplit, shareNights } from './edit.ts';
+import { EMPTY_PLAN, fixPlan, removeVisit, resplit, shareNights } from './edit.ts';
 import { fullDays, issuesOf, totalsOf } from './read.ts';
 import { splitDrive } from './split.ts';
 import { tripIdeas, type TripIdea } from './suggest.ts';
-import { drive, fitOf, openInMonth, placeOf, tooRough, tripMonth, type World } from './world.ts';
+import {
+  drivable,
+  drive,
+  fitOf,
+  openInMonth,
+  placeOf,
+  tooRough,
+  tripMonth,
+  type World,
+} from './world.ts';
 
 /** Places compared at most: every set of four among them is tried. */
 const CANDIDATES = 22;
@@ -15,6 +24,9 @@ const BEAM = 40;
 /** Points a drive costs per hour, and a night that's only a bed, when a perfect place is worth 100. */
 const HOUR = 4;
 const BED = 8;
+/** What a favourite adds: as a base, and as a day trip from one. */
+const LOVED_BASE = 60;
+const LOVED_TRIP = 30;
 
 /** How many places to stay in, when the traveller leaves it to us: about four nights each. */
 export function suggestedBases(query: TripQuery): number {
@@ -77,7 +89,8 @@ export function proposePlans(
   loved: readonly string[] = [],
 ): Proposal[] {
   const nights = nightsBetween(query.start, query.end);
-  const candidates = pickCandidates(world, query, new Set(loved));
+  const wanted = new Set(loved);
+  const candidates = pickCandidates(world, query, wanted);
   const bases = Math.min(query.bases ?? suggestedBases(query), candidates.length, 7);
   if (!bases || !nights) return [];
 
@@ -118,6 +131,7 @@ export function proposePlans(
         seen.add(trip.id);
         taken++;
         score += Math.max(0, trip.fit.score * 100 - trip.driveHours * 6) * 0.33;
+        if (wanted.has(trip.id)) score += LOVED_TRIP;
       }
     }
     sleeps += beds[before * size + home]!;
@@ -191,7 +205,7 @@ export function proposePlans(
   const plans = chosen.map(({ route }) => {
     const stops = route.map((c) => ({ id: ids[c]!, nights: 1, trips: [], via: [] }));
     const plan = resplit(world, query, { ...EMPTY_PLAN, stops });
-    return fillTrips(world, query, shareNights(world, query, plan));
+    return fillTrips(world, query, shareNights(world, query, plan), wanted);
   });
   return withHighlights(world, query, plans);
 }
@@ -202,6 +216,7 @@ function pickCandidates(world: World, query: TripQuery, loved: ReadonlySet<strin
   const found: (Candidate & { rank: number })[] = [];
   for (const place of world.places.values()) {
     if (place.role !== 'stay' || place.id === query.origin || !openInMonth(place, month)) continue;
+    if (!drivable(place, query)) continue;
     const inRegion =
       !query.regions.length || query.regions.includes(PROVINCES[place.province].region);
     if (!inRegion && !loved.has(place.id)) continue;
@@ -210,18 +225,26 @@ function pickCandidates(world: World, query: TripQuery, loved: ReadonlySet<strin
     // There and back has to leave time to be there.
     const days = (way.hours / query.maxHours) * 2;
     if (days > nightsBetween(query.start, query.end) * 0.7) continue;
-    const trips = tripIdeas(world, query, place.id).slice(0, 6);
+    const trips = lovedFirst(tripIdeas(world, query, place.id), loved).slice(0, 6);
     const around = trips
       .slice(0, 3)
-      .reduce((sum, t) => sum + (loved.has(t.id) ? 20 : 0) + t.fit.score * 12, 0);
-    const worth = fitOf(place, query).score ** 2 * 160 + (loved.has(place.id) ? 60 : 0);
+      .reduce((sum, t) => sum + (loved.has(t.id) ? LOVED_TRIP : 0) + t.fit.score * 12, 0);
+    const worth = fitOf(place, query).score ** 2 * 160 + (loved.has(place.id) ? LOVED_BASE : 0);
     found.push({ id: place.id, worth, trips, rank: worth + around - way.hours * 2.5 });
   }
   return found.sort((x, y) => y.rank - x.rank).slice(0, CANDIDATES);
 }
 
+const lovedFirst = (ideas: TripIdea[], loved: ReadonlySet<string>): TripIdea[] =>
+  ideas.toSorted((x, y) => Number(loved.has(y.id)) - Number(loved.has(x.id)));
+
 /** Fills the days with the best day trips, leaving some free unless the pace is full. */
-export function fillTrips(world: World, query: TripQuery, plan: Plan): Plan {
+export function fillTrips(
+  world: World,
+  query: TripQuery,
+  plan: Plan,
+  loved: ReadonlySet<string> = new Set(),
+): Plan {
   const used = new Set(plan.stops.map((s) => s.id));
   const free = { calm: 2, balanced: 4, full: Infinity }[query.pace];
   const filled = {
@@ -230,8 +253,8 @@ export function fillTrips(world: World, query: TripQuery, plan: Plan): Plan {
       if (stop.overnight) return stop;
       const days = fullDays(stop);
       const room = days - Math.floor(days / free);
-      const trips = tripIdeas(world, query, stop.id, used)
-        .filter((t) => t.fit.score >= 0.4)
+      const trips = lovedFirst(tripIdeas(world, query, stop.id, used), loved)
+        .filter((t) => loved.has(t.id) || t.fit.score >= 0.4)
         .slice(0, room)
         .map((t) => t.id);
       trips.forEach((id) => used.add(id));
@@ -274,4 +297,30 @@ export function planName(world: World, plan: Plan): readonly string[] {
     .toSorted((x, y) => y.nights - x.nights)
     .slice(0, 2)
     .map((s) => placeOf(world, s.id).id);
+}
+
+/** The same bases in the order that takes the least driving; the plan itself past seven. */
+export function proposeOrder(world: World, query: TripQuery, plan: Plan): Plan {
+  const bases = plan.stops.filter((s) => !s.overnight);
+  if (bases.length < 2 || bases.length > 7) return plan;
+  const between = (a: string, b: string) => {
+    const route = drive(world, query, [a, b]);
+    const chain = route && splitDrive(world, query, a, b);
+    return route && chain ? route.hours * HOUR + chain.length * BED : 1e6;
+  };
+  const known = new Map<string, number>();
+  const cost = (a: string, b: string) => {
+    const key = a < b ? `${a} ${b}` : `${b} ${a}`;
+    if (!known.has(key)) known.set(key, between(a, b));
+    return known.get(key)!;
+  };
+  let best = bases;
+  let least = Infinity;
+  for (const order of orders(bases.length)) {
+    const route = order.map((i) => bases[i]!);
+    const ends = [query.origin, ...route.map((s) => s.id), query.origin];
+    const total = ends.slice(1).reduce((sum, id, i) => sum + cost(ends[i]!, id), 0);
+    if (total < least - 1e-6) [best, least] = [route, total];
+  }
+  return fixPlan(world, query, { ...plan, stops: best });
 }

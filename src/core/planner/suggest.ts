@@ -2,6 +2,7 @@
 import type { Plan, TripQuery } from '../trip.ts';
 import { legsOf, outingOf, type Leg, type Outing } from './read.ts';
 import {
+  drivable,
   drive,
   fitOf,
   openInMonth,
@@ -36,7 +37,8 @@ export function tripIdeas(
   const ideas: TripIdea[] = [];
   for (const place of world.places.values()) {
     if (place.id === base || used.has(place.id) || place.role === 'stopover') continue;
-    if (place.id === query.origin || !openInMonth(place, month)) continue;
+    if (place.id === query.origin || !openInMonth(place, month) || !drivable(place, query))
+      continue;
     const there = drive(world, query, [base, place.id]);
     if (!there || there.hours > (place.tour ? 0.75 : limit) || tooRough(there, query)) continue;
     const outing = outingOf(world, query, base, place.id)!;
@@ -61,7 +63,8 @@ export function wayIdeas(world: World, query: TripQuery, plan: Plan, leg: Leg): 
   const ideas: WayIdea[] = [];
   for (const place of world.places.values()) {
     if (used.has(place.id) || place.tour || place.role === 'stopover') continue;
-    if (place.id === query.origin || !openInMonth(place, month)) continue;
+    if (place.id === query.origin || !openInMonth(place, month) || !drivable(place, query))
+      continue;
     const route = drive(world, query, [leg.from, ...leg.via, place.id, leg.to]);
     const last = drive(world, query, [place.id, leg.to]);
     if (!route || !last || last.hours < 0.3 || tooRough(route, query)) continue;
@@ -136,7 +139,8 @@ export function stopIdeas(world: World, query: TripQuery, plan: Plan): StopIdea[
         p.role === 'stay' &&
         !used.has(p.id) &&
         p.id !== query.origin &&
-        openInMonth(p, tripMonth(query)),
+        openInMonth(p, tripMonth(query)) &&
+        drivable(p, query),
     )
     .map((p) => ({
       id: p.id,

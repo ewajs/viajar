@@ -6,7 +6,7 @@
   pos: [-42.7673, -65.0366]
   tags: [city, beach, wildlife, water]
   nights: 3
-  appeal: { wildlife: 5, water: 4, beach: 3, nature: 4, relax: 3, culture: 2 }
+  appeal: { wildlife: 5, water: 4, nature: 4, relax: 1 }
   crowd: [4, 3, 2, 2, 1, 2, 3, 3, 4, 4, 3, 3]
   access: paved
   car: helps
@@ -91,7 +91,7 @@
   pos: [-42.5719, -64.2825]
   tags: [wildlife, beach, town, water]
   nights: 2
-  appeal: { wildlife: 5, nature: 5, relax: 4, beach: 3, water: 3, sky: 3 }
+  appeal: { wildlife: 5, nature: 5, relax: 4 }
   crowd: [4, 3, 2, 1, 1, 2, 3, 3, 4, 4, 3, 3]
   access: paved
   car: needed
@@ -326,7 +326,7 @@
   pos: [-44.7985, -65.7104]
   tags: [town, wildlife, beach, water]
   nights: 2
-  appeal: { relax: 5, wildlife: 4, nature: 4, beach: 2, water: 2 }
+  appeal: { relax: 5, wildlife: 4, nature: 4, water: 1 }
   crowd: [2, 3, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2]
   access: paved
   car: needed
@@ -376,7 +376,7 @@
   pos: [-45.1271, -66.5369]
   tags: [wildlife, beach, desert, culture]
   nights: 2
-  appeal: { relax: 5, wildlife: 5, nature: 5, beach: 3, sky: 4, culture: 2 }
+  appeal: { relax: 5, wildlife: 5, nature: 4 }
   crowd: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
   access: gravel
   car: needed
@@ -507,7 +507,7 @@
   pos: [-42.9173, -71.3217]
   tags: [city, mountain, culture, trek]
   nights: 3
-  appeal: { nature: 4, trek: 4, culture: 3, relax: 3, water: 2 }
+  appeal: { nature: 4, trek: 4, culture: 3, relax: 3 }
   crowd: [4, 3, 2, 1, 1, 2, 3, 3, 2, 2, 2, 2]
   access: paved
   car: helps
@@ -546,7 +546,7 @@
   pos: [-42.8938, -71.6179]
   tags: [forest, water, mountain, trek]
   hours: 7
-  appeal: { nature: 5, trek: 4, water: 4, relax: 4, beach: 2 }
+  appeal: { nature: 5, trek: 1, water: 4, relax: 4 }
   crowd: [4, 3, 2, 1, 1, 1, 2, 1, 1, 1, 2, 2]
   access: paved
   car: needed
@@ -593,7 +593,7 @@
   pos: [-43.0792, -71.4641]
   tags: [town, culture, mountain, wine]
   nights: 2
-  appeal: { relax: 4, nature: 4, culture: 4, wine: 2, trek: 2 }
+  appeal: { relax: 4, nature: 4, culture: 4, trek: 2 }
   crowd: [3, 3, 2, 1, 1, 1, 2, 1, 2, 5, 3, 2]
   access: paved
   car: needed
@@ -685,7 +685,7 @@
   pos: [-42.0603, -71.5979]
   tags: [water, forest, mountain, town, beach]
   nights: 2
-  appeal: { relax: 5, nature: 4, water: 4, beach: 3, trek: 3 }
+  appeal: { relax: 5, nature: 4, water: 4, trek: 1 }
   crowd: [5, 4, 2, 1, 1, 1, 2, 1, 1, 1, 2, 3]
   access: paved
   car: helps
@@ -727,7 +727,7 @@
   pos: [-42.5113, -71.4312]
   tags: [mountain, water, town, culture]
   nights: 2
-  appeal: { relax: 5, nature: 4, water: 3, culture: 2, trek: 2 }
+  appeal: { relax: 5, nature: 4, water: 3, trek: 2 }
   crowd: [3, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2]
   access: paved
   car: needed

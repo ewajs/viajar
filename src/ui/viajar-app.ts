@@ -1,0 +1,772 @@
+import { css, html, LitElement, nothing } from 'lit';
+import { customElement, property, query, state } from 'lit/decorators.js';
+import { calendarFile, type CalendarEntry } from '../core/calendar.ts';
+import { addDays, weekdayOf } from '../core/dates.ts';
+import { EMPTY_PLAN, fixPlan } from '../core/planner/edit.ts';
+import { planName, proposePlans, type Proposal } from '../core/planner/propose.ts';
+import { daysOf } from '../core/planner/read.ts';
+import type { World } from '../core/planner/world.ts';
+import { APPEALS, REGIONS, type Region } from '../core/places.ts';
+import type { Credit, MapPadding, WeatherProvider } from '../core/providers.ts';
+import type { SharedTrip } from '../core/share.ts';
+import { currentTrip, type Action, type State } from '../core/state.ts';
+import type { Plan, Trip, TripQuery } from '../core/trip.ts';
+import { onLanguageChange, t } from '../i18n/i18n.ts';
+import { placeIn, shared, type Context, type Photo, type Screen } from './base.ts';
+import type { BottomSheet, SheetSize } from './bottom-sheet.ts';
+import { list, range } from './format.ts';
+import { icon } from './icons.ts';
+import { BASE } from './parts.ts';
+import { googleMapsLink, sceneOf, type Scene } from './scene.ts';
+import type { SettingsDialog } from './settings-dialog.ts';
+import type { SharedDialog } from './shared-dialog.ts';
+import './bottom-sheet.ts';
+import './itinerary-view.ts';
+import './place-card.ts';
+import './places-view.ts';
+import './proposals-view.ts';
+import './settings-dialog.ts';
+import './setup-view.ts';
+import './shared-dialog.ts';
+import './trips-view.ts';
+
+/** How long a notice stays, in ms; longer when it can be undone. */
+const TOAST_MS = 3_000;
+const UNDO_MS = 7_000;
+
+/** From this width, in px, the panel sits beside the map instead of over it (as in the CSS). */
+const WIDE = 840;
+
+interface Toast {
+  readonly text: string;
+  readonly undo?: () => void;
+}
+
+/** What a browser history entry remembers. */
+interface Entry {
+  readonly screen: Screen;
+  readonly place: string | null;
+}
+
+/** What the map should do after a change. */
+export interface MapState {
+  readonly scene: Scene;
+  readonly selected: string | null;
+  readonly padding: MapPadding;
+  /** Changes when the scene should be framed again; staying the same leaves the view alone. */
+  readonly framing: string;
+}
+
+/**
+ * @component The app: which screen shows, the trip being edited, and everything around it.
+ * The map lives in its `map` slot and hears through `map-state` events.
+ *
+ * Properties: the data it works with, and `state`, which `main.ts` keeps and saves.
+ * Events: `action` (detail: an `Action`), `map-state`, `share-trip` (detail: the trip), `zoom`
+ * (detail: 1 or -1).
+ */
+@customElement('viajar-app')
+export class ViajarApp extends LitElement {
+  @property({ attribute: false }) world!: World;
+  @property({ attribute: false }) photos: Readonly<Record<string, readonly Photo[]>> = {};
+  @property({ attribute: false }) popularity: ReadonlyMap<string, number> = new Map();
+  @property({ attribute: false }) weather!: WeatherProvider;
+  @property({ attribute: false }) state!: State;
+  @property({ attribute: false }) credits: readonly Credit[] = [];
+  @property({ attribute: false }) saveOffline!: (progress: (done: number) => void) => Promise<void>;
+  @property() today = '';
+  @property() version = '';
+
+  @state() private screen: Screen = { name: 'trips' };
+  @state() private place: string | null = null;
+  @state() private size: SheetSize = 'half';
+  @state() private toast: Toast | null = null;
+  @state() private working = false;
+  /** What the places tab's filters let through; `null` is everything. */
+  @state() private listed: readonly string[] | null = null;
+  #toastTimer = 0;
+  @query('bottom-sheet') private sheet!: BottomSheet;
+  @query('settings-dialog') private settings!: SettingsDialog;
+  @query('shared-dialog') private sharedDialog!: SharedDialog;
+
+  static override styles = [
+    shared,
+    css`
+      :host {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        grid-template: auto 1fr / 440px 1fr;
+        background: var(--color-bg);
+      }
+      .top {
+        z-index: 6;
+        display: flex;
+        grid-column: 1 / -1;
+        align-items: center;
+        gap: 4px;
+        min-height: 56px;
+        padding: env(safe-area-inset-top) 8px 0;
+        border-bottom: 1px solid var(--color-line);
+        background: var(--color-surface);
+      }
+      .top .icon-button {
+        border: 0;
+        background: none;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding-left: 8px;
+        font: 800 1.25rem var(--font-display);
+      }
+      .brand img {
+        width: 32px;
+        height: 32px;
+        border-radius: 9px;
+      }
+      .title {
+        flex: 1;
+        min-width: 0;
+        border: 0;
+        padding: 6px 4px;
+        background: none;
+        text-align: left;
+      }
+      .title b {
+        display: block;
+        overflow: hidden;
+        font: 700 1.05rem/1.2 var(--font-display);
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+      .title span {
+        color: var(--color-muted);
+        font-size: 0.82rem;
+      }
+      input.title {
+        height: 44px;
+        border: 1px solid var(--color-accent-strong);
+        border-radius: var(--radius-small);
+        padding: 0 10px;
+        color: var(--color-text);
+        font: 700 1.05rem var(--font-display);
+      }
+      .map {
+        position: relative;
+        grid-column: 2;
+        grid-row: 2;
+        min-height: 0;
+      }
+      bottom-sheet {
+        grid-column: 1;
+        grid-row: 2;
+        border-right: 1px solid var(--color-line);
+      }
+      .zoom {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+        z-index: 2;
+        display: grid;
+        border-radius: var(--radius-small);
+        box-shadow: var(--shadow);
+        overflow: hidden;
+      }
+      .zoom .icon-button {
+        border: 0;
+        border-radius: 0;
+        background: var(--color-surface);
+      }
+      .zoom .icon-button + .icon-button {
+        border-top: 1px solid var(--color-line);
+      }
+      .tabs {
+        display: grid;
+        grid-auto-columns: 1fr;
+        grid-auto-flow: column;
+        gap: 4px;
+        margin: 10px 16px;
+        border-radius: 999px;
+        padding: 4px;
+        background: var(--color-accent-soft);
+      }
+      .tabs button {
+        height: 40px;
+        border: 0;
+        border-radius: 999px;
+        background: none;
+        color: var(--color-muted);
+        font-weight: 600;
+      }
+      .tabs [aria-selected='true'] {
+        background: var(--color-surface);
+        color: var(--color-text);
+        box-shadow: 0 1px 3px rgb(10 30 55 / 0.15);
+      }
+      .back {
+        margin: 4px 8px;
+      }
+      .toast {
+        position: absolute;
+        right: 12px;
+        bottom: calc(16px + env(safe-area-inset-bottom));
+        left: 12px;
+        z-index: 20;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        width: fit-content;
+        max-width: 460px;
+        min-height: 48px;
+        margin: 0 auto;
+        border-radius: 14px;
+        padding: 4px 8px 4px 18px;
+        background: var(--color-text);
+        color: var(--color-bg);
+        box-shadow: var(--shadow);
+        animation: rise var(--dur) var(--ease);
+      }
+      .toast .button {
+        border: 0;
+        background: none;
+        color: inherit;
+        text-decoration: underline;
+      }
+      @keyframes rise {
+        from {
+          opacity: 0;
+          transform: translateY(12px);
+        }
+      }
+      .working {
+        display: grid;
+        place-items: center;
+        gap: 14px;
+        padding: 60px 16px;
+      }
+      .working .icon {
+        animation: drive 1.1s ease-in-out infinite alternate;
+        color: var(--color-accent-strong);
+      }
+      @keyframes drive {
+        from {
+          transform: translateX(-36px);
+        }
+        to {
+          transform: translateX(36px);
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .working .icon {
+          animation: none;
+        }
+      }
+      @media (max-width: 839.98px) {
+        :host {
+          grid-template-columns: 1fr;
+        }
+        .area {
+          position: relative;
+          grid-row: 2;
+          grid-column: 1;
+          min-height: 0;
+        }
+        .map {
+          position: absolute;
+          inset: 0;
+        }
+        bottom-sheet {
+          border: 0;
+        }
+      }
+      @media (min-width: 840px) {
+        .area {
+          display: contents;
+        }
+      }
+    `,
+  ];
+
+  override connectedCallback() {
+    super.connectedCallback();
+    onLanguageChange(() => this.requestUpdate());
+    addEventListener('popstate', this.#popped);
+    if (currentTrip(this.state)) this.screen = { name: 'trip', tab: 'plan' };
+    history.replaceState(this.#entry(), '');
+  }
+
+  override disconnectedCallback() {
+    super.disconnectedCallback();
+    removeEventListener('popstate', this.#popped);
+  }
+
+  /** Offers to keep a trip that came in a link. */
+  async offer(trip: SharedTrip) {
+    await this.updateComplete;
+    await this.sharedDialog.open(trip);
+  }
+
+  notify(text: string, undo?: () => void) {
+    clearTimeout(this.#toastTimer);
+    this.toast = { text, ...(undo && { undo }) };
+    this.#toastTimer = window.setTimeout(() => (this.toast = null), undo ? UNDO_MS : TOAST_MS);
+  }
+
+  /** A marker was tapped, or the empty map. */
+  select(id: string | null) {
+    if (id) this.#show(id);
+    else if (this.place) history.back();
+  }
+
+  // ---- Where we are
+
+  #entry = (): Entry => ({ screen: this.screen, place: this.place });
+
+  #popped = (event: PopStateEvent) => {
+    const entry = event.state as Entry | null;
+    // A link opened while the app is open changes the hash and carries no entry.
+    if (!entry) return;
+    const lost =
+      (entry.screen.name === 'trip' || editing(entry.screen)) && !currentTrip(this.state);
+    this.screen = lost ? { name: 'trips' } : entry.screen;
+    this.place = entry.place;
+  };
+
+  #go(screen: Screen) {
+    // Another tab, or another proposal, isn't somewhere to go back from.
+    const same = screen.name === this.screen.name && !this.place;
+    if (screen.name === 'trips') this.#dispatch({ type: 'open-trip', id: null });
+    this.screen = screen;
+    this.place = null;
+    if (screen.name !== 'trip' || screen.tab !== 'places') this.listed = null;
+    if (this.size === 'peek') this.size = 'half';
+    history[same ? 'replaceState' : 'pushState'](this.#entry(), '');
+    this.sheet?.scrollToTop();
+  }
+
+  #show(id: string | null) {
+    if (id === this.place) return;
+    if (!id) return history.back();
+    const replace = this.place !== null;
+    this.place = id;
+    if (this.size === 'peek') this.size = 'half';
+    history[replace ? 'replaceState' : 'pushState'](this.#entry(), '');
+    this.sheet?.scrollToTop();
+  }
+
+  // ---- What can be done
+
+  #dispatch(action: Action) {
+    this.dispatchEvent(new CustomEvent<Action>('action', { detail: action }));
+  }
+
+  #context(): Context {
+    const trip = currentTrip(this.state);
+    return {
+      world: this.world,
+      photos: this.photos,
+      popularity: this.popularity,
+      weather: this.weather,
+      state: this.state,
+      trip,
+      today: this.today,
+      dispatch: (action) => this.#dispatch(action),
+      edit: (plan, done) => this.#edit(plan, done),
+      go: (screen) => this.#go(screen),
+      back: () => history.back(),
+      showPlace: (id) => this.#show(id),
+      propose: (query, edit) => void this.#propose(query, edit),
+      addTrip: (shared) => this.#add(shared),
+      share: (shared) =>
+        this.dispatchEvent(new CustomEvent<Trip>('share-trip', { detail: shared })),
+      toast: (text) => this.notify(text),
+    };
+  }
+
+  #edit(plan: Plan, done: string) {
+    const before = currentTrip(this.state);
+    if (!before) return;
+    this.#dispatch({ type: 'set-plan', now: Date.now(), plan });
+    this.notify(done, () => {
+      if (currentTrip(this.state)?.id === before.id)
+        this.#dispatch({ type: 'set-plan', now: Date.now(), plan: before.plan });
+    });
+  }
+
+  #add(trip: SharedTrip) {
+    this.#dispatch({ type: 'add-trip', id: crypto.randomUUID(), now: Date.now(), trip });
+    this.#go({ name: 'trip', tab: 'plan' });
+  }
+
+  async #propose(query: TripQuery, edit: boolean) {
+    this.working = true;
+    // Lets the notice paint: planning keeps the thread busy for a moment.
+    await this.updateComplete;
+    await new Promise((resolve) => setTimeout(resolve, 60));
+    const loved = edit ? (currentTrip(this.state)?.loved ?? []) : [];
+    const proposals = proposePlans(this.world, query, loved);
+    this.working = false;
+    this.#go({ name: 'proposals', edit, query, proposals, shown: 0 });
+  }
+
+  #choose(query: TripQuery, { plan }: Proposal, edit: boolean) {
+    const before = currentTrip(this.state);
+    if (!edit || !before) {
+      const names = planName(this.world, plan).map((id) => t(this.world.places.get(id)!.name));
+      this.#add({ name: list(names), query, plan, loved: [] });
+      return;
+    }
+    this.#dispatch({ type: 'set-query', now: Date.now(), query, plan });
+    this.#go({ name: 'trip', tab: 'plan' });
+    this.notify(t({ es: 'Viaje cambiado', en: 'Trip changed' }), () =>
+      this.#dispatch({
+        type: 'set-query',
+        now: Date.now(),
+        query: before.query,
+        plan: before.plan,
+      }),
+    );
+  }
+
+  /** The setup's starting point: the last trip's tastes and limits, a new pair of dates. */
+  #newQuery(): TripQuery {
+    // A Saturday, two weeks from now at least.
+    const soon = addDays(this.today, 14);
+    const start = addDays(soon, (6 - weekdayOf(soon) + 7) % 7);
+    const last = this.state.trips[0]?.query;
+    return {
+      origin: last?.origin ?? 'buenos-aires',
+      start,
+      end: addDays(start, 9),
+      regions: [],
+      maxHours: last?.maxHours ?? 8,
+      maxKm: last?.maxKm ?? null,
+      bases: null,
+      gravel: last?.gravel ?? 'avoid',
+      pace: last?.pace ?? 'balanced',
+      interests: last?.interests ?? {},
+    };
+  }
+
+  #example() {
+    // A different part of the country each time.
+    const regions = Object.keys(REGIONS) as Region[];
+    const region = regions[Math.floor(Math.random() * regions.length)]!;
+    // Every kind of thing counts a little, so the region's own strengths decide.
+    const interests = Object.fromEntries(APPEALS.map((a) => [a, 1]));
+    const query: TripQuery = { ...this.#newQuery(), regions: [region], interests };
+    const plan = proposePlans(this.world, query)[0]?.plan ?? EMPTY_PLAN;
+    this.#add({ name: t({ es: 'Viaje de ejemplo', en: 'Example trip' }), query, plan, loved: [] });
+  }
+
+  #delete(trip: Trip) {
+    this.#dispatch({ type: 'delete-trip', id: trip.id });
+    this.notify(t({ es: `Borraste ${trip.name}`, en: `Deleted ${trip.name}` }), () => {
+      this.#dispatch({ type: 'add-trip', id: trip.id, now: trip.updated, trip });
+      this.#dispatch({ type: 'open-trip', id: null });
+    });
+  }
+
+  // ---- Drawing
+
+  /** Screens that take the whole phone; there's nothing on the map to look at yet. */
+  get #whole(): boolean {
+    return !this.place && (this.screen.name === 'trips' || this.screen.name === 'setup');
+  }
+
+  override render() {
+    const ctx = this.#context();
+    return html`
+      ${this.#top(ctx)}
+      <div class="area">
+        <div class="map" ?inert=${this.#whole && innerWidth < WIDE}>
+          <slot name="map"></slot>
+          <div class="zoom">
+            ${[1, -1].map(
+              (delta) =>
+                html`<button
+                  class="icon-button"
+                  aria-label=${
+                    delta > 0
+                      ? t({ es: 'Acercar', en: 'Zoom in' })
+                      : t({ es: 'Alejar', en: 'Zoom out' })
+                  }
+                  @click=${() =>
+                    this.dispatchEvent(new CustomEvent<number>('zoom', { detail: delta }))}
+                >
+                  ${icon(delta > 0 ? 'plus' : 'minus')}
+                </button>`,
+            )}
+          </div>
+        </div>
+        <bottom-sheet
+          .size=${this.size}
+          ?locked=${this.#whole || this.working}
+          @resized=${(e: CustomEvent<SheetSize>) => (this.size = e.detail)}
+        >
+          ${this.working ? this.#busy() : this.#screen(ctx)}
+        </bottom-sheet>
+      </div>
+      ${
+        this.toast
+          ? html`<div class="toast" role="status">
+              ${this.toast.text}
+              ${
+                this.toast.undo
+                  ? html`<button
+                      class="button"
+                      @click=${() => {
+                        const undo = this.toast?.undo;
+                        this.toast = null;
+                        undo?.();
+                      }}
+                    >
+                      ${t({ es: 'Deshacer', en: 'Undo' })}
+                    </button>`
+                  : html`<span></span>`
+              }
+            </div>`
+          : nothing
+      }
+      <settings-dialog
+        .ctx=${ctx}
+        .credits=${this.credits}
+        .version=${this.version}
+        .saveOffline=${this.saveOffline}
+      ></settings-dialog>
+      <shared-dialog .ctx=${ctx}></shared-dialog>
+    `;
+  }
+
+  #busy() {
+    return html`<div class="working" role="status">
+      ${icon('car', 40)}
+      <p>${t({ es: 'Buscando el mejor recorrido…', en: 'Finding the best route…' })}</p>
+    </div>`;
+  }
+
+  #top(ctx: Context) {
+    const { screen } = this;
+    const { trip } = ctx;
+    const settings = html`<button
+      class="icon-button"
+      aria-label=${t({ es: 'Ajustes', en: 'Settings' })}
+      @click=${() => this.settings.open()}
+    >
+      ${icon('settings')}
+    </button>`;
+    if (screen.name === 'trips')
+      return html`<header class="top">
+        <span class="brand grow"><img src="${BASE}icon.svg" alt="" />Viajar</span>${settings}
+      </header>`;
+    if (screen.name !== 'trip' || !trip)
+      return html`<header class="top">
+        <button
+          class="icon-button"
+          aria-label=${t({ es: 'Volver', en: 'Back' })}
+          @click=${() => history.back()}
+        >
+          ${icon('back', 24)}
+        </button>
+        <span class="title"
+          ><b
+            >${
+              screen.name === 'proposals'
+                ? t({ es: 'Propuestas', en: 'Plans' })
+                : editing(screen)
+                  ? t({ es: 'Cambiar el pedido', en: 'Change the request' })
+                  : t({ es: 'Nuevo viaje', en: 'New trip' })
+            }</b
+          ></span
+        >${settings}
+      </header>`;
+    return html`<header class="top">
+      <button
+        class="icon-button"
+        aria-label=${t({ es: 'Tus viajes', en: 'Your trips' })}
+        @click=${() => this.#go({ name: 'trips' })}
+      >
+        ${icon('back', 24)}
+      </button>
+      <input
+        class="title"
+        style="border-color:transparent"
+        aria-label=${t({ es: 'Nombre del viaje', en: 'Name of the trip' })}
+        maxlength="80"
+        .value=${trip.name}
+        @change=${(e: Event) => {
+          const input = e.target as HTMLInputElement;
+          this.#dispatch({ type: 'rename-trip', id: trip.id, name: input.value });
+          input.value = currentTrip(this.state)?.name ?? '';
+        }}
+        @keydown=${(e: KeyboardEvent) => {
+          if (e.key === 'Enter') (e.target as HTMLInputElement).blur();
+        }}
+      />
+      <button
+        class="icon-button"
+        aria-label=${t({ es: 'Compartir', en: 'Share' })}
+        @click=${() => ctx.share(trip)}
+      >
+        ${icon('share')}
+      </button>
+      ${settings}
+    </header>`;
+  }
+
+  #screen(ctx: Context) {
+    const { screen, place } = this;
+    if (place)
+      return html`<button slot="head" class="button quiet back" @click=${() => history.back()}>
+          ${icon('back')}${t({ es: 'Volver', en: 'Back' })}
+        </button>
+        <place-card .ctx=${ctx} .place=${place}></place-card>`;
+    switch (screen.name) {
+      case 'trips':
+        return html`<trips-view
+          .ctx=${ctx}
+          @new-trip=${() => this.#go({ name: 'setup', edit: false, query: this.#newQuery() })}
+          @try-example=${() => this.#example()}
+          @delete-trip=${(e: CustomEvent<Trip>) => this.#delete(e.detail)}
+        ></trips-view>`;
+      case 'setup':
+        return html`<setup-view
+          .ctx=${ctx}
+          .query=${screen.query}
+          .edit=${screen.edit}
+          @keep-plan=${(e: CustomEvent<TripQuery>) => this.#keepPlan(e.detail)}
+        ></setup-view>`;
+      case 'proposals':
+        return html`<proposals-view
+          .ctx=${ctx}
+          .screen=${screen}
+          @choose=${(e: CustomEvent<Proposal>) => this.#choose(screen.query, e.detail, screen.edit)}
+        ></proposals-view>`;
+      case 'trip':
+        return ctx.trip ? this.#trip(ctx, ctx.trip, screen.tab) : nothing;
+    }
+  }
+
+  #keepPlan(query: TripQuery) {
+    const trip = currentTrip(this.state);
+    if (!trip) return;
+    // New dates or limits: the same bases, with nights and beds on the way worked out again.
+    const plan = fixPlan(this.world, query, trip.plan);
+    this.#choose(query, { plan, highlights: [] }, true);
+  }
+
+  /** Hands over the trip as a calendar file: one entry per stay and per day trip. */
+  #calendar(trip: Trip) {
+    const { query, plan } = trip;
+    const name = (id: string) => t(this.world.places.get(id)!.name);
+    const entries: CalendarEntry[] = [];
+    let date = query.start;
+    for (const stop of plan.stops) {
+      const until = addDays(date, stop.nights);
+      entries.push({ start: date, end: until, title: name(stop.id) });
+      date = until;
+    }
+    for (const d of daysOf(this.world, query, plan))
+      if (d.trip) entries.push({ start: d.date, end: addDays(d.date, 1), title: name(d.trip) });
+    const file = calendarFile(trip.id, entries, new Date());
+    const link = document.createElement('a');
+    link.href = URL.createObjectURL(new Blob([file], { type: 'text/calendar' }));
+    link.download = `${trip.name}.ics`;
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(link.href), 10_000);
+  }
+
+  #trip(ctx: Context, trip: Trip, tab: 'plan' | 'places') {
+    const { query } = trip;
+    const tabs = [
+      ['plan', t({ es: 'Itinerario', en: 'Itinerary' })],
+      ['places', t({ es: 'Lugares', en: 'Places' })],
+    ] as const;
+    return html`<div slot="head" class="tabs" role="tablist">
+        ${tabs.map(
+          ([id, text]) =>
+            html`<button
+              role="tab"
+              aria-selected=${id === tab}
+              @click=${() => this.#go({ name: 'trip', tab: id })}
+            >
+              ${text}
+            </button>`,
+        )}
+      </div>
+      ${
+        tab === 'plan'
+          ? html`<div class="row" style="padding:4px 16px 0">
+                <span class="grow small muted"
+                  >${range(query.start, query.end)} · ${t({ es: 'desde', en: 'from' })}
+                  ${t(placeIn(ctx, query.origin).name)}</span
+                >
+                <button
+                  class="button quiet"
+                  @click=${() => this.#go({ name: 'setup', edit: true, query })}
+                >
+                  ${icon('edit', 16)}${t({ es: 'Cambiar', en: 'Change' })}
+                </button>
+              </div>
+              <itinerary-view
+                .ctx=${ctx}
+                @google-maps=${() =>
+                  window.open(googleMapsLink(this.world, query, trip.plan), '_blank', 'noopener')}
+                @calendar=${() => this.#calendar(trip)}
+              ></itinerary-view>`
+          : html`<places-view
+              .ctx=${ctx}
+              @places-shown=${(e: CustomEvent<string[]>) => (this.listed = e.detail)}
+            ></places-view>`
+      }`;
+  }
+
+  // ---- The map
+
+  override updated() {
+    this.dispatchEvent(new CustomEvent<MapState>('map-state', { detail: this.#mapState() }));
+  }
+
+  #mapState(): MapState {
+    const { screen, world } = this;
+    const trip = currentTrip(this.state);
+    const everything = [...world.places.values()]
+      .filter((p) => p.role !== 'stopover')
+      .map((p) => p.id);
+    let query: TripQuery | undefined;
+    let plan: Plan | undefined;
+    let others: readonly string[] = [];
+    let framing: string = screen.name;
+    if (screen.name === 'proposals') {
+      query = screen.query;
+      plan = screen.proposals[screen.shown]?.plan;
+      framing = `proposal ${screen.shown}`;
+    } else if (screen.name === 'trip' && trip) {
+      ({ query, plan } = trip);
+      others = this.listed ?? everything;
+      // Framed again when the route changes, not when a tab does.
+      framing = `trip ${trip.id} ${plan.stops.map((s) => s.id).join()}`;
+    } else others = everything;
+    const scene = sceneOf(world, this.photos, `${BASE}photos/`, query, plan, others);
+    const phone = innerWidth < WIDE;
+    const height = this.renderRoot.querySelector('.area')?.clientHeight ?? 0;
+    const covered = { peek: 118, half: height * 0.52, full: height * 0.52 }[this.size];
+    return {
+      scene,
+      framing,
+      selected: this.place,
+      padding: { top: 48, right: 64, bottom: (phone ? covered : 0) + 40, left: 48 },
+    };
+  }
+}
+
+const editing = (screen: Screen): boolean =>
+  (screen.name === 'setup' || screen.name === 'proposals') && screen.edit;
+
+declare global {
+  interface HTMLElementTagNameMap {
+    'viajar-app': ViajarApp;
+  }
+}
