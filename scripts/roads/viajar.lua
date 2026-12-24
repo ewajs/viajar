@@ -19,7 +19,9 @@ local setup, process_way = car.setup, car.process_way
 function car.setup()
   local profile = setup()
   profile.classes = Sequence { 'toll', 'motorway', 'ferry', 'restricted', 'tunnel', 'unpaved' }
-  profile.excludable = Sequence { Set { 'unpaved' } }
+  -- The default, 0.8 of the limit, comes out slower than what Argentine sources give for
+  -- long drives; see the guide for the comparison.
+  profile.speed_reduction = 0.86
   return profile
 end
 
@@ -35,6 +37,10 @@ function car.process_way(profile, way, result, relations)
   if unpaved then
     result.forward_classes['unpaved'] = true
     result.backward_classes['unpaved'] = true
+    if PREFER_PAVED then
+      if result.forward_rate then result.forward_rate = result.forward_rate / 10 end
+      if result.backward_rate then result.backward_rate = result.backward_rate / 10 end
+    end
   end
 end
 
