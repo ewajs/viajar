@@ -16,11 +16,18 @@ middle of a park. Travel times start and end there.
 ## Estimates
 
 `appeal` (0 to 5) and `crowd` (1 to 5 for each month, January first) are our judgement, and the
-app shows them as such. Use the whole scale: 5 is among the best in the country at that, 3 is a
-good reason to go, 1 is "there's a bit". Leave out what's 0. For crowds, 5 is Mar del Plata in
+app shows them as such. They compare the **whole country**,
+not the province: 5 is among the ten best in Argentina at that, 4 is worth a detour for it, 3 is a
+good reason to be there, 1 or 2 is "there's a bit". Leave out what's incidental. Most places have one
+or two high values and add up to 9 to 14; a region scored more generously than the others takes over
+the proposals. For crowds, 5 is Mar del Plata in
 January and 1 is having it to yourself.
 
 Everything else with a number needs a source.
+
+After adding or re-scoring places, run `npm run data:balance`: it plans trips for ten kinds of
+traveller from several cities, in four seasons and three lengths, and compares each region's share of
+the proposals with its share of the catalogue.
 
 ## Texts
 
@@ -35,7 +42,8 @@ Everything else with a number needs a source.
 
 ## Access
 
-`paved` (all the way), `gravel` (a last stretch a low car can take with care) or `tour` (you
+`paved` (all the way), `gravel` (a last stretch a low car can take with care), `rough` (it asks for
+a high vehicle; those who avoid gravel aren't offered it) or `tour` (you
 can't or shouldn't drive there: a guide or a 4x4 is needed). For `tour`, `tour.from` is the
 place it leaves from. `car` says whether you need your own.
 

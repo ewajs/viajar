@@ -42,7 +42,7 @@
   pos: [-25.1743, -58.1288]
   tags: [water, wildlife, forest]
   hours: 5
-  appeal: { nature: 4, wildlife: 4, water: 3, relax: 3, trek: 1 }
+  appeal: { nature: 4, wildlife: 4, water: 3, relax: 3 }
   crowd: [2, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
   access: gravel
   car: needed
@@ -126,7 +126,7 @@
   pos: [-24.3723, -60.3592]
   tags: [water, wildlife]
   hours: 3
-  appeal: { nature: 5, wildlife: 4, water: 3, sky: 3 }
+  appeal: { nature: 5, wildlife: 4, water: 2, sky: 3 }
   crowd: [1, 1, 1, 1, 2, 2, 3, 2, 2, 1, 1, 1]
   access: paved
   car: needed

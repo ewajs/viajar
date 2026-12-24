@@ -87,8 +87,10 @@ export function fitOf(place: Place, query: TripQuery): Fit {
     return { interest, weight, value: appealOf(place, interest, month) };
   }).filter((p) => p.weight > 0);
   if (!parts.length) {
-    const best = Math.max(0, ...Object.values(place.appeal));
-    return { score: best / 5, reasons: [] };
+    // Nothing in particular: whatever a place does best counts, three things of it.
+    const best = Object.values(place.appeal).sort((x, y) => y - x);
+    const top = best.slice(0, 3).reduce((sum, value) => sum + value, 0);
+    return { score: top / 15, reasons: [] };
   }
   const average = (list: typeof parts) =>
     list.reduce((sum, p) => sum + p.weight * p.value, 0) /
@@ -107,6 +109,10 @@ export function fitOf(place: Place, query: TripQuery): Fit {
 export type FitLevel = 'great' | 'good' | 'fair';
 export const fitLevel = (score: number): FitLevel =>
   score >= 0.72 ? 'great' : score >= 0.55 ? 'good' : 'fair';
+
+/** Whether the traveller would take their car there: rough roads are only for who doesn't mind them. */
+export const drivable = (place: Place, query: TripQuery): boolean =>
+  place.access !== 'rough' || query.gravel === 'any';
 
 /** Whether a place can be visited at all in the trip's month. */
 export const openInMonth = (place: Place, month: number): boolean =>

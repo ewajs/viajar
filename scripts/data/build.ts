@@ -10,6 +10,8 @@
  * See docs/guides/data.md and docs/guides/pipelines.md.
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { join, relative } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import type { Place } from '../../src/core/places.ts';
 import { commonsPage } from './commons.ts';
 import { readPlaces } from './places.ts';
@@ -72,9 +74,23 @@ const warnings: [string, (place: Place) => boolean][] = [
   ],
 ];
 
+// What the app fetches to have the whole map offline.
+const terrain = new URL('public/terrain/', root);
+const tiles = existsSync(terrain)
+  ? readdirSync(terrain, { recursive: true, withFileTypes: true })
+      .filter((f) => f.isFile())
+      .map((f) => relative(fileURLToPath(terrain), join(f.parentPath, f.name)))
+      .sort()
+  : [];
+writeFileSync(new URL('terrain.json', out), JSON.stringify(tiles));
+
 const drafts = places.filter((p) => p.draft).length;
 console.log(`${places.length} places (${drafts} drafts) → public/data/places.json`);
 for (const [what, test] of warnings) {
   const ids = places.filter(test).map((p) => p.id);
-  if (ids.length) console.warn(`  ! ${ids.length} ${what}: ${ids.join(', ')}`);
+  if (!ids.length) continue;
+  // A few to start with; `npm run data -- --all` lists them all.
+  const listed = process.argv.includes('--all') ? ids : ids.slice(0, 4);
+  const more = ids.length - listed.length;
+  console.warn(`  ! ${ids.length} ${what}: ${listed.join(', ')}${more ? '…' : ''}`);
 }

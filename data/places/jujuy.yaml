@@ -41,7 +41,7 @@
   pos: [-23.7465, -65.4992]
   tags: [town, mountain, desert, culture]
   nights: 2
-  appeal: { relax: 4, nature: 5, trek: 2, culture: 4 }
+  appeal: { relax: 4, nature: 5, trek: 1, culture: 4 }
   crowd: [4, 4, 2, 3, 2, 2, 4, 3, 2, 2, 2, 2]
   access: paved
   car: helps
@@ -80,7 +80,7 @@
   pos: [-23.5769, -65.3934]
   tags: [town, mountain, culture, trek]
   nights: 3
-  appeal: { relax: 3, nature: 4, trek: 3, culture: 5 }
+  appeal: { relax: 2, nature: 4, trek: 3, culture: 5 }
   crowd: [4, 4, 2, 3, 2, 2, 4, 3, 2, 2, 2, 2]
   access: paved
   car: helps
