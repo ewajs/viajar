@@ -11,29 +11,27 @@
   access: paved
   car: helps
   about:
-    es: El balneario más al norte de la costa atlántica bonaerense, en la punta del cabo San Antonio y con la bahía de Samborombón a la espalda. Además de playa tiene un faro de 1892 y la reserva de Punta Rasa, donde paran las aves migratorias.
-    en: The northernmost resort on the Buenos Aires Atlantic coast, at the tip of Cape San Antonio with Samborombón Bay behind it. Besides the beach there is an 1892 lighthouse and the Punta Rasa reserve, a stopover for migratory birds.
+    es: 'Primer balneario del Partido de la Costa para quien llega desde Buenos Aires. Cerca están Punta Rasa, donde paran miles de aves migratorias del hemisferio norte, y el faro San Antonio, que funciona desde 1892.'
+    en: 'The first resort of the Partido de la Costa for anyone arriving from Buenos Aires. Nearby are Punta Rasa, a stopover for thousands of migratory birds from the northern hemisphere, and the San Antonio lighthouse, in operation since 1892.'
   todo:
     es:
-      - Ir hasta Punta Rasa a mirar aves playeras
-      - Subir al faro San Antonio, de unos 58 m
-      - Pescar o caminar el muelle de 250 m
-      - Meterse en las piletas de agua salada de Termas Marinas
+      - 'Ir a Punta Rasa a mirar aves migratorias'
+      - 'Ver el faro San Antonio, de 58 m'
+      - 'Entrar a las Termas Marinas, de agua salada a 43 °C, a pocos metros del faro'
     en:
-      - Drive out to Punta Rasa to watch shorebirds
-      - Go up the San Antonio lighthouse, about 58 m tall
-      - Fish from or stroll along the 250 m pier
-      - Soak in the salt-water pools at Termas Marinas
-  tip:
-    es: Con marea baja, unos 8 km al sur del centro, asoman las cuadernas de un barco que encalló en 1883.
-    en: At low tide, about 8 km south of the centre, the ribs of a ship that ran aground in 1883 show above the sand.
+      - 'Drive out to Punta Rasa to watch migratory birds'
+      - 'See the San Antonio lighthouse, 58 m tall'
+      - 'Soak at the Termas Marinas, salt water at 43 °C, a few metres from the lighthouse'
   photos:
     - San Clemente playa.jpg
   wikipedia: San Clemente del Tuyú
   sources:
-    - title: 'Wikipedia: San Clemente del Tuyú'
-      url: https://es.wikipedia.org/wiki/San_Clemente_del_Tuy%C3%BA
-  draft: true
+    - title: 'San Clemente del Tuyú (Welcome Argentina)'
+      url: https://www.welcomeargentina.com/sanclementedeltuyu/
+    - title: 'Punta Rasa: faro, geografía y aves de migración (Welcome Argentina)'
+      url: https://www.welcomeargentina.com/sanclementedeltuyu/hito-geografico-punta-rasa.html
+    - title: 'Las Termas Marinas (Welcome Argentina)'
+      url: https://www.welcomeargentina.com/sanclementedeltuyu/visita-termas-marinas.html
 - id: pinamar
   name:
     es: Pinamar
@@ -114,29 +112,30 @@
   access: paved
   car: needed
   about:
-    es: Laguna costera de unos 25 km de largo y poca profundidad, la única de su tipo en el país, que se comunica con el mar por una boca. Es reserva de biosfera de la Unesco desde 1996 y en la zona se registraron 168 especies de aves.
-    en: A shallow coastal lagoon about 25 km long, the only one of its kind in the country, joined to the sea by a single mouth. It has been a UNESCO biosphere reserve since 1996, and 168 bird species have been recorded in the area.
+    es: 'Laguna costera de unos 25 km de largo, separada del mar por un cordón de arena y comunicada con él por una sola boca; es la única albufera del país. Es reserva de biosfera de la Unesco desde 1996.'
+    en: 'A coastal lagoon about 25 km long, cut off from the sea by a sand bar and joined to it by a single mouth; it is the only albufera in the country. It has been a UNESCO biosphere reserve since 1996.'
   todo:
     es:
-      - Mirar aves desde la orilla de la laguna
-      - 'Pescar en la boca: lenguado en verano, pejerrey en invierno'
-      - Hacer kitesurf o windsurf
+      - 'Hacer el sendero interpretativo Albufera Este, que termina en la boca'
+      - 'Pescar lenguado, corvina o pejerrey, respetando las vedas'
+      - 'Probar kitesurf o wingfoil con el viento de la laguna'
     en:
-      - Watch birds from the lagoon shore
-      - 'Fish at the mouth: flounder in summer, silverside in winter'
-      - Kitesurf or windsurf
+      - 'Walk the Albufera Este interpretive trail, which ends at the mouth'
+      - 'Fish for flounder, croaker or silverside, respecting the closed seasons'
+      - "Try kitesurfing or wingfoiling in the lagoon's wind"
   tip:
-    es: 'En la boca no hay ningún servicio: llevá agua y comida.'
-    en: 'There are no services at the mouth: bring water and food.'
+    es: 'La entrada al parque está en el km 483 de la ruta provincial 11, que es el límite oeste de la reserva.'
+    en: "The park entrance is at km 483 of Provincial Route 11, which is the reserve's western boundary."
   photos:
     - Mar Chiquita 2007 03.jpg
   wikipedia: Laguna de Mar Chiquita (albufera)
   sources:
-    - title: 'Wikipedia: Mar Chiquita (Buenos Aires)'
-      url: https://es.wikipedia.org/wiki/Mar_Chiquita_(Buenos_Aires)
-    - title: 'Wikipedia: Laguna de Mar Chiquita (albufera)'
-      url: https://es.wikipedia.org/wiki/Laguna_de_Mar_Chiquita_(albufera)
-  draft: true
+    - title: 'La albufera de Mar Chiquita (La Capital)'
+      url: https://www.lacapital.com.ar/turismo/la-albufera-mar-chiquita-un-destino-apreciar-su-flora-y-fauna-n10096397.html
+    - title: 'Informe 45, IIMyC-CONICET (2025)'
+      url: https://iimyc.conicet.gov.ar/wp-content/uploads/sites/231/2026/05/Informe-45-Garcia-et-al_compressed.pdf
+    - title: 'La única albufera del país está en Mar Chiquita (Cadena 3)'
+      url: https://www.cadena3.com/noticia/edicion-2020/la-unica-albufera-del-pais-esta-en-mar-chiquita_252499
 - id: mar-del-plata
   name:
     es: Mar del Plata
@@ -190,27 +189,26 @@
   access: paved
   car: needed
   about:
-    es: La ciudad de Juan Manuel Fangio, al pie de la sierra La Barrosa. El museo del automovilismo, en pleno centro y a pocas cuadras de la casa donde nació, muestra sus autos y sus trofeos.
-    en: Juan Manuel Fangio's home town, at the foot of the La Barrosa hills. The motor racing museum, right in the centre and a few blocks from the house where he was born, shows his cars and trophies.
+    es: 'Ciudad de Juan Manuel Fangio, al pie de la sierra La Barrosa. Su museo funciona en un edificio de 1906 sobre la plaza principal y muestra autos y trofeos del piloto.'
+    en: "Juan Manuel Fangio's home town, at the foot of the La Barrosa hills. His museum is in a 1906 building on the main square and shows the driver's cars and trophies."
   todo:
     es:
-      - Recorrer el museo Fangio
-      - Subir al mirador de la sierra La Barrosa
-      - 'Ver las primeras obras de Salamone: el matadero, la plaza y el cementerio'
+      - 'Recorrer el museo Fangio'
+      - 'Subir hasta la cruz de la sierra La Barrosa, de 334 m y de acceso libre'
+      - 'Ver las obras de Salamone: el ex matadero, hoy centro cultural, el portal del cementerio y la plaza Libertad'
     en:
-      - Tour the Fangio museum
-      - Go up to the lookout on the La Barrosa hills
-      - "See Salamone's earliest works: the slaughterhouse, the square and the cemetery"
+      - 'Tour the Fangio museum'
+      - 'Climb to the cross on the La Barrosa hill, 334 m high and open to all'
+      - "See Salamone's works: the former slaughterhouse, now a cultural centre, the cemetery gate and Plaza Libertad"
   tip:
-    es: Está sobre la ruta 226, de paso entre Mar del Plata y Tandil.
-    en: It sits on Route 226, on the way between Mar del Plata and Tandil.
+    es: 'Está sobre la ruta 226, de paso entre Mar del Plata y Tandil.'
+    en: 'It sits on Route 226, on the way between Mar del Plata and Tandil.'
   photos:
     - 'Plaza Libertad, Balcarce.JPG'
   wikipedia: Balcarce (ciudad)
   sources:
-    - title: 'Wikipedia: Balcarce (ciudad)'
-      url: https://es.wikipedia.org/wiki/Balcarce_(ciudad)
-  draft: true
+    - title: 'Qué hacer en Balcarce: guía de imperdibles (InterPatagonia)'
+      url: https://www.interpatagonia.com/balcarce/que-hacer-en-balcarce-guia-de-imperdibles.html
 - id: mar-del-sud
   name:
     es: Mar del Sud
@@ -224,28 +222,28 @@
   access: paved
   car: needed
   about:
-    es: Pueblo de mar 17 km al sur de Miramar, entre dos arroyos, donde termina el asfalto de la ruta 11. En 1886 se empezó a levantar acá un hotel de lujo para un balneario que no llegó a ser, porque el tren se quedó en Miramar; del Boulevard Atlántico queda el edificio.
-    en: A seaside village 17 km south of Miramar, between two streams, where the tarmac of Route 11 ends. In 1886 work began here on a luxury hotel for a resort that never happened, because the railway stopped at Miramar; the Boulevard Atlántico building is what remains.
+    es: 'Pueblo de mar a 17 km al sur de Miramar, de calles anchas y casas bajas. Lo más visible es el hotel Boulevard Atlántico, de fines del siglo XIX, que se levantó para un gran balneario que no se concretó porque el tren no llegó.'
+    en: 'A seaside village 17 km south of Miramar, with wide streets and low houses. Its landmark is the Boulevard Atlántico hotel, from the late 19th century, built for a grand resort that never happened because the railway never arrived.'
   todo:
     es:
-      - Caminar hasta Rocas Negras, la playa del sur, con su espolón de piedra
-      - Ver el viejo hotel Boulevard Atlántico
-      - Pescar en el mar o en la laguna La Ballenera
+      - 'Ver el hotel Boulevard Atlántico'
+      - 'Pescar pejerrey en Rocas Negras'
+      - 'Caminar por la playa'
     en:
-      - Walk to Rocas Negras, the southern beach, with its spur of rock
-      - See the old Boulevard Atlántico hotel
-      - Fish in the sea or in La Ballenera lagoon
-  tip:
-    es: La avenida 100 es la única calle principal asfaltada; el resto es tierra.
-    en: Avenida 100 is the only paved main street; the rest are dirt.
+      - 'See the Boulevard Atlántico hotel'
+      - 'Fish for silverside at Rocas Negras'
+      - 'Walk along the beach'
   photos:
     - Mar del Sur view from Rocas Negras.jpg
     - Frente del antiguo hotel Boulevard Atlántico.jpg
   wikipedia: Mar del Sud
   sources:
-    - title: 'Wikipedia: Mar del Sud'
-      url: https://es.wikipedia.org/wiki/Mar_del_Sud
-  draft: true
+    - title: 'Mar del Sud: el pueblo del hotel Boulevard Atlántico (InterPatagonia)'
+      url: https://www.interpatagonia.com/miramar/mar-del-sud-day-trip-to-the-village-of-the-boulevard-atlantic-hotel.html
+    - title: 'Boulevard Atlántico, el viejo hotel que se resiste a morir (La Nación)'
+      url: https://www.lanacion.com.ar/turismo/boulevard-atlantico-viejo-hotel-se-resiste-morir-nid2401581/
+    - title: 'Mar del Sur (Welcome Argentina)'
+      url: https://www.welcomeargentina.com/mar-del-sur/
 - id: necochea
   name:
     es: Necochea
@@ -295,27 +293,35 @@
   access: paved
   car: needed
   about:
-    es: Balneario del partido de Tres Arroyos con unos 2.400 habitantes (censo 2022), 25 km de playa y un faro de 54 m. Un arroyo lo separa de Dunamar, un barrio entre pinos.
-    en: A resort in the Tres Arroyos district with about 2,400 residents (2022 census), 25 km of beach and a 54 m lighthouse. A stream separates it from Dunamar, a neighbourhood among pines.
+    es: 'Balneario del partido de Tres Arroyos con 25 km de playa y un faro de 54 m a unos 2 km del centro. Un arroyo lo separa de Dunamar, un barrio arbolado sobre los médanos que reforestaron Ernesto Gesell y su mujer.'
+    en: 'A resort in the Tres Arroyos district with 25 km of beach and a 54 m lighthouse about 2 km from the centre. A stream separates it from Dunamar, a wooded neighbourhood on the dunes that Ernesto Gesell and his wife reforested.'
   todo:
     es:
-      - Caminar por la playa hasta el faro
-      - Remar en kayak por el arroyo Claromecó
-      - Hacer el paseo de las siete cascadas, arroyo arriba
-      - Cruzar a Dunamar y recorrer el vivero dunícola
+      - 'Caminar hasta el faro, de 54 m y 278 escalones'
+      - 'Remar en kayak o canoa por el arroyo Claromecó'
+      - 'Hacer el paseo de las siete cascadas, arroyo arriba'
+      - 'Cruzar a Dunamar y recorrer su bosque de unas 500 hectáreas'
     en:
-      - Walk along the beach to the lighthouse
-      - Kayak on the Claromecó stream
-      - Take the walk to the seven cascades, upstream
-      - Cross to Dunamar and wander the dune nursery
+      - 'Walk to the lighthouse, 54 m tall with 278 steps'
+      - 'Paddle a kayak or canoe on the Claromecó stream'
+      - 'Take the walk to the seven cascades, upstream'
+      - 'Cross to Dunamar and wander its forest of about 500 hectares'
+  notes:
+    - es: 'Los días y horarios de visita al faro hay que confirmarlos al llegar.'
+      en: "Check the lighthouse's visiting days and hours on arrival."
+      checked: '2026-12-24'
+      url: https://www.interpatagonia.com/claromeco/una-vuelta-por-claromeco-faro-arroyo-y-bosque-de-dunamar.html
   photos:
     - Faro y Claromeco.jpg
     - Playas desde el faro - panoramio.jpg
   wikipedia: Claromecó
   sources:
-    - title: 'Wikipedia: Claromecó'
-      url: https://es.wikipedia.org/wiki/Claromec%C3%B3
-  draft: true
+    - title: 'Una vuelta por Claromecó: faro, arroyo y bosque de Dunamar (InterPatagonia)'
+      url: https://www.interpatagonia.com/claromeco/una-vuelta-por-claromeco-faro-arroyo-y-bosque-de-dunamar.html
+    - title: 'Las 7 cascadas y el paseo del arroyo (Welcome Argentina)'
+      url: https://www.welcomeargentina.com/claromeco/arroyo-siete-cascadas.html
+    - title: 'Dunamar (Welcome Argentina)'
+      url: https://www.welcomeargentina.com/claromeco/visita_dunamar.html
 - id: monte-hermoso
   name:
     es: Monte Hermoso
@@ -364,25 +370,29 @@
   access: paved
   car: needed
   about:
-    es: Pueblo chico (681 habitantes en el censo 2010) con las calles bajo pinos y eucaliptos, a 81 km de Bahía Blanca. En la playa hay unos 3 km de huellas fósiles de megaterios, gliptodontes y otros animales extinguidos, de unos 12.000 años.
-    en: A small village (681 residents in the 2010 census) with streets under pines and eucalyptus, 81 km from Bahía Blanca. On the beach, about 3 km of fossil tracks left by giant ground sloths, glyptodonts and other extinct animals some 12,000 years ago.
+    es: 'Pueblo de calles con pinos y eucaliptos, plantados para fijar los médanos, a unos 80 km de Bahía Blanca. En la playa, el mar y el viento dejan al descubierto una plataforma de arcilla con huellas de animales de la última glaciación.'
+    en: 'A village of streets lined with pines and eucalyptus, planted to hold the dunes, about 80 km from Bahía Blanca. On the beach, sea and wind uncover a clay platform with tracks of animals from the last ice age.'
   todo:
     es:
-      - Ver las huellas fósiles en la playa
-      - Caminar el Bosque Encantado, 105 hectáreas de pinos y cipreses
-      - Pasar por la Casa Barco
+      - 'Buscar las huellas fósiles en la playa, sin pisarlas ni tocarlas'
+      - 'Pasar por la Casa Barco'
+      - 'Caminar entre los pinos del pueblo'
     en:
-      - See the fossil tracks on the beach
-      - Walk the Bosque Encantado, 105 hectares of pines and cypresses
-      - Stop by the Casa Barco, a house shaped like a ship
+      - 'Look for the fossil tracks on the beach, without stepping on or touching them'
+      - 'Stop by the Casa Barco'
+      - "Stroll among the village's pines"
+  tip:
+    es: 'Las huellas aparecen cuando el mar y el viento mueven la arena, así que no siempre se ven.'
+    en: 'The tracks show up when sea and wind shift the sand, so they are not always visible.'
   photos:
     - Vista del mar desde un médano, Pehuen Có.jpg
     - Casa Barco en Pehuen-Có, Argentina.jpg
   wikipedia: Balneario Pehuen-Có
   sources:
-    - title: 'Wikipedia: Balneario Pehuen-Có'
-      url: https://es.wikipedia.org/wiki/Balneario_Pehuen-C%C3%B3
-  draft: true
+    - title: 'Pehuen Co: huellas del Pleistoceno y un pueblo plantado sobre los médanos (InterPatagonia)'
+      url: https://www.interpatagonia.com/pehuenco/pehuen-co-huellas-del-pleistoceno-y-un-pueblo-plantado-sobre-los-medanos.html
+    - title: 'Paseos en Pehuen Co (InterPatagonia)'
+      url: https://www.interpatagonia.com/pehuenco/paseos.html
 - id: bahia-san-blas
   name:
     es: Bahía San Blas
@@ -396,31 +406,30 @@
   access: gravel
   car: needed
   about:
-    es: Pueblo de pescadores en la isla del Jabalí, en el extremo sur de la provincia, dentro de una reserva de islas, rías y humedales. Hay playas de arena y de canto rodado, y casi todos vienen a pescar.
-    en: A fishing village on Isla del Jabalí, at the southern end of the province, inside a reserve of islands, tidal channels and wetlands. There are sand and pebble beaches, and nearly everyone comes to fish.
+    es: 'Pueblo de pescadores en la isla del Jabalí, separada del continente por la ría del Jabalí y de suelo casi todo de canto rodado. Está dentro de la reserva de usos múltiples Bahía San Blas, y casi todos vienen a pescar.'
+    en: 'A fishing village on Isla del Jabalí, cut off from the mainland by the Ría del Jabalí and with ground almost entirely of pebbles. It lies inside the Bahía San Blas multiple-use reserve, and nearly everyone comes to fish.'
   todo:
     es:
-      - Pescar desde la costa de canto rodado
-      - Recorrer la isla buscando flamencos y loros barranqueros
-      - Caminar la costanera
+      - 'Pescar desde la costa de canto rodado'
+      - 'Caminar la costanera'
     en:
-      - Fish from the pebble shore
-      - Explore the island looking for flamingos and burrowing parrots
-      - Walk the waterfront
+      - 'Fish from the pebble shore'
+      - 'Walk the waterfront'
   notes:
-    - es: Se entra desde la ruta 3 por 57 km de ripio; calculá más de una hora y media para ese tramo. No encontramos un parte reciente de su estado.
-      en: You come in from Route 3 along 57 km of gravel; allow more than an hour and a half for that stretch. We found no recent report on its condition.
-      checked: 2026-12-24
+    - es: 'Desde Carmen de Patagones son 102 km: 45 por la ruta 3 asfaltada y 57 de ripio desde el paraje La Querencia. El único parte de estado del ripio que encontramos es de 2015 y la propia página lo marca como viejo, así que preguntá antes de salir.'
+      en: "From Carmen de Patagones it is 102 km: 45 on paved Route 3 and 57 of gravel from Paraje La Querencia. The only report on the gravel's condition we found dates from 2015 and the page itself marks it as old, so ask before setting out."
+      checked: '2026-12-24'
       url: https://www.ruta0.com/ruta/argentina/carmen-de-patagones-a-bahia-san-blas/
   photos:
     - CostaneraBahiaSanBlas.jpg
   wikipedia: Bahía San Blas (Argentina)
   sources:
-    - title: Carmen de Patagones a Bahía San Blas (Ruta0)
+    - title: 'Carmen de Patagones a Bahía San Blas (Ruta0)'
       url: https://www.ruta0.com/ruta/argentina/carmen-de-patagones-a-bahia-san-blas/
-    - title: 'Wikipedia: Bahía San Blas (Argentina)'
-      url: https://es.wikipedia.org/wiki/Bah%C3%ADa_San_Blas_(Argentina)
-  draft: true
+    - title: 'Bahía San Blas (Welcome Argentina)'
+      url: https://www.welcomeargentina.com/bahia-san-blas/
+    - title: 'Secretos de la pesca en Bahía San Blas (Río Negro)'
+      url: https://www.rionegro.com.ar/?p=2593942
 - id: carmen-de-patagones
   name:
     es: Carmen de Patagones
@@ -434,27 +443,30 @@
   access: paved
   car: helps
   about:
-    es: La ciudad más austral de la provincia, fundada en 1779 sobre la barranca del río Negro, frente a Viedma. Su casco histórico es Poblado Histórico Nacional, y la iglesia guarda dos banderas tomadas a las tropas brasileñas que quisieron ocuparla en 1827.
-    en: The southernmost city in the province, founded in 1779 on the bluff above the Río Negro, facing Viedma. Its old quarter is a National Historic Town, and the church keeps two flags taken from the Brazilian troops who tried to seize it in 1827.
+    es: 'La ciudad más austral de la provincia, sobre la barranca del río Negro, frente a Viedma. Su casco histórico es bien de interés histórico nacional, y la iglesia del Carmen guarda dos banderas del imperio brasileño tomadas en la batalla de 1827.'
+    en: 'The southernmost city in the province, on the bluff above the Río Negro, facing Viedma. Its old quarter is a national historic site, and the church of El Carmen keeps two Brazilian imperial flags taken in the 1827 battle.'
   todo:
     es:
-      - Caminar el casco histórico, barranca arriba y abajo
-      - Entrar a la iglesia del Carmen a ver las banderas
-      - Bajar a la costa del río Negro
+      - 'Caminar el casco histórico, barranca arriba y abajo'
+      - 'Entrar a la iglesia del Carmen a ver las banderas'
+      - 'Bajar a la costa del río Negro'
     en:
-      - Walk the old quarter, up and down the bluff
-      - Step into the church of El Carmen to see the flags
-      - Go down to the bank of the Río Negro
+      - 'Walk the old quarter, up and down the bluff'
+      - 'Step into the church of El Carmen to see the flags'
+      - 'Go down to the bank of the Río Negro'
   tip:
-    es: La Fiesta de la Soberanía Patagónica recuerda la batalla del 7 de marzo de 1827 con varias noches de música.
-    en: The Fiesta de la Soberanía Patagónica marks the battle of 7 March 1827 with several nights of music.
+    es: 'La batalla se recuerda cada 7 de marzo con la Fiesta de la Soberanía Patagónica.'
+    en: 'The battle is remembered every 7 March with the Fiesta de la Soberanía Patagónica.'
   photos:
     - Calle de Patagones.JPG
   wikipedia: Carmen de Patagones
   sources:
-    - title: 'Wikipedia: Carmen de Patagones'
-      url: https://es.wikipedia.org/wiki/Carmen_de_Patagones
-  draft: true
+    - title: 'Presidencia de la Nación: Carmen de Patagones'
+      url: https://www.argentina.gob.ar/node/502644
+    - title: 'Resistió la invasión de un imperio en 1827 (Canal 26)'
+      url: https://www.canal26.com/historia/2026/10/20/resistio-la-invasion-de-un-imperio-en-1827-y-todavia-conserva-las-banderas-capturadas-el-pueblo-argentino-que-protagonizo-una-hazana-olvidada/
+    - title: 'El casco antiguo de Patagones ya es un bien histórico (Río Negro)'
+      url: https://www.rionegro.com.ar/?p=84368
 - id: tandil
   name:
     es: Tandil
@@ -506,28 +518,27 @@
   access: paved
   car: helps
   about:
-    es: 'Ciudad sobre la ruta 3, a 300 km de Buenos Aires, con algunas de las obras más grandes de Francisco Salamone: el portal del cementerio, de 23 m de alto y con un arcángel de 5,5 m, y la plaza San Martín. Buena parada para partir el viaje al sur.'
-    en: "A city on Route 3, 300 km from Buenos Aires, with some of Francisco Salamone's largest works: the cemetery gate, 23 m high with a 5.5 m archangel, and Plaza San Martín. A good place to break the drive south."
+    es: 'Ciudad sobre la ruta 3, a unos 300 km de Buenos Aires, con obras de Francisco Salamone: el portal del cementerio, de unos 21 m de alto y con un ángel de espada, y la plaza San Martín. Buena parada para cortar el viaje al sur.'
+    en: 'A city on Route 3, about 300 km from Buenos Aires, with works by Francisco Salamone: the cemetery gate, about 21 m high with a sword-bearing angel, and Plaza San Martín. A good place to break the drive south.'
   todo:
     es:
-      - Pararse frente al portal del cementerio, de 1938
-      - Cruzar la plaza San Martín, con su piso que marea y sus farolas futuristas
-      - Ver los Quijotes de la Casa Ronco
-      - Caminar el parque municipal, a orillas del arroyo Azul
+      - 'Pararse frente al portal del cementerio'
+      - 'Cruzar la plaza San Martín, de Salamone'
+      - 'Ver el portal del parque municipal, también de Salamone'
     en:
-      - Stand in front of the 1938 cemetery gate
-      - Cross Plaza San Martín, with its dizzying paving and futuristic lamps
-      - See the editions of Don Quixote at Casa Ronco
-      - Walk the municipal park beside the Azul stream
+      - 'Stand in front of the cemetery gate'
+      - 'Cross Plaza San Martín, by Salamone'
+      - 'See the municipal park gate, also by Salamone'
   photos:
     - AzulPlazaSanMartin.jpg
   wikipedia: Azul (Argentina)
   sources:
-    - title: El portal del cementerio de Azul (Billiken)
-      url: https://billiken.lat/mi-pais/cementerio-de-azul-cual-es-la-historia-del-portal-que-se-conserva-en-la-provincia-de-buenos-aires/
-    - title: 'Wikipedia: Azul (Argentina)'
-      url: https://es.wikipedia.org/wiki/Azul_(Argentina)
-  draft: true
+    - title: 'Arquitectura Salamone, turismo en Azul (ARQA)'
+      url: https://arqa.com/arquitectura/arquitectura-salamone-turismo-en-azul.html
+    - title: 'Azul Cemetery Entrance (Atlas Obscura)'
+      url: https://atlasobscura.com/places/azul-cemetery-entrance
+    - title: 'Obra de Salamone (Turismo Azul)'
+      url: https://sites.google.com/view/azul-es-turismo/inicio/recorridos-turísticos/obra-de-salamone
 - id: sierra-de-la-ventana
   name:
     es: Sierra de la Ventana
@@ -621,24 +632,23 @@
   access: paved
   car: needed
   about:
-    es: Pueblo a 9 km de Sierra de la Ventana donde Francisco Salamone dejó cinco obras, entre ellas el portal del cementerio, inaugurado en 1938. Está en el valle del río Sauce Grande, sobre la ruta 72.
-    en: A village 9 km from Sierra de la Ventana where Francisco Salamone left five works, among them the cemetery gate, inaugurated in 1938. It lies in the valley of the Sauce Grande river, on Route 72.
+    es: 'Pueblo a 9 km de Sierra de la Ventana, en el valle del río Sauce Grande, con obras de Francisco Salamone de 1938. Entre ellas están el portal del cementerio y el conjunto de la plaza Independencia y la delegación municipal, bien de interés histórico y artístico nacional.'
+    en: 'A village 9 km from Sierra de la Ventana, in the Sauce Grande river valley, with Francisco Salamone works from 1938. They include the cemetery gate and the Plaza Independencia and municipal office group, a national historic and artistic site.'
   todo:
     es:
-      - Ver el portal del cementerio
-      - Pasar por la delegación municipal y el mercado, también de 1938
-      - Buscar el sitio del fortín Pavón, de 1862, junto al río
+      - 'Ver el portal del cementerio'
+      - 'Pasar por la plaza Independencia y la delegación municipal'
     en:
-      - See the cemetery gate
-      - Pass by the municipal office and the market, also from 1938
-      - Look for the site of Fortín Pavón, an 1862 fort by the river
+      - 'See the cemetery gate'
+      - 'Pass by Plaza Independencia and the municipal office'
   photos:
     - Entrada a Saldungaray.jpg
   wikipedia: Saldungaray
   sources:
-    - title: 'Wikipedia: Saldungaray'
-      url: https://es.wikipedia.org/wiki/Saldungaray
-  draft: true
+    - title: 'Plaza Independencia y delegación municipal de Saldungaray (Presidencia de la Nación)'
+      url: https://www.argentina.gob.ar/capital-humano/cultura/monumentos/plaza-independencia-y-delegacion-municipal-de-saldungaray
+    - title: 'El cementerio de Saldungaray (revista Atrio)'
+      url: https://upo.es/revistas/index.php/atrio/article/download/8129/8193/38518
 - id: carhue
   name:
     es: Carhué
@@ -689,27 +699,27 @@
   access: gravel
   car: needed
   about:
-    es: Pueblo turístico que quedó bajo el agua en 1985, cuando el lago Epecuén creció por encima del terraplén que lo contenía. El agua bajó con los años y dejó a la vista calles, casas, hoteles, árboles muertos y autos oxidados.
-    en: A resort village that went under water in 1985, when Lake Epecuén rose above the embankment holding it back. The water has since receded, leaving streets, houses, hotels, dead trees and rusted cars in view.
+    es: 'Pueblo turístico que quedó bajo el agua en 1985, cuando el lago Epecuén superó el terraplén que lo contenía y anegó más de la mitad. El lago se retiró en parte y dejó a la vista árboles secos, casas y hoteles en ruinas.'
+    en: 'A resort village that went under water in 1985, when Lake Epecuén rose over the embankment holding it back and flooded more than half of it. The lake has partly receded, leaving dead trees, houses and ruined hotels in view.'
   todo:
     es:
-      - Caminar las calles del pueblo
-      - Pasar por el viejo matadero, entre Carhué y las ruinas
+      - 'Caminar entre las ruinas y los árboles secos'
+      - 'Buscar los restos del hotel Venecia'
     en:
-      - Walk the streets of the village
-      - Stop at the old slaughterhouse, between Carhué and the ruins
+      - 'Walk among the ruins and dead trees'
+      - 'Look for the remains of the Venecia hotel'
+  tip:
+    es: 'Son unos 8 km desde Carhué y, según OpenStreetMap, casi 4 son de tierra.'
+    en: 'It is about 8 km from Carhué and, according to OpenStreetMap, almost 4 of them are unpaved.'
   photos:
     - Villa Epecuen (45).JPG
     - Calle de Villa Epecuén.jpg
   wikipedia: Villa Epecuén
   sources:
-    - title: Villa Epecuén (Welcome Argentina)
+    - title: 'Villa Epecuén (Welcome Argentina)'
       url: https://www.welcomeargentina.com/carhue/villa-turistica-epecuen.html
-    - title: El pueblo fantasma que resurgió del agua (El Cronista)
+    - title: 'El pueblo fantasma que resurgió del agua (El Cronista)'
       url: https://www.cronista.com/informacion-gral/el-pueblo-fantasma-que-resurgio-del-agua-y-hoy-es-un-destino-turistico-cerca-de-buenos-aires
-    - title: 'Wikipedia: Villa Epecuén'
-      url: https://es.wikipedia.org/wiki/Villa_Epecu%C3%A9n
-  draft: true
 - id: chascomus
   name:
     es: Chascomús
@@ -837,27 +847,28 @@
   access: paved
   car: needed
   about:
-    es: Pueblo ferroviario del partido de Luján que se volvió un polo de restaurantes de campo. Alrededor de la vieja estación queda un galpón de cereales, y parte del trazado es bien de interés histórico nacional desde 2007.
-    en: A railway village in the Luján district that turned into a cluster of country restaurants. A grain shed still stands by the old station, and part of the village has been a national historic site since 2007.
+    es: 'Pueblo rural del partido de Luján, a unos 88 km de Buenos Aires, conocido por sus restaurantes de campo. En el centro quedan la vieja estación y el granero, hoy centro cultural.'
+    en: 'A rural village in the Luján district, about 88 km from Buenos Aires, known for its country restaurants. The old station and the grain store, now a cultural centre, still stand in the centre.'
   todo:
     es:
-      - Almorzar en un restaurante de campo
-      - Recorrer la estación, el galpón y la feria de artesanos
-      - Revolver en las casas de antigüedades
+      - 'Almorzar en un restaurante de campo'
+      - 'Recorrer la estación, el granero y la feria de artesanos'
+      - 'Pasar por el museo rural y la capilla San Carlos Borromeo'
     en:
-      - Have lunch at a country restaurant
-      - Wander the station, the shed and the craft fair
-      - Rummage through the antique shops
+      - 'Have lunch at a country restaurant'
+      - 'Wander the station, the grain store and the craft fair'
+      - 'Stop by the rural museum and San Carlos Borromeo chapel'
   tip:
-    es: Los restaurantes y los anticuarios abren los fines de semana.
-    en: The restaurants and antique shops open at weekends.
+    es: 'La mayoría de los restaurantes abre solo los fines de semana y feriados.'
+    en: 'Most restaurants open only at weekends and on public holidays.'
   photos:
     - Carlos Keen, calle San Carlos.jpg
   wikipedia: Carlos Keen (Buenos Aires)
   sources:
-    - title: 'Wikipedia: Carlos Keen (Buenos Aires)'
-      url: https://es.wikipedia.org/wiki/Carlos_Keen_(Buenos_Aires)
-  draft: true
+    - title: 'La escapada muy cerca de Buenos Aires a un pueblo mágico (C5N)'
+      url: https://www.c5n.com/lifestyle/la-escapada-muy-cerca-buenos-aires-un-pueblo-magico-sumergirse-la-tranquilidad-n192500
+    - title: 'Los 3 bodegones de Carlos Keen (El Cronista)'
+      url: https://www.cronista.com/clase/break/los-3-bodegones-de-carlos-keen-que-tienen-el-mejor-asado-de-todo-buenos-aires-es-una-manteca
 - id: uribelarrea
   name:
     es: Uribelarrea
@@ -871,27 +882,25 @@
   access: paved
   car: needed
   about:
-    es: Colonia agrícola fundada en 1890 en el partido de Cañuelas, con una plaza octogonal y una iglesia de aire neogótico, las dos de Pedro Benoit. Hoy es una salida de fin de semana para comer quesos, embutidos y asado.
-    en: A farming colony founded in 1890 in the Cañuelas district, with an octagonal square and a neo-Gothic-flavoured church, both by Pedro Benoit. Today it is a weekend outing for cheese, cured meats and asado.
+    es: 'Pueblo del partido de Cañuelas con una plaza octogonal diseñada por Pedro Benoit y una iglesia neogótica inaugurada en 1890. Hoy es una salida de fin de semana para comer asado en las viejas pulperías.'
+    en: 'A village in the Cañuelas district with an octagonal square designed by Pedro Benoit and a neo-Gothic church opened in 1890. Today it is a weekend outing for asado in the old general stores.'
   todo:
     es:
-      - Dar la vuelta a la plaza Centenario y entrar a la iglesia
-      - Comer en El Palenque, un almacén de alrededor de 1890
-      - Visitar el museo de herramientas de la vieja estación
+      - 'Dar la vuelta a la plaza Centenario y entrar a la iglesia'
+      - 'Comer en El Palenque, una pulpería de 1890 hecha restaurante'
+      - 'Visitar el museo de maquinaria agrícola Leopoldo Rizzi'
     en:
-      - Walk round Plaza Centenario and step into the church
-      - Eat at El Palenque, a general store from around 1890
-      - Visit the tool museum in the old station
-  tip:
-    es: En la iglesia hay vitrales que donó Alan Parker después de filmar acá escenas de Evita.
-    en: The church has stained glass donated by Alan Parker after he shot scenes of Evita here.
+      - 'Walk round Plaza Centenario and step into the church'
+      - 'Eat at El Palenque, an 1890 general store turned restaurant'
+      - 'Visit the Leopoldo Rizzi farm machinery museum'
   photos:
     - Uribelarrea plaza Uribe 01.JPG
   wikipedia: Uribelarrea
   sources:
-    - title: 'Wikipedia: Uribelarrea'
-      url: https://es.wikipedia.org/wiki/Uribelarrea
-  draft: true
+    - title: 'Uribelarrea, un pueblo de película con aire de campo (C5N)'
+      url: https://www.c5n.com/lifestyle/uribelarrea-un-pueblo-pelicula-aire-campo-y-mucha-gastronomia-n24846
+    - title: 'Uribelarrea: El Palenque, la pulpería que se reconvirtió en restaurante de campo (Infogastronómica)'
+      url: https://www.infogastronomica.com.ar/uribelarrea-el-palenque-la-pulperia-que-se-reconvirtio-en-restaurante-de-campo/
 - id: la-plata
   name:
     es: La Plata

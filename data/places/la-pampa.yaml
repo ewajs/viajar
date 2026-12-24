@@ -11,25 +11,28 @@
   access: paved
   car: helps
   about:
-    es: Capital de La Pampa, con unos 116.000 habitantes (censo 2022), en el cruce de las rutas 5 y 35. Sirve para dormir a mitad de camino y como base para Parque Luro, 35 km al sur.
-    en: The capital of La Pampa, with about 116,000 people (2022 census), where Routes 5 and 35 cross. It works as a night halfway along a long drive and as a base for Parque Luro, 35 km south.
+    es: 'Capital de La Pampa, en el cruce de las rutas nacionales 5 y 35. Sirve para dormir a mitad de camino y como base para Parque Luro, a 35 km.'
+    en: 'The capital of La Pampa, where national Routes 5 and 35 cross. It works as a night halfway along a long drive and as a base for Parque Luro, 35 km away.'
   todo:
     es:
-      - Caminar el parque de la laguna Don Tomás al atardecer
-      - Ver el Centro Cívico, de Clorindo Testa
-      - Visitar el museo de historia natural
+      - 'Pasear por el parque de la laguna Don Tomás'
+      - 'Empezar por el Centro Cívico, de Clorindo Testa'
+      - 'Visitar el Museo Provincial de Historia Natural'
     en:
-      - Walk the park around Don Tomás lagoon at sunset
-      - See Clorindo Testa's Centro Cívico
-      - Visit the natural history museum
+      - 'Stroll through the park around Don Tomás lagoon'
+      - "Start at Clorindo Testa's Centro Cívico"
+      - 'Visit the provincial natural history museum'
   photos:
     - Santa Rosa y Laguna Santo Tomás.jpg
     - Santa Rosa, La Pampa Province, Argentina - panoramio (5).jpg
   wikipedia: Santa Rosa (La Pampa)
   sources:
-    - title: 'Wikipedia: Santa Rosa (La Pampa)'
-      url: https://es.wikipedia.org/wiki/Santa_Rosa_(La_Pampa)
-  draft: true
+    - title: 'Santa Rosa (Argentina.travel)'
+      url: https://www.argentina.travel/actividades/santa-rosa
+    - title: 'Parque Don Tomás y estancia La Malvina (Welcome Argentina)'
+      url: https://www.welcomeargentina.com/santarosa/parque-don-tomas.html
+    - title: 'Centro Cívico de Clorindo Testa (InterPatagonia)'
+      url: https://www.interpatagonia.com/santarosa/centro-civico-de-clorindo-testa-en-santa-rosa.html
 - id: parque-luro
   name:
     es: Parque Luro
@@ -96,7 +99,6 @@
       url: https://bairessecreta.com/en/it-looks-like-a-landscape-from-another-planet-but-is-just-a-few-hours-from-buenos-aires-where-is-this-field-of-pink-salt-and-flamingos-and-how-to-visit-it/
     - title: Las imponentes salinas que no quedan en el NOA (El Cronista)
       url: https://www.cronista.com/clase/break/las-imponentes-salinas-que-no-quedan-en-el-noa-y-seguro-no-sabias-que-existian
-  draft: true
 - id: guatrache
   name:
     es: Guatraché
@@ -141,28 +143,23 @@
   access: gravel
   car: needed
   about:
-    es: Colonia de unos 1.500 menonitas, instalada a mediados de los 80 por familias llegadas de México, Paraguay y Bolivia, que viven sin electricidad, autos ni teléfonos. Trabajan el campo, hacen quesos, muebles y silos, y reciben visitas.
-    en: A colony of about 1,500 Mennonites, settled in the mid-1980s by families from Mexico, Paraguay and Bolivia, who live without electricity, cars or phones. They farm, make cheese, furniture and silos, and receive visitors.
+    es: 'Colonia menonita cerrada, fundada en 1986 por familias llegadas de México. Tiene queserías, carpinterías, herrerías, un almacén de ramos generales y una iglesia, y recibe visitas.'
+    en: 'A closed Mennonite colony, founded in 1986 by families who came from Mexico. It has dairies, carpentry and metalworking shops, a general store and a church, and receives visitors.'
   todo:
     es:
-      - Recorrer la colonia en una visita guiada
-      - Entrar a una quesería y a una carpintería
-      - Comprar en el almacén de ramos generales
+      - 'Entrar a una quesería y a una carpintería'
+      - 'Comprar quesos o dulces en el almacén de ramos generales'
     en:
-      - Tour the colony on a guided visit
-      - Step into a dairy and a carpentry shop
-      - Shop at the general store
+      - 'Step into a dairy and a carpentry shop'
+      - 'Buy cheese or sweets at the general store'
   tip:
-    es: 'Es el lugar donde vive una comunidad, no un parque temático: pedí permiso antes de sacar fotos.'
-    en: 'This is where a community lives, not a theme park: ask before taking photos.'
+    es: 'Desde Guatraché son unos 40 km por la ruta provincial 24 y la 3: pasados los primeros 7 km de asfalto, hay más de 30 km de tierra según OpenStreetMap. Es el lugar donde vive una comunidad, no un parque temático: pedí permiso antes de sacar fotos.'
+    en: 'From Guatraché it is about 40 km along Provincial Routes 24 and 3: after the first 7 km of tarmac there are more than 30 km of unpaved road according to OpenStreetMap. This is where a community lives, not a theme park: ask before taking photos.'
   sources:
-    - title: Colonia menonita en La Pampa (Argentina.travel)
+    - title: 'Colonia menonita en La Pampa (Argentina.travel)'
       url: https://www.argentina.travel/actividades/colonia-menonita-en-la-pampa
-    - title: La Pampa abrió al turismo la colonia menonita (Noticias NQN, 2025)
+    - title: 'La Pampa abrió al turismo la colonia menonita (Noticias NQN, 2025)'
       url: https://www.noticiasnqn.com.ar/noticias/2025/04/23/312460-la-pampa-abrio-al-turismo-la-colonia-menonita-nueva-esperanza
-    - title: 'Wikipedia: Guatraché'
-      url: https://es.wikipedia.org/wiki/Guatrach%C3%A9
-  draft: true
 - id: general-acha
   name:
     es: General Acha
@@ -176,25 +173,24 @@
   access: paved
   car: needed
   about:
-    es: Primera capital del territorio de La Pampa, entre 1884 y 1900, y parada casi obligada en el camino de Buenos Aires al Alto Valle y la cordillera. Es la ciudad más cercana al parque Lihué Calel, 120 km al sudoeste.
-    en: The first capital of the La Pampa territory, from 1884 to 1900, and an almost unavoidable stop on the road from Buenos Aires to the Alto Valle and the Andes. It is the nearest town to Lihué Calel park, 120 km to the south-west.
+    es: 'Ciudad del sur pampeano, a 106 km de Santa Rosa por las rutas nacionales 35 y 152, con la reserva municipal laguna de Utracán a unos 10 km al norte. Queda en el camino a Lihué Calel, unos 120 km al sudoeste.'
+    en: 'A town in southern La Pampa, 106 km from Santa Rosa along national Routes 35 and 152, with the Utracán lagoon municipal reserve about 10 km to the north. It lies on the way to Lihué Calel, about 120 km south-west.'
   todo:
     es:
-      - Bañarse en la laguna de Utracán, a 16 km por asfalto
-      - Caminar su sendero de 750 m entre salitral, chañares y caldenes
-      - Hacer noche antes de seguir al sur
+      - 'Ir a la laguna de Utracán, rodeada de caldenal, y recorrer sus senderos'
+      - 'Ver la estación de tren y la plaza General Belgrano'
     en:
-      - Swim at Utracán lagoon, 16 km away on a paved road
-      - Walk its 750 m trail through salt flat, chañar scrub and caldén trees
-      - Spend the night before driving on south
+      - 'Go to Utracán lagoon, ringed by caldén woodland, and walk its trails'
+      - 'See the railway station and Plaza General Belgrano'
   photos:
     - Paseo Yrigoyen General Acha.jpg
     - Hotel paris - panoramio.jpg
   wikipedia: General Acha
   sources:
-    - title: 'Wikipedia: General Acha'
-      url: https://es.wikipedia.org/wiki/General_Acha
-  draft: true
+    - title: 'General Acha (Argentina.travel)'
+      url: https://www.argentina.travel/actividades/general-acha
+    - title: 'Un oasis de silencio y relajación: la laguna de Utracán (Canal 26)'
+      url: https://www.canal26.com/turismo/2026/05/31/un-oasis-de-silencio-y-relajacion-la-laguna-poco-conocida-perfecta-para-pescar-pejerrey-en-los-meses-mas-frios-del-ano/
 - id: lihue-calel
   name:
     es: Lihué Calel
@@ -253,25 +249,21 @@
   access: paved
   car: needed
   about:
-    es: 'Paraje de 374 habitantes (censo 2022) casi en el centro de La Pampa, nacido en 1901 alrededor de una pulpería que hoy está restaurada como era a principios del siglo XX. Sus paredes tienen troneras para disparar desde adentro y rejas de hierro: así se defendía de los bandidos.'
-    en: 'A hamlet of 374 people (2022 census) near the centre of La Pampa, born in 1901 around a general store that has been restored to how it looked in the early 1900s. Its walls have loopholes for shooting from inside and iron grilles: that is how it held off bandits.'
+    es: 'Paraje pampeano donde se cruzan la ruta nacional 143 y la provincial 20. Tiene una pulpería histórica, el Parador Histórico Chacharramendi, también llamada Boliche de Feito o El Viejo Almacén.'
+    en: 'A La Pampa hamlet where national Route 143 and provincial Route 20 meet. It has a historic general store, the Parador Histórico Chacharramendi, also called Boliche de Feito or El Viejo Almacén.'
   todo:
     es:
-      - Entrar a la pulpería, hoy centro cultural
-      - Buscar las troneras en las paredes
+      - 'Parar en la pulpería histórica'
     en:
-      - Step into the old store, now a cultural centre
-      - Look for the loopholes in the walls
-  tip:
-    es: Es una parada corta sobre la ruta 143, a 202 km de Santa Rosa.
-    en: It is a short stop on Route 143, 202 km from Santa Rosa.
+      - 'Stop at the historic general store'
   photos:
     - Acceso Chacharramendi.jpg
   wikipedia: Chacharramendi
   sources:
-    - title: 'Wikipedia: Chacharramendi'
-      url: https://es.wikipedia.org/wiki/Chacharramendi
-  draft: true
+    - title: 'Parador histórico Chacharramendi (UNLPam TV)'
+      url: https://tv.unlpam.edu.ar/episodio/parador-historico-chacharramendi
+    - title: 'Main Cities of La Pampa (region.com.ar)'
+      url: https://region.com.ar/english/cities/loc_01.htm
 - id: victorica
   name:
     es: Victorica
@@ -285,25 +277,28 @@
   access: paved
   car: needed
   about:
-    es: El primer pueblo fundado en lo que hoy es La Pampa, en 1882, a 159 km de Santa Rosa. Está en pleno caldenal, el bosque de caldenes del oeste, y en la zona donde Mansilla se encontró con el cacique ranquel Mariano Rosas en 1870.
-    en: The first town founded in what is now La Pampa, in 1882, 159 km from Santa Rosa. It sits in the caldenal, the caldén woodland of the west, and in the area where Mansilla met the Ranquel chief Mariano Rosas in 1870.
+    es: 'Pueblo del oeste pampeano, a unos 155 km de Santa Rosa y el más antiguo de La Pampa, entre caldenales. En su plaza Héroes de Cochicó hay un monumento de 1922, y el parque Los Pisaderos es lugar histórico provincial.'
+    en: 'A town in western La Pampa, about 155 km from Santa Rosa and the oldest in the province, among caldén woodland. Its Plaza Héroes de Cochicó has a 1922 monument, and Los Pisaderos park is a provincial historic site.'
   todo:
     es:
-      - Ver la plaza Héroes de Cochicó y su obelisco
-      - Pasear por el parque Los Pisaderos
-      - Buscar el monumento a las dinastías ranqueles
+      - 'Ver la plaza Héroes de Cochicó y su monumento'
+      - 'Caminar el parque Los Pisaderos, entre caldenes'
+      - 'Buscar los monumentos ranqueles del parque indígena'
     en:
-      - See Plaza Héroes de Cochicó and its obelisk
-      - Stroll through Los Pisaderos park
-      - Look for the monument to the Ranquel dynasties
-  tip:
-    es: 'La primera semana de febrero es la Fiesta Nacional de la Ganadería: ocho noches en la plaza.'
-    en: 'The first week of February brings the Fiesta Nacional de la Ganadería: eight nights on the square.'
+      - 'See Plaza Héroes de Cochicó and its monument'
+      - 'Walk Los Pisaderos park, among caldén trees'
+      - 'Look for the Ranquel monuments in the indigenous park'
+  notes:
+    - es: 'A principios de febrero se hace la Fiesta Nacional de la Ganadería del Oeste Pampeano, con ocho noches de festival en la plaza. Las fechas cambian cada año: confirmalas con la municipalidad.'
+      en: 'In early February the Fiesta Nacional de la Ganadería del Oeste Pampeano takes place, with eight festival nights on the square. Dates change each year: confirm with the town hall.'
+      checked: '2026-12-24'
+      url: https://www4.hcdn.gob.ar/dependencias/dsecretaria/Periodo2023/PDF2023/TP2023/5237-D-2023.pdf
   wikipedia: Victorica
   sources:
-    - title: 'Wikipedia: Victorica'
-      url: https://es.wikipedia.org/wiki/Victorica
-  draft: true
+    - title: 'Parque Los Pisaderos (Wildlife Conservation Society)'
+      url: https://argentina.wcs.org/es-es/Quienes-somos/Noticias/articleType/ArticleView/articleId/24044/Se-realizo-un-encuentro-en-Victorica-para-potenciar-la-conservacion-del-Parque-Los-Pisaderos.aspx
+    - title: 'Fiesta Nacional de la Ganadería del Oeste Pampeano (Cámara de Diputados)'
+      url: https://www4.hcdn.gob.ar/dependencias/dsecretaria/Periodo2023/PDF2023/TP2023/5237-D-2023.pdf
 - id: realico
   name:
     es: Realicó
