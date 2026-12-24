@@ -37,6 +37,9 @@ A road is paved or not according to OpenStreetMap. Tracks and unclassified roads
 noted are taken as unpaved, everything else as paved. Mistakes are best fixed in
 [OpenStreetMap itself](https://www.openstreetmap.org), for everyone; the next build picks them up.
 
+Where a place is over a kilometre from any road in the map (a private or missing track), the gap is
+added as winding gravel at 25 km/h.
+
 The map ends at the border, so the way to Tierra del Fuego, through Chile, is written by hand in
 [`extra.ts`](../../scripts/roads/extra.ts).
 

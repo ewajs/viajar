@@ -50,7 +50,7 @@
   pos: [-40.7621, -71.6472]
   tags: [mountain, water, forest, town, trek]
   nights: 3
-  appeal: { relax: 5, nature: 5, water: 4 }
+  appeal: { relax: 4, nature: 5, water: 3 }
   crowd: [5, 4, 3, 2, 1, 2, 4, 3, 2, 2, 2, 3]
   access: paved
   car: helps
@@ -94,7 +94,7 @@
   pos: [-40.6531, -71.4018]
   tags: [water, forest, mountain, town, trek]
   nights: 2
-  appeal: { relax: 5, nature: 5, water: 4 }
+  appeal: { relax: 4, nature: 4, water: 3 }
   crowd: [4, 3, 2, 1, 1, 1, 2, 1, 1, 1, 2, 2]
   access: gravel
   car: needed
@@ -173,29 +173,29 @@
   pos: [-39.7524, -71.5014]
   tags: [water, mountain, forest, trek]
   hours: 6
-  appeal: { relax: 1, nature: 5, trek: 4, water: 4 }
+  appeal: { nature: 5, trek: 3, water: 3 }
   crowd: [4, 3, 2, 1, 1, 1, 1, 1, 1, 1, 2, 2]
   access: gravel
   car: needed
   about:
-    es: 'Un lago largo del Parque Nacional Lanín, con el cono nevado del volcán encima durante todo el camino. La ruta termina en Puerto Canoa, de donde salen el catamarán y la senda a la cara sur.'
-    en: 'A long lake in Lanín National Park, with the volcano’s snowy cone above you the whole way. The road ends at Puerto Canoa, where the catamaran and the trail to the south face start.'
+    es: Un lago largo del Parque Nacional Lanín, a unos 21 km de ripio de la ruta 40. En Puerto Canoa hay centro de informes, hosterías y campings, y sale un catamarán hasta la colada de lava del volcán Achen Niyeu.
+    en: A long lake in Lanín National Park, about 21 km of gravel off Route 40. Puerto Canoa has an information centre, inns and campsites, and a catamaran leaves from it to the lava flow of the Achen Niyeu volcano.
   todo:
     es:
-      - 'Parar en las playas del camino a mirar el Lanín'
-      - 'Navegar en catamarán desde Puerto Canoa'
-      - 'Caminar hacia la base del volcán por la cara sur (con registro)'
+      - Parar en las playas de arena volcánica, como la de El Contra
+      - Navegar en catamarán desde Puerto Canoa hasta la colada de lava
+      - Registrarte en Puerto Canoa si querés subir al Lanín por la cara sur
     en:
-      - 'Stop at the beaches along the road to look at Lanín'
-      - 'Take the catamaran from Puerto Canoa'
-      - 'Hike towards the base of the volcano by the south face (register first)'
+      - Stop at the volcanic-sand beaches, such as El Contra
+      - Take the catamaran from Puerto Canoa to the lava flow
+      - Register at Puerto Canoa if you want to climb Lanín by the south face
   tip:
     es: 'Los campings de la costa los atienden comunidades mapuches que comanejan el área con el parque: llevá efectivo.'
     en: 'The lakeside campsites are run by Mapuche communities that co-manage the area with the park: bring cash.'
   notes:
-    - es: 'Desde Junín son unos 116 km ida y vuelta: 4 km por la ruta 40 y después la provincial 61, de ripio y con tramos de cornisa, que en 2021 estaba en mal estado. Para subir por la cara sur hay que registrarse en el centro de informes de Puerto Canoa.'
-      en: 'It is about 116 km there and back from Junín: 4 km on Route 40 and then Provincial Route 61, gravel with ledge stretches, in poor shape in 2021. To climb by the south face you must register at the information centre in Puerto Canoa.'
-      checked: '2026-12-24'
+    - es: 'El circuito por Huechulafquen y Paimún son unos 116 km ida y vuelta desde Junín: se sale por la ruta 40 y después son 21 km de ripio por la provincial 61, que en 2021 estaba en mal estado. Para subir al Lanín por la cara sur hay que registrarse en el centro de informes de Puerto Canoa.'
+      en: 'The Huechulafquen and Paimún circuit is about 116 km there and back from Junín: leave by Route 40, then 21 km of gravel on Provincial Route 61, which was in poor shape in 2021. To climb Lanín by the south face you must register at the information centre in Puerto Canoa.'
+      checked: 2026-12-24
       url: https://www.rionegro.com.ar/?p=2007762
   photos:
     - 'UNION LAGOS HUECHULAFQUEN Y EPULAFQUEN.JPG'
@@ -210,7 +210,6 @@
         title: 'Wikipedia: Lago Huechulafquen',
         url: 'https://es.wikipedia.org/wiki/Lago_Huechulafquen',
       }
-  draft: true
 
 - id: siete-lagos
   name:
@@ -220,7 +219,7 @@
   pos: [-40.4434, -71.5396]
   tags: [water, forest, mountain]
   hours: 5
-  appeal: { relax: 3, nature: 5, water: 4, beach: 2 }
+  appeal: { relax: 2, nature: 5, water: 4, beach: 1 }
   crowd: [5, 4, 3, 2, 1, 1, 3, 2, 2, 2, 2, 3]
   access: paved
   car: needed
@@ -267,24 +266,22 @@
   access: paved
   car: helps
   about:
-    es: 'Un bosque de arrayanes de corteza dorada en la punta de la península de Quetrihué, protegido por un parque nacional propio. Se llega caminando o en bici por un sendero de 12 km desde Villa La Angostura, o en barco.'
-    en: 'A forest of golden-barked arrayán trees at the tip of the Quetrihué peninsula, with a national park of its own. You get there on foot or by bike along a 12 km trail from Villa La Angostura, or by boat.'
+    es: Un bosque de arrayanes en la punta de la península de Quetrihué, con un parque nacional propio. Se llega a pie o en bici por un sendero de 12 km que sale de Bahía Brava, en Villa La Angostura, o en barco.
+    en: A forest of arrayán trees at the tip of the Quetrihué peninsula, with a national park of its own. You get there on foot or by bike along a 12 km trail that starts at Bahía Brava, in Villa La Angostura, or by boat.
   todo:
     es:
-      - 'Caminar los 12 km del sendero y volver en barco'
+      - Caminar los 12 km del sendero y volver en barco
       - 'Hacerlo en bici: unas tres horas ida y vuelta'
-      - 'Subir a los miradores del arranque, sobre las dos bahías'
     en:
-      - 'Walk the 12 km trail and come back by boat'
+      - Walk the 12 km trail and come back by boat
       - 'Do it by bike: about three hours there and back'
-      - 'Climb to the lookouts near the start, above the two bays'
   tip:
-    es: 'Si vas a volver en barco, comprá el pasaje antes de entrar al sendero: te lo piden en el ingreso.'
-    en: 'If you plan to return by boat, buy the ticket before starting the trail: it is asked for at the entrance.'
+    es: 'Si vas a volver en barco, tené el pasaje antes de entrar al sendero: te lo piden en el ingreso.'
+    en: 'If you plan to return by boat, have the ticket before starting the trail: it is asked for at the entrance.'
   notes:
-    - es: 'El ingreso al sendero tiene hora límite. Del 1 de noviembre al 15 de marzo: hasta las 14 a pie y hasta las 15 en bici (ida y vuelta). Del 16 de marzo al 31 de octubre: hasta las 11 a pie y hasta las 12 en bici.'
-      en: 'There is a cut-off time to enter the trail. From 1 November to 15 March: 14:00 on foot and 15:00 by bike (round trip). From 16 March to 31 October: 11:00 on foot and 12:00 by bike.'
-      checked: '2026-12-24'
+    - es: 'El ingreso al sendero tiene hora límite. Del 1 de noviembre al 15 de marzo: 14 a pie y 15 en bici (ida y vuelta); 15 a pie y 16 en bici si volvés en barco. Del 16 de marzo al 31 de octubre: 11 a pie y 12 en bici; 12 y 13 si volvés en barco.'
+      en: 'There is a cut-off time to enter the trail. From 1 November to 15 March: 14:00 on foot and 15:00 by bike (round trip); 15:00 on foot and 16:00 by bike if you return by boat. From 16 March to 31 October: 11:00 on foot and 12:00 by bike; 12:00 and 13:00 if you return by boat.'
+      checked: 2026-12-24
       url: https://www.argentina.gob.ar/node/153942
   photos:
     - 'Parque Nacional Los Arrayanes.jpg'
@@ -299,7 +296,6 @@
         title: 'Wikipedia: Parque nacional Los Arrayanes',
         url: 'https://es.wikipedia.org/wiki/Parque_nacional_Los_Arrayanes',
       }
-  draft: true
 
 - id: villa-pehuenia
   name:
@@ -309,7 +305,7 @@
   pos: [-38.8813, -71.174]
   tags: [water, forest, mountain, town, trek]
   nights: 3
-  appeal: { relax: 5, nature: 5, water: 4 }
+  appeal: { relax: 4, nature: 4, water: 3 }
   crowd: [4, 3, 2, 1, 1, 2, 3, 2, 1, 1, 2, 2]
   access: paved
   car: needed
@@ -454,9 +450,9 @@
       - 'Walk among the fumaroles at Las Maquinitas'
       - 'Soak in the Laguna del Chancho'
   notes:
-    - es: 'La temporada 2026/2027 abrió el 1 de diciembre de 2026. Suele cerrar entre abril y mayo; el camino desde Caviahue suele despejarse de nieve a principios de noviembre.'
-      en: 'The 2026/2027 season opened on 1 December 2026. It usually closes between April and May; the road from Caviahue is usually cleared of snow in early November.'
-      checked: '2026-12-24'
+    - es: La temporada 2026/2027 abrió el 1 de diciembre de 2026.
+      en: The 2026/2027 season opened on 1 December 2026.
+      checked: 2026-12-24
       url: https://www.noticiasnqn.com.ar/amp/noticias/2026/11/27/362475-copahue-abre-la-temporada-de-verano-este-1-de-diciembre-con-banos-termales-gratuitos
   photos:
     - 'Copahue-Las Maquinitas.jpg'
@@ -751,7 +747,6 @@
   access: paved
   car: no
   wikipedia: 'Neuquén (ciudad)'
-  draft: true
 
 - id: zapala
   name: { es: Zapala, en: Zapala }
@@ -763,7 +758,6 @@
   access: paved
   car: no
   wikipedia: 'Zapala'
-  draft: true
 
 - id: piedra-del-aguila
   name: { es: Piedra del Águila, en: Piedra del Águila }
@@ -775,4 +769,3 @@
   access: paved
   car: no
   wikipedia: 'Piedra del Águila'
-  draft: true

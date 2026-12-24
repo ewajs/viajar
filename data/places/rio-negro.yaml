@@ -50,7 +50,7 @@
   pos: [-41.0717, -71.5224]
   tags: [water, forest, mountain, trek]
   hours: 5
-  appeal: { relax: 3, nature: 5, trek: 3, water: 3 }
+  appeal: { nature: 5, relax: 2, trek: 2, water: 3 }
   crowd: [5, 5, 3, 2, 2, 2, 4, 3, 3, 3, 3, 3]
   access: paved
   car: helps
@@ -59,18 +59,18 @@
     en: 'A 60 km paved loop from the centre of Bariloche, along Nahuel Huapi to the Llao Llao peninsula and back by Lake Moreno. It packs the city’s best-known lookouts into half a day.'
   todo:
     es:
-      - 'Subir en aerosilla al cerro Campanario, en el km 17'
-      - 'Caminar entre coihues y arrayanes en la península Llao Llao'
-      - 'Parar en Bahía López y en el Punto Panorámico'
-      - 'Desviarse a Colonia Suiza por el camino consolidado'
+      - Subir en aerosilla al cerro Campanario, en el km 17
+      - Ver la capilla San Eduardo y el hotel Llao Llao, en la península
+      - Parar en Bahía López y en el Punto Panorámico
+      - Desviarte a Colonia Suiza por el camino consolidado
     en:
-      - 'Take the chairlift up Cerro Campanario, at km 17'
-      - 'Walk among coihue and arrayán trees on the Llao Llao peninsula'
-      - 'Stop at Bahía López and the Punto Panorámico'
-      - 'Detour to Colonia Suiza on the gravel side road'
+      - Take the chairlift up Cerro Campanario, at km 17
+      - See the San Eduardo chapel and the Llao Llao hotel on the peninsula
+      - Stop at Bahía López and the Punto Panorámico
+      - Detour to Colonia Suiza on the compacted side road
   tip:
-    es: 'Hacelo temprano o a última hora: al mediodía coinciden todos los micros de excursión en los mismos miradores.'
-    en: 'Go early or late: around midday every tour coach is at the same lookouts.'
+    es: 'Contá medio día y llegá al Campanario con tiempo: la aerosilla cierra temprano.'
+    en: 'Allow half a day and reach Campanario in good time: the chairlift closes early.'
   photos:
     - 'Llao Llao Peninsula.jpg'
     - 'Llao Llao Peninsula Panorama.jpg'
@@ -84,7 +84,11 @@
         title: 'Wikipedia: Península Llao Llao',
         url: 'https://es.wikipedia.org/wiki/Pen%C3%ADnsula_Llao_Llao',
       }
-  draft: true
+  notes:
+    - es: 'La aerosilla del Campanario cierra a las 18 en invierno y a las 19:30 en verano, según una nota actualizada en 2020: confirmalo antes de ir.'
+      en: 'The Campanario chairlift closes at 18:00 in winter and 19:30 in summer, according to a piece updated in 2020: confirm before you go.'
+      checked: 2026-12-24
+      url: https://lanacion.com.ar/turismo/bariloche-circuito-chico-nid1963120
 
 - id: tronador
   name:
@@ -94,33 +98,33 @@
   pos: [-41.2306, -71.7732]
   tags: [mountain, forest, trek, water]
   hours: 8
-  appeal: { nature: 5, trek: 5, relax: 2, water: 2 }
+  appeal: { nature: 5, trek: 4, water: 2 }
   crowd: [4, 4, 3, 2, 1, 1, 2, 1, 2, 2, 3, 3]
   access: gravel
   car: needed
   about:
-    es: 'El Tronador, un volcán gastado por sus propios glaciares, se mira desde Pampa Linda, al final de un camino de ripio dentro del Parque Nacional Nahuel Huapi. Un poco más adelante está el Ventisquero Negro, un glaciar oscuro al pie de la pared.'
-    en: 'Tronador, a volcano worn down by its own glaciers, is seen from Pampa Linda, at the end of a gravel road inside Nahuel Huapi National Park. A little further on is the Ventisquero Negro, a dark glacier at the foot of the wall.'
+    es: El Tronador es un cerro nevado con glaciares que bajan por sus paredes, y se mira de cerca desde Pampa Linda, al final de un camino de ripio dentro del Parque Nacional Nahuel Huapi. Más adelante queda el Ventisquero Negro, un glaciar oscuro al pie de la pared.
+    en: Tronador is a snow-capped peak with glaciers running down its walls, and you see it up close from Pampa Linda, at the end of a gravel road inside Nahuel Huapi National Park. Further on is the Ventisquero Negro, a dark glacier at the foot of the wall.
   todo:
     es:
-      - 'Llegar hasta el Ventisquero Negro y la base del cerro'
-      - 'Almorzar en Pampa Linda mirando los glaciares'
-      - 'Caminar alguno de los senderos que salen de Pampa Linda (con registro de trekking)'
+      - Seguir hasta el Ventisquero Negro y la base del cerro
+      - 'Mirar el glaciar desde los miradores: está prohibido bajar a su lago'
+      - Caminar alguno de los senderos que salen de Pampa Linda
     en:
-      - 'Carry on to the Ventisquero Negro and the base of the mountain'
-      - 'Have lunch at Pampa Linda facing the glaciers'
-      - 'Hike one of the trails that start at Pampa Linda (register your trek)'
+      - Carry on to the Ventisquero Negro and the base of the mountain
+      - 'Look at the glacier from the lookouts: going down to its lake is forbidden'
+      - Hike one of the trails that start at Pampa Linda
   tip:
     es: 'El camino tiene horarios de mano única que te arman el día: entrás a la mañana y no podés volver hasta la tarde. Llevá comida y abrigo.'
     en: 'The road runs one-way by timetable, which shapes your day: you go in during the morning and cannot return until the afternoon. Bring food and warm clothes.'
   notes:
-    - es: 'De Los Rápidos a Pampa Linda son unos 50 km de ripio. Se sube de 10:30 a 14 y se baja de 16 a 18; hay doble mano de 19:30 a 9.'
-      en: 'From Los Rápidos to Pampa Linda it is about 50 km of gravel. Traffic goes up from 10:30 to 14:00 and down from 16:00 to 18:00; it is two-way from 19:30 to 9:00.'
-      checked: '2026-12-24'
+    - es: De Los Rápidos a Pampa Linda son unos 50 km de ripio, transitables con precaución. Se sube de 10:30 a 14, se baja de 16 a 18 y hay doble mano de 19:30 a 9.
+      en: From Los Rápidos to Pampa Linda it is about 50 km of gravel, passable with care. Traffic goes up from 10:30 to 14:00 and down from 16:00 to 18:00; it is two-way from 19:30 to 9:00.
+      checked: 2026-12-24
       url: https://www.argentina.gob.ar/parquesnacionales/regionpatagonia/parque-nacional-nahuel-huapi/horarios-como-llegar
-    - es: 'El tramo de Pampa Linda al Ventisquero Negro reabrió el 5 de diciembre de 2026, tras la crecida del río Manso, para todo tipo de vehículos menos midibuses. El Saltillo de las Nalcas sigue cerrado por un puente dañado.'
-      en: 'The stretch from Pampa Linda to the Ventisquero Negro reopened on 5 December 2026, after the Manso river flood, for all vehicles except midibuses. The Saltillo de las Nalcas remains closed because of a damaged bridge.'
-      checked: '2026-12-24'
+    - es: El 5 de diciembre de 2026 se anunció la reapertura del tramo de Pampa Linda al Ventisquero Negro, tras unos 20 días de obras en 2,6 km dañados por la crecida del río Manso. Sirve para todo tipo de vehículos menos midibuses. El Saltillo de las Nalcas sigue cerrado por un puente dañado.
+      en: On 5 December 2026 the reopening of the stretch from Pampa Linda to the Ventisquero Negro was announced, after about 20 days of work on 2.6 km damaged by the Manso river flood. It suits all vehicles except midibuses. The Saltillo de las Nalcas remains closed because of a damaged bridge.
+      checked: 2026-12-24
       url: https://www.anbariloche.com.ar/noticias/2026/12/05/124655-restablecen-el-camino-al-ventisquero-negro-y-la-base-del-cerro-tronador
   photos:
     - 'Cerro Tronador - panoramio.jpg'
@@ -136,7 +140,6 @@
         url: 'https://www.anbariloche.com.ar/noticias/2026/12/05/124655-restablecen-el-camino-al-ventisquero-negro-y-la-base-del-cerro-tronador',
       }
     - { title: 'Wikipedia: Cerro Tronador', url: 'https://es.wikipedia.org/wiki/Cerro_Tronador' }
-  draft: true
 
 - id: el-bolson
   name:
@@ -186,30 +189,30 @@
   role: visit
   pos: [-41.8581, -71.5549]
   tags: [trek, water, forest, mountain]
-  hours: 8
-  appeal: { nature: 5, trek: 5, water: 4 }
+  hours: 9
+  appeal: { nature: 4, trek: 5, water: 3 }
   crowd: [5, 5, 3, 2, 1, 1, 1, 1, 1, 2, 2, 3]
   access: gravel
   car: helps
   about:
-    es: 'Una caminata por el bosque hasta donde el río Azul, transparente y helado, se mete en una grieta angosta de roca. Son unos 20 km ida y vuelta desde la chacra de Wharton, con refugios en el camino para comer o dormir.'
-    en: 'A forest hike to where the Azul river, clear and icy, squeezes into a narrow rock cleft. It is about 20 km there and back from the Wharton farm, with huts along the way for a meal or a night.'
+    es: Una caminata por el bosque hasta el Cajón del Azul, donde el río Azul pasa por una garganta angosta de roca. Son unos 20 km ida y vuelta desde la chacra de Wharton, con refugios en el camino para comer o dormir.
+    en: A forest hike to the Cajón del Azul, where the Azul river runs through a narrow rock gorge. It is about 20 km there and back from the Wharton farm, with huts along the way for a meal or a night.
   todo:
     es:
-      - 'Caminar hasta el cajón y el refugio'
-      - 'Parar a bañarse en La Playita, a unos 7 km del inicio'
-      - 'Quedarse a dormir en el refugio (con reserva) y volver al otro día'
+      - Caminar hasta el cajón, a 2 km de La Playita
+      - Parar en La Playita, a unos 7 km del inicio, para comer o dormir
+      - Volver al día siguiente si te quedás en un refugio
     en:
-      - 'Hike to the gorge and the hut'
-      - 'Stop for a dip at La Playita, about 7 km from the start'
-      - 'Stay the night at the hut (book ahead) and return the next day'
+      - Hike to the gorge, 2 km past La Playita
+      - Stop at La Playita, about 7 km from the start, for a meal or a night
+      - Return the next day if you stay at a hut
   tip:
     es: 'A los pocos minutos de salir hay una bajada empinada que a la vuelta es subida: es lo más duro del día, guardá piernas. Salí a eso de las 9.'
     en: 'Minutes after the start there is a steep descent that becomes a climb on the way back: it is the hardest part of the day, so save your legs. Set off around 9.'
   notes:
-    - es: 'Hay que registrarse antes en la web del área protegida (anprale.com). En 2023 el cupo era de mil personas por día para ir y volver en el día; quienes duermen en refugios o campings no cuentan. El sendero arranca en Wharton, a 17 km del centro, con los últimos 2 km de tierra y estacionamientos pagos.'
-      en: 'You must register beforehand on the protected area’s website (anprale.com). In 2023 the cap was a thousand day-hikers a day; those sleeping at huts or campsites do not count. The trail starts at Wharton, 17 km from the centre, with the last 2 km unpaved and paid car parks.'
-      checked: '2026-12-24'
+    - es: 'Hay que registrarse antes en la oficina de turismo de El Bolsón o en la web de ANPRALE. En 2023 el cupo era de mil personas por día para ir y volver en el día; quienes duermen en refugios o campings no cuentan. El sendero arranca en Wharton, a 17 km del centro: asfalto salvo los últimos 2 km de tierra en buen estado, con estacionamientos pagos.'
+      en: 'You must register beforehand at the El Bolsón tourist office or on the ANPRALE website. In 2023 the cap was a thousand day-hikers a day; those sleeping at huts or campsites do not count. The trail starts at Wharton, 17 km from the centre: paved except the last 2 km of dirt in good shape, with paid car parks.'
+      checked: 2026-12-24
       url: https://www.rionegro.com.ar/?p=2722355
   photos:
     - 'Río Azul.jpg'
@@ -223,7 +226,6 @@
         title: 'Wikipedia: Área natural protegida Río Azul-Lago Escondido',
         url: 'https://es.wikipedia.org/wiki/%C3%81rea_natural_protegida_R%C3%ADo_Azul-Lago_Escondido',
       }
-  draft: true
 
 - id: las-grutas
   name:
@@ -289,8 +291,8 @@
       - 'Swim at high tide'
       - 'Walk the shell shore towards the point'
   tip:
-    es: 'Llevá calzado para el agua, porque las conchillas cortan, y cargá nafta antes: no hay estación de servicio en San Antonio Este.'
-    en: 'Bring water shoes, as the shells cut, and fill up beforehand: there is no petrol station in San Antonio Este.'
+    es: Llevá calzado para el agua, porque las conchillas cortan.
+    en: Bring water shoes, as the shells cut.
   notes:
     - es: 'Desde el verano 2026/2027 los autos estacionan solo en un sector marcado, con baños y seguridad, para cuidar el manto de conchillas. Es pago para quienes no viven en la zona.'
       en: 'Since the 2026/2027 summer cars park only in a marked area, with toilets and security, to protect the shell bed. It is paid for those who do not live locally.'
@@ -316,7 +318,7 @@
   pos: [-41.6308, -65.0298]
   tags: [beach, water, town]
   nights: 2
-  appeal: { relax: 5, beach: 4, water: 2, nature: 3 }
+  appeal: { relax: 4, beach: 4, water: 2, nature: 2 }
   crowd: [4, 3, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2]
   access: paved
   car: needed
@@ -502,7 +504,6 @@
   access: paved
   car: no
   wikipedia: 'Viedma'
-  draft: true
 
 - id: rio-colorado
   name: { es: Río Colorado, en: Río Colorado }
@@ -514,7 +515,6 @@
   access: paved
   car: no
   wikipedia: 'Río Colorado (Río Negro)'
-  draft: true
 
 - id: choele-choel
   name: { es: Choele Choel, en: Choele Choel }
@@ -526,7 +526,6 @@
   access: paved
   car: no
   wikipedia: 'Choele Choel'
-  draft: true
 
 - id: valcheta
   name: { es: Valcheta, en: Valcheta }
@@ -538,7 +537,6 @@
   access: paved
   car: no
   wikipedia: 'Valcheta'
-  draft: true
 
 - id: los-menucos
   name: { es: Los Menucos, en: Los Menucos }
@@ -550,7 +548,6 @@
   access: paved
   car: no
   wikipedia: 'Los Menucos'
-  draft: true
 
 - id: ingeniero-jacobacci
   name: { es: Ingeniero Jacobacci, en: Ingeniero Jacobacci }
@@ -562,4 +559,3 @@
   access: paved
   car: no
   wikipedia: 'Ingeniero Jacobacci'
-  draft: true
