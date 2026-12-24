@@ -3,37 +3,63 @@
     es: 'Talampaya'
     en: 'Talampaya'
   role: visit
-  pos: [-29.7908, -67.996]
+  pos: [-29.7846, -67.9941]
   tags: [desert, trek, culture]
   hours: 4
-  appeal: { relax: 2, nature: 5, sky: 5, trek: 3, culture: 4 }
+  appeal: { nature: 5, trek: 2, culture: 4 }
   crowd: [3, 2, 3, 4, 2, 2, 4, 3, 3, 3, 3, 2]
   access: paved
   car: needed
   about:
-    es: 'Un cañón de paredes rojas de más de cien metros, petroglifos y cóndores. Se entra con las excursiones del parque, no con tu auto.'
-    en: 'A canyon with red walls over a hundred metres high, petroglyphs and condors. You go in on the park’s tours, not in your own car.'
+    es: 'Un cañón de paredes rojas de más de cien metros, con petroglifos y rocas talladas por el viento. No se recorre por cuenta propia: dejás el auto en el área de servicios, sobre la ruta 76, y entrás con las excursiones habilitadas.'
+    en: 'A canyon with red walls over a hundred metres high, petroglyphs and wind-carved rocks. You cannot visit on your own: you leave the car at the service area on route 76 and go in on the authorised tours.'
   todo:
     es:
-      - 'Excursión al Cañón de Talampaya'
-      - 'Quebrada Don Eduardo caminando'
-      - 'Cañón Arco Iris'
+      - 'Hacer la excursión en vehículo al Cañón de Talampaya'
+      - 'Caminar la Quebrada Don Eduardo con guía'
+      - 'Recorrer por tu cuenta el Sendero del Triásico, junto al área de servicios'
+      - 'Sumar el Cañón Arco Iris o Ciudad Perdida, que salen de otra área de servicios, 14 km antes viniendo del sur'
     en:
-      - 'Talampaya Canyon tour'
-      - 'Quebrada Don Eduardo on foot'
-      - 'Rainbow Canyon'
+      - 'Take the vehicle tour into Talampaya Canyon'
+      - 'Walk Quebrada Don Eduardo with a guide'
+      - 'Follow the self-guided Triassic Trail, next to the service area'
+      - 'Add Rainbow Canyon or Ciudad Perdida, which leave from another service area 14 km earlier when coming from the south'
   tip:
-    es: 'En verano elegí el primer turno: al mediodía el cañón es un horno y las tormentas pueden cortar las salidas.'
-    en: 'In summer take the first departure: at noon the canyon is an oven and storms can cancel tours.'
+    es: 'Cargá nafta antes: cerca del parque no hay estaciones de servicio, las más próximas están en Villa Unión, Pagancillo y Patquía. En verano puede pasar los 40 °C, y la lluvia fuerte o el viento zonda suspenden excursiones por medio día o más. No se entra con mascotas.'
+    en: 'Fill up beforehand: there are no petrol stations near the park, the closest are in Villa Unión, Pagancillo and Patquía. Summer can go above 40 °C, and heavy rain or the zonda wind suspend tours for half a day or more. No pets.'
+  notes:
+    - es: 'Entrada vigente desde el 1 de junio de 2026: $25.000 general, $12.000 residentes argentinos, $8.000 riojanos. Incluye la excursión corta «Naturaleza y Cultura de Talampaya», con salidas a las 9 y a las 16 y cupo limitado. Las demás excursiones se pagan aparte a cada prestador.'
+      en: 'Ticket prices since 1 June 2026: ARS 25,000 general, ARS 12,000 Argentine residents, ARS 8,000 La Rioja residents. It includes the short “Naturaleza y Cultura de Talampaya” tour, leaving at 9:00 and 16:00 with limited places. Every other tour is paid separately to its operator.'
+      checked: '2026-12-24'
+      url: https://www.argentina.gob.ar/parquesnacionales/centro/parque-nacional-talampaya/tarifas
+    - es: 'Abre todo el año. Del 21 de septiembre al 30 de abril, de 8:30 a 19:30, con última salida de excursión a las 16. No encontramos cambios anunciados para el verano 2026/27.'
+      en: 'Open all year. From 21 September to 30 April, 8:30 to 19:30, with the last tour leaving at 16:00. We found no changes announced for the 2026/27 summer.'
+      checked: '2026-12-24'
+      url: https://www.argentina.gob.ar/parquesnacionales/centro/parque-nacional-talampaya/horarios-como-llegar
   photos:
     - 'Cañón de Talampaya.jpg'
   wikipedia: 'Parque nacional Talampaya'
   sources:
     - {
+        title: 'Tarifas (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/centro/parque-nacional-talampaya/tarifas',
+      }
+    - {
+        title: 'Horarios y cómo llegar (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/centro/parque-nacional-talampaya/horarios-como-llegar',
+      }
+    - {
+        title: 'Información para visitantes, 2023 (Parques Nacionales)',
+        url: 'https://argentina.gob.ar/sites/default/files/informacion_general_pnt-_actualizada_2023-_pdf.pdf',
+      }
+    - {
+        title: 'Viví la aventura de conocer Talampaya (Turismo La Rioja, 2026)',
+        url: 'https://turismo.larioja.gob.ar/novedades/veni-a-vivir-la-aventura-de-conocer-talampaya/',
+      }
+    - {
         title: 'Wikipedia: Parque nacional Talampaya',
         url: 'https://es.wikipedia.org/wiki/Parque_nacional_Talampaya',
       }
-  draft: true
 
 - id: villa-union
   name:
@@ -43,29 +69,123 @@
   pos: [-29.3157, -68.2256]
   tags: [town, desert, wine]
   nights: 2
-  appeal: { relax: 3, nature: 4, sky: 4, trek: 3, water: 1, wine: 3, culture: 2 }
+  appeal: { relax: 3, nature: 3, sky: 2, wine: 1 }
   crowd: [2, 2, 2, 3, 2, 2, 3, 2, 2, 2, 2, 1]
   access: paved
   car: needed
   about:
-    es: 'Base para Talampaya y punto de salida a Laguna Brava. Bodegas chicas, cerros colorados y el pueblito de Banda Florida enfrente.'
-    en: 'Base for Talampaya and starting point for Laguna Brava. Small wineries, red hills and the hamlet of Banda Florida across the river.'
+    es: 'Pueblo del valle del Bermejo, a 60 km de Talampaya y punto de salida de las excursiones a Laguna Brava. Tiene viñedos, un embalse chico con mirador y, a 2 km, el caserío de Banda Florida.'
+    en: 'A town in the Bermejo valley, 60 km from Talampaya and the starting point for tours to Laguna Brava. It has vineyards, a small reservoir with a viewpoint and, 2 km away, the hamlet of Banda Florida.'
   todo:
     es:
-      - 'Talampaya, a una hora'
-      - 'Atardecer en Banda Florida'
-      - 'Laguna Brava en 4x4 con guía'
+      - 'Ir a Talampaya por la ruta 76'
+      - 'Subir los 136 escalones del mirador La Loma, en el embalse lateral, al atardecer'
+      - 'Contratar la salida en 4x4 a Laguna Brava'
+      - 'Entrar con guía al Cañón del Triásico, en Banda Florida'
     en:
-      - 'Talampaya, an hour away'
-      - 'Sunset at Banda Florida'
-      - 'Laguna Brava by 4x4 with a guide'
+      - 'Drive to Talampaya on route 76'
+      - 'Climb the 136 steps to the La Loma viewpoint, at the side reservoir, at sunset'
+      - 'Book the 4x4 outing to Laguna Brava'
+      - 'Go into the Triassic Canyon, at Banda Florida, with a guide'
   photos:
     - 'Bandaflorida1.JPG'
   wikipedia: 'Villa Unión (La Rioja)'
   sources:
     - {
+        title: 'Embalse lateral Villa Unión (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/embalse-lateral-villa-union/',
+      }
+    - {
+        title: 'Talampaya: horarios y cómo llegar (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/centro/parque-nacional-talampaya/horarios-como-llegar',
+      }
+    - {
+        title: 'Excursión a Laguna Brava desde Villa Unión (Civitatis)',
+        url: 'https://www.civitatis.com/ar/villa-union/excursion-laguna-brava/',
+      }
+    - {
         title: 'Wikipedia: Villa Unión (La Rioja)',
         url: 'https://es.wikipedia.org/wiki/Villa_Uni%C3%B3n_(La_Rioja)',
+      }
+    - { title: 'Wikipedia: Banda Florida', url: 'https://es.wikipedia.org/wiki/Banda_Florida' }
+
+- id: canon-del-triasico
+  name:
+    es: 'Cañón del Triásico'
+    en: 'Triassic Canyon'
+  role: visit
+  pos: [-29.2873, -68.2568]
+  tags: [desert, trek]
+  hours: 3
+  appeal: { nature: 4, trek: 2 }
+  crowd: [1, 1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: tour
+  tour: { from: villa-union, hours: 3 }
+  car: no
+  about:
+    es: 'Cañón de paredes rojizas en la reserva municipal Colorados de Banda Florida, al lado de Villa Unión. Se entra solo en 4x4 y con guía, por cauces secos y desfiladeros angostos.'
+    en: 'A canyon of reddish walls in the Colorados de Banda Florida municipal reserve, next to Villa Unión. You can only go in by 4x4 with a guide, along dry riverbeds and narrow gorges.'
+  todo:
+    es:
+      - 'Hacer la salida de unas 3 horas desde Villa Unión'
+      - 'Preguntar por la salida nocturna, para mirar el cielo'
+    en:
+      - 'Take the outing of about 3 hours from Villa Unión'
+      - 'Ask about the night outing, to look at the sky'
+  sources:
+    - {
+        title: 'Cañón del Triásico (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/canon-del-triasico/',
+      }
+    - {
+        title: 'Excursión al Cañón del Triásico (Civitatis)',
+        url: 'https://www.civitatis.com/ar/villa-union/excursion-canon-triasico/',
+      }
+
+- id: estrellas-de-vinchina
+  name:
+    es: 'Estrellas de Vinchina'
+    en: 'Stars of Vinchina'
+  role: visit
+  pos: [-28.7441, -68.2233]
+  tags: [culture, desert]
+  hours: 1
+  appeal: { culture: 3 }
+  crowd: [1, 1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Geoglifos con forma de estrella, armados con piedras blancas, rojizas, azules y negras, a unos 3 km de Vinchina por la ruta 76. El sitio se usó entre los años 500 y 1300 y es parque arqueológico desde 2019.'
+    en: 'Star-shaped geoglyphs laid out in white, reddish, blue and black stones, about 3 km from Vinchina on route 76. The site was in use between the years 500 and 1300 and has been an archaeological park since 2019.'
+  todo:
+    es:
+      - 'Mirar las estrellas desde las pasarelas elevadas'
+      - 'Pasar por el Mercado Cultural, a pasos de la plaza de Vinchina'
+      - 'Visitar el museo Quyllur Ñan, en el pueblo'
+    en:
+      - 'Look at the stars from the raised walkways'
+      - 'Drop by the Mercado Cultural, steps from Vinchina’s square'
+      - 'Visit the Quyllur Ñan museum, in the village'
+  notes:
+    - es: 'Mercado Cultural de Vinchina: todos los días de 8 a 13 y de 16 a 22.'
+      en: 'Mercado Cultural de Vinchina: every day, 8:00 to 13:00 and 16:00 to 22:00.'
+      checked: '2026-12-24'
+      url: https://turismo.larioja.gob.ar/actividades/mercado-cultural-de-vinchina/
+  photos:
+    - 'Estrellas capayanes.JPG'
+    - 'Detalle estrella diaguita Vinchina La Rioja.jpg'
+  sources:
+    - {
+        title: 'Las estrellas de piedra de Vinchina (La Nación, 2026)',
+        url: 'https://www.lanacion.com.ar/revista-lugares/la-rioja-que-simbolizan-las-estrellas-de-piedra-que-dejaron-los-pueblos-indigenas-del-siglo-xv-nid08012026/',
+      }
+    - {
+        title: 'Mercado Cultural de Vinchina (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/mercado-cultural-de-vinchina/',
+      }
+    - {
+        title: 'Wikipedia: Villa San José de Vinchina',
+        url: 'https://es.wikipedia.org/wiki/Villa_San_Jos%C3%A9_de_Vinchina',
       }
   draft: true
 
@@ -77,67 +197,92 @@
   pos: [-28.33, -68.84]
   tags: [mountain, water, wildlife]
   hours: 8.5
-  appeal: { relax: 2, nature: 5, sky: 4, trek: 2, water: 3, culture: 1, wildlife: 3 }
+  appeal: { nature: 5, wildlife: 4, water: 2 }
   crowd: [3, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2]
   access: tour
   tour: { from: villa-union, hours: 8.5 }
   car: no
   about:
-    es: 'Flamencos y vicuñas a 4.300 metros, entre volcanes de seis mil. Un planeta aparte.'
-    en: 'Flamingos and vicuñas at 4,300 metres, between six-thousand-metre volcanoes. Another planet.'
+    es: 'Laguna de altura a unos 4.200 metros, en una reserva de 405.000 hectáreas que es sitio Ramsar desde 2003. Hay flamencos, vicuñas y guanacos, y en el camino siguen en pie refugios de piedra levantados entre 1863 y 1874 para los arrieros.'
+    en: 'A high lake at about 4,200 metres, in a 405,000-hectare reserve that has been a Ramsar site since 2003. There are flamingos, vicuñas and guanacos, and stone shelters built between 1863 and 1874 for the mule drivers still stand along the way.'
   todo:
     es:
-      - 'Refugios de piedra de los arrieros'
-      - 'Flamencos en el borde salado'
-      - 'Quebrada de la Troya, de camino'
+      - 'Parar en los refugios de piedra de los arrieros'
+      - 'Buscar flamencos desde el mirador de la laguna'
+      - 'Cruzar la Quebrada de la Troya, de camino'
     en:
-      - 'Stone shelters of the mule drivers'
-      - 'Flamingos on the salt shore'
-      - 'Quebrada de la Troya on the way'
+      - 'Stop at the mule drivers’ stone shelters'
+      - 'Look for flamingos from the lake’s viewpoint'
+      - 'Go through Quebrada de la Troya on the way'
   tip:
-    es: 'Se va con guía obligatorio y 4x4, en salidas de 8 a 9 horas desde Villa Unión. Las lluvias de verano pueden cortar el camino.'
-    en: 'A guide and a 4x4 are required, on 8 to 9 hour outings from Villa Unión. Summer rain can cut the track.'
+    es: 'Solo se entra en excursión, con guía habilitado y 4x4; desde Villa Unión son entre 8 horas y media y 10. La mejor época va de octubre a marzo: el resto del año la nieve, el frío y el viento pueden cortar el acceso. Llevá abrigo siempre.'
+    en: 'You can only go in on a tour, with a licensed guide and a 4x4; from Villa Unión it takes between 8.5 and 10 hours. The best time is October to March: the rest of the year snow, cold and wind can cut access. Always bring warm clothes.'
+  notes:
+    - es: 'Canon de ingreso a la reserva, que se paga sobre la ruta 76: $3.500 residentes argentinos, $1.000 riojanos, $5.000 extranjeros; pagan desde los 12 años.'
+      en: 'Reserve entry fee, paid on route 76: ARS 3,500 Argentine residents, ARS 1,000 La Rioja residents, ARS 5,000 foreigners; charged from age 12.'
+      checked: '2026-12-24'
+      url: https://turismo.larioja.gob.ar/actividades/laguna-brava/
+    - es: 'En diciembre de 2026 Vialidad Nacional informaba el último tramo de ripio de la ruta 76, de Barrancas Blancas al límite con Chile, habilitado solo para camionetas hasta el portal de Laguna Brava, y el paso Pircas Negras cerrado.'
+      en: 'In December 2026 the national road agency reported the last gravel stretch of route 76, from Barrancas Blancas to the Chilean border, open to pickups only as far as the Laguna Brava gate, and the Pircas Negras pass closed.'
+      checked: '2026-12-24'
+      url: https://www.ruta0.com/estado-de-rutas/rn-76/
   photos:
     - 'Grupo de flamencos en Laguna Brava.JPG'
     - 'Laguna Brava (La Rioja, Argentina).jpg'
   wikipedia: 'Reserva provincial Laguna Brava'
   sources:
     - {
+        title: 'Laguna Brava (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/laguna-brava/',
+      }
+    - {
+        title: 'Reserva Natural Laguna Brava (argentina.travel)',
+        url: 'https://www.argentina.travel/actividades/laguna-brava-natural-reserve',
+      }
+    - {
+        title: 'Excursión a Laguna Brava desde Villa Unión (Civitatis)',
+        url: 'https://www.civitatis.com/ar/villa-union/excursion-laguna-brava/',
+      }
+    - { title: 'Estado de la RN 76 (Ruta0)', url: 'https://www.ruta0.com/estado-de-rutas/rn-76/' }
+    - {
         title: 'Wikipedia: Reserva provincial Laguna Brava',
         url: 'https://es.wikipedia.org/wiki/Reserva_provincial_Laguna_Brava',
       }
-  draft: true
 
 - id: cuesta-de-miranda
   name:
     es: 'Cuesta de Miranda'
     en: 'Cuesta de Miranda'
   role: visit
-  pos: [-29.3515, -67.7911]
+  pos: [-29.3399, -67.7661]
   tags: [mountain, desert]
   hours: 1
-  appeal: { relax: 2, nature: 5, sky: 3, trek: 2, water: 1, culture: 1 }
+  appeal: { nature: 4 }
   crowd: [2, 2, 2, 3, 2, 1, 3, 2, 2, 2, 2, 1]
   access: paved
   car: needed
   about:
-    es: 'La Ruta 40 se retuerce entre paredones rojos y cardones, con el río allá abajo. Asfaltada, y de las más lindas para manejar.'
-    en: 'Route 40 twists between red walls and cacti, with the river far below. Paved, and one of the prettiest drives around.'
+    es: 'El tramo de cornisa de la Ruta 40 entre Chilecito y Villa Unión: unos 12 km y más de 300 curvas entre cerros rojos y cardones, con el río Miranda abajo. Está asfaltado desde 2015 y llega a 2.040 metros.'
+    en: 'The cliff-side stretch of Route 40 between Chilecito and Villa Unión: about 12 km and more than 300 bends between red hills and cacti, with the Miranda river below. It has been paved since 2015 and reaches 2,040 metres.'
   todo:
     es:
-      - 'Parar en los miradores'
-      - 'Hacerla a la mañana o a última hora, con luz baja'
+      - 'Parar en el mirador Bordo Atravesado, cerca del punto más alto'
+      - 'Manejarla a la mañana o a última hora, con luz baja'
     en:
-      - 'Stop at the viewpoints'
+      - 'Stop at the Bordo Atravesado viewpoint, near the highest point'
       - 'Drive it early or late, in low light'
   photos:
     - 'La Rioja - Cuesta de Miranda - 46069994554.jpg'
+    - 'Cuesta de Miranda.jpg'
   sources:
     - {
-        title: 'Wikipedia: Ruta Nacional 40 (Argentina)',
-        url: 'https://es.wikipedia.org/wiki/Ruta_Nacional_40_(Argentina)',
+        title: 'Cuesta de Miranda (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/cuesta-de-miranda/',
       }
-  draft: true
+    - {
+        title: 'Cuesta de Miranda (Billiken, 2023)',
+        url: 'https://billiken.lat/interesante/cuesta-de-miranda-la-asombrosa-ruta-que-atraviesa-las-montanas-rojizas-de-la-rioja/',
+      }
 
 - id: chilecito
   name:
@@ -146,39 +291,545 @@
   role: stay
   pos: [-29.1619, -67.4974]
   tags: [town, wine, culture, mountain]
-  nights: 1
-  appeal: { relax: 3, nature: 3, sky: 3, trek: 3, water: 2, wine: 4, culture: 4 }
+  nights: 2
+  appeal: { relax: 2, nature: 2, wine: 3, culture: 4 }
   crowd: [2, 2, 2, 3, 2, 1, 3, 2, 2, 2, 2, 1]
   access: paved
   car: needed
   about:
-    es: 'Torrontés riojano y un cablecarril minero de principios del siglo XX que trepa el Famatina con torres de hierro. Pueblo con historia y sin apuro.'
-    en: 'Riojan torrontés and an early 1900s mining cableway that climbs Mount Famatina on iron towers. A town with history and no rush.'
+    es: 'Ciudad chica entre las sierras de Velasco y de Famatina, tierra de torrontés riojano. De acá salía el cablecarril minero inaugurado en 1905: 35 km y nueve estaciones hasta la mina La Mejicana, a más de 4.000 metros.'
+    en: 'A small city between the Velasco and Famatina ranges, home of Riojan torrontés. The mining cableway opened in 1905 started here: 35 km and nine stations up to the La Mejicana mine, above 4,000 metres.'
   todo:
     es:
-      - 'Estación 1 del cablecarril y museo'
-      - 'Bodegas de torrontés'
-      - 'Paredón y pileta de Santa Florentina'
+      - 'Visitar la Estación 1 del cablecarril y su museo, con visita guiada'
+      - 'Subir los 200 escalones del Cristo del Portezuelo'
+      - 'Probar torrontés en la cooperativa La Riojana'
+      - 'Recorrer la casa y los jardines de Samay Huasi, a 2 km'
     en:
-      - 'Cableway station 1 and its museum'
-      - 'Torrontés wineries'
-      - 'Santa Florentina'
+      - 'Visit cableway Station 1 and its museum, on a guided tour'
+      - 'Climb the 200 steps to the Cristo del Portezuelo'
+      - 'Taste torrontés at the La Riojana cooperative'
+      - 'Walk the house and gardens of Samay Huasi, 2 km away'
+  notes:
+    - es: 'Las estaciones 1 y 2 del cablecarril abren todos los días de 9 a 19, con entrada y visita guiada gratuitas. Samay Huasi, todos los días de 9 a 18, también gratis.'
+      en: 'Cableway stations 1 and 2 open every day from 9:00 to 19:00, with free entry and guided tours. Samay Huasi, every day from 9:00 to 18:00, also free.'
+      checked: '2026-12-24'
+      url: https://turismo.larioja.gob.ar/actividades/cable-carril-estacion-1/
   photos:
     - 'Torres del Cablecarril hacia la mina La Mejicana, Santa Florentina, La Rioja, Argentina - panoramio.jpg'
   wikipedia: 'Chilecito'
   sources:
+    - {
+        title: 'Cable Carril: Estación 1 (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/cable-carril-estacion-1/',
+      }
+    - {
+        title: 'Mina La Mejicana (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/mina-la-mejicana/',
+      }
+    - {
+        title: 'Cristo del Portezuelo (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/cristo-del-portezuelo/',
+      }
+    - {
+        title: 'La Riojana Cooperativa Vitivinícola (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/la-riojana-cooperativa-vitivinicola/',
+      }
+    - {
+        title: 'Museo Samay Huasi (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/museo-samay-huasi/',
+      }
     - { title: 'Wikipedia: Chilecito', url: 'https://es.wikipedia.org/wiki/Chilecito' }
+
+- id: famatina
+  name:
+    es: 'Famatina'
+    en: 'Famatina'
+  role: stay
+  pos: [-28.925, -67.5196]
+  tags: [town, mountain, culture]
+  nights: 1
+  appeal: { relax: 3, nature: 3, culture: 2 }
+  crowd: [2, 2, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Pueblo a 1.676 metros al pie de la sierra de Famatina, al norte de Chilecito, con una iglesia de adobe de 1875 frente a la plaza. De acá salen las travesías en 4x4 al Cañón del Ocre y a la mina La Mejicana.'
+    en: 'A village at 1,676 metres at the foot of the Famatina range, north of Chilecito, with an adobe church from 1875 facing the square. The 4x4 outings to the Ochre Canyon and the La Mejicana mine leave from here.'
+  todo:
+    es:
+      - 'Entrar a la iglesia San Pedro, que guarda un Cristo articulado'
+      - 'Contratar la salida al Cañón del Ocre'
+      - 'Buscar los murales de «El Famatina no se toca», de las protestas contra la minería'
+    en:
+      - 'Go into San Pedro church, which keeps a jointed figure of Christ'
+      - 'Book the outing to the Ochre Canyon'
+      - 'Look for the “El Famatina no se toca” murals, from the protests against mining'
+  wikipedia: 'Famatina'
+  sources:
+    - {
+        title: 'Iglesia San Pedro de Famatina (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/iglesia-san-pedro-de-famatina/',
+      }
+    - {
+        title: 'Mina La Mejicana (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/mina-la-mejicana/',
+      }
+    - { title: 'Wikipedia: Famatina', url: 'https://es.wikipedia.org/wiki/Famatina' }
   draft: true
 
+- id: canon-del-ocre
+  name:
+    es: 'Cañón del Ocre'
+    en: 'Ochre Canyon'
+  role: visit
+  pos: [-28.9022, -67.6869]
+  tags: [mountain, desert]
+  hours: 6.5
+  appeal: { nature: 4, trek: 2 }
+  crowd: [2, 2, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: tour
+  tour: { from: chilecito, hours: 6.5 }
+  car: no
+  about:
+    es: 'Una grieta de unos 600 metros de largo y paredes de 70, a casi 3.000 metros en el cordón de Famatina, por donde baja el río Amarillo. El color se lo da una veta de limonita, el ocre.'
+    en: 'A cleft about 600 metres long with 70-metre walls, at almost 3,000 metres in the Famatina range, with the Amarillo river running through it. The colour comes from a seam of limonite: ochre.'
+  todo:
+    es:
+      - 'Caminar el cañón junto al río Amarillo'
+      - 'Parar a ver petroglifos en el camino, pasando Famatina'
+    en:
+      - 'Walk the canyon beside the Amarillo river'
+      - 'Stop for petroglyphs on the way, past Famatina'
+  tip:
+    es: 'Solo se llega en 4x4 y el camino de ripio no está marcado: contratá guía en Chilecito o en Famatina.'
+    en: 'Only a 4x4 gets there and the gravel track is not marked: hire a guide in Chilecito or Famatina.'
+  sources:
+    - {
+        title: 'Cañón del Ocre (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/canon-del-ocre/',
+      }
+    - {
+        title: 'El cañón poco conocido (C5N, 2024)',
+        url: 'https://www.c5n.com/lifestyle/turismo-argentina-el-canon-poco-conocido-que-es-un-encanto-n178470',
+      }
+
 - id: la-rioja
-  name: { es: La Rioja, en: La Rioja }
-  role: stopover
-  pos: [-29.4131, -66.8558]
-  tags: [city]
-  appeal: {}
-  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  name:
+    es: 'La Rioja ciudad'
+    en: 'La Rioja city'
+  role: stay
+  pos: [-29.4127, -66.8559]
+  tags: [city, culture]
+  nights: 1
+  appeal: { culture: 3, nature: 1 }
+  crowd: [2, 3, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
   access: paved
   car: no
+  about:
+    es: 'La capital de la provincia, con el centro armado alrededor de la plaza 25 de Mayo: catedral, convento franciscano y museos a pocas cuadras. Sirve de base para Sanagasta, la Costa Riojana y las salidas a los llanos.'
+    en: 'The provincial capital, with its centre around Plaza 25 de Mayo: cathedral, Franciscan convent and museums a few blocks apart. A base for Sanagasta, the Costa Riojana and outings to the plains.'
+  todo:
+    es:
+      - 'Ver el Museo Inca Huasi, con más de 9.000 piezas arqueológicas'
+      - 'Entrar a la Catedral y al convento de San Francisco, donde sigue en pie un naranjo plantado en 1592'
+      - 'Subir al atardecer por el sendero de El Calvario, en Las Padercitas'
+      - 'Recorrer las salas del Paseo Cultural Castro Barros'
+    en:
+      - 'See the Inca Huasi museum, with over 9,000 archaeological pieces'
+      - 'Go into the Cathedral and the San Francisco convent, where an orange tree planted in 1592 still stands'
+      - 'Walk up the El Calvario trail, at Las Padercitas, at sunset'
+      - 'Go through the rooms of the Paseo Cultural Castro Barros'
+  tip:
+    es: 'El 31 de diciembre se celebra el Tinkunaco en la Catedral: si pasás ese día, contá con el centro lleno.'
+    en: 'The Tinkunaco is celebrated at the Cathedral on 31 December: if you pass through that day, expect a packed centre.'
+  photos:
+    - 'SanMLR.jpg'
+    - '05. La Rioja (2).JPG'
+  wikipedia: 'La Rioja (Argentina)'
+  sources:
+    - {
+        title: 'Museo Inca Huasi (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/museo-inca-huasi/',
+      }
+    - {
+        title: 'Iglesia Catedral San Nicolás de Bari (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/iglesia-catedral-san-nicolas-de-bari/',
+      }
+    - {
+        title: 'Iglesia Convento de San Francisco (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/iglesia-convento-de-san-francisco/',
+      }
+    - {
+        title: 'El Calvario (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/el-calvario/',
+      }
+    - {
+        title: 'Paseo Cultural Castro Barros (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/paseo-cultural-castro-barros/',
+      }
+
+- id: sanagasta
+  name:
+    es: 'Sanagasta'
+    en: 'Sanagasta'
+  role: stay
+  pos: [-29.2889, -67.0218]
+  tags: [town, mountain, culture]
+  nights: 1
+  appeal: { relax: 3, nature: 2, culture: 2 }
+  crowd: [3, 3, 2, 2, 1, 1, 2, 1, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Villa serrana a unos 30 km de La Rioja capital por la ruta 75, entre 3 y 5 grados más fresca que la ciudad. En las afueras hay un parque con réplicas de dinosaurios, en la zona donde se encontraron nidadas de huevos fósiles.'
+    en: 'A hill village about 30 km from La Rioja city on route 75, 3 to 5 degrees cooler than the capital. On the outskirts there is a park with dinosaur replicas, in the area where clutches of fossil eggs were found.'
+  todo:
+    es:
+      - 'Recorrer con guía los senderos del Parque de Dinosaurios'
+      - 'Buscar los cerros colorados Los Tres Camellos y La Pollera de la Gitana'
+      - 'Volver a la capital por la quebrada y el dique Los Sauces'
+    en:
+      - 'Walk the Dinosaur Park trails with a guide'
+      - 'Look for the red hills Los Tres Camellos and La Pollera de la Gitana'
+      - 'Drive back to the capital through the gorge and the Los Sauces reservoir'
+  tip:
+    es: 'Llevá un abrigo liviano para la tardecita, aun en verano. El último viernes de septiembre la Virgen India sale en peregrinación hacia la capital y el pueblo se llena.'
+    en: 'Bring a light layer for the evening, even in summer. On the last Friday of September the Virgen India leaves on pilgrimage to the capital and the village fills up.'
+  notes:
+    - es: 'Parque de Dinosaurios: de 10 a 18, con último recorrido a las 17. Entrada general $8.000, niños $5.000.'
+      en: 'Dinosaur Park: 10:00 to 18:00, last tour at 17:00. General ticket ARS 8,000, children ARS 5,000.'
+      checked: '2026-12-24'
+      url: https://turismo.larioja.gob.ar/actividades/parque-de-dinosaurios/
+  wikipedia: 'Villa Sanagasta'
+  sources:
+    - {
+        title: 'Sanagasta: naturaleza, cultura y tradición (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/imperdibles/sanagasta-naturaleza-cultura-y-tradicion/',
+      }
+    - {
+        title: 'Parque de Dinosaurios (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/parque-de-dinosaurios/',
+      }
+    - {
+        title: 'Dique Los Sauces (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/larioja/dique-los-sauces.html',
+      }
+    - { title: 'Wikipedia: Villa Sanagasta', url: 'https://es.wikipedia.org/wiki/Villa_Sanagasta' }
+
+- id: anillaco
+  name:
+    es: 'Anillaco y la Costa Riojana'
+    en: 'Anillaco & the Costa Riojana'
+  role: stay
+  pos: [-28.806, -66.9453]
+  tags: [town, wine, culture, mountain]
+  nights: 1
+  appeal: { relax: 3, nature: 2, wine: 2, culture: 2 }
+  crowd: [2, 2, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Pueblo de viñas, olivos y frutales en la falda este de la sierra de Velasco, a 92 km de La Rioja por la ruta 75. Tiene hostería y queda en el medio de la Costa Riojana, una fila de pueblos chicos pegados al cerro.'
+    en: 'A village of vines, olive groves and orchards on the eastern slope of the Velasco range, 92 km from La Rioja on route 75. It has an inn and sits in the middle of the Costa Riojana, a string of small villages hugging the hills.'
+  todo:
+    es:
+      - 'Visitar la Bodega de Aminga, con degustación'
+      - 'Subir hasta Santa Vera Cruz, el último pueblo, a ver el Castillo de Dionisio'
+      - 'Parar en Chuquis, en la casa museo de Castro Barros'
+      - 'Seguir al norte hasta el Olivo Cuatricentenario, antes de Aimogasta'
+    en:
+      - 'Visit the Aminga winery, with a tasting'
+      - 'Drive up to Santa Vera Cruz, the last village, to see the Castillo de Dionisio'
+      - 'Stop in Chuquis, at the Castro Barros house museum'
+      - 'Carry on north to the four-hundred-year-old olive tree, before Aimogasta'
+  notes:
+    - es: 'Castillo de Dionisio: todos los días de 10 a 19. La Bodega de Aminga recibe con reserva.'
+      en: 'Castillo de Dionisio: every day, 10:00 to 19:00. The Aminga winery takes visits by booking.'
+      checked: '2026-12-24'
+      url: https://turismo.larioja.gob.ar/actividades/castillo-de-dionisio/
+  photos:
+    - 'Ingreso anillaco.jpg'
+  wikipedia: 'Anillaco'
+  sources:
+    - {
+        title: 'La costa riojana (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/larioja/costa-riojana.html',
+      }
+    - {
+        title: 'Castillo de Dionisio (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/castillo-de-dionisio/',
+      }
+    - {
+        title: 'Bodega de Aminga (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/bodega-de-aminga/',
+      }
+    - { title: 'Wikipedia: Anillaco', url: 'https://es.wikipedia.org/wiki/Anillaco' }
+    - { title: 'Wikipedia: Chuquis', url: 'https://es.wikipedia.org/wiki/Chuquis' }
+
+- id: olivo-cuatricentenario
+  name:
+    es: 'Olivo Cuatricentenario'
+    en: 'The four-hundred-year-old olive tree'
+  role: visit
+  pos: [-28.5857, -66.7907]
+  tags: [culture]
+  hours: 0.75
+  appeal: { culture: 2 }
+  crowd: [1, 1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'El olivo histórico de Arauco, Monumento Histórico Nacional, entre olivares viejos a metros de la ruta provincial 9 y 3 km antes de Aimogasta. Al lado hay una muestra de máquinas antiguas y una oficina de turismo.'
+    en: 'The historic olive tree of Arauco, a National Historic Monument, among old groves a few metres off provincial route 9 and 3 km before Aimogasta. Next to it are a display of old machinery and a tourist office.'
+  todo:
+    es:
+      - 'Hacer la visita guiada sobre la historia del olivo'
+      - 'Ver las máquinas con que se trabajaba la aceituna'
+    en:
+      - 'Take the guided visit on the tree’s history'
+      - 'See the machines once used to work the olives'
+  notes:
+    - es: 'Abre todos los días de 8:30 a 12 y de 14 a 18.'
+      en: 'Open every day, 8:30 to 12:00 and 14:00 to 18:00.'
+      checked: '2026-12-24'
+      url: https://turismo.larioja.gob.ar/actividades/olivo-cuatricentenario/
+  sources:
+    - {
+        title: 'Olivo Cuatricentenario (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/olivo-cuatricentenario/',
+      }
+  draft: true
+
+- id: termas-santa-teresita
+  name:
+    es: 'Termas de Santa Teresita'
+    en: 'Santa Teresita hot springs'
+  role: stay
+  pos: [-28.5971, -66.5494]
+  tags: [spa, desert]
+  nights: 1
+  appeal: { relax: 3, water: 2 }
+  crowd: [1, 1, 1, 2, 2, 2, 3, 2, 2, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Paraje termal chico del departamento Arauco, a 107 km de La Rioja y 37 de Aimogasta. Hay una hostería con piletas termales y spa, un complejo con camping para pasar el día y ocho domos con pileta propia en medio de un algarrobal.'
+    en: 'A small hot-spring hamlet in Arauco, 107 km from La Rioja and 37 from Aimogasta. There is an inn with thermal pools and a spa, a complex with a day-use campsite, and eight domes with their own pool in a carob grove.'
+  todo:
+    es:
+      - 'Meterte en las piletas termales al atardecer'
+      - 'Pasar el día en el camping de alguno de los complejos'
+      - 'Combinarlo con el Olivo Cuatricentenario, cerca de Aimogasta'
+    en:
+      - 'Soak in the thermal pools at sunset'
+      - 'Spend the day at one of the complexes’ campsites'
+      - 'Combine it with the old olive tree near Aimogasta'
+  wikipedia: 'Termas de Santa Teresita'
+  sources:
+    - {
+        title: 'Experiencia Termas de Santa Teresita (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/imperdibles/termas-en-la-rioja/',
+      }
+    - {
+        title: 'El primer glamping termal (Río Negro, 2024)',
+        url: 'https://www.rionegro.com.ar/?p=3687318',
+      }
+    - {
+        title: 'Wikipedia: Termas de Santa Teresita',
+        url: 'https://es.wikipedia.org/wiki/Termas_de_Santa_Teresita',
+      }
+  draft: true
+
+- id: los-colorados
+  name:
+    es: 'Los Colorados'
+    en: 'Los Colorados'
+  role: visit
+  pos: [-29.8944, -67.1494]
+  tags: [desert, culture, trek]
+  hours: 2
+  appeal: { nature: 3, culture: 3 }
+  crowd: [1, 1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'Bloques de arenisca roja de hasta 90 metros junto a la ruta 74, a unos 105 km de La Rioja y 96 de Chilecito, con más de 200 grabados rupestres. Entre estas rocas se refugiaba el caudillo Chacho Peñaloza.'
+    en: 'Red sandstone blocks up to 90 metres high beside route 74, about 105 km from La Rioja and 96 from Chilecito, with over 200 rock engravings. The caudillo Chacho Peñaloza used to hide among these rocks.'
+  todo:
+    es:
+      - 'Hacer el circuito del Refugio del Chacho, de 2 horas'
+      - 'Sumar el circuito del Puente Natural'
+      - 'Mirar las casas del caserío, hechas con durmientes del viejo ferrocarril'
+    en:
+      - 'Take the Refugio del Chacho circuit, 2 hours'
+      - 'Add the Puente Natural circuit'
+      - 'Look at the hamlet’s houses, built from old railway sleepers'
+  tip:
+    es: 'Adentro se anda solo con guía local, caminando y en un camión 4x4: reservá antes de ir. De diciembre a marzo es la época de más calor.'
+    en: 'Inside you only go with a local guide, on foot and in a 4x4 truck: book before you go. December to March is the hottest time.'
+  notes:
+    - es: 'Abre todos los días de 8:30 a 18. Circuitos por persona: Refugio El Chacho $30.000, Puente Natural $40.000, los dos $50.000.'
+      en: 'Open every day, 8:30 to 18:00. Circuits per person: Refugio El Chacho ARS 30,000, Puente Natural ARS 40,000, both ARS 50,000.'
+      checked: '2026-12-24'
+      url: https://turismo.larioja.gob.ar/actividades/reserva-los-colorados/
+  wikipedia: 'Reserva provincial Los Colorados'
+  sources:
+    - {
+        title: 'Reserva Los Colorados (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/reserva-los-colorados/',
+      }
+    - {
+        title: 'La reserva poco conocida de La Rioja (Ámbito, 2026)',
+        url: 'https://www.ambito.com/lifestyle/la-reserva-poco-conocida-la-rioja-que-te-va-enamorar-sus-impactantes-paisajes-n6285219',
+      }
+    - {
+        title: 'Los Colorados (Meteored, 2024)',
+        url: 'https://www.meteored.com.ar/noticias/actualidad/los-colorados-la-maravilla-natural-de-la-rioja-turismo.html',
+      }
+    - {
+        title: 'Wikipedia: Reserva provincial Los Colorados',
+        url: 'https://es.wikipedia.org/wiki/Reserva_provincial_Los_Colorados',
+      }
+  draft: true
+
+- id: el-chiflon
+  name:
+    es: 'El Chiflón'
+    en: 'El Chiflón'
+  role: visit
+  pos: [-30.208, -67.5437]
+  tags: [desert, trek, culture]
+  hours: 2
+  appeal: { nature: 4, trek: 2, culture: 2 }
+  crowd: [1, 1, 1, 2, 1, 1, 2, 1, 1, 2, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Parque provincial de 9.000 hectáreas sobre la ruta 150, unos 70 km al oeste de Patquía, en la misma cuenca geológica que Talampaya e Ischigualasto. Tiene geoformas como El Hongo y La Torre, morteros tallados en la piedra y petroglifos.'
+    en: 'A 9,000-hectare provincial park on route 150, about 70 km west of Patquía, in the same geological basin as Talampaya and Ischigualasto. It has rock shapes such as El Hongo and La Torre, mortars carved into the stone and petroglyphs.'
+  todo:
+    es:
+      - 'Hacer con guía el circuito tradicional, de unas 2 horas'
+      - 'Buscar El Hongo y La Torre'
+      - 'Quedarte en los miradores hasta el atardecer'
+    en:
+      - 'Take the traditional circuit with a guide, about 2 hours'
+      - 'Find El Hongo and La Torre'
+      - 'Stay at the viewpoints until sunset'
+  tip:
+    es: 'Una parte del circuito se hace en tu propio auto y el resto caminando.'
+    en: 'Part of the circuit is driven in your own car and the rest is on foot.'
+  notes:
+    - es: 'Entrada: $25.000 general, $10.000 riojanos.'
+      en: 'Ticket: ARS 25,000 general, ARS 10,000 La Rioja residents.'
+      checked: '2026-12-24'
+      url: https://turismo.larioja.gob.ar/actividades/el-chiflon/
+  photos:
+    - 'Parque Provincial El Chiflon.JPG'
+    - 'El Chiflón 9.jpg'
+  wikipedia: 'Parque provincial El Chiflón'
+  sources:
+    - {
+        title: 'Parque Provincial El Chiflón (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/el-chiflon/',
+      }
+    - {
+        title: 'Parque Provincial El Chiflón (Billiken, 2023)',
+        url: 'https://billiken.lat/interesante/parque-provincial-el-chiflon-el-paisaje-riojano-que-tiene-una-gran-riqueza-arqueologica/',
+      }
+    - {
+        title: 'Wikipedia: Parque provincial El Chiflón',
+        url: 'https://es.wikipedia.org/wiki/Parque_provincial_El_Chifl%C3%B3n',
+      }
+
+- id: olta
+  name:
+    es: 'Olta'
+    en: 'Olta'
+  role: stay
+  pos: [-30.6307, -66.2673]
+  tags: [town, water, mountain]
+  nights: 1
+  appeal: { relax: 2, nature: 2, water: 2, culture: 2 }
+  crowd: [2, 2, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Cabecera de los Llanos riojanos, 170 km al sudeste de La Rioja, con un dique entre sierras a la salida del pueblo. Es tierra del Chacho Peñaloza: hay casa museo y una parroquia que guarda registros de los caudillos.'
+    en: 'The main town of La Rioja’s Llanos, 170 km south-east of the capital, with a reservoir among hills just outside it. This is Chacho Peñaloza country: there is a house museum and a parish church that keeps records of the caudillos.'
+  todo:
+    es:
+      - 'Caminar los 1.500 metros del sendero al Murallón del dique, donde suelen verse cóndores'
+      - 'Visitar la Casa Museo El Chacho'
+      - 'Seguir el Caminito, el sendero a Loma Blanca ligado al tango'
+      - 'Comer chivito asado'
+    en:
+      - 'Walk the 1,500-metre trail to the dam wall, where condors are often seen'
+      - 'Visit the El Chacho house museum'
+      - 'Follow the Caminito, the path to Loma Blanca tied to the tango'
+      - 'Eat roast kid'
+  notes:
+    - es: 'Dique de Olta: todos los días de 8 a 22, entrada libre.'
+      en: 'Olta reservoir: every day, 8:00 to 22:00, free entry.'
+      checked: '2026-12-24'
+      url: https://turismo.larioja.gob.ar/actividades/dique-de-olta/
+  photos:
+    - 'Entrada de agua.png'
+    - 'Chacho.JPG'
+  wikipedia: 'Olta'
+  sources:
+    - {
+        title: 'Dique de Olta (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/dique-de-olta/',
+      }
+    - {
+        title: 'Tesoros naturales y culturales de Independencia (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/imperdibles/tesoros-naturales-y-culturales-del-departamento-independencia/',
+      }
+    - { title: 'Wikipedia: Olta', url: 'https://es.wikipedia.org/wiki/Olta' }
+  draft: true
+
+- id: quebrada-de-los-condores
+  name:
+    es: 'Quebrada de los Cóndores'
+    en: 'Quebrada de los Cóndores'
+  role: visit
+  pos: [-30.5398, -66.3989]
+  tags: [mountain, wildlife, trek]
+  hours: 13
+  appeal: { nature: 3, trek: 2, wildlife: 5 }
+  crowd: [1, 1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: tour
+  tour: { from: la-rioja, hours: 13 }
+  car: no
+  about:
+    es: 'Balcones naturales de granito en la sierra de los Quinteros, por encima de donde anidan los cóndores: pasan planeando a pocos metros. Queda 30 km sierra arriba de Tama, por ripio.'
+    en: 'Natural granite balconies in the Sierra de los Quinteros, above where the condors nest: they glide past a few metres away. It is 30 km uphill from Tama, on gravel.'
+  todo:
+    es:
+      - 'Caminar o cabalgar hasta el Mirador de los Cóndores'
+      - 'Quedarte a dormir en la posta de la reserva'
+    en:
+      - 'Walk or ride to the Mirador de los Cóndores'
+      - 'Stay the night at the reserve’s lodge'
+  tip:
+    es: 'No es para auto bajo: el camino desde Tama pide vehículo alto, aunque no hace falta 4x4. Las agencias salen de La Rioja a las 7 y vuelven a las 20.'
+    en: 'Not for a low car: the road from Tama needs a high vehicle, though not a 4x4. Agencies leave La Rioja at 7:00 and are back at 20:00.'
+  wikipedia: 'Quebrada de los Cóndores'
+  sources:
+    - {
+        title: 'Quebrada del Cóndor (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/quebrada-del-condor-2/',
+      }
+    - {
+        title: 'Ante la mirada del cóndor (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/larioja/quebrada-condores.html',
+      }
+    - {
+        title: 'Wikipedia: Quebrada de los Cóndores',
+        url: 'https://es.wikipedia.org/wiki/Quebrada_de_los_C%C3%B3ndores',
+      }
 
 - id: chepes
   name: { es: Chepes, en: Chepes }

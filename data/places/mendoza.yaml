@@ -6,29 +6,29 @@
   pos: [-32.8895, -68.8458]
   tags: [city, wine, culture]
   nights: 2
-  appeal: { relax: 3, nature: 1, trek: 1, water: 1, wine: 5, culture: 4 }
+  appeal: { wine: 5, culture: 4, relax: 2 }
   crowd: [3, 4, 5, 4, 3, 2, 3, 2, 3, 4, 4, 3]
   access: paved
   car: no
   about:
-    es: 'Plazas, acequias y mesas en la vereda, con las bodegas de Luján y Maipú a media hora.'
-    en: 'Squares, water channels and tables on the pavement, with the wineries of Luján and Maipú half an hour away.'
+    es: 'Ciudad de plazas y parque grande, con las bodegas de Luján de Cuyo en las afueras. Es la base urbana para probar vinos antes o después de la montaña.'
+    en: 'A city of squares and one big park, with the wineries of Luján de Cuyo on its outskirts. The urban base for tasting wine before or after the mountains.'
   todo:
     es:
-      - 'Bodegas en Luján de Cuyo o Maipú'
-      - 'Parque San Martín y Cerro de la Gloria'
-      - 'Cena larga en Arístides o Chacras de Coria'
+      - 'Visitar bodegas en Luján de Cuyo'
+      - 'Subir al Cerro de la Gloria, dentro del parque General San Martín'
+      - 'Cenar sin apuro en Chacras de Coria, a unos 13 km'
     en:
-      - 'Wineries in Luján de Cuyo or Maipú'
-      - 'San Martín park and Cerro de la Gloria'
-      - 'A long dinner on Arístides or in Chacras de Coria'
+      - 'Visit wineries in Luján de Cuyo'
+      - 'Go up Cerro de la Gloria, inside General San Martín park'
+      - 'Have a long dinner in Chacras de Coria, about 13 km away'
   occupancy:
     percent: 80
     month: 1
     year: 2026
     source:
       {
-        title: 'Mendoza Post, 2026',
+        title: 'Mendoza Post, primera quincena de enero de 2026 (datos de CAME)',
         url: 'https://www.mendozapost.com/economia/verano-2026-como-viajan-los-argentinos-primera-quincena-enero-came/',
       }
   photos:
@@ -36,12 +36,73 @@
   wikipedia: 'Mendoza (Argentina)'
   sources:
     - {
-        title: 'Mendoza Post, 2026',
+        title: 'Ocupación de enero de 2026 (Mendoza Post)',
         url: 'https://www.mendozapost.com/economia/verano-2026-como-viajan-los-argentinos-primera-quincena-enero-came/',
       }
     - {
-        title: 'Wikipedia: Mendoza (Argentina)',
-        url: 'https://es.wikipedia.org/wiki/Mendoza_(Argentina)',
+        title: 'Wikipedia: Chacras de Coria',
+        url: 'https://es.wikipedia.org/wiki/Chacras_de_Coria',
+      }
+
+- id: chacras-de-coria
+  name:
+    es: 'Chacras de Coria'
+    en: 'Chacras de Coria'
+  role: stay
+  pos: [-32.9864, -68.8822]
+  tags: [town, wine]
+  nights: 2
+  appeal: { relax: 3, wine: 4 }
+  crowd: [3, 3, 4, 3, 2, 2, 3, 2, 2, 3, 3, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Pueblo arbolado de Luján de Cuyo, a unos 13 km de la ciudad de Mendoza, con bodegas abiertas al turismo y muchos restaurantes. Sirve para dormir cerca de la ciudad sin estar en ella.'
+    en: 'A leafy village in Luján de Cuyo, about 13 km from Mendoza city, with wineries open to visitors and plenty of restaurants. A way to sleep near the city without being in it.'
+  todo:
+    es:
+      - 'Visitar una bodega del distrito'
+      - 'Cenar en alguno de los restaurantes del pueblo'
+      - 'Caminar alrededor de la plaza'
+    en:
+      - 'Visit one of the district’s wineries'
+      - 'Have dinner at one of the village restaurants'
+      - 'Stroll around the square'
+  wikipedia: 'Chacras de Coria'
+  sources:
+    - {
+        title: 'Wikipedia: Chacras de Coria',
+        url: 'https://es.wikipedia.org/wiki/Chacras_de_Coria',
+      }
+  draft: true
+
+- id: divisadero-largo
+  name:
+    es: 'Reserva Divisadero Largo'
+    en: 'Divisadero Largo reserve'
+  role: visit
+  pos: [-32.8798, -68.9241]
+  tags: [desert, trek]
+  hours: 2
+  appeal: { nature: 2, trek: 2 }
+  crowd: [1, 1, 2, 2, 2, 1, 2, 1, 2, 2, 2, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'Reserva provincial de 492 hectáreas en el piedemonte, a unos 8 km de la ciudad de Mendoza. Una falla dejó a la vista capas de roca del Triásico y del Paleógeno, con fósiles de unos 200 millones de años.'
+    en: 'A 492-hectare provincial reserve in the foothills, about 8 km from Mendoza city. A fault exposed Triassic and Paleogene rock layers, with fossils some 200 million years old.'
+  todo:
+    es:
+      - 'Mirar los estratos de colores que dejó a la vista la falla'
+      - 'Buscar águilas moras y zorros'
+    en:
+      - 'Look at the coloured strata the fault exposed'
+      - 'Watch for black-chested buzzard-eagles and foxes'
+  wikipedia: 'Reserva natural Divisadero Largo'
+  sources:
+    - {
+        title: 'Wikipedia: Reserva natural Divisadero Largo',
+        url: 'https://es.wikipedia.org/wiki/Reserva_natural_Divisadero_Largo',
       }
   draft: true
 
@@ -53,105 +114,183 @@
   pos: [-33.5786, -69.0153]
   tags: [wine, mountain, trek]
   nights: 3
-  appeal: { relax: 5, nature: 4, sky: 3, trek: 3, water: 2, wine: 5, culture: 2 }
+  appeal: { relax: 4, nature: 3, wine: 5 }
   crowd: [3, 3, 4, 3, 2, 2, 3, 2, 2, 3, 3, 3]
   access: paved
   car: needed
   about:
-    es: 'Viñedos de altura con la cordillera de fondo, posadas entre las parras y noches frescas. El plan es comer, tomar y mirar la montaña.'
-    en: 'High-altitude vineyards with the Andes behind, inns among the vines and cool nights. The plan is to eat, drink and look at the mountains.'
+    es: 'Tunuyán, Tupungato y San Carlos, unos 100 km al sudoeste de Mendoza por la ruta 40: viñedos plantados entre los 900 y los 2.000 metros, con la cordillera detrás. Acá lo ubicamos en Tunuyán, el centro del valle.'
+    en: 'Tunuyán, Tupungato and San Carlos, about 100 km south-west of Mendoza on Route 40: vineyards planted between 900 and 2,000 metres, with the Andes behind. We place it in Tunuyán, the middle of the valley.'
   todo:
     es:
-      - 'Dos bodegas con almuerzo, no cuatro'
-      - 'Cabalgata en el pedemonte'
-      - 'Manzano Histórico de excursión'
+      - 'Visitar bodegas de Los Chacayes, Vista Flores o Paraje Altamira'
+      - 'Hacer una cabalgata o una caminata en el pedemonte de Tunuyán'
+      - 'Ir en el día al Manzano Histórico'
+      - 'Recorrer el Corredor Productivo, 80 km que unen los tres departamentos'
     en:
-      - 'Two wineries with lunch, not four'
-      - 'Ride a horse in the foothills'
-      - 'Day trip to Manzano Histórico'
-  tip:
-    es: 'Las bodegas buenas piden reserva, y los caminos entre viñas son de tierra corta y pareja.'
-    en: 'The good wineries need booking, and the lanes between vines are short, smooth dirt.'
+      - 'Visit wineries in Los Chacayes, Vista Flores or Paraje Altamira'
+      - 'Go riding or hiking in the Tunuyán foothills'
+      - 'Take a day trip to Manzano Histórico'
+      - 'Drive the Corredor Productivo, 80 km linking the three districts'
   photos:
-    - 'Los Pioneros Vineyard 3.jpg'
+    - 'Mañanas mendocinas.JPG'
   wikipedia: 'Valle de Uco'
   sources:
-    - { title: 'Wikipedia: Valle de Uco', url: 'https://es.wikipedia.org/wiki/Valle_de_Uco' }
-  draft: true
+    - {
+        title: 'Valle de Uco: Tunuyán, Tupungato y San Carlos (Time Out)',
+        url: 'https://www.timeout.com/buenos-aires/uco-valley-tunuyan-tupungato-san-carlos-mendoza-nature-gastronomy-experiences',
+      }
+    - {
+        title: 'Manzano Histórico y Portillo de Piuquenes (Gobierno de Mendoza)',
+        url: 'https://www.mendoza.gov.ar/prensa/mendoza-turistica-y-natural-hoy-manzano-historico-y-portillo-de-piuquenes/',
+      }
+
+- id: tupungato
+  name:
+    es: 'Tupungato'
+    en: 'Tupungato'
+  role: stay
+  pos: [-33.3728, -69.1476]
+  tags: [town, wine, mountain, sky]
+  nights: 2
+  appeal: { relax: 3, nature: 3, wine: 4 }
+  crowd: [2, 2, 3, 2, 2, 1, 2, 1, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Ciudad chica a 1.072 metros, en el norte del Valle de Uco y a unos 71 km de Mendoza, con el volcán Tupungato en el horizonte. Alrededor hay viñedos de altura en Gualtallary, La Carrera y El Peral, además de nogales y frutales.'
+    en: 'A small town at 1,072 metres, in the north of the Uco Valley and about 71 km from Mendoza, with Tupungato volcano on the horizon. Around it are high vineyards in Gualtallary, La Carrera and El Peral, plus walnut and fruit orchards.'
+  todo:
+    es:
+      - 'Visitar una bodega de Gualtallary'
+      - 'Mirar el cielo de noche desde el Cristo Rey del Valle, en Los Cerrillos'
+      - 'Recorrer los miradores del camino de Los Cerrillos y de La Carrera'
+    en:
+      - 'Visit a winery in Gualtallary'
+      - 'Watch the night sky from Cristo Rey del Valle, in Los Cerrillos'
+      - 'Stop at the viewpoints on the Los Cerrillos and La Carrera roads'
+  wikipedia: 'Tupungato (ciudad)'
+  sources:
+    - {
+        title: 'Wikipedia: Tupungato (ciudad)',
+        url: 'https://es.wikipedia.org/wiki/Tupungato_(ciudad)',
+      }
+    - {
+        title: 'Valle de Uco: Tunuyán, Tupungato y San Carlos (Time Out)',
+        url: 'https://www.timeout.com/buenos-aires/uco-valley-tunuyan-tupungato-san-carlos-mendoza-nature-gastronomy-experiences',
+      }
 
 - id: manzano-historico
   name:
     es: 'Manzano Histórico'
     en: 'Manzano Histórico'
   role: stay
-  pos: [-33.596, -69.382]
-  tags: [mountain, water, trek]
+  pos: [-33.6037, -69.3822]
+  tags: [mountain, water, trek, culture]
   nights: 1
-  appeal: { relax: 3, nature: 4, sky: 3, trek: 4, water: 4, culture: 3 }
+  appeal: { nature: 3, trek: 3, water: 2, culture: 2 }
   crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
   access: paved
   car: needed
   about:
-    es: 'Arroyos helados, pinos y el camino de San Martín hacia el Portillo. Fresco cuando el llano arde.'
-    en: 'Icy streams, pines and San Martín’s trail towards the Portillo pass. Cool when the plains are burning.'
+    es: 'Paraje de Tunuyán al pie de la cordillera, con los arroyos Las Pircas y Grande, campings y cabañas. Guarda un retoño del manzano donde, según la tradición, descansó San Martín al volver de Chile y Perú en 1823, y un monumento que lo recuerda.'
+    en: 'A hamlet in Tunuyán at the foot of the Andes, with the Las Pircas and Grande streams, campsites and cabins. It keeps a shoot of the apple tree where, tradition says, San Martín rested on his way back from Chile and Peru in 1823, and a monument to it.'
   todo:
     es:
-      - 'Caminar arroyo arriba'
-      - 'Trucha en alguna hostería'
-      - 'Pies en el agua'
+      - 'Subir la escalinata del monumento Retorno a la Patria'
+      - 'Pasar el día a la orilla de los arroyos Las Pircas o Grande'
+      - 'Caminar hacia el Cajón de los Arenales, con aviso previo a los guardaparques'
+      - 'Ver la muestra sanmartiniana del centro de visitantes'
     en:
-      - 'Walk upstream'
-      - 'Trout at an inn'
-      - 'Feet in the water'
-  photos:
-    - 'Manzano histórico sendero.jpg'
-  wikipedia: 'Manzano Histórico'
+      - 'Climb the steps of the Retorno a la Patria monument'
+      - 'Spend the day by the Las Pircas or Grande streams'
+      - 'Walk towards Cajón de los Arenales, telling the rangers first'
+      - 'See the San Martín exhibition at the visitor centre'
+  tip:
+    es: 'Se llega por asfalto: ruta provincial 92 desde Tunuyán y después la 94. Lo que sigue hacia la montaña ya es camino de tierra.'
+    en: 'It is paved all the way: provincial route 92 from Tunuyán, then route 94. Beyond it, towards the mountains, the road is dirt.'
+  notes:
+    - es: 'La reserva Manzano Histórico es de acceso gratuito y abre todo el año, según el Gobierno de Mendoza (marzo de 2024).'
+      en: 'The Manzano Histórico reserve is free to enter and open all year, according to the Mendoza government (March 2024).'
+      checked: '2026-12-24'
+      url: https://www.mendoza.gov.ar/prensa/mendoza-turistica-y-natural-hoy-manzano-historico-y-portillo-de-piuquenes/
   sources:
     - {
-        title: 'Wikipedia: Manzano Histórico',
-        url: 'https://es.wikipedia.org/wiki/Manzano_Hist%C3%B3rico',
+        title: 'Manzano Histórico y Portillo de Piuquenes (Gobierno de Mendoza, 2024)',
+        url: 'https://www.mendoza.gov.ar/prensa/mendoza-turistica-y-natural-hoy-manzano-historico-y-portillo-de-piuquenes/',
       }
-  draft: true
+    - {
+        title: 'La ruta 94 al Manzano Histórico, con nuevo asfalto (Gobierno de Mendoza, 2022)',
+        url: 'https://www.mendoza.gov.ar/prensa/la-ruta-94-al-manzano-historico-con-nuevo-asfalto-otro-tradicional-paseo-turistico-renovado/',
+      }
+    - {
+        title: 'Un pueblo junto al Manzano Histórico (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/mendoza/manzano-historico.html',
+      }
+
+- id: pareditas
+  name: { es: Pareditas, en: Pareditas }
+  role: stopover
+  pos: [-33.9426, -69.0786]
+  tags: [town]
+  appeal: {}
+  crowd: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  access: paved
+  car: no
 
 - id: laguna-del-diamante
   name:
     es: 'Laguna del Diamante'
     en: 'Laguna del Diamante'
   role: visit
-  pos: [-34.17, -69.69]
+  pos: [-34.1657, -69.6968]
   tags: [mountain, water, wildlife]
   hours: 10
-  appeal: { relax: 2, nature: 5, sky: 5, trek: 3, water: 4, culture: 1, wildlife: 3 }
-  crowd: [3, 3, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+  appeal: { nature: 5, water: 3, sky: 3, wildlife: 2 }
+  crowd: [3, 3, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1]
   access: tour
   tour: { from: valle-de-uco, hours: 10 }
   car: no
+  closedMonths: [4, 5, 6, 7, 8, 9, 10, 11, 12]
   about:
-    es: 'El volcán Maipo reflejado en una laguna de altura. Abre solo en verano, cuando la nieve deja pasar.'
-    en: 'Maipo volcano mirrored in a high lake. It opens only in summer, when the snow lets you through.'
+    es: 'Laguna a unos 3.300 metros, al pie del volcán Maipo (5.323 m), en una reserva provincial de San Carlos. El camino pasa unos nueve meses al año bajo la nieve: se visita en pleno verano.'
+    en: 'A lake at about 3,300 metres, at the foot of Maipo volcano (5,323 m), in a provincial reserve in San Carlos. The road spends some nine months a year under snow: it is a midsummer visit.'
   todo:
     es:
-      - 'El reflejo del Maipo, temprano'
-      - 'Guanacos en el camino'
+      - 'Ver el reflejo del Maipo temprano, antes de que se levante el viento'
+      - 'Caminar por la orilla'
+      - 'Acampar en el sector habilitado junto a la laguna'
     en:
-      - 'Maipo’s reflection, early'
-      - 'Guanacos on the way'
+      - 'See Maipo’s reflection early, before the wind picks up'
+      - 'Walk along the shore'
+      - 'Camp in the permitted area by the lake'
+  tip:
+    es: 'Desde Pareditas, sobre la ruta 40, son 64,6 km de tierra por la ruta provincial 98; los últimos 43, desde el puesto Alvarado, son de alta montaña y llevan casi dos horas. Piden vehículo alto y tres cuartos de tanque: con auto bajo, contratá una excursión. No hay proveeduría, no se permite bañarse ni llevar mascotas, y la altura se siente.'
+    en: 'From Pareditas, on Route 40, it is 64.6 km of dirt on provincial route 98; the last 43, from the Alvarado post, are high-mountain and take nearly two hours. A high-clearance vehicle and three quarters of a tank are required: in a low car, book a tour. There is no shop, no swimming and no pets, and you will feel the altitude.'
   notes:
-    - es: 'Los últimos 43 km son de tierra y piden vehículo alto o 4x4: contratá excursión. Entrada online obligatoria. En 2026 abrió recién el 14 de enero.'
-      en: 'The last 43 km are dirt and need a high vehicle or 4x4: take a tour. Online ticket required. In 2026 it only opened on 14 January.'
-      checked: '2026-12-23'
+    - es: 'Al 24 de diciembre de 2026 no encontramos anunciada la apertura de la temporada 2026/27, y el 12 de diciembre la ruta 98 figuraba cortada por lluvias. La temporada 2026 abrió recién el 14 de enero, después de una postergación por nieve.'
+      en: 'As of 24 December 2026 we found no opening date announced for the 2026/27 season, and on 12 December route 98 was listed as cut by rain. The 2026 season only opened on 14 January, after a delay for snow.'
+      checked: '2026-12-24'
+      url: https://www.minutoya.com.ar/2026/12/12/que-rutas-estan-complicadas-en-mendoza-por-las-lluvias-y-las-crecidas-de-los-rios
+    - es: 'En la temporada 2026 la entrada general costó $7.000 y se sacaba antes, por el sistema de reservas en línea de Áreas Naturales Protegidas. El ingreso de día fue de 7 a 17 hasta fines de febrero y de 8 a 16 en marzo.'
+      en: 'In the 2026 season the general ticket cost ARS 7,000 and had to be bought beforehand through the Protected Natural Areas online booking system. Day entry ran 7:00 to 17:00 until the end of February and 8:00 to 16:00 in March.'
+      checked: '2026-12-24'
       url: https://www.lanacion.com.ar/sociedad/en-plena-cordillera-abre-desde-hoy-una-de-las-joyas-naturales-mas-admiradas-de-mendoza-y-solo-nid14012026/
   photos:
     - 'Laguna Diamante. al fondo Volcán Maipú, Mendoza, Argentina - panoramio.jpg'
   wikipedia: 'Laguna del Diamante'
   sources:
     - {
-        title: 'Temporada 2026 (La Nación)',
+        title: 'Apertura de la temporada 2026 (La Nación)',
         url: 'https://www.lanacion.com.ar/sociedad/en-plena-cordillera-abre-desde-hoy-una-de-las-joyas-naturales-mas-admiradas-de-mendoza-y-solo-nid14012026/',
       }
     - {
-        title: 'Wikipedia: Laguna del Diamante',
-        url: 'https://es.wikipedia.org/wiki/Laguna_del_Diamante',
+        title: 'Reserva Natural Laguna del Diamante: cómo llegar y qué hacer (Mendoza.ar)',
+        url: 'https://mendoza.ar/lugar/laguna-del-diamante/',
+      }
+    - {
+        title: 'Rutas complicadas por las lluvias, 12 de diciembre de 2026 (MinutoYA)',
+        url: 'https://www.minutoya.com.ar/2026/12/12/que-rutas-estan-complicadas-en-mendoza-por-las-lluvias-y-las-crecidas-de-los-rios',
       }
 
 - id: potrerillos
@@ -162,22 +301,22 @@
   pos: [-32.956, -69.186]
   tags: [water, mountain, trek]
   nights: 2
-  appeal: { relax: 4, nature: 4, sky: 3, trek: 4, water: 5, wine: 1, culture: 1 }
+  appeal: { relax: 3, nature: 3, trek: 2, water: 4 }
   crowd: [4, 3, 2, 3, 1, 1, 3, 2, 2, 2, 2, 3]
   access: paved
   car: helps
   about:
-    es: 'Lago turquesa a una hora de Mendoza: kayak, rafting y senderos en Vallecitos.'
-    en: 'A turquoise lake an hour from Mendoza: kayak, rafting and trails at Vallecitos.'
+    es: 'Pueblo de montaña a 69 km de Mendoza, junto a un embalse de unas 1.500 hectáreas y 7 km de largo. Desde acá sube el camino a Vallecitos y al Cordón del Plata.'
+    en: 'A mountain village 69 km from Mendoza, beside a reservoir of about 1,500 hectares, 7 km long. The road up to Vallecitos and the Cordón del Plata starts here.'
   todo:
     es:
-      - 'Kayak temprano en el dique'
-      - 'Rafting en el río Mendoza'
-      - 'Trekking en Vallecitos'
+      - 'Salir al embalse en velero o en tabla de paddle surf'
+      - 'Subir a Vallecitos a caminar'
+      - 'Conocer los caseríos vecinos de Las Vegas y El Salto'
     en:
-      - 'Early kayak on the lake'
-      - 'Rafting on the Mendoza river'
-      - 'Hike at Vallecitos'
+      - 'Go out on the reservoir by sailing boat or paddle board'
+      - 'Drive up to Vallecitos for a hike'
+      - 'See the neighbouring hamlets of Las Vegas and El Salto'
   photos:
     - 'Dique de Potrerillos en Mendoza 2019.jpg'
   wikipedia: 'Potrerillos (Mendoza)'
@@ -186,7 +325,44 @@
         title: 'Wikipedia: Potrerillos (Mendoza)',
         url: 'https://es.wikipedia.org/wiki/Potrerillos_(Mendoza)',
       }
-  draft: true
+    - { title: 'Potrerillos (Mendoza.ar)', url: 'https://mendoza.ar/lugar/potrerillos/' }
+    - {
+        title: 'Vallecitos y Las Veguitas (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/potrerillos/vallecitos-las-veguitas-cordon-del-plata.html',
+      }
+
+- id: vallecitos
+  name:
+    es: 'Vallecitos y Cordón del Plata'
+    en: 'Vallecitos & Cordón del Plata'
+  role: visit
+  pos: [-32.9864, -69.3515]
+  tags: [mountain, trek]
+  hours: 5
+  appeal: { nature: 4, trek: 5 }
+  crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Un puñado de refugios al final del camino, entrada principal al parque provincial Cordón del Plata, a unos 80 km de Mendoza. Desde el estacionamiento del viejo centro de esquí salen senderos señalizados hacia las vegas de altura.'
+    en: 'A handful of mountain huts at the end of the road, the main way into Cordón del Plata provincial park, about 80 km from Mendoza. Signposted trails to the high meadows start at the old ski centre’s car park.'
+  todo:
+    es:
+      - 'Caminar a Las Veguitas (3.215 m): algo más de 4 km y unos 420 m de subida, de 2 a 4 horas'
+      - 'Recorrer el sendero accesible de 400 m junto a la seccional de guardaparques'
+      - 'Preguntar a los guardaparques por registros y permisos antes de subir más'
+    en:
+      - 'Hike to Las Veguitas (3,215 m): just over 4 km and about 420 m of climb, 2 to 4 hours'
+      - 'Walk the 400 m accessible trail next to the ranger station'
+      - 'Ask the rangers about registration and permits before going higher'
+  tip:
+    es: 'Desde la ruta 89, en Potrerillos, el camino es de tierra y ripio, empinado y con caracoles: con auto bajo, despacio y solo con el camino seco. No hay señal de celular, y en invierno puede haber nieve, hielo y exigencia de cadenas. Si te duele fuerte la cabeza o te mareás, bajá.'
+    en: 'From route 89, in Potrerillos, the road is dirt and gravel, steep and full of hairpins: in a low car, go slowly and only when it is dry. There is no phone signal, and in winter expect snow, ice and compulsory chains. If you get a bad headache or feel dizzy, go down.'
+  sources:
+    - {
+        title: 'Vallecitos y Las Veguitas (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/potrerillos/vallecitos-las-veguitas-cordon-del-plata.html',
+      }
 
 - id: cacheuta
   name:
@@ -196,26 +372,34 @@
   pos: [-33.0136, -69.1175]
   tags: [spa, water]
   nights: 1
-  appeal: { relax: 5, nature: 2, sky: 1, trek: 1, water: 4, culture: 1 }
+  appeal: { relax: 4, water: 3 }
   crowd: [4, 4, 2, 3, 2, 2, 3, 2, 2, 2, 2, 3]
   access: paved
   car: helps
   about:
-    es: 'Piletas termales en el cañón del río Mendoza. Un plan perfecto entre semana; el domingo, una romería.'
-    en: 'Thermal pools in the Mendoza river canyon. Perfect on a weekday; on Sunday, a stampede.'
+    es: 'Aguas termales a orillas del río Mendoza, a 1.245 metros, en Luján de Cuyo. Hay dos opciones pegadas: un parque de agua grande y familiar, y un hotel-spa de 16 habitaciones, más reservado.'
+    en: 'Hot springs on the banks of the Mendoza river, at 1,245 metres, in Luján de Cuyo. There are two options side by side: a big family water park, and a quieter 16-room spa hotel.'
   todo:
     es:
-      - 'Spa con almuerzo, con reserva'
-      - 'Puente colgante'
+      - 'Pasar el día en el spa del hotel, con almuerzo buffet'
+      - 'Ir al parque de agua, con piletas de 25 a 50 grados'
+      - 'Ver el viejo puente colgante sobre el río'
     en:
-      - 'Spa with lunch, booked ahead'
-      - 'Suspension bridge'
+      - 'Spend the day at the hotel spa, buffet lunch included'
+      - 'Go to the water park, with pools from 25 to 50 degrees'
+      - 'See the old suspension bridge over the river'
+  tip:
+    es: 'En el parque, las piletas más calientes están arriba y las templadas, hacia el río.'
+    en: 'At the park, the hottest pools are at the top and the milder ones down towards the river.'
   photos:
     - 'Termas de Cacheuta, Mendoza - julio 2016.jpg'
   wikipedia: 'Cacheuta'
   sources:
+    - {
+        title: 'Relax en las Termas Cacheuta (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/mendoza/termas-cacheuta.html',
+      }
     - { title: 'Wikipedia: Cacheuta', url: 'https://es.wikipedia.org/wiki/Cacheuta' }
-  draft: true
 
 - id: uspallata
   name:
@@ -225,28 +409,43 @@
   pos: [-32.5916, -69.3462]
   tags: [mountain, town, sky]
   nights: 2
-  appeal: { relax: 4, nature: 4, sky: 4, trek: 3, water: 2, culture: 3 }
+  appeal: { relax: 3, nature: 4, sky: 3, culture: 2 }
   crowd: [3, 3, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2]
   access: paved
   car: needed
   about:
-    es: 'Valle de álamos entre cerros de colores, base para la alta montaña. Fresco de noche en pleno enero.'
-    en: 'A valley of poplars between coloured hills, base for the high Andes. Cool nights even in January.'
+    es: 'Pueblo a unos 2.000 metros en un valle que cruza el río Mendoza, a 120 km de la capital por la ruta 7. Es el más grande de los que quedan cerca del Aconcagua, y la base para la alta montaña.'
+    en: 'A village at about 2,000 metres in a valley crossed by the Mendoza river, 120 km from the capital on Route 7. It is the largest of those near Aconcagua, and the base for the high Andes.'
   todo:
     es:
-      - 'Cerro Tunduqueral: petroglifos'
-      - 'Cerro de los Siete Colores'
-      - 'Aconcagua y Puente del Inca en el día'
+      - 'Ver los petroglifos del cerro Tunduqueral, a 7 km: más de 400 figuras en 22 rocas'
+      - 'Ir al cerro Siete Colores por la ruta provincial 13'
+      - 'Hacer en el día el parque Aconcagua y Puente del Inca'
     en:
-      - 'Cerro Tunduqueral petroglyphs'
-      - 'Hill of the Seven Colours'
-      - 'Aconcagua and Puente del Inca in a day'
+      - 'See the petroglyphs on Cerro Tunduqueral, 7 km away: over 400 figures on 22 rocks'
+      - 'Drive to Cerro Siete Colores on provincial route 13'
+      - 'Do Aconcagua park and Puente del Inca as a day trip'
+  tip:
+    es: 'El invierno es bravo: la mínima media de junio es de 2,5 grados bajo cero. Hacia Villavicencio, la ruta 52 es de ripio y tierra desde las afueras del pueblo, sin servicios ni señal.'
+    en: 'Winters are harsh: June’s average low is 2.5 degrees below zero. Towards Villavicencio, route 52 is gravel and dirt from the edge of the village, with no services and no signal.'
+  notes:
+    - es: 'En agosto de 2026 Vialidad informó la ruta provincial 13 habilitada para todo vehículo entre Uspallata y el cerro Siete Colores; más allá, solo 4x4.'
+      en: 'In August 2026 the roads authority reported provincial route 13 open to all vehicles between Uspallata and Cerro Siete Colores; beyond that, 4x4 only.'
+      checked: '2026-12-24'
+      url: https://www.losandes.com.ar/sociedad/vialidad-habilito-la-ruta-villavicencio-y-otro-clasico-camino-montana-rumbo-uspallata-n6000931
   photos:
     - 'Valle Uspallata - panoramio.jpg'
   wikipedia: 'Uspallata'
   sources:
     - { title: 'Wikipedia: Uspallata', url: 'https://es.wikipedia.org/wiki/Uspallata' }
-  draft: true
+    - {
+        title: 'Puesta en valor del cerro Tunduqueral (Gobierno de Mendoza, 2022)',
+        url: 'https://www.mendoza.gov.ar/prensa/mendoza-participa-en-la-puesta-en-valor-y-resguardo-del-cerro-tunduqueral/',
+      }
+    - {
+        title: 'Rutas 52 y 13 habilitadas (Los Andes, agosto de 2026)',
+        url: 'https://www.losandes.com.ar/sociedad/vialidad-habilito-la-ruta-villavicencio-y-otro-clasico-camino-montana-rumbo-uspallata-n6000931',
+      }
 
 - id: aconcagua
   name:
@@ -256,26 +455,33 @@
   pos: [-32.8233, -69.943]
   tags: [mountain, trek, culture]
   hours: 4
-  appeal: { relax: 2, nature: 5, sky: 4, trek: 5, water: 2, culture: 3 }
+  appeal: { nature: 5, trek: 5, culture: 2 }
   crowd: [4, 4, 3, 3, 2, 2, 3, 2, 2, 3, 3, 3]
   access: paved
   car: helps
   about:
-    es: 'La cumbre más alta de América desde un sendero corto, y a diez minutos un puente natural teñido de naranja por el azufre.'
-    en: 'The highest summit in the Americas from a short trail, and ten minutes away a natural bridge stained orange by sulphur.'
+    es: 'La cumbre más alta de América vista desde un sendero corto alrededor de la laguna de Horcones, a unos 75 km de Uspallata por la ruta 7. Muy cerca está el Puente del Inca, un arco natural de travertino sobre el río Cuevas, a 2.700 metros.'
+    en: 'The highest summit in the Americas seen from a short trail around Laguna de Horcones, about 75 km from Uspallata on Route 7. Close by is Puente del Inca, a natural travertine arch over the Cuevas river, at 2,700 metres.'
   todo:
     es:
-      - 'Circuito Laguna de Horcones, unas 2 horas'
-      - 'Trekking a Confluencia, día completo'
-      - 'Puente del Inca'
+      - 'Recorrer el circuito interpretativo de Horcones, con mirador a la pared sur'
+      - 'Caminar hasta Confluencia: unas 4 horas de ida, día completo'
+      - 'Ver el Puente del Inca y las ruinas del hotel termal'
     en:
-      - 'Laguna de Horcones circuit, about 2 hours'
-      - 'Hike to Confluencia, full day'
-      - 'Puente del Inca'
+      - 'Walk the Horcones interpretive circuit, with a view of the south face'
+      - 'Hike to Confluencia: about 4 hours each way, a full day'
+      - 'See Puente del Inca and the ruins of the spa hotel'
+  tip:
+    es: 'Al Puente del Inca no se sube ni se cruza: es zona intangible desde 1991 y se mira desde la orilla. Sus verdes, naranjas y amarillos los dejaron las aguas termales y los microbios que viven en ellas.'
+    en: 'You cannot climb or cross Puente del Inca: it has been off limits since 1991 and you look at it from the bank. Its greens, oranges and yellows were left by the thermal waters and the microbes living in them.'
   notes:
-    - es: 'La temporada va del 1 de diciembre de 2026 al 30 de abril de 2027. La entrada se saca online antes de ir.'
-      en: 'The season runs from 1 December 2026 to 30 April 2027. Buy the ticket online before you go.'
-      checked: '2026-12-23'
+    - es: 'Temporada 2026/27: del 1 de diciembre de 2026 al 30 de abril de 2027. Las visitas de día y los trekkings cortos van hasta el 10 de abril; los trekkings largos y los ascensos, hasta el 15 de febrero. Las fechas dependen del clima.'
+      en: '2026/27 season: 1 December 2026 to 30 April 2027. Day visits and short treks run until 10 April; long treks and ascents, until 15 February. Dates depend on the weather.'
+      checked: '2026-12-24'
+      url: https://www.memo.com.ar/economia/el-aconcagua-abre-la-temporada-de-verano-con-nuevas-tarifas-y-reglas-para-visitantes/
+    - es: 'Tarifas 2026/27 para argentinos y residentes: $15.000 la entrada general a Horcones (circuito hasta el puente colgante, sin acampar) y $30.000 el trekking de día a Confluencia, sin pernocte. Se compran antes, en la web de Áreas Naturales Protegidas de Mendoza.'
+      en: '2026/27 prices for Argentines and residents: ARS 15,000 for general entry at Horcones (circuit to the suspension bridge, no camping) and ARS 30,000 for the day trek to Confluencia, no overnight stay. Buy beforehand on Mendoza’s Protected Natural Areas site.'
+      checked: '2026-12-24'
       url: https://www.memo.com.ar/economia/el-aconcagua-abre-la-temporada-de-verano-con-nuevas-tarifas-y-reglas-para-visitantes/
   photos:
     - 'Laguna de Horcones y Aconcagua (20878146773).jpg'
@@ -283,10 +489,17 @@
   wikipedia: 'Aconcagua'
   sources:
     - {
-        title: 'Temporada 2026/27 (Memo)',
+        title: 'Temporada 2026/27: tarifas y reglas (Memo)',
         url: 'https://www.memo.com.ar/economia/el-aconcagua-abre-la-temporada-de-verano-con-nuevas-tarifas-y-reglas-para-visitantes/',
       }
-    - { title: 'Wikipedia: Aconcagua', url: 'https://es.wikipedia.org/wiki/Aconcagua' }
+    - {
+        title: 'Wikipedia: Parque provincial Aconcagua',
+        url: 'https://es.wikipedia.org/wiki/Parque_provincial_Aconcagua',
+      }
+    - {
+        title: 'Wikipedia: Monumento natural Puente del Inca',
+        url: 'https://es.wikipedia.org/wiki/Monumento_natural_Puente_del_Inca',
+      }
 
 - id: villavicencio
   name:
@@ -296,32 +509,148 @@
   pos: [-32.5269, -69.0186]
   tags: [mountain, culture, wildlife]
   hours: 3
-  appeal: { relax: 3, nature: 4, sky: 3, trek: 3, water: 1, culture: 4, wildlife: 3 }
+  appeal: { nature: 3, culture: 3, wildlife: 2 }
   crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
-  access: gravel
+  access: paved
   car: needed
+  openDays: [0, 3, 4, 5, 6]
   about:
-    es: 'El hotel de la etiqueta del agua, entre jardines, y los famosos caracoles que suben a la precordillera.'
-    en: 'The hotel on the mineral water label, set in gardens, and the famous hairpins that climb the foothills.'
+    es: 'Reserva natural de 62.000 hectáreas en la precordillera, a unos 50 km de Mendoza por la ruta provincial 52. En el medio está el hotel de 1940, monumento histórico nacional: no recibe huéspedes, pero se ven su frente y sus jardines.'
+    en: 'A 62,000-hectare nature reserve in the foothills, about 50 km from Mendoza on provincial route 52. In the middle stands the 1940 hotel, a national historic monument: it takes no guests, but you can see its front and gardens.'
   todo:
     es:
-      - 'Jardines y sendero del hotel'
-      - 'Mirador en los primeros caracoles'
+      - 'Recorrer los jardines y las terrazas del hotel'
+      - 'Hacer los senderos autoguiados, de dificultad baja'
+      - 'Buscar cóndores y guanacos desde los miradores del camino'
     en:
-      - 'Hotel gardens and trail'
-      - 'Viewpoint on the first hairpins'
+      - 'Walk the hotel gardens and terraces'
+      - 'Do the easy self-guided trails'
+      - 'Look for condors and guanacos from the roadside viewpoints'
   tip:
-    es: 'Hasta el hotel se llega bien con auto bajo. De ahí a Uspallata, los caracoles son de ripio.'
-    en: 'A low car gets to the hotel fine. From there to Uspallata, the hairpins are gravel.'
+    es: 'Hasta el hotel es asfalto. De ahí a Uspallata, los caracoles y Paramillos son de ripio y tierra, sin servicios, señal ni agua: habilitados para todo vehículo, pero no para apurarse con un auto bajo.'
+    en: 'It is paved up to the hotel. From there to Uspallata, the hairpins and Paramillos are gravel and dirt, with no services, signal or water: open to all vehicles, but not a road to rush in a low car.'
+  notes:
+    - es: 'Abre de miércoles a domingo: de miércoles a viernes de 9:30 a 17:30, y el fin de semana una hora más tarde. En enero de 2026 la entrada para argentinos costaba $18.500; no aceptan efectivo y conviene comprarla antes por la web de la reserva.'
+      en: 'Open Wednesday to Sunday: Wednesday to Friday 9:30 to 17:30, an hour later at weekends. In January 2026 the ticket for Argentines cost ARS 18,500; cash is not accepted and it is best bought beforehand on the reserve’s site.'
+      checked: '2026-12-24'
+      url: https://www.sitioandino.com.ar/turismo/como-llegar-y-cuanto-cuesta-la-reserva-natural-villavicencio-mendoza-n5715073
+    - es: 'En agosto de 2026 Vialidad informó transitable para todo vehículo, con precaución, el tramo de ripio entre el hotel y Uspallata.'
+      en: 'In August 2026 the roads authority reported the gravel stretch between the hotel and Uspallata passable for all vehicles, with caution.'
+      checked: '2026-12-24'
+      url: https://www.losandes.com.ar/sociedad/vialidad-habilito-la-ruta-villavicencio-y-otro-clasico-camino-montana-rumbo-uspallata-n6000931
   photos:
     - 'Mendoza - Villavicencio - 20060107a.jpg'
   wikipedia: 'Reserva natural Villavicencio'
   sources:
     - {
+        title: 'Cómo llegar y cuánto cuesta (Sitio Andino, 2026)',
+        url: 'https://www.sitioandino.com.ar/turismo/como-llegar-y-cuanto-cuesta-la-reserva-natural-villavicencio-mendoza-n5715073',
+      }
+    - {
+        title: 'Reserva Natural Villavicencio (Cadena 3)',
+        url: 'https://www.cadena3.com/noticia/argentina/reserva-natural-villavicencio-el-paraiso-de-mendoza_280870',
+      }
+    - {
+        title: 'Rutas 52 y 13 habilitadas (Los Andes, agosto de 2026)',
+        url: 'https://www.losandes.com.ar/sociedad/vialidad-habilito-la-ruta-villavicencio-y-otro-clasico-camino-montana-rumbo-uspallata-n6000931',
+      }
+    - {
         title: 'Wikipedia: Reserva natural Villavicencio',
         url: 'https://es.wikipedia.org/wiki/Reserva_natural_Villavicencio',
       }
-  draft: true
+
+- id: san-rafael
+  name:
+    es: 'San Rafael'
+    en: 'San Rafael'
+  role: stay
+  pos: [-34.6177, -68.3301]
+  tags: [city, wine, water]
+  nights: 2
+  appeal: { relax: 3, wine: 3, water: 2, culture: 2 }
+  crowd: [4, 4, 3, 3, 2, 1, 3, 2, 2, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'La ciudad del sur mendocino, a 690 metros, rodeada de más de 22.000 hectáreas de viña y más de 50 bodegas. Es la base con más servicios para el cañón del Atuel, Los Reyunos y Villa 25 de Mayo.'
+    en: 'The city of southern Mendoza, at 690 metres, surrounded by over 22,000 hectares of vines and more than 50 wineries. It is the best-served base for the Atuel canyon, Los Reyunos and Villa 25 de Mayo.'
+  todo:
+    es:
+      - 'Visitar Bianchi, con su cava subterránea, o una bodega chica'
+      - 'Ir al embalse Los Reyunos, a unos 35 km'
+      - 'Pasar por la plaza San Martín, de 1925'
+    en:
+      - 'Visit Bianchi, with its underground cellar, or a small winery'
+      - 'Drive to Los Reyunos reservoir, about 35 km away'
+      - 'Stop by Plaza San Martín, from 1925'
+  tip:
+    es: 'Cargá nafta en la ciudad antes de salir hacia el cañón del Atuel o El Nihuil: allá no siempre hay.'
+    en: 'Fill up in town before heading for the Atuel canyon or El Nihuil: fuel is not always available out there.'
+  photos:
+    - 'Plaza San Martín (San Rafael).jpg'
+  wikipedia: 'San Rafael (Argentina)'
+  sources:
+    - {
+        title: 'San Rafael, oasis enoturístico (Vinetur, 2024)',
+        url: 'https://www.vinetur.com/2024040178818/san-rafael-el-oasis-mendocino-que-apuesta-a-la-calidad-enoturistica.html',
+      }
+    - {
+        title: 'Wikipedia: San Rafael (Argentina)',
+        url: 'https://es.wikipedia.org/wiki/San_Rafael_(Argentina)',
+      }
+    - {
+        title: 'Cómo llegar a Los Reyunos (Sitio Andino, 2026)',
+        url: 'https://www.sitioandino.com.ar/turismo/como-llegar-los-reyunos-la-guia-definitiva-ir-auto-o-colectivo-n5716086',
+      }
+    - {
+        title: 'El Nihuil: windsurf, pesca y dunas (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/sanrafael/el-nihuil-windsurf-pesca-y-dunas.html',
+      }
+
+- id: villa-25-de-mayo
+  name:
+    es: 'Villa 25 de Mayo y Los Reyunos'
+    en: 'Villa 25 de Mayo & Los Reyunos'
+  role: visit
+  pos: [-34.5837, -68.5461]
+  tags: [town, culture, water]
+  hours: 4
+  appeal: { relax: 2, water: 3, culture: 3 }
+  crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Pueblo a unos 25 km de San Rafael, fundado en 1805 junto al fuerte San Rafael del Diamante, del que quedan los cimientos. Unos kilómetros más arriba, el río Diamante forma el embalse Los Reyunos, de unas 750 hectáreas, entre cerros.'
+    en: 'A village about 25 km from San Rafael, founded in 1805 next to the San Rafael del Diamante fort, of which the foundations remain. A few kilometres further up, the Diamante river forms Los Reyunos reservoir, about 750 hectares, among hills.'
+  todo:
+    es:
+      - 'Ver las ruinas del fuerte, monumento histórico nacional'
+      - 'Salir en catamarán o kayak en Los Reyunos'
+      - 'Comer a la orilla del embalse'
+    en:
+      - 'See the ruins of the fort, a national historic monument'
+      - 'Go out by catamaran or kayak on Los Reyunos'
+      - 'Eat by the reservoir'
+  tip:
+    es: 'Desde San Rafael se va por la ruta 143 y, en la rotonda del Cristo, se dobla hacia el embalse. Es casi todo asfalto; los últimos kilómetros tienen curvas cerradas.'
+    en: 'From San Rafael take route 143 and turn towards the reservoir at the Cristo roundabout. It is nearly all paved; the last kilometres have tight bends.'
+  photos:
+    - 'Embalse Los Reyunos 01.jpg'
+    - 'Fuerte San Rafael Mendoza.jpg'
+  wikipedia: 'Villa Veinticinco de Mayo'
+  sources:
+    - {
+        title: 'Wikipedia: Villa Veinticinco de Mayo',
+        url: 'https://es.wikipedia.org/wiki/Villa_Veinticinco_de_Mayo',
+      }
+    - {
+        title: 'Wikipedia: Represa de Los Reyunos',
+        url: 'https://es.wikipedia.org/wiki/Represa_de_Los_Reyunos',
+      }
+    - {
+        title: 'Cómo llegar a Los Reyunos (Sitio Andino, 2026)',
+        url: 'https://www.sitioandino.com.ar/turismo/como-llegar-los-reyunos-la-guia-definitiva-ir-auto-o-colectivo-n5716086',
+      }
 
 - id: canon-del-atuel
   name:
@@ -331,148 +660,93 @@
   pos: [-34.8246, -68.5126]
   tags: [water, desert, mountain]
   nights: 3
-  appeal: { relax: 4, nature: 5, sky: 3, trek: 3, water: 5, wine: 2, culture: 1 }
+  appeal: { relax: 3, nature: 4, water: 5 }
   crowd: [4, 4, 2, 3, 1, 1, 3, 2, 2, 2, 2, 3]
   access: paved
   car: needed
   about:
-    es: 'Lago verde entre paredones, rafting suave y cabañas junto al río. El cañón sigue 46 km más, por ripio, hasta El Nihuil.'
-    en: 'Green lake between cliffs, gentle rafting and riverside cabins. The canyon goes on for 46 km, on gravel, to El Nihuil.'
+    es: 'Valle Grande es un embalse de unas 508 hectáreas entre paredones, a unos 35 km de San Rafael, con rafting en el río Atuel. Aguas arriba, la ruta 173 sigue unos 45 km de ripio por el cañón hasta El Nihuil, entre formaciones como el Sillón de Rivadavia y el Museo de Cera.'
+    en: 'Valle Grande is a reservoir of about 508 hectares between cliffs, some 35 km from San Rafael, with rafting on the Atuel river. Upstream, route 173 runs about 45 km of gravel through the canyon to El Nihuil, past formations such as the Sillón de Rivadavia and the Museo de Cera.'
   todo:
     es:
-      - 'Rafting en el Atuel'
-      - 'Kayak o catamarán en el dique'
-      - 'Bodegas de San Rafael'
+      - 'Hacer rafting en el Atuel con un operador habilitado'
+      - 'Recorrer el cañón en auto, parando en los miradores'
+      - 'Visitar bodegas en San Rafael'
     en:
-      - 'Rafting on the Atuel'
-      - 'Kayak or catamaran on the lake'
-      - 'Wineries in San Rafael'
+      - 'Raft the Atuel with a licensed operator'
+      - 'Drive the canyon, stopping at the viewpoints'
+      - 'Visit wineries in San Rafael'
   tip:
-    es: 'Hasta el dique es asfalto. El cañón por la ruta 173 es ripio consolidado y se corta con las tormentas de verano: preguntá el estado ese mismo día.'
-    en: 'It is paved up to the dam. The canyon on route 173 is packed gravel and summer storms close it: ask about its state that same day.'
+    es: 'El cañón es angosto, con curvas y máxima de 40 km/h; no es para hacerlo de noche. Las tormentas de verano lo cortan con aludes y barro: mirá el parte de Vialidad Mendoza ese mismo día. Conviene recorrerlo bajando, de El Nihuil a Valle Grande.'
+    en: 'The canyon road is narrow and winding, with a 40 km/h limit; do not drive it at night. Summer storms close it with slides and mud: check the Mendoza roads report that same day. It is best driven downhill, from El Nihuil to Valle Grande.'
+  notes:
+    - es: 'Desde noviembre de 2026 el circuito no se puede hacer de punta a punta: un hundimiento junto al Club de Pescadores cortó unos 2 km del lado de Valle Grande, y al cañón se entra y se sale solo por El Nihuil, hasta el mirador (43 de los 45 km). Vialidad anunció para el 4 de enero de 2027 el inicio de una traza nueva de unos 500 m para recuperar el paso. Además, las lluvias lo dejaron intransitable varios días de diciembre.'
+      en: 'Since November 2026 the circuit cannot be driven end to end: a collapse by the Club de Pescadores cut about 2 km on the Valle Grande side, and the canyon is entered and left only through El Nihuil, as far as the viewpoint (43 of the 45 km). The roads authority announced that work on a new 500 m alignment to restore the link starts on 4 January 2027. Rain also made it impassable on several days in December.'
+      checked: '2026-12-24'
+      url: https://www.diariomendoza.com.ar/sociedad/haran-nuevo-camino-recuperar-doble-circulacion-canon-atuel-n190017
   photos:
     - 'Verano en Valle Grande.JPG'
     - 'Cañon de Atuel (Mendoza) 2022-11 (13).jpg'
   wikipedia: 'Cañón del Atuel'
   sources:
     - {
+        title: 'Nuevo camino para recuperar la doble circulación (Diario Mendoza, 18/12/2026)',
+        url: 'https://www.diariomendoza.com.ar/sociedad/haran-nuevo-camino-recuperar-doble-circulacion-canon-atuel-n190017',
+      }
+    - {
+        title: 'Reabrieron la ruta 173 con restricciones (Diario Mendoza, 10/11/2026)',
+        url: 'https://www.diariomendoza.com.ar/sociedad/reabrieron-ruta-173-canon-atuel-pero-algunas-restricciones-transito-n185125',
+      }
+    - {
+        title: 'Rutas complicadas por las lluvias, 12 de diciembre de 2026 (MinutoYA)',
+        url: 'https://www.minutoya.com.ar/2026/12/12/que-rutas-estan-complicadas-en-mendoza-por-las-lluvias-y-las-crecidas-de-los-rios',
+      }
+    - {
         title: 'Ruta 173 (Interpatagonia)',
         url: 'https://www.interpatagonia.com/sanrafael/canon-del-atuel-ruta-173-nihuil-valle-grande.html',
       }
-    - {
-        title: 'Wikipedia: Cañón del Atuel',
-        url: 'https://es.wikipedia.org/wiki/Ca%C3%B1%C3%B3n_del_Atuel',
-      }
+    - { title: 'Cañón del Atuel (Mendoza.ar)', url: 'https://mendoza.ar/lugar/canon-del-atuel/' }
 
-- id: malargue
+- id: el-nihuil
   name:
-    es: 'Malargüe'
-    en: 'Malargüe'
-  role: stay
-  pos: [-35.4747, -69.5853]
-  tags: [town, culture, sky]
-  nights: 2
-  appeal: { relax: 3, nature: 3, sky: 4, trek: 3, water: 1, culture: 4 }
-  crowd: [3, 3, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2]
-  access: paved
-  car: needed
-  about:
-    es: 'La puerta del sur mendocino: planetario, cavernas, chivito y volcanes para todos lados.'
-    en: 'Gateway to southern Mendoza: a planetarium, caves, roast kid and volcanoes everywhere.'
-  todo:
-    es:
-      - 'Caverna de las Brujas, con guía y turno'
-      - 'Planetario'
-      - 'Chivito al asador'
-    en:
-      - 'Caverna de las Brujas, guided and booked'
-      - 'Planetarium'
-      - 'Roast kid over the coals'
-  occupancy:
-    percent: 80
-    month: 1
-    year: 2026
-    source:
-      {
-        title: 'A24, 2026',
-        url: 'https://www.a24.com/actualidad/vacaciones-verano-cuales-fueron-los-destinos-mas-elegidos-los-turistas-argentinos-enero-n1522657',
-      }
-  photos:
-    - 'Pozo de las Animas 202212.jpg'
-  wikipedia: 'Malargüe'
-  sources:
-    - {
-        title: 'A24, 2026',
-        url: 'https://www.a24.com/actualidad/vacaciones-verano-cuales-fueron-los-destinos-mas-elegidos-los-turistas-argentinos-enero-n1522657',
-      }
-    - { title: 'Wikipedia: Malargüe', url: 'https://es.wikipedia.org/wiki/Malarg%C3%BCe' }
-  draft: true
-
-- id: las-lenas
-  name:
-    es: 'Los Molles y Las Leñas'
-    en: 'Los Molles & Las Leñas'
-  role: stay
-  pos: [-35.1483, -70.0823]
-  tags: [mountain, water, trek]
-  nights: 2
-  appeal: { relax: 4, nature: 5, sky: 4, trek: 4, water: 3, culture: 1 }
-  crowd: [3, 3, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2]
-  access: paved
-  car: needed
-  about:
-    es: 'En verano el valle del esquí es verde y vacío: lagunas, dolinas y ríos de deshielo.'
-    en: 'In summer the ski valley is green and empty: lakes, sinkholes and meltwater rivers.'
-  todo:
-    es:
-      - 'Laguna de la Niña Encantada'
-      - 'Pozo de las Ánimas'
-      - 'Valle Hermoso, solo con vehículo alto'
-    en:
-      - 'Laguna de la Niña Encantada'
-      - 'Pozo de las Ánimas sinkhole'
-      - 'Valle Hermoso, high vehicles only'
-  photos:
-    - 'Laguna de la Niña Encantada - 27362553565.jpg'
-  wikipedia: 'Las Leñas'
-  sources:
-    - { title: 'Wikipedia: Las Leñas', url: 'https://es.wikipedia.org/wiki/Las_Le%C3%B1as' }
-  draft: true
-
-- id: la-payunia
-  name:
-    es: 'La Payunia'
-    en: 'La Payunia'
+    es: 'El Nihuil'
+    en: 'El Nihuil'
   role: visit
-  pos: [-36.05, -69.1]
-  tags: [desert, mountain, wildlife]
-  hours: 11
-  appeal: { relax: 2, nature: 5, sky: 5, trek: 3, culture: 2, wildlife: 3 }
-  crowd: [3, 2, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
-  access: tour
-  tour: { from: malargue, hours: 11 }
-  car: no
+  pos: [-35.027, -68.6718]
+  tags: [water, desert]
+  hours: 3
+  appeal: { relax: 2, nature: 2, water: 3 }
+  crowd: [3, 3, 2, 1, 1, 1, 1, 1, 1, 1, 2, 2]
+  access: paved
+  car: needed
   about:
-    es: 'Cientos de volcanes, pampas negras y guanacos corriendo sobre la lava.'
-    en: 'Hundreds of volcanoes, black plains and guanacos running over lava.'
+    es: 'El embalse más grande de Mendoza: 9.600 hectáreas sobre el río Atuel, a unos 1.300 metros y a 75 km de San Rafael. Tiene viento para windsurf y kite, pesca de pejerrey y trucha, y al lado un desierto de médanos de hasta 200 metros.'
+    en: 'Mendoza’s largest reservoir: 9,600 hectares on the Atuel river, at about 1,300 metres and 75 km from San Rafael. It has wind for windsurfing and kiting, pejerrey and trout fishing, and next to it a desert of dunes up to 200 metres high.'
   todo:
     es:
-      - 'Pampas Negras'
-      - 'Caminar sobre un cráter'
+      - 'Navegar a vela, en kayak o en tabla'
+      - 'Pescar pejerrey o trucha, con permiso'
+      - 'Ver los médanos desde afuera, o entrar en una excursión en 4x4'
+      - 'Entrar desde acá al cañón del Atuel'
     en:
-      - 'Pampas Negras'
-      - 'Walk on a crater'
+      - 'Sail, kayak or paddle'
+      - 'Fish for pejerrey or trout, with a permit'
+      - 'See the dunes from outside, or go in on a 4x4 tour'
+      - 'Enter the Atuel canyon from here'
   tip:
-    es: 'Se visita en excursión de día completo con guía, en 4x4, desde Malargüe.'
-    en: 'Visited on a full-day guided 4x4 tour from Malargüe.'
-  photos:
-    - 'La Payunia - Payun Madru (2038933507).jpg'
-  wikipedia: 'Reserva La Payunia'
+    es: 'Se llega por la ruta 144, cruzando la cuesta de los Terneros, y el desvío al embalse. A los médanos no entres con tu auto: el viento borra las huellas en minutos. Cargá nafta en San Rafael.'
+    en: 'You get there on route 144, over the Cuesta de los Terneros, and the turn-off to the reservoir. Do not drive into the dunes: the wind wipes out tracks in minutes. Fill up in San Rafael.'
+  wikipedia: 'El Nihuil'
   sources:
     - {
-        title: 'Wikipedia: Reserva La Payunia',
-        url: 'https://es.wikipedia.org/wiki/Reserva_La_Payunia',
+        title: 'El Nihuil: windsurf, pesca y dunas (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/sanrafael/el-nihuil-windsurf-pesca-y-dunas.html',
       }
+    - {
+        title: 'Wikipedia: Embalse El Nihuil',
+        url: 'https://es.wikipedia.org/wiki/Embalse_El_Nihuil',
+      }
+    - { title: 'Wikipedia: El Nihuil', url: 'https://es.wikipedia.org/wiki/El_Nihuil' }
   draft: true
 
 - id: general-alvear
@@ -485,12 +759,402 @@
   access: paved
   car: no
 
-- id: san-rafael
-  name: { es: San Rafael, en: San Rafael }
+- id: el-sosneado
+  name: { es: El Sosneado, en: El Sosneado }
   role: stopover
-  pos: [-34.6177, -68.3301]
-  tags: [city]
+  pos: [-35.0789, -69.5677]
+  tags: [town]
   appeal: {}
-  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  crowd: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
   access: paved
   car: no
+
+- id: malargue
+  name:
+    es: 'Malargüe'
+    en: 'Malargüe'
+  role: stay
+  pos: [-35.4747, -69.5853]
+  tags: [town, culture, sky]
+  nights: 3
+  appeal: { nature: 3, sky: 3, culture: 3 }
+  crowd: [3, 3, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Ciudad a unos 1.400 metros sobre la ruta 40, 300 km al sur de Mendoza: la base para cavernas, volcanes, lagunas y el valle de Las Leñas. Tiene planetario y el observatorio de rayos cósmicos Pierre Auger.'
+    en: 'A town at about 1,400 metres on Route 40, 300 km south of Mendoza: the base for caves, volcanoes, lakes and the Las Leñas valley. It has a planetarium and the Pierre Auger cosmic ray observatory.'
+  todo:
+    es:
+      - 'Entrar a la Caverna de las Brujas, con guía y turno'
+      - 'Ir a una función del planetario'
+      - 'Pasar la tarde en los Castillos de Pincheira'
+      - 'Probar el chivito malargüino'
+    en:
+      - 'Go into Caverna de las Brujas, guided and booked'
+      - 'Catch a show at the planetarium'
+      - 'Spend an afternoon at Castillos de Pincheira'
+      - 'Try the local roast kid'
+  tip:
+    es: 'En invierno nieva fuerte y el frío es serio: la mínima registrada es de 24,6 grados bajo cero. El turno para la Caverna de las Brujas se pide en la Dirección de Turismo.'
+    en: 'It snows hard in winter and the cold is serious: the record low is 24.6 degrees below zero. The slot for Caverna de las Brujas is booked at the tourism office.'
+  occupancy:
+    percent: 80
+    month: 1
+    year: 2026
+    source:
+      {
+        title: 'A24, enero de 2026: Malargüe "superó el 80 %"',
+        url: 'https://www.a24.com/actualidad/vacaciones-verano-cuales-fueron-los-destinos-mas-elegidos-los-turistas-argentinos-enero-n1522657',
+      }
+  photos:
+    - 'Plaza San Martín, Malargüe.jpg'
+  wikipedia: 'Malargüe'
+  sources:
+    - { title: 'Wikipedia: Malargüe', url: 'https://es.wikipedia.org/wiki/Malarg%C3%BCe' }
+    - {
+        title: 'Ocupación de enero de 2026 (A24)',
+        url: 'https://www.a24.com/actualidad/vacaciones-verano-cuales-fueron-los-destinos-mas-elegidos-los-turistas-argentinos-enero-n1522657',
+      }
+    - {
+        title: 'Descenso a la Caverna de las Brujas (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/malargue/caverna-las-brujas.html',
+      }
+
+- id: castillos-de-pincheira
+  name:
+    es: 'Castillos de Pincheira'
+    en: 'Castillos de Pincheira'
+  role: visit
+  pos: [-35.5204, -69.796]
+  tags: [mountain, water, trek]
+  hours: 3
+  appeal: { relax: 3, nature: 3 }
+  crowd: [2, 2, 1, 1, 1, 1, 2, 1, 1, 1, 1, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Torres y paredes de roca erosionada que parecen un castillo, en una reserva de 650 hectáreas a 27 km al oeste de Malargüe. Al pie corre el río Malargüe, con camping y un lugar para comer.'
+    en: 'Eroded rock towers and walls that look like a castle, in a 650-hectare reserve 27 km west of Malargüe. The Malargüe river runs at their foot, with a campsite and somewhere to eat.'
+  todo:
+    es:
+      - 'Caminar por los senderos al pie de las torres'
+      - 'Comer junto al río Malargüe o al arroyo Pincheira'
+      - 'Sacar fotos con la luz baja de la tarde'
+    en:
+      - 'Walk the trails at the foot of the towers'
+      - 'Eat by the Malargüe river or the Pincheira stream'
+      - 'Take photos in the low afternoon light'
+  tip:
+    es: 'El tramo final es de ripio: un auto común pasa cuando el camino está en buenas condiciones. Preguntá el estado en la Dirección de Turismo de Malargüe antes de salir.'
+    en: 'The last stretch is gravel: an ordinary car gets through when the road is in good shape. Ask the Malargüe tourism office about it before you set off.'
+  photos:
+    - 'Castillos de Pincheira.jpg'
+  wikipedia: 'Reserva natural Castillos de Pincheira'
+  sources:
+    - {
+        title: 'Un castillo natural en medio de las montañas (Crónica, 2026)',
+        url: 'https://www.cronica.com.ar/sociedad/un-castillo-natural-en-medio-de-las-montanas-parece-una-fortaleza-medieval-y-esta-en-argentina/',
+      }
+    - {
+        title: 'Castillos de Pincheira (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/laslenas/castillos-de-pincheira.html',
+      }
+    - {
+        title: 'Wikipedia: Reserva natural Castillos de Pincheira',
+        url: 'https://es.wikipedia.org/wiki/Reserva_natural_Castillos_de_Pincheira',
+      }
+
+- id: caverna-de-las-brujas
+  name:
+    es: 'Caverna de las Brujas'
+    en: 'Caverna de las Brujas'
+  role: visit
+  pos: [-35.8007, -69.8204]
+  tags: [mountain, culture]
+  hours: 3
+  appeal: { nature: 4 }
+  crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Cueva con más de 3.000 metros de galerías en el cerro Moncol, a 1.800 metros, unos 65 km al sur de Malargüe. Se recorren con guía unos 400 metros, entre estalactitas y salas con nombre propio, a la luz de la linterna del casco.'
+    en: 'A cave with over 3,000 metres of galleries in Cerro Moncol, at 1,800 metres, about 65 km south of Malargüe. Some 400 metres are visited with a guide, among stalactites and named chambers, by the light of your helmet lamp.'
+  todo:
+    es:
+      - 'Hacer la visita guiada, de unas 2 horas'
+      - 'Pasar gateando La Gatera, 20 metros de techo bajo'
+      - 'Llegar a la sala de la Estalagmita Gigante'
+    en:
+      - 'Take the guided visit, about 2 hours'
+      - 'Crawl through La Gatera, 20 metres of low ceiling'
+      - 'Reach the Giant Stalagmite chamber'
+  tip:
+    es: 'Sin turno no se entra: se pide en la Dirección de Turismo de Malargüe con al menos 24 horas. No entran menores de 7 años. Adentro gotea y se resbala: llevá calzado con buena suela. De la ruta 40, en Bardas Blancas, sale un acceso de 8 km.'
+    en: 'No slot, no entry: book at the Malargüe tourism office at least 24 hours ahead. Children under 7 are not admitted. It drips and it is slippery inside: wear shoes with a good sole. An 8 km access road leaves Route 40 at Bardas Blancas.'
+  photos:
+    - 'Caverna de las Brujas entrada.JPG'
+  wikipedia: 'Reserva natural Caverna de las Brujas'
+  sources:
+    - {
+        title: 'La cueva más grande de Argentina (Meteored, 2024)',
+        url: 'https://www.meteored.com.ar/noticias/actualidad/cual-es-la-cueva-mas-grande-de-argentina-las-brujas-malargue-turismo.html',
+      }
+    - {
+        title: 'Descenso a la Caverna de las Brujas (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/malargue/caverna-las-brujas.html',
+      }
+    - {
+        title: 'El circuito completo quedó habilitado (Gobierno de Mendoza, 2022)',
+        url: 'https://www.mendoza.gov.ar/prensa/el-circuito-completo-en-la-caverna-de-las-brujas-quedo-habilitado/',
+      }
+    - {
+        title: 'Wikipedia: Reserva natural Caverna de las Brujas',
+        url: 'https://es.wikipedia.org/wiki/Reserva_natural_Caverna_de_las_Brujas',
+      }
+  draft: true
+
+- id: laguna-llancanelo
+  name:
+    es: 'Laguna de Llancanelo'
+    en: 'Laguna de Llancanelo'
+  role: visit
+  pos: [-35.6474, -69.1637]
+  tags: [water, wildlife, desert]
+  hours: 4
+  appeal: { nature: 3, wildlife: 4 }
+  crowd: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'Laguna salada de unos 50 km de largo y menos de un metro de hondo, a 1.280 metros y a unos 60 km de Malargüe, rodeada de volcanes. Es sitio Ramsar desde 1995: más de 150 especies de aves, con flamencos, cisnes de cuello negro y coscorobas.'
+    en: 'A salt lake about 50 km long and less than a metre deep, at 1,280 metres and some 60 km from Malargüe, ringed by volcanoes. A Ramsar site since 1995: over 150 bird species, with flamingos, black-necked swans and coscoroba swans.'
+  todo:
+    es:
+      - 'Mirar aves con largavista, sobre todo en verano'
+      - 'Caminar por los senderos de la reserva'
+    en:
+      - 'Watch birds with binoculars, best in summer'
+      - 'Walk the reserve’s trails'
+  tip:
+    es: 'La entrada se saca por el sistema de reservas de Áreas Naturales Protegidas de Mendoza. La laguna se achica con las sequías: preguntá en Malargüe cuánta agua tiene y cómo está la ruta 186.'
+    en: 'Tickets come through Mendoza’s Protected Natural Areas booking system. The lake shrinks in droughts: ask in Malargüe how much water it holds and what state route 186 is in.'
+  photos:
+    - 'Laguna de Llancanelo (panorama).jpg'
+  wikipedia: 'Laguna de Llancanelo'
+  sources:
+    - {
+        title: 'Llancanelo y sus 150 especies de aves (Gobierno de Mendoza, 2024)',
+        url: 'https://www.mendoza.gov.ar/prensa/las-riquezas-naturales-del-sur-de-mendoza-hoy-llancanelo-y-150-especies-de-aves/',
+      }
+    - {
+        title: 'Wikipedia: Laguna de Llancanelo',
+        url: 'https://es.wikipedia.org/wiki/Laguna_de_Llancanelo',
+      }
+    - {
+        title: 'Mejoras en la ruta 186 (Gobierno de Mendoza, 2021)',
+        url: 'https://www.mendoza.gov.ar/prensa/optimizaran-la-transitabilidad-de-la-ruta-que-conduce-a-la-laguna-de-llancanelo/',
+      }
+  draft: true
+
+- id: las-lenas
+  name:
+    es: 'Los Molles y Las Leñas'
+    en: 'Los Molles & Las Leñas'
+  role: stay
+  pos: [-35.1655, -69.9389]
+  tags: [mountain, water, trek, spa]
+  nights: 2
+  appeal: { relax: 3, nature: 4, trek: 3 }
+  crowd: [3, 3, 2, 2, 1, 1, 4, 4, 3, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Los Molles es un caserío con termas sobre la ruta provincial 222, a unos 60 km de Malargüe, el único antes de Las Leñas, el centro de esquí cuya base está a 2.240 metros. Sin nieve, el valle es para caminar, andar a caballo y parar en lagunas y dolinas al costado de la ruta.'
+    en: 'Los Molles is a hamlet with hot springs on provincial route 222, about 60 km from Malargüe, the only one before Las Leñas, the ski resort whose base is at 2,240 metres. Without snow, the valley is for hiking, riding and stopping at lakes and sinkholes by the road.'
+  todo:
+    es:
+      - 'Parar en la laguna de la Niña Encantada'
+      - 'Asomarse al Pozo de las Ánimas'
+      - 'Darse un baño termal en Los Molles'
+      - 'Caminar o cabalgar por el valle'
+    en:
+      - 'Stop at Laguna de la Niña Encantada'
+      - 'Look into the Pozo de las Ánimas sinkhole'
+      - 'Soak in the hot springs at Los Molles'
+      - 'Hike or ride in the valley'
+  tip:
+    es: 'La ruta es asfalto hasta Las Leñas. Después sigue de tierra hacia Valle Hermoso: empinada, con caracoles y piedra suelta, no es para auto bajo.'
+    en: 'The road is paved as far as Las Leñas. Beyond, it carries on as dirt towards Valle Hermoso: steep, with hairpins and loose stone, not for a low car.'
+  photos:
+    - 'Laguna de la Niña Encantada - 27362553565.jpg'
+  wikipedia: 'Las Leñas'
+  sources:
+    - {
+        title: 'Los Molles, valle termal de la ruta 222 (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/laslenas/los-molles-valle-termal-de-la-ruta-222.html',
+      }
+    - { title: 'Wikipedia: Las Leñas', url: 'https://es.wikipedia.org/wiki/Las_Le%C3%B1as' }
+    - {
+        title: 'Ruta 222 a Valle Hermoso (iProfesional, 2026)',
+        url: 'https://www.iprofesional.com/actualidad/451513-recuperan-ruta-en-desuso-para-desarrollar-un-polo-turistico-de-montana-con-mirador-y-rios',
+      }
+
+- id: laguna-de-la-nina-encantada
+  name:
+    es: 'Laguna de la Niña Encantada'
+    en: 'Laguna de la Niña Encantada'
+  role: visit
+  pos: [-35.1603, -69.8692]
+  tags: [water, mountain]
+  hours: 1
+  appeal: { nature: 3, water: 2 }
+  crowd: [3, 3, 2, 2, 1, 1, 3, 2, 2, 1, 1, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Laguna de agua transparente, de unos 80 metros de diámetro, entre rocas de lava, sobre la ruta 222 y a 23,6 km de la ruta 40. La alimenta un arroyo que corre tapado por la colada: el agua llega por abajo y por eso se mantiene limpia.'
+    en: 'A lake of clear water, about 80 metres across, among lava rocks, on route 222 and 23.6 km from Route 40. It is fed by a stream buried under the lava flow: the water comes in from below, which keeps it clean.'
+  todo:
+    es:
+      - 'Rodear la laguna por los senderos y pasarelas'
+      - 'Bajar entre las rocas hasta la orilla'
+    en:
+      - 'Walk round the lake on the trails and boardwalks'
+      - 'Go down between the rocks to the shore'
+  tip:
+    es: 'Se paga entrada y no se permite pescar. Horarios y precio se consultan en la Dirección de Turismo de Malargüe.'
+    en: 'There is an entrance fee and fishing is not allowed. Ask the Malargüe tourism office for hours and price.'
+  sources:
+    - {
+        title: 'Laguna de la Niña Encantada (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/laslenas/laguna-de-la-nina-encantada.html',
+      }
+    - {
+        title: 'Los Molles, valle termal de la ruta 222 (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/laslenas/los-molles-valle-termal-de-la-ruta-222.html',
+      }
+
+- id: pozo-de-las-animas
+  name:
+    es: 'Pozo de las Ánimas'
+    en: 'Pozo de las Ánimas'
+  role: visit
+  pos: [-35.1897, -70.0007]
+  tags: [mountain, water]
+  hours: 0.5
+  appeal: { nature: 3 }
+  crowd: [2, 2, 2, 1, 1, 1, 3, 2, 2, 1, 1, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Dos dolinas pegadas, al costado de la ruta 222 entre Los Molles y Las Leñas: pozos de unos 200 metros de diámetro con un lago 80 metros más abajo. Se formaron al disolverse el yeso del subsuelo, y solo las separa una pared angosta.'
+    en: 'Two sinkholes side by side, next to route 222 between Los Molles and Las Leñas: pits about 200 metres across with a lake 80 metres below. They formed as the gypsum underground dissolved, and only a narrow wall separates them.'
+  todo:
+    es:
+      - 'Asomarse a los dos pozos desde el borde'
+      - 'Sacar la foto de la pared angosta que los separa'
+    en:
+      - 'Look into both pits from the rim'
+      - 'Photograph the narrow wall between them'
+  photos:
+    - 'Pozo de las Animas 202212.jpg'
+  wikipedia: 'Pozo de las Ánimas'
+  sources:
+    - {
+        title: 'Wikipedia: Pozo de las Ánimas',
+        url: 'https://es.wikipedia.org/wiki/Pozo_de_las_%C3%81nimas',
+      }
+    - {
+        title: 'Los Molles, valle termal de la ruta 222 (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/laslenas/los-molles-valle-termal-de-la-ruta-222.html',
+      }
+
+- id: valle-hermoso
+  name:
+    es: 'Valle Hermoso'
+    en: 'Valle Hermoso'
+  role: visit
+  pos: [-35.1588, -70.207]
+  tags: [mountain, water, trek]
+  hours: 8
+  appeal: { nature: 4, trek: 2, water: 3 }
+  crowd: [2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  access: tour
+  tour: { from: malargue, hours: 8 }
+  car: no
+  about:
+    es: 'Valle de altura al oeste de Las Leñas, a unos 90 km de Malargüe, con una laguna en el medio donde nace el río Tordillo. Se llega por unos 20 km de tierra con caracoles, pasando un mirador a casi 2.700 metros.'
+    en: 'A high valley west of Las Leñas, about 90 km from Malargüe, with a lake in the middle where the Tordillo river rises. You reach it on some 20 km of dirt hairpins, over a viewpoint at nearly 2,700 metres.'
+  todo:
+    es:
+      - 'Mirar el valle entero desde el mirador'
+      - 'Remar en la laguna en kayak o canoa'
+      - 'Pescar con mosca en los ríos'
+    en:
+      - 'Take in the whole valley from the viewpoint'
+      - 'Paddle the lake by kayak or canoe'
+      - 'Fly-fish the rivers'
+  tip:
+    es: 'Es paseo de verano: el camino se cierra con la nieve. Vialidad lo habilita para vehículos altos y para autos "con extrema precaución", y el tramo de 20 km lleva cerca de una hora y media. Con auto bajo, preguntá por excursiones en la Dirección de Turismo de Malargüe.'
+    en: 'A summer outing: snow closes the road. The roads authority allows high vehicles, and cars "with extreme caution", and the 20 km take about an hour and a half. In a low car, ask the Malargüe tourism office about tours.'
+  notes:
+    - es: 'El 12 de diciembre de 2026 la ruta 222 hacia Valle Hermoso figuraba cortada por las lluvias.'
+      en: 'On 12 December 2026 route 222 towards Valle Hermoso was listed as cut by rain.'
+      checked: '2026-12-24'
+      url: https://www.minutoya.com.ar/2026/12/12/que-rutas-estan-complicadas-en-mendoza-por-las-lluvias-y-las-crecidas-de-los-rios
+  sources:
+    - {
+        title: 'Ruta 222 a Valle Hermoso (iProfesional, abril de 2026)',
+        url: 'https://www.iprofesional.com/actualidad/451513-recuperan-ruta-en-desuso-para-desarrollar-un-polo-turistico-de-montana-con-mirador-y-rios',
+      }
+    - {
+        title: 'Valle Hermoso, laguna y río Tordillo (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/laslenas/valle-hermoso-laguna-y-rio-tordillo.html',
+      }
+    - {
+        title: 'Rutas complicadas por las lluvias, 12 de diciembre de 2026 (MinutoYA)',
+        url: 'https://www.minutoya.com.ar/2026/12/12/que-rutas-estan-complicadas-en-mendoza-por-las-lluvias-y-las-crecidas-de-los-rios',
+      }
+  draft: true
+
+- id: la-payunia
+  name:
+    es: 'La Payunia'
+    en: 'La Payunia'
+  role: visit
+  pos: [-36.42, -69.2]
+  tags: [desert, mountain, wildlife]
+  hours: 11
+  appeal: { nature: 5, sky: 3, wildlife: 3 }
+  crowd: [3, 2, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
+  access: tour
+  tour: { from: malargue, hours: 11 }
+  car: no
+  about:
+    es: 'Reserva con más de 800 conos volcánicos, una de las mayores concentraciones del planeta, a unos 150 km de Malargüe. Campos de lava, arenas negras sembradas de bombas volcánicas y guanacos, con el Payún Liso (3.715 m) y el Payún Matrú de fondo.'
+    en: 'A reserve with over 800 volcanic cones, one of the densest concentrations on the planet, about 150 km from Malargüe. Lava fields, black sands strewn with volcanic bombs and guanacos, with Payún Liso (3,715 m) and Payún Matrú behind.'
+  todo:
+    es:
+      - 'Cruzar las Pampas Negras'
+      - 'Subir caminando al borde de un cráter'
+      - 'Ver el Escorial de la Media Luna, una colada de 17 km'
+    en:
+      - 'Cross the Pampas Negras'
+      - 'Walk up to the rim of a crater'
+      - 'See the Escorial de la Media Luna, a 17 km lava flow'
+  tip:
+    es: 'Solo se entra con agencia y guía habilitado, en una salida de día completo desde Malargüe.'
+    en: 'You can only go in with an agency and a licensed guide, on a full-day outing from Malargüe.'
+  photos:
+    - 'La Payunia - Payun Madru (2038933507).jpg'
+  wikipedia: 'Reserva La Payunia'
+  sources:
+    - {
+        title: 'Los volcanes de la reserva La Payunia (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/malargue/reserva-provincial-la-payunia.html',
+      }
+    - {
+        title: 'Wikipedia: Reserva La Payunia',
+        url: 'https://es.wikipedia.org/wiki/Reserva_La_Payunia',
+      }
