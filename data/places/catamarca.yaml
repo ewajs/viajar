@@ -1,0 +1,227 @@
+- id: catamarca
+  name: { es: San Fernando del Valle de Catamarca, en: San Fernando del Valle de Catamarca }
+  role: stopover
+  pos: [-28.4689, -65.779]
+  tags: [city]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  draft: true
+
+- id: belen
+  name:
+    es: 'Belén'
+    en: 'Belén'
+  role: stay
+  pos: [-27.6496, -67.0264]
+  tags: [town, desert, culture]
+  nights: 1
+  appeal: { relax: 2, nature: 3, sky: 2, culture: 3 }
+  crowd: [2, 2, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Ciudad chica sobre la ruta 40, fundada en 1681 y conocida por sus ponchos de telar. Es la escala antes de subir a la Puna por la ruta provincial 43, hacia Antofagasta de la Sierra.'
+    en: 'A small town on Route 40, founded in 1681 and known for its loom-woven ponchos. It is the stop before climbing to the Puna on Provincial Route 43, towards Antofagasta de la Sierra.'
+  todo:
+    es:
+      - 'Ver tejer y comprar ponchos belichos'
+      - 'Visitar el museo arqueológico Cóndor Huasi'
+      - 'Subir al mirador sobre la ciudad'
+    en:
+      - 'Watch ponchos being woven, and buy one'
+      - 'Visit the Cóndor Huasi archaeological museum'
+      - 'Climb to the viewpoint above the town'
+  wikipedia: 'Belén (Catamarca)'
+  sources:
+    - {
+        title: 'Wikipedia: Belén (Catamarca)',
+        url: 'https://es.wikipedia.org/wiki/Bel%C3%A9n_(Catamarca)',
+      }
+  draft: true
+
+- id: fiambala
+  name:
+    es: 'Fiambalá'
+    en: 'Fiambalá'
+  role: stay
+  pos: [-27.6922, -67.6189]
+  tags: [town, spa, desert, mountain]
+  nights: 2
+  appeal: { relax: 4, nature: 4, trek: 1, water: 2, sky: 2, culture: 1 }
+  crowd: [2, 2, 1, 3, 2, 2, 4, 2, 2, 2, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Pueblo de viñas a unos 1.600 m, fundado en 1702, donde la ruta 60 deja atrás el último poblado y encara hacia el paso de San Francisco. A unos 15 km tiene termas en una quebrada: 14 piletas escalonadas en la ladera, de 28 a 51 °C.'
+    en: 'A vineyard village at about 1,600 m, founded in 1702, where Route 60 leaves the last settlement behind and heads for the San Francisco pass. Some 15 km away there are hot springs in a gorge: 14 pools stepped up the hillside, from 28 to 51 °C.'
+  todo:
+    es:
+      - 'Ir a las termas y probar las piletas de arriba abajo'
+      - 'Manejar la Ruta de los Seismiles hasta donde te dé la altura'
+      - 'Ver la iglesia de San Pedro, de 1770'
+    en:
+      - 'Go to the hot springs and try the pools from top to bottom'
+      - 'Drive the Six-Thousanders Route as far as the altitude lets you'
+      - 'See the church of San Pedro, from 1770'
+  tip:
+    es: 'Llená el tanque antes de salir hacia la cordillera.'
+    en: 'Fill the tank before you set off for the mountains.'
+  wikipedia: 'Fiambalá'
+  sources:
+    - { title: 'Wikipedia: Fiambalá', url: 'https://es.wikipedia.org/wiki/Fiambal%C3%A1' }
+    - {
+        title: 'Termas de Fiambalá (Todo Jujuy, 2025)',
+        url: 'https://www.todojujuy.com/pais/el-maravilloso-lugar-termas-catamarca-que-no-podes-dejar-visitar-n271973',
+      }
+  draft: true
+
+- id: ruta-de-los-seismiles
+  name:
+    es: 'Ruta de los Seismiles'
+    en: 'Six-Thousanders Route'
+  role: visit
+  pos: [-27.5619, -68.1455]
+  tags: [mountain, desert]
+  hours: 4
+  appeal: { nature: 5, sky: 3, wildlife: 1 }
+  crowd: [1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Los 201 km de la ruta 60 entre Fiambalá y el paso de San Francisco: asfalto que sube de unos 1.500 a 4.726 m entre volcanes de más de seis mil metros. El punto del mapa es Cortaderas, en el km 100 y a 3.300 m, donde hay una hostería.'
+    en: 'The 201 km of Route 60 between Fiambalá and the San Francisco pass: tarmac that climbs from about 1,500 to 4,726 m between volcanoes over six thousand metres high. The point on the map is Cortaderas, at km 100 and 3,300 m, where there is an inn.'
+  todo:
+    es:
+      - 'Parar en Cortaderas y decidir si seguís subiendo'
+      - 'Llegar a Las Grutas, a unos 4.000 m, la última parada antes de Chile'
+    en:
+      - 'Stop at Cortaderas and decide whether to keep climbing'
+      - 'Reach Las Grutas, at about 4,000 m, the last stop before Chile'
+  tip:
+    es: 'La altura pega: subí aclimatado y sin apuro, con agua, abrigo y el tanque lleno. Si alguien se siente mal, lo que cura es bajar. Hay viento y tormentas seguido.'
+    en: 'The altitude hits: go up acclimatised and unhurried, with water, warm clothes and a full tank. If someone feels ill, the cure is to go down. Wind and storms are frequent.'
+  notes:
+    - es: 'La hostería de Cortaderas abre todo el año. Entre diciembre y marzo las lluvias fuertes pueden anegar tramos de la ruta.'
+      en: 'The inn at Cortaderas is open all year. Between December and March heavy rain can flood stretches of the road.'
+      checked: '2026-12-24'
+      url: https://buenosairesherald.com/what-to-do-in-argentina/around-argentina/the-north/the-six-thousanders-route-is-an-adventure-like-no-other-heres-what-you-need-to-know
+  sources:
+    - {
+        title: 'The Six-Thousanders Route (Buenos Aires Herald, 2026)',
+        url: 'https://buenosairesherald.com/what-to-do-in-argentina/around-argentina/the-north/the-six-thousanders-route-is-an-adventure-like-no-other-heres-what-you-need-to-know',
+      }
+    - {
+        title: 'Wikipedia: Paso de San Francisco',
+        url: 'https://es.wikipedia.org/wiki/Paso_de_San_Francisco',
+      }
+  draft: true
+
+- id: antofagasta-de-la-sierra
+  name:
+    es: 'Antofagasta de la Sierra'
+    en: 'Antofagasta de la Sierra'
+  role: stay
+  pos: [-26.0592, -67.4066]
+  tags: [town, desert, mountain, sky]
+  nights: 2
+  appeal: { relax: 2, nature: 5, trek: 2, sky: 5 }
+  crowd: [2, 2, 1, 2, 1, 1, 2, 1, 1, 2, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'Villa de la Puna catamarqueña a 3.323 m, a 284 km de Belén por la ruta provincial 43, rodeada de montañas de más de 6.000 m y cerca de grandes salares. Desde acá, y desde El Peñón, 63 km antes, se visita el Campo de Piedra Pómez.'
+    en: 'A village on the Catamarca Puna at 3,323 m, 284 km from Belén on Provincial Route 43, surrounded by mountains over 6,000 m and near great salt flats. From here, and from El Peñón, 63 km earlier, you visit the Campo de Piedra Pómez.'
+  todo:
+    es:
+      - 'Hacer la excursión al Campo de Piedra Pómez'
+      - 'Mirar el cielo de noche'
+    en:
+      - 'Take the trip to the Campo de Piedra Pómez'
+      - 'Look at the night sky'
+  tip:
+    es: 'Es un tramo largo y solitario: salí de Belén con el tanque lleno, agua y abrigo, y con un par de días previos de altura.'
+    en: 'It is a long, lonely stretch: leave Belén with a full tank, water and warm clothes, and a couple of days at altitude behind you.'
+  notes:
+    - es: 'Una nota de 2022 da la ruta 43 desde Belén como asfaltada salvo unos 12 km de ripio. No pudimos confirmar el estado actual: preguntá en Belén.'
+      en: 'A 2022 article describes Route 43 from Belén as paved except for about 12 km of gravel. We could not confirm its current state: ask in Belén.'
+      checked: '2026-12-24'
+      url: https://www.cadena3.com/noticia/argentina/un-paraiso-de-roca-blanca-para-descubrir-en-catamarca_330510
+  wikipedia: 'Antofagasta de la Sierra'
+  sources:
+    - {
+        title: 'Wikipedia: Antofagasta de la Sierra',
+        url: 'https://es.wikipedia.org/wiki/Antofagasta_de_la_Sierra',
+      }
+    - {
+        title: 'Campo de Piedra Pómez (Cadena 3, 2022)',
+        url: 'https://www.cadena3.com/noticia/argentina/un-paraiso-de-roca-blanca-para-descubrir-en-catamarca_330510',
+      }
+  draft: true
+
+- id: campo-de-piedra-pomez
+  name:
+    es: 'Campo de Piedra Pómez'
+    en: 'Campo de Piedra Pómez'
+  role: visit
+  pos: [-26.588, -67.4838]
+  tags: [desert, mountain]
+  hours: 8
+  appeal: { nature: 5, trek: 2, sky: 2 }
+  crowd: [2, 1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: tour
+  tour: { from: antofagasta-de-la-sierra, hours: 8 }
+  car: no
+  about:
+    es: 'Una franja de unos 25 km de roca volcánica color tiza, partida en bloques de 4 a 8 m de alto. Solo se entra con guía y 4x4, en una excursión de día entero que suma la laguna y el volcán Carachi Pampa.'
+    en: 'A strip of chalk-white volcanic rock some 25 km long, split into blocks 4 to 8 m high. You can only go in with a guide and a 4x4, on a full-day trip that takes in the Carachi Pampa lake and volcano.'
+  todo:
+    es:
+      - 'Caminar entre los bloques blancos'
+      - 'Ver la laguna y el volcán Carachi Pampa'
+    en:
+      - 'Walk among the white blocks'
+      - 'See the Carachi Pampa lake and volcano'
+  tip:
+    es: 'El Peñón queda más cerca, a 35 km: si dormís ahí, la excursión es más corta.'
+    en: 'El Peñón is closer, 35 km away: sleep there and the trip is shorter.'
+  sources:
+    - {
+        title: 'Campo de Piedra Pómez (Cadena 3, 2022)',
+        url: 'https://www.cadena3.com/noticia/argentina/un-paraiso-de-roca-blanca-para-descubrir-en-catamarca_330510',
+      }
+  draft: true
+
+- id: tinogasta
+  name: { es: Tinogasta, en: Tinogasta }
+  role: stopover
+  pos: [-28.0655, -67.5644]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  draft: true
+
+- id: santa-maria-catamarca
+  name: { es: Santa María, en: Santa María }
+  role: stopover
+  pos: [-26.6946, -66.0481]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  draft: true
+
+- id: recreo
+  name: { es: Recreo, en: Recreo }
+  role: stopover
+  pos: [-29.2788, -65.0586]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  draft: true
