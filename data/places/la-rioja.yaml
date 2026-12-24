@@ -132,6 +132,8 @@
     en:
       - 'Take the outing of about 3 hours from Villa Unión'
       - 'Ask about the night outing, to look at the sky'
+  photos:
+    - 'Rock Layers in Cliff near Banda Florida in Argentina.jpg'
   sources:
     - {
         title: 'Cañón del Triásico (Turismo La Rioja)',
@@ -404,6 +406,8 @@
   tip:
     es: 'Solo se llega en 4x4 y el camino de ripio no está marcado: contratá guía en Chilecito o en Famatina.'
     en: 'Only a 4x4 gets there and the gravel track is not marked: hire a guide in Chilecito or Famatina.'
+  photos:
+    - 'Paisaje nevado, ruta Mina La Mejicana-Famatina, La Rioja, Argentina - panoramio.jpg'
   sources:
     - {
         title: 'Cañón del Ocre (Turismo La Rioja)',
@@ -673,6 +677,8 @@
       en: 'Open every day, 8:30 to 18:00. Circuits per person: Refugio El Chacho ARS 30,000, Puente Natural ARS 40,000, both ARS 50,000.'
       checked: '2026-12-24'
       url: https://turismo.larioja.gob.ar/actividades/reserva-los-colorados/
+  photos:
+    - 'Ruta 74, La Rioja - panoramio.jpg'
   wikipedia: 'Reserva provincial Los Colorados'
   sources:
     - {
@@ -816,6 +822,8 @@
   tip:
     es: 'No es para auto bajo: el camino desde Tama pide vehículo alto, aunque no hace falta 4x4. Las agencias salen de La Rioja a las 7 y vuelven a las 20.'
     en: 'Not for a low car: the road from Tama needs a high vehicle, though not a 4x4. Agencies leave La Rioja at 7:00 and are back at 20:00.'
+  photos:
+    - 'Las Ollitas El Gran Salto,.jpg'
   wikipedia: 'Quebrada de los Cóndores'
   sources:
     - {

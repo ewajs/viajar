@@ -152,6 +152,8 @@
   tip:
     es: 'Desde Gancedo son 15 km de ripio. Se paga entrada. Está lejos de todo: salí con el tanque lleno y con agua.'
     en: 'From Gancedo it is 15 km of gravel. There is an entry fee. It is far from everything: leave with a full tank and water.'
+  photos:
+    - 'ID H003 Campo del Cielo 7864.jpg'
   wikipedia: 'Campo del Cielo'
   sources:
     - { title: 'Wikipedia: Campo del Cielo', url: 'https://es.wikipedia.org/wiki/Campo_del_Cielo' }

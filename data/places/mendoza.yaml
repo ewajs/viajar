@@ -68,6 +68,9 @@
       - 'Visit one of the district’s wineries'
       - 'Have dinner at one of the village restaurants'
       - 'Stroll around the square'
+  photos:
+    - 'Luján de Cuyo, Mendoza, Argentina - panoramio (36).jpg'
+    - 'Luján de Cuyo, Mendoza Province, Argentina - panoramio.jpg'
   wikipedia: 'Chacras de Coria'
   sources:
     - {
@@ -214,6 +217,8 @@
       en: 'The Manzano Histórico reserve is free to enter and open all year, according to the Mendoza government (March 2024).'
       checked: '2026-12-24'
       url: https://www.mendoza.gov.ar/prensa/mendoza-turistica-y-natural-hoy-manzano-historico-y-portillo-de-piuquenes/
+  photos:
+    - 'Monumento del Manzano Histórico, Tunuyán.JPG'
   sources:
     - {
         title: 'Manzano Histórico y Portillo de Piuquenes (Gobierno de Mendoza, 2024)',
@@ -358,6 +363,9 @@
   tip:
     es: 'Desde la ruta 89, en Potrerillos, el camino es de tierra y ripio, empinado y con caracoles: con auto bajo, despacio y solo con el camino seco. No hay señal de celular, y en invierno puede haber nieve, hielo y exigencia de cadenas. Si te duele fuerte la cabeza o te mareás, bajá.'
     en: 'From route 89, in Potrerillos, the road is dirt and gravel, steep and full of hairpins: in a low car, go slowly and only when it is dry. There is no phone signal, and in winter expect snow, ice and compulsory chains. If you get a bad headache or feel dizzy, go down.'
+  photos:
+    - 'Camino a Vallecitos 1.JPG'
+    - 'Refugio San Antonio - Vallecitos - panoramio.jpg'
   sources:
     - {
         title: 'Vallecitos y Las Veguitas (Interpatagonia)',
@@ -433,6 +441,9 @@
       en: 'In August 2026 the roads authority reported provincial route 13 open to all vehicles between Uspallata and Cerro Siete Colores; beyond that, 4x4 only.'
       checked: '2026-12-24'
       url: https://www.losandes.com.ar/sociedad/vialidad-habilito-la-ruta-villavicencio-y-otro-clasico-camino-montana-rumbo-uspallata-n6000931
+  photos:
+    - 'Las Bovedas- Uspallata - panoramio.jpg'
+    - 'Uspallata, Mendoza Province, Argentina - panoramio.jpg'
   wikipedia: 'Uspallata'
   sources:
     - { title: 'Wikipedia: Uspallata', url: 'https://es.wikipedia.org/wiki/Uspallata' }
@@ -734,6 +745,8 @@
   tip:
     es: 'Se llega por la ruta 144, cruzando la cuesta de los Terneros, y el desvío al embalse. A los médanos no entres con tu auto: el viento borra las huellas en minutos. Cargá nafta en San Rafael.'
     en: 'You get there on route 144, over the Cuesta de los Terneros, and the turn-off to the reservoir. Do not drive into the dunes: the wind wipes out tracks in minutes. Fill up in San Rafael.'
+  photos:
+    - 'Represa El Nihuil 02.jpg'
   wikipedia: 'El Nihuil'
   sources:
     - {
@@ -1101,6 +1114,8 @@
       en: 'On 12 December 2026 route 222 towards Valle Hermoso was listed as cut by rain.'
       checked: '2026-12-24'
       url: https://www.minutoya.com.ar/2026/12/12/que-rutas-estan-complicadas-en-mendoza-por-las-lluvias-y-las-crecidas-de-los-rios
+  photos:
+    - 'Malargüe Department, Mendoza Province, Argentina - panoramio (9).jpg'
   sources:
     - {
         title: 'Ruta 222 a Valle Hermoso (iProfesional, abril de 2026)',
