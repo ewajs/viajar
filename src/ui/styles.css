@@ -1,0 +1,93 @@
+/*
+ * Design tokens and page-wide styles: the only place raw colors, sizes and timings are
+ * written. Components use var(--…), which reaches inside their shadow roots.
+ *
+ * Colors come in themes (data-theme on <html>), each as light-dark(light, dark). The mode
+ * follows the device unless data-mode says otherwise. Same scheme, and the same palettes,
+ * as Grama. A theme's colors also apply to any element with its data-theme (the samples
+ * in settings).
+ * - accent is a fill, with on-accent as its text; accent-strong is the accent as text.
+ * - sun marks what's chosen: stops, hearts. warn and danger are limits that don't hold.
+ */
+:root,
+[data-theme='argento'] {
+  --color-bg: light-dark(#eef4fa, #0b1a2b);
+  --color-surface: light-dark(#ffffff, #14283e);
+  --color-raised: light-dark(#f4f8fc, #1b334e);
+  --color-line: light-dark(#d3e0ec, #2a4562);
+  --color-text: light-dark(#13304d, #eef5fb);
+  --color-muted: light-dark(#4f6b86, #9fbad2);
+  --color-accent: light-dark(#74acdf, #74acdf);
+  --color-on-accent: light-dark(#0b2540, #0b2540);
+  --color-accent-strong: light-dark(#1f62a6, #8cc0ee);
+  --color-accent-soft: light-dark(#dfecf8, #1f3f60);
+  --color-sun: light-dark(#f6b40e, #f6b40e);
+  --color-on-sun: light-dark(#3a2500, #3a2500);
+  --color-good: light-dark(#1f7a52, #5fd09a);
+  --color-warn: light-dark(#8a5a00, #f6c242);
+  --color-warn-soft: light-dark(#fdf1d2, #43361a);
+  --color-danger: light-dark(#b9302f, #f78e91);
+  --color-danger-soft: light-dark(#fbe3e2, #4a2430);
+  --color-route: light-dark(#1f62a6, #8cc0ee);
+}
+[data-theme='yerba'] {
+  --color-bg: light-dark(#f5f0e1, #141a0f);
+  --color-surface: light-dark(#fffdf7, #1f2718);
+  --color-raised: light-dark(#f9f5ea, #2b3421);
+  --color-line: light-dark(#e0d9c0, #3c4830);
+  --color-text: light-dark(#26301a, #f1f3e6);
+  --color-muted: light-dark(#5c6545, #a9b394);
+  --color-accent: light-dark(#557a1f, #a3c45a);
+  --color-on-accent: light-dark(#ffffff, #142008);
+  --color-accent-strong: light-dark(#4b6d1a, #a3c45a);
+  --color-accent-soft: light-dark(#e4e8d4, #37452a);
+  --color-route: light-dark(#4b6d1a, #a3c45a);
+}
+[data-theme='quebrada'] {
+  --color-bg: light-dark(#f8ece2, #21140f);
+  --color-surface: light-dark(#fffbf8, #32211a);
+  --color-raised: light-dark(#fcf4ee, #412c23);
+  --color-line: light-dark(#ead6c6, #573d31);
+  --color-text: light-dark(#43241a, #faeee7);
+  --color-muted: light-dark(#80584a, #cfab9b);
+  --color-accent: light-dark(#b4502c, #ee9468);
+  --color-on-accent: light-dark(#ffffff, #2c1108);
+  --color-accent-strong: light-dark(#a34525, #ee9468);
+  --color-accent-soft: light-dark(#f7dfd2, #54362a);
+  --color-route: light-dark(#a34525, #ee9468);
+}
+
+:root {
+  --font-ui: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  /* Overpass descends from the lettering on road signs. */
+  --font-display: 'Overpass Variable', var(--font-ui);
+  --radius: 14px;
+  --radius-small: 10px;
+  --shadow: 0 1px 2px rgb(10 30 55 / 0.08), 0 6px 24px rgb(10 30 55 / 0.12);
+  --dur: 180ms;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  color-scheme: light dark;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font: 400 1rem/1.45 var(--font-ui);
+  -webkit-text-size-adjust: 100%;
+  touch-action: manipulation;
+}
+:root[data-mode='light'] {
+  color-scheme: light;
+}
+:root[data-mode='dark'] {
+  color-scheme: dark;
+}
+body {
+  margin: 0;
+  min-height: 100dvh;
+}
+[hidden] {
+  display: none !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur: 0ms;
+  }
+}

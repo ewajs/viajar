@@ -1,0 +1,153 @@
+- id: merlo
+  name:
+    es: 'Villa de Merlo'
+    en: 'Villa de Merlo'
+  role: stay
+  pos: [-32.3436, -65.0139]
+  tags: [mountain, town, trek]
+  nights: 2
+  appeal: { relax: 4, nature: 3, sky: 3, trek: 4, water: 2, culture: 2 }
+  crowd: [4, 4, 2, 2, 1, 1, 3, 1, 2, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Sierra de los Comechingones a un lado, el valle entero al otro. Senderos, algarrobos viejos y microclima.'
+    en: 'The Comechingones range on one side, the whole valley on the other. Trails, ancient carob trees and a mild microclimate.'
+  todo:
+    es:
+      - 'Mirador del Sol al atardecer'
+      - 'Salto del Tabaquillo a pie'
+      - 'Algarrobo Abuelo'
+    en:
+      - 'Mirador del Sol at sunset'
+      - 'Hike to Salto del Tabaquillo'
+      - 'The Algarrobo Abuelo tree'
+  photos:
+    - 'Arroyo Merlo San Luis.JPG'
+  wikipedia: 'Villa de Merlo'
+  sources:
+    - { title: 'Wikipedia: Villa de Merlo', url: 'https://es.wikipedia.org/wiki/Villa_de_Merlo' }
+  draft: true
+
+- id: sierra-de-las-quijadas
+  name:
+    es: 'Sierra de las Quijadas'
+    en: 'Sierra de las Quijadas'
+  role: visit
+  pos: [-32.4936, -67.006]
+  tags: [desert, trek, sky]
+  hours: 4
+  appeal: { relax: 2, nature: 5, sky: 5, trek: 4, culture: 3 }
+  crowd: [2, 2, 2, 3, 2, 2, 3, 2, 2, 2, 2, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'Un anfiteatro rojo de paredones que casi nadie visita. Cóndores, huellas de dinosaurio y silencio.'
+    en: 'A red amphitheatre of cliffs that hardly anyone visits. Condors, dinosaur tracks and silence.'
+  todo:
+    es:
+      - 'Mirador del Potrero de la Aguada'
+      - 'Sendero guiado a los Farallones'
+      - 'Quedarse a ver las estrellas'
+    en:
+      - 'Potrero de la Aguada viewpoint'
+      - 'Guided trail to the Farallones'
+      - 'Stay for the stars'
+  tip:
+    es: 'Queda de paso entre San Luis y San Juan. En verano, al amanecer o al atardecer: al mediodía superan los 35 °C.'
+    en: 'It is on the way between San Luis and San Juan. In summer go at dawn or dusk: midday tops 35 °C.'
+  photos:
+    - 'Sierra de las Quijadas rock formations.jpg'
+  wikipedia: 'Parque nacional Sierra de las Quijadas'
+  sources:
+    - {
+        title: 'Wikipedia: Parque nacional Sierra de las Quijadas',
+        url: 'https://es.wikipedia.org/wiki/Parque_nacional_Sierra_de_las_Quijadas',
+      }
+  draft: true
+
+- id: la-carolina
+  name:
+    es: 'La Carolina'
+    en: 'La Carolina'
+  role: stay
+  pos: [-32.8122, -66.0925]
+  tags: [town, culture, mountain]
+  nights: 1
+  appeal: { relax: 4, nature: 3, sky: 4, trek: 2, water: 3, culture: 5 }
+  crowd: [3, 2, 1, 1, 1, 1, 2, 1, 1, 1, 1, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Una calle de piedra, una mina de oro y un museo de poesía a 1.600 metros. El pueblo más quieto de esta lista.'
+    en: 'One stone street, a gold mine and a poetry museum at 1,600 metres. The quietest village on this list.'
+  todo:
+    es:
+      - 'Entrar a la mina con casco'
+      - 'Lavar oro en el arroyo'
+      - 'Gruta de Inti Huasi'
+    en:
+      - 'Go down the mine in a helmet'
+      - 'Pan for gold in the stream'
+      - 'Inti Huasi cave'
+  photos:
+    - 'Carolina-San Luis-Argentina - 19713458920.jpg'
+  wikipedia: 'La Carolina (San Luis)'
+  sources:
+    - {
+        title: 'Wikipedia: La Carolina (San Luis)',
+        url: 'https://es.wikipedia.org/wiki/La_Carolina_(San_Luis)',
+      }
+  draft: true
+
+- id: potrero-de-los-funes
+  name:
+    es: 'Potrero de los Funes'
+    en: 'Potrero de los Funes'
+  role: stay
+  pos: [-33.219, -66.228]
+  tags: [water, mountain]
+  nights: 1
+  appeal: { relax: 4, nature: 3, sky: 2, trek: 3, water: 4, culture: 1 }
+  crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 1, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Lago entre sierras a 15 minutos de San Luis, con un circuito de carreras alrededor. Buen lugar para cortar el viaje.'
+    en: 'A lake among hills 15 minutes from San Luis, with a racing circuit around it. A good place to break the journey.'
+  todo:
+    es:
+      - 'Vuelta al lago'
+      - 'Salto de la Moneda a pie'
+    en:
+      - 'Loop around the lake'
+      - 'Walk to Salto de la Moneda'
+  photos:
+    - 'Lago Potrero de los Funes.jpg'
+  wikipedia: 'Potrero de los Funes'
+  sources:
+    - {
+        title: 'Wikipedia: Potrero de los Funes',
+        url: 'https://es.wikipedia.org/wiki/Potrero_de_los_Funes',
+      }
+  draft: true
+
+- id: villa-mercedes
+  name: { es: Villa Mercedes, en: Villa Mercedes }
+  role: stopover
+  pos: [-33.6757, -65.4578]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+
+- id: san-luis
+  name: { es: San Luis, en: San Luis }
+  role: stopover
+  pos: [-33.3017, -66.3378]
+  tags: [city]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no

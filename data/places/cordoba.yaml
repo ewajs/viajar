@@ -1,0 +1,404 @@
+- id: mina-clavero
+  name:
+    es: 'Mina Clavero y Nono'
+    en: 'Mina Clavero & Nono'
+  role: stay
+  pos: [-31.721, -65.0062]
+  tags: [water, mountain, town]
+  nights: 3
+  appeal: { relax: 4, nature: 4, sky: 3, trek: 3, water: 5, culture: 2 }
+  crowd: [4, 4, 2, 3, 1, 1, 3, 2, 2, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Ríos de agua tibia entre rocas lisas del otro lado de las Altas Cumbres. Nono es la versión tranquila.'
+    en: 'Warm rivers over smooth rocks on the far side of the Altas Cumbres. Nono is the calm version.'
+  todo:
+    es:
+      - 'Los Elefantes y Nido del Águila'
+      - 'Reserva Los Cajones'
+      - 'Museo Rocsen, en Nono'
+    en:
+      - 'Los Elefantes and Nido del Águila pools'
+      - 'Los Cajones reserve'
+      - 'Rocsen museum, in Nono'
+  notes:
+    - es: 'En enero de 2026 Nono llegó al 98 % y Mina Clavero al 90 %. Sin reserva, no.'
+      en: 'In January 2026 Nono hit 98% and Mina Clavero 90%. Not without a booking.'
+      checked: '2026-12-23'
+  occupancy:
+    percent: 90
+    month: 1
+    year: 2026
+    source:
+      {
+        title: 'A24, 2026',
+        url: 'https://www.a24.com/actualidad/vacaciones-verano-cuales-fueron-los-destinos-mas-elegidos-los-turistas-argentinos-enero-n1522657',
+      }
+  photos:
+    - 'Río Mina Clavero este.jpg'
+  wikipedia: 'Mina Clavero'
+  sources:
+    - {
+        title: 'A24, 2026',
+        url: 'https://www.a24.com/actualidad/vacaciones-verano-cuales-fueron-los-destinos-mas-elegidos-los-turistas-argentinos-enero-n1522657',
+      }
+    - { title: 'Wikipedia: Mina Clavero', url: 'https://es.wikipedia.org/wiki/Mina_Clavero' }
+  draft: true
+
+- id: quebrada-del-condorito
+  name:
+    es: 'Quebrada del Condorito'
+    en: 'Quebrada del Condorito'
+  role: visit
+  pos: [-31.6196, -64.716]
+  tags: [trek, mountain, wildlife]
+  hours: 6
+  appeal: { relax: 2, nature: 5, sky: 3, trek: 5, water: 2, culture: 1, wildlife: 3 }
+  crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 1, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Pampa de altura que se abre de golpe en un tajo de 800 metros, con cóndores que pasan a la altura de los ojos.'
+    en: 'A high plain that suddenly opens into an 800-metre gash, with condors passing at eye level.'
+  todo:
+    es:
+      - 'Balcón Norte, ida y vuelta en el día'
+      - 'Bajar al río si hay piernas'
+    en:
+      - 'Balcón Norte and back in a day'
+      - 'Down to the river if your legs allow'
+  tip:
+    es: 'Queda sobre las Altas Cumbres, entre Carlos Paz y Mina Clavero. Hay niebla y tormentas de tarde: salí temprano.'
+    en: 'It sits on the Altas Cumbres road between Carlos Paz and Mina Clavero. Fog and afternoon storms: start early.'
+  photos:
+    - 'PN Quebrada del Condorito.jpg'
+  wikipedia: 'Parque nacional Quebrada del Condorito'
+  sources:
+    - {
+        title: 'Wikipedia: Parque nacional Quebrada del Condorito',
+        url: 'https://es.wikipedia.org/wiki/Parque_nacional_Quebrada_del_Condorito',
+      }
+  draft: true
+
+- id: la-cumbrecita
+  name:
+    es: 'La Cumbrecita'
+    en: 'La Cumbrecita'
+  role: stay
+  pos: [-31.899, -64.7737]
+  tags: [town, trek, water]
+  nights: 2
+  appeal: { relax: 5, nature: 4, sky: 2, trek: 4, water: 4, culture: 2 }
+  crowd: [4, 4, 2, 2, 1, 1, 3, 1, 2, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Pueblo peatonal en el bosque, con cascadas a diez minutos de la torta.'
+    en: 'A car-free village in the woods, with waterfalls ten minutes from the cake.'
+  todo:
+    es:
+      - 'La Olla'
+      - 'La Cascada'
+      - 'Cerro Wank'
+    en:
+      - 'La Olla pool'
+      - 'La Cascada waterfall'
+      - 'Cerro Wank'
+  tip:
+    es: 'El auto queda en la entrada. De noche, cuando se van los del día, es otro lugar.'
+    en: 'Cars stay at the entrance. At night, once the day visitors leave, it is another place.'
+  photos:
+    - 'La Cumbresita, bridge.jpg'
+  wikipedia: 'La Cumbrecita'
+  sources:
+    - { title: 'Wikipedia: La Cumbrecita', url: 'https://es.wikipedia.org/wiki/La_Cumbrecita' }
+  draft: true
+
+- id: villa-general-belgrano
+  name:
+    es: 'Villa General Belgrano'
+    en: 'Villa General Belgrano'
+  role: stay
+  pos: [-31.9789, -64.5594]
+  tags: [town, culture]
+  nights: 1
+  appeal: { relax: 3, nature: 2, sky: 1, trek: 2, water: 2, culture: 3 }
+  crowd: [4, 4, 2, 3, 1, 1, 3, 2, 2, 2, 2, 3]
+  access: paved
+  car: no
+  about:
+    es: 'Cerveza, madera tallada y centro lleno. Práctica como base de Calamuchita, no como escape.'
+    en: 'Beer, carved wood and a busy centre. Practical as a base for Calamuchita, not as an escape.'
+  todo:
+    es:
+      - 'Cervecerías'
+      - 'Cerro Pico Alemán'
+    en:
+      - 'Breweries'
+      - 'Cerro Pico Alemán'
+  occupancy:
+    percent: 95
+    month: 1
+    year: 2026
+    source:
+      {
+        title: 'A24, 2026',
+        url: 'https://www.a24.com/actualidad/vacaciones-verano-cuales-fueron-los-destinos-mas-elegidos-los-turistas-argentinos-enero-n1522657',
+      }
+  photos:
+    - 'Villa General Belgrano main street.jpg'
+  wikipedia: 'Villa General Belgrano'
+  sources:
+    - {
+        title: 'A24, 2026',
+        url: 'https://www.a24.com/actualidad/vacaciones-verano-cuales-fueron-los-destinos-mas-elegidos-los-turistas-argentinos-enero-n1522657',
+      }
+    - {
+        title: 'Wikipedia: Villa General Belgrano',
+        url: 'https://es.wikipedia.org/wiki/Villa_General_Belgrano',
+      }
+  draft: true
+
+- id: cordoba
+  name:
+    es: 'Córdoba ciudad'
+    en: 'Córdoba city'
+  role: stay
+  pos: [-31.4201, -64.1888]
+  tags: [city, culture]
+  nights: 1
+  appeal: { relax: 2, water: 1, wine: 1, culture: 5 }
+  crowd: [3, 3, 4, 4, 3, 3, 4, 3, 3, 4, 4, 3]
+  access: paved
+  car: no
+  about:
+    es: 'La Manzana Jesuítica, Güemes de noche y un corte lógico entre Buenos Aires y las sierras.'
+    en: 'The Jesuit Block, Güemes at night and a logical break between Buenos Aires and the hills.'
+  todo:
+    es:
+      - 'Manzana Jesuítica'
+      - 'Güemes y el Paseo de las Artes'
+    en:
+      - 'Jesuit Block'
+      - 'Güemes and the Paseo de las Artes'
+  photos:
+    - 'Catedral de Córdoba, Argentina - panoramio.jpg'
+  wikipedia: 'Córdoba (Argentina)'
+  sources:
+    - {
+        title: 'Wikipedia: Córdoba (Argentina)',
+        url: 'https://es.wikipedia.org/wiki/C%C3%B3rdoba_(Argentina)',
+      }
+  draft: true
+
+- id: villa-carlos-paz
+  name:
+    es: 'Villa Carlos Paz'
+    en: 'Villa Carlos Paz'
+  role: stay
+  pos: [-31.4241, -64.4978]
+  tags: [city, water]
+  nights: 1
+  appeal: { relax: 2, nature: 1, trek: 1, water: 4, culture: 2 }
+  crowd: [5, 4, 2, 3, 1, 1, 3, 2, 2, 2, 2, 3]
+  access: paved
+  car: no
+  about:
+    es: 'Teatro, lago y multitud. Si buscás silencio, seguí de largo.'
+    en: 'Theatre, lake and crowds. If you want silence, keep driving.'
+  todo:
+    es:
+      - 'Lago San Roque'
+      - 'Teatro de verano'
+    en:
+      - 'San Roque lake'
+      - 'Summer theatre shows'
+  occupancy:
+    percent: 88
+    month: 1
+    year: 2026
+    source:
+      {
+        title: 'A24, 2026',
+        url: 'https://www.a24.com/actualidad/vacaciones-verano-cuales-fueron-los-destinos-mas-elegidos-los-turistas-argentinos-enero-n1522657',
+      }
+  photos:
+    - 'Lago San Roque.JPG'
+  wikipedia: 'Villa Carlos Paz'
+  sources:
+    - {
+        title: 'A24, 2026',
+        url: 'https://www.a24.com/actualidad/vacaciones-verano-cuales-fueron-los-destinos-mas-elegidos-los-turistas-argentinos-enero-n1522657',
+      }
+    - {
+        title: 'Wikipedia: Villa Carlos Paz',
+        url: 'https://es.wikipedia.org/wiki/Villa_Carlos_Paz',
+      }
+  draft: true
+
+- id: capilla-del-monte
+  name:
+    es: 'Capilla del Monte'
+    en: 'Capilla del Monte'
+  role: stay
+  pos: [-30.8609, -64.5253]
+  tags: [mountain, trek, town, sky]
+  nights: 2
+  appeal: { relax: 3, nature: 4, sky: 3, trek: 5, water: 3, culture: 3 }
+  crowd: [4, 4, 2, 2, 1, 1, 3, 1, 2, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'El Uritorco, los Terrones y una industria local de ovnis que se toma en serio a sí misma.'
+    en: 'Mount Uritorco, Los Terrones and a local UFO industry that takes itself seriously.'
+  todo:
+    es:
+      - 'Cerro Uritorco, saliendo temprano'
+      - 'Los Terrones'
+      - 'El Zapato'
+    en:
+      - 'Mount Uritorco, early start'
+      - 'Los Terrones'
+      - 'El Zapato'
+  photos:
+    - 'Vista al cerro uritorco desde capilla del monte - panoramio.jpg'
+  wikipedia: 'Capilla del Monte'
+  sources:
+    - {
+        title: 'Wikipedia: Capilla del Monte',
+        url: 'https://es.wikipedia.org/wiki/Capilla_del_Monte',
+      }
+  draft: true
+
+- id: san-marcos-sierras
+  name:
+    es: 'San Marcos Sierras'
+    en: 'San Marcos Sierras'
+  role: stay
+  pos: [-30.779, -64.642]
+  tags: [town, water, culture]
+  nights: 2
+  appeal: { relax: 5, nature: 3, sky: 3, trek: 2, water: 4, culture: 4 }
+  crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 1, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Miel, ríos y herencia hippie. Calles de tierra y cero apuro.'
+    en: 'Honey, rivers and a hippie legacy. Dirt streets and zero rush.'
+  todo:
+    es:
+      - 'Río Quilpo'
+      - 'Miel y aceite de los productores'
+      - 'Museo Hippie'
+    en:
+      - 'Quilpo river'
+      - 'Honey and olive oil from producers'
+      - 'Hippie museum'
+  photos:
+    - 'Vista aérea de San Marcos Sierras - Niamfrifruli - 07.jpg'
+  wikipedia: 'San Marcos Sierras'
+  sources:
+    - {
+        title: 'Wikipedia: San Marcos Sierras',
+        url: 'https://es.wikipedia.org/wiki/San_Marcos_Sierras',
+      }
+  draft: true
+
+- id: miramar-de-ansenuza
+  name:
+    es: 'Miramar de Ansenuza'
+    en: 'Miramar de Ansenuza'
+  role: stay
+  pos: [-30.9139, -62.6761]
+  tags: [water, wildlife, town]
+  nights: 2
+  appeal: { relax: 4, nature: 4, sky: 3, water: 4, culture: 3, wildlife: 3 }
+  crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Un mar interior salado, con flamencos y un hotel abandonado frente al agua. Raro y hermoso.'
+    en: 'An inland salt sea with flamingos and an abandoned hotel facing the water. Strange and beautiful.'
+  todo:
+    es:
+      - 'Avistaje de flamencos en lancha'
+      - 'Gran Hotel Viena'
+      - 'Atardecer sobre la laguna'
+    en:
+      - 'Flamingo spotting by boat'
+      - 'Gran Hotel Viena'
+      - 'Sunset over the lagoon'
+  photos:
+    - 'Laguna de Mar Chiquita, Córdoba.jpg'
+  wikipedia: 'Miramar (Córdoba)'
+  sources:
+    - {
+        title: 'Wikipedia: Miramar (Córdoba)',
+        url: 'https://es.wikipedia.org/wiki/Miramar_(C%C3%B3rdoba)',
+      }
+  draft: true
+
+- id: cerro-colorado
+  name:
+    es: 'Cerro Colorado'
+    en: 'Cerro Colorado'
+  role: stay
+  pos: [-30.092, -63.93]
+  tags: [culture, trek, water]
+  nights: 1
+  appeal: { relax: 4, nature: 4, sky: 4, trek: 3, water: 3, culture: 5 }
+  crowd: [3, 2, 1, 1, 1, 1, 2, 1, 1, 1, 1, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Miles de pinturas comechingonas bajo aleros rojos, un río y la casa de Atahualpa Yupanqui.'
+    en: 'Thousands of Comechingón paintings under red overhangs, a river and Atahualpa Yupanqui’s house.'
+  todo:
+    es:
+      - 'Visita guiada a los aleros'
+      - 'Casa Museo Yupanqui'
+      - 'Río Los Tártagos'
+    en:
+      - 'Guided tour of the rock shelters'
+      - 'Yupanqui house museum'
+      - 'Los Tártagos river'
+  photos:
+    - 'Cerro Colorado 095.JPG'
+  wikipedia: 'Cerro Colorado (Córdoba)'
+  sources:
+    - {
+        title: 'Wikipedia: Cerro Colorado (Córdoba)',
+        url: 'https://es.wikipedia.org/wiki/Cerro_Colorado_(C%C3%B3rdoba)',
+      }
+  draft: true
+
+- id: villa-maria
+  name: { es: Villa María, en: Villa María }
+  role: stopover
+  pos: [-32.4103, -63.2314]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+
+- id: laboulaye
+  name: { es: Laboulaye, en: Laboulaye }
+  role: stopover
+  pos: [-34.1266, -63.3911]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+
+- id: rio-cuarto
+  name: { es: Río Cuarto, en: Río Cuarto }
+  role: stopover
+  pos: [-33.1232, -64.3493]
+  tags: [city]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no

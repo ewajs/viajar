@@ -1,0 +1,49 @@
+{
+  "name": "viajar",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Plan road trips through Argentina: where to stop, for how long and how far apart.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "npm run data && vite",
+    "build": "npm run data && vite build",
+    "preview": "vite preview",
+    "check": "npm run format:check && npm run lint && npm run typecheck && npm run data && npm test",
+    "lint": "eslint . --max-warnings 0",
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.core.json && tsc -p tsconfig.node.json && tsc -p tsconfig.e2e.json",
+    "test": "vitest run",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "e2e": "npm run build && playwright test",
+    "data": "node scripts/data/build.ts",
+    "data:photos": "node scripts/data/photos.ts",
+    "icons": "node scripts/icons.ts"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.64.1",
+    "@types/node": "^24.19.2",
+    "eslint": "^10.15.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-import-resolver-typescript": "^4.4.5",
+    "eslint-plugin-boundaries": "^7.4.1",
+    "prettier": "^3.10.1",
+    "sharp": "^0.35.6",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.73.0",
+    "vite": "^8.3.8",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.1",
+    "yaml": "^2.9.1"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource-variable/overpass": "^5.3.1",
+    "lit": "^3.3.3",
+    "maplibre-gl": "^6.23.1"
+  }
+}

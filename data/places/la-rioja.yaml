@@ -1,0 +1,191 @@
+- id: talampaya
+  name:
+    es: 'Talampaya'
+    en: 'Talampaya'
+  role: visit
+  pos: [-29.7908, -67.996]
+  tags: [desert, trek, culture]
+  hours: 4
+  appeal: { relax: 2, nature: 5, sky: 5, trek: 3, culture: 4 }
+  crowd: [3, 2, 3, 4, 2, 2, 4, 3, 3, 3, 3, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Un cañón de paredes rojas de más de cien metros, petroglifos y cóndores. Se entra con las excursiones del parque, no con tu auto.'
+    en: 'A canyon with red walls over a hundred metres high, petroglyphs and condors. You go in on the park’s tours, not in your own car.'
+  todo:
+    es:
+      - 'Excursión al Cañón de Talampaya'
+      - 'Quebrada Don Eduardo caminando'
+      - 'Cañón Arco Iris'
+    en:
+      - 'Talampaya Canyon tour'
+      - 'Quebrada Don Eduardo on foot'
+      - 'Rainbow Canyon'
+  tip:
+    es: 'En verano elegí el primer turno: al mediodía el cañón es un horno y las tormentas pueden cortar las salidas.'
+    en: 'In summer take the first departure: at noon the canyon is an oven and storms can cancel tours.'
+  photos:
+    - 'Cañón de Talampaya.jpg'
+  wikipedia: 'Parque nacional Talampaya'
+  sources:
+    - {
+        title: 'Wikipedia: Parque nacional Talampaya',
+        url: 'https://es.wikipedia.org/wiki/Parque_nacional_Talampaya',
+      }
+  draft: true
+
+- id: villa-union
+  name:
+    es: 'Villa Unión'
+    en: 'Villa Unión'
+  role: stay
+  pos: [-29.3157, -68.2256]
+  tags: [town, desert, wine]
+  nights: 2
+  appeal: { relax: 3, nature: 4, sky: 4, trek: 3, water: 1, wine: 3, culture: 2 }
+  crowd: [2, 2, 2, 3, 2, 2, 3, 2, 2, 2, 2, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Base para Talampaya y punto de salida a Laguna Brava. Bodegas chicas, cerros colorados y el pueblito de Banda Florida enfrente.'
+    en: 'Base for Talampaya and starting point for Laguna Brava. Small wineries, red hills and the hamlet of Banda Florida across the river.'
+  todo:
+    es:
+      - 'Talampaya, a una hora'
+      - 'Atardecer en Banda Florida'
+      - 'Laguna Brava en 4x4 con guía'
+    en:
+      - 'Talampaya, an hour away'
+      - 'Sunset at Banda Florida'
+      - 'Laguna Brava by 4x4 with a guide'
+  photos:
+    - 'Bandaflorida1.JPG'
+  wikipedia: 'Villa Unión (La Rioja)'
+  sources:
+    - {
+        title: 'Wikipedia: Villa Unión (La Rioja)',
+        url: 'https://es.wikipedia.org/wiki/Villa_Uni%C3%B3n_(La_Rioja)',
+      }
+  draft: true
+
+- id: laguna-brava
+  name:
+    es: 'Laguna Brava'
+    en: 'Laguna Brava'
+  role: visit
+  pos: [-28.33, -68.84]
+  tags: [mountain, water, wildlife]
+  hours: 8.5
+  appeal: { relax: 2, nature: 5, sky: 4, trek: 2, water: 3, culture: 1, wildlife: 3 }
+  crowd: [3, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+  access: tour
+  tour: { from: villa-union, hours: 8.5 }
+  car: no
+  about:
+    es: 'Flamencos y vicuñas a 4.300 metros, entre volcanes de seis mil. Un planeta aparte.'
+    en: 'Flamingos and vicuñas at 4,300 metres, between six-thousand-metre volcanoes. Another planet.'
+  todo:
+    es:
+      - 'Refugios de piedra de los arrieros'
+      - 'Flamencos en el borde salado'
+      - 'Quebrada de la Troya, de camino'
+    en:
+      - 'Stone shelters of the mule drivers'
+      - 'Flamingos on the salt shore'
+      - 'Quebrada de la Troya on the way'
+  tip:
+    es: 'Se va con guía obligatorio y 4x4, en salidas de 8 a 9 horas desde Villa Unión. Las lluvias de verano pueden cortar el camino.'
+    en: 'A guide and a 4x4 are required, on 8 to 9 hour outings from Villa Unión. Summer rain can cut the track.'
+  photos:
+    - 'Grupo de flamencos en Laguna Brava.JPG'
+    - 'Laguna Brava (La Rioja, Argentina).jpg'
+  wikipedia: 'Reserva provincial Laguna Brava'
+  sources:
+    - {
+        title: 'Wikipedia: Reserva provincial Laguna Brava',
+        url: 'https://es.wikipedia.org/wiki/Reserva_provincial_Laguna_Brava',
+      }
+  draft: true
+
+- id: cuesta-de-miranda
+  name:
+    es: 'Cuesta de Miranda'
+    en: 'Cuesta de Miranda'
+  role: visit
+  pos: [-29.3515, -67.7911]
+  tags: [mountain, desert]
+  hours: 1
+  appeal: { relax: 2, nature: 5, sky: 3, trek: 2, water: 1, culture: 1 }
+  crowd: [2, 2, 2, 3, 2, 1, 3, 2, 2, 2, 2, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'La Ruta 40 se retuerce entre paredones rojos y cardones, con el río allá abajo. Asfaltada, y de las más lindas para manejar.'
+    en: 'Route 40 twists between red walls and cacti, with the river far below. Paved, and one of the prettiest drives around.'
+  todo:
+    es:
+      - 'Parar en los miradores'
+      - 'Hacerla a la mañana o a última hora, con luz baja'
+    en:
+      - 'Stop at the viewpoints'
+      - 'Drive it early or late, in low light'
+  photos:
+    - 'La Rioja - Cuesta de Miranda - 46069994554.jpg'
+  sources:
+    - {
+        title: 'Wikipedia: Ruta Nacional 40 (Argentina)',
+        url: 'https://es.wikipedia.org/wiki/Ruta_Nacional_40_(Argentina)',
+      }
+  draft: true
+
+- id: chilecito
+  name:
+    es: 'Chilecito'
+    en: 'Chilecito'
+  role: stay
+  pos: [-29.1619, -67.4974]
+  tags: [town, wine, culture, mountain]
+  nights: 1
+  appeal: { relax: 3, nature: 3, sky: 3, trek: 3, water: 2, wine: 4, culture: 4 }
+  crowd: [2, 2, 2, 3, 2, 1, 3, 2, 2, 2, 2, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Torrontés riojano y un cablecarril minero de principios del siglo XX que trepa el Famatina con torres de hierro. Pueblo con historia y sin apuro.'
+    en: 'Riojan torrontés and an early 1900s mining cableway that climbs Mount Famatina on iron towers. A town with history and no rush.'
+  todo:
+    es:
+      - 'Estación 1 del cablecarril y museo'
+      - 'Bodegas de torrontés'
+      - 'Paredón y pileta de Santa Florentina'
+    en:
+      - 'Cableway station 1 and its museum'
+      - 'Torrontés wineries'
+      - 'Santa Florentina'
+  photos:
+    - 'Torres del Cablecarril hacia la mina La Mejicana, Santa Florentina, La Rioja, Argentina - panoramio.jpg'
+  wikipedia: 'Chilecito'
+  sources:
+    - { title: 'Wikipedia: Chilecito', url: 'https://es.wikipedia.org/wiki/Chilecito' }
+  draft: true
+
+- id: la-rioja
+  name: { es: La Rioja, en: La Rioja }
+  role: stopover
+  pos: [-29.4131, -66.8558]
+  tags: [city]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+
+- id: chepes
+  name: { es: Chepes, en: Chepes }
+  role: stopover
+  pos: [-31.3431, -66.593]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no

@@ -1,0 +1,496 @@
+- id: mendoza
+  name:
+    es: 'Mendoza ciudad'
+    en: 'Mendoza city'
+  role: stay
+  pos: [-32.8895, -68.8458]
+  tags: [city, wine, culture]
+  nights: 2
+  appeal: { relax: 3, nature: 1, trek: 1, water: 1, wine: 5, culture: 4 }
+  crowd: [3, 4, 5, 4, 3, 2, 3, 2, 3, 4, 4, 3]
+  access: paved
+  car: no
+  about:
+    es: 'Plazas, acequias y mesas en la vereda, con las bodegas de Luján y Maipú a media hora.'
+    en: 'Squares, water channels and tables on the pavement, with the wineries of Luján and Maipú half an hour away.'
+  todo:
+    es:
+      - 'Bodegas en Luján de Cuyo o Maipú'
+      - 'Parque San Martín y Cerro de la Gloria'
+      - 'Cena larga en Arístides o Chacras de Coria'
+    en:
+      - 'Wineries in Luján de Cuyo or Maipú'
+      - 'San Martín park and Cerro de la Gloria'
+      - 'A long dinner on Arístides or in Chacras de Coria'
+  occupancy:
+    percent: 80
+    month: 1
+    year: 2026
+    source:
+      {
+        title: 'Mendoza Post, 2026',
+        url: 'https://www.mendozapost.com/economia/verano-2026-como-viajan-los-argentinos-primera-quincena-enero-came/',
+      }
+  photos:
+    - 'Cerro de la Gloria, Mendoza 2019.jpg'
+  wikipedia: 'Mendoza (Argentina)'
+  sources:
+    - {
+        title: 'Mendoza Post, 2026',
+        url: 'https://www.mendozapost.com/economia/verano-2026-como-viajan-los-argentinos-primera-quincena-enero-came/',
+      }
+    - {
+        title: 'Wikipedia: Mendoza (Argentina)',
+        url: 'https://es.wikipedia.org/wiki/Mendoza_(Argentina)',
+      }
+  draft: true
+
+- id: valle-de-uco
+  name:
+    es: 'Valle de Uco'
+    en: 'Uco Valley'
+  role: stay
+  pos: [-33.5786, -69.0153]
+  tags: [wine, mountain, trek]
+  nights: 3
+  appeal: { relax: 5, nature: 4, sky: 3, trek: 3, water: 2, wine: 5, culture: 2 }
+  crowd: [3, 3, 4, 3, 2, 2, 3, 2, 2, 3, 3, 3]
+  access: paved
+  car: needed
+  about:
+    es: 'Viñedos de altura con la cordillera de fondo, posadas entre las parras y noches frescas. El plan es comer, tomar y mirar la montaña.'
+    en: 'High-altitude vineyards with the Andes behind, inns among the vines and cool nights. The plan is to eat, drink and look at the mountains.'
+  todo:
+    es:
+      - 'Dos bodegas con almuerzo, no cuatro'
+      - 'Cabalgata en el pedemonte'
+      - 'Manzano Histórico de excursión'
+    en:
+      - 'Two wineries with lunch, not four'
+      - 'Ride a horse in the foothills'
+      - 'Day trip to Manzano Histórico'
+  tip:
+    es: 'Las bodegas buenas piden reserva, y los caminos entre viñas son de tierra corta y pareja.'
+    en: 'The good wineries need booking, and the lanes between vines are short, smooth dirt.'
+  photos:
+    - 'Los Pioneros Vineyard 3.jpg'
+  wikipedia: 'Valle de Uco'
+  sources:
+    - { title: 'Wikipedia: Valle de Uco', url: 'https://es.wikipedia.org/wiki/Valle_de_Uco' }
+  draft: true
+
+- id: manzano-historico
+  name:
+    es: 'Manzano Histórico'
+    en: 'Manzano Histórico'
+  role: stay
+  pos: [-33.596, -69.382]
+  tags: [mountain, water, trek]
+  nights: 1
+  appeal: { relax: 3, nature: 4, sky: 3, trek: 4, water: 4, culture: 3 }
+  crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Arroyos helados, pinos y el camino de San Martín hacia el Portillo. Fresco cuando el llano arde.'
+    en: 'Icy streams, pines and San Martín’s trail towards the Portillo pass. Cool when the plains are burning.'
+  todo:
+    es:
+      - 'Caminar arroyo arriba'
+      - 'Trucha en alguna hostería'
+      - 'Pies en el agua'
+    en:
+      - 'Walk upstream'
+      - 'Trout at an inn'
+      - 'Feet in the water'
+  photos:
+    - 'Manzano histórico sendero.jpg'
+  wikipedia: 'Manzano Histórico'
+  sources:
+    - {
+        title: 'Wikipedia: Manzano Histórico',
+        url: 'https://es.wikipedia.org/wiki/Manzano_Hist%C3%B3rico',
+      }
+  draft: true
+
+- id: laguna-del-diamante
+  name:
+    es: 'Laguna del Diamante'
+    en: 'Laguna del Diamante'
+  role: visit
+  pos: [-34.17, -69.69]
+  tags: [mountain, water, wildlife]
+  hours: 10
+  appeal: { relax: 2, nature: 5, sky: 5, trek: 3, water: 4, culture: 1, wildlife: 3 }
+  crowd: [3, 3, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+  access: tour
+  tour: { from: valle-de-uco, hours: 10 }
+  car: no
+  about:
+    es: 'El volcán Maipo reflejado en una laguna de altura. Abre solo en verano, cuando la nieve deja pasar.'
+    en: 'Maipo volcano mirrored in a high lake. It opens only in summer, when the snow lets you through.'
+  todo:
+    es:
+      - 'El reflejo del Maipo, temprano'
+      - 'Guanacos en el camino'
+    en:
+      - 'Maipo’s reflection, early'
+      - 'Guanacos on the way'
+  notes:
+    - es: 'Los últimos 43 km son de tierra y piden vehículo alto o 4x4: contratá excursión. Entrada online obligatoria. En 2026 abrió recién el 14 de enero.'
+      en: 'The last 43 km are dirt and need a high vehicle or 4x4: take a tour. Online ticket required. In 2026 it only opened on 14 January.'
+      checked: '2026-12-23'
+      url: https://www.lanacion.com.ar/sociedad/en-plena-cordillera-abre-desde-hoy-una-de-las-joyas-naturales-mas-admiradas-de-mendoza-y-solo-nid14012026/
+  photos:
+    - 'Laguna Diamante. al fondo Volcán Maipú, Mendoza, Argentina - panoramio.jpg'
+  wikipedia: 'Laguna del Diamante'
+  sources:
+    - {
+        title: 'Temporada 2026 (La Nación)',
+        url: 'https://www.lanacion.com.ar/sociedad/en-plena-cordillera-abre-desde-hoy-una-de-las-joyas-naturales-mas-admiradas-de-mendoza-y-solo-nid14012026/',
+      }
+    - {
+        title: 'Wikipedia: Laguna del Diamante',
+        url: 'https://es.wikipedia.org/wiki/Laguna_del_Diamante',
+      }
+
+- id: potrerillos
+  name:
+    es: 'Potrerillos'
+    en: 'Potrerillos'
+  role: stay
+  pos: [-32.956, -69.186]
+  tags: [water, mountain, trek]
+  nights: 2
+  appeal: { relax: 4, nature: 4, sky: 3, trek: 4, water: 5, wine: 1, culture: 1 }
+  crowd: [4, 3, 2, 3, 1, 1, 3, 2, 2, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Lago turquesa a una hora de Mendoza: kayak, rafting y senderos en Vallecitos.'
+    en: 'A turquoise lake an hour from Mendoza: kayak, rafting and trails at Vallecitos.'
+  todo:
+    es:
+      - 'Kayak temprano en el dique'
+      - 'Rafting en el río Mendoza'
+      - 'Trekking en Vallecitos'
+    en:
+      - 'Early kayak on the lake'
+      - 'Rafting on the Mendoza river'
+      - 'Hike at Vallecitos'
+  photos:
+    - 'Dique de Potrerillos en Mendoza 2019.jpg'
+  wikipedia: 'Potrerillos (Mendoza)'
+  sources:
+    - {
+        title: 'Wikipedia: Potrerillos (Mendoza)',
+        url: 'https://es.wikipedia.org/wiki/Potrerillos_(Mendoza)',
+      }
+  draft: true
+
+- id: cacheuta
+  name:
+    es: 'Termas de Cacheuta'
+    en: 'Cacheuta hot springs'
+  role: stay
+  pos: [-33.0136, -69.1175]
+  tags: [spa, water]
+  nights: 1
+  appeal: { relax: 5, nature: 2, sky: 1, trek: 1, water: 4, culture: 1 }
+  crowd: [4, 4, 2, 3, 2, 2, 3, 2, 2, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Piletas termales en el cañón del río Mendoza. Un plan perfecto entre semana; el domingo, una romería.'
+    en: 'Thermal pools in the Mendoza river canyon. Perfect on a weekday; on Sunday, a stampede.'
+  todo:
+    es:
+      - 'Spa con almuerzo, con reserva'
+      - 'Puente colgante'
+    en:
+      - 'Spa with lunch, booked ahead'
+      - 'Suspension bridge'
+  photos:
+    - 'Termas de Cacheuta, Mendoza - julio 2016.jpg'
+  wikipedia: 'Cacheuta'
+  sources:
+    - { title: 'Wikipedia: Cacheuta', url: 'https://es.wikipedia.org/wiki/Cacheuta' }
+  draft: true
+
+- id: uspallata
+  name:
+    es: 'Uspallata'
+    en: 'Uspallata'
+  role: stay
+  pos: [-32.5916, -69.3462]
+  tags: [mountain, town, sky]
+  nights: 2
+  appeal: { relax: 4, nature: 4, sky: 4, trek: 3, water: 2, culture: 3 }
+  crowd: [3, 3, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Valle de álamos entre cerros de colores, base para la alta montaña. Fresco de noche en pleno enero.'
+    en: 'A valley of poplars between coloured hills, base for the high Andes. Cool nights even in January.'
+  todo:
+    es:
+      - 'Cerro Tunduqueral: petroglifos'
+      - 'Cerro de los Siete Colores'
+      - 'Aconcagua y Puente del Inca en el día'
+    en:
+      - 'Cerro Tunduqueral petroglyphs'
+      - 'Hill of the Seven Colours'
+      - 'Aconcagua and Puente del Inca in a day'
+  photos:
+    - 'Valle Uspallata - panoramio.jpg'
+  wikipedia: 'Uspallata'
+  sources:
+    - { title: 'Wikipedia: Uspallata', url: 'https://es.wikipedia.org/wiki/Uspallata' }
+  draft: true
+
+- id: aconcagua
+  name:
+    es: 'Aconcagua y Puente del Inca'
+    en: 'Aconcagua & Puente del Inca'
+  role: visit
+  pos: [-32.8233, -69.943]
+  tags: [mountain, trek, culture]
+  hours: 4
+  appeal: { relax: 2, nature: 5, sky: 4, trek: 5, water: 2, culture: 3 }
+  crowd: [4, 4, 3, 3, 2, 2, 3, 2, 2, 3, 3, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'La cumbre más alta de América desde un sendero corto, y a diez minutos un puente natural teñido de naranja por el azufre.'
+    en: 'The highest summit in the Americas from a short trail, and ten minutes away a natural bridge stained orange by sulphur.'
+  todo:
+    es:
+      - 'Circuito Laguna de Horcones, unas 2 horas'
+      - 'Trekking a Confluencia, día completo'
+      - 'Puente del Inca'
+    en:
+      - 'Laguna de Horcones circuit, about 2 hours'
+      - 'Hike to Confluencia, full day'
+      - 'Puente del Inca'
+  notes:
+    - es: 'La temporada va del 1 de diciembre de 2026 al 30 de abril de 2027. La entrada se saca online antes de ir.'
+      en: 'The season runs from 1 December 2026 to 30 April 2027. Buy the ticket online before you go.'
+      checked: '2026-12-23'
+      url: https://www.memo.com.ar/economia/el-aconcagua-abre-la-temporada-de-verano-con-nuevas-tarifas-y-reglas-para-visitantes/
+  photos:
+    - 'Laguna de Horcones y Aconcagua (20878146773).jpg'
+    - 'Puente del Inca 01.jpg'
+  wikipedia: 'Aconcagua'
+  sources:
+    - {
+        title: 'Temporada 2026/27 (Memo)',
+        url: 'https://www.memo.com.ar/economia/el-aconcagua-abre-la-temporada-de-verano-con-nuevas-tarifas-y-reglas-para-visitantes/',
+      }
+    - { title: 'Wikipedia: Aconcagua', url: 'https://es.wikipedia.org/wiki/Aconcagua' }
+
+- id: villavicencio
+  name:
+    es: 'Villavicencio'
+    en: 'Villavicencio'
+  role: visit
+  pos: [-32.5269, -69.0186]
+  tags: [mountain, culture, wildlife]
+  hours: 3
+  appeal: { relax: 3, nature: 4, sky: 3, trek: 3, water: 1, culture: 4, wildlife: 3 }
+  crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'El hotel de la etiqueta del agua, entre jardines, y los famosos caracoles que suben a la precordillera.'
+    en: 'The hotel on the mineral water label, set in gardens, and the famous hairpins that climb the foothills.'
+  todo:
+    es:
+      - 'Jardines y sendero del hotel'
+      - 'Mirador en los primeros caracoles'
+    en:
+      - 'Hotel gardens and trail'
+      - 'Viewpoint on the first hairpins'
+  tip:
+    es: 'Hasta el hotel se llega bien con auto bajo. De ahí a Uspallata, los caracoles son de ripio.'
+    en: 'A low car gets to the hotel fine. From there to Uspallata, the hairpins are gravel.'
+  photos:
+    - 'Mendoza - Villavicencio - 20060107a.jpg'
+  wikipedia: 'Reserva natural Villavicencio'
+  sources:
+    - {
+        title: 'Wikipedia: Reserva natural Villavicencio',
+        url: 'https://es.wikipedia.org/wiki/Reserva_natural_Villavicencio',
+      }
+  draft: true
+
+- id: canon-del-atuel
+  name:
+    es: 'Cañón del Atuel y Valle Grande'
+    en: 'Atuel Canyon & Valle Grande'
+  role: stay
+  pos: [-34.8246, -68.5126]
+  tags: [water, desert, mountain]
+  nights: 3
+  appeal: { relax: 4, nature: 5, sky: 3, trek: 3, water: 5, wine: 2, culture: 1 }
+  crowd: [4, 4, 2, 3, 1, 1, 3, 2, 2, 2, 2, 3]
+  access: paved
+  car: needed
+  about:
+    es: 'Lago verde entre paredones, rafting suave y cabañas junto al río. El cañón sigue 46 km más, por ripio, hasta El Nihuil.'
+    en: 'Green lake between cliffs, gentle rafting and riverside cabins. The canyon goes on for 46 km, on gravel, to El Nihuil.'
+  todo:
+    es:
+      - 'Rafting en el Atuel'
+      - 'Kayak o catamarán en el dique'
+      - 'Bodegas de San Rafael'
+    en:
+      - 'Rafting on the Atuel'
+      - 'Kayak or catamaran on the lake'
+      - 'Wineries in San Rafael'
+  tip:
+    es: 'Hasta el dique es asfalto. El cañón por la ruta 173 es ripio consolidado y se corta con las tormentas de verano: preguntá el estado ese mismo día.'
+    en: 'It is paved up to the dam. The canyon on route 173 is packed gravel and summer storms close it: ask about its state that same day.'
+  photos:
+    - 'Verano en Valle Grande.JPG'
+    - 'Cañon de Atuel (Mendoza) 2022-11 (13).jpg'
+  wikipedia: 'Cañón del Atuel'
+  sources:
+    - {
+        title: 'Ruta 173 (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/sanrafael/canon-del-atuel-ruta-173-nihuil-valle-grande.html',
+      }
+    - {
+        title: 'Wikipedia: Cañón del Atuel',
+        url: 'https://es.wikipedia.org/wiki/Ca%C3%B1%C3%B3n_del_Atuel',
+      }
+
+- id: malargue
+  name:
+    es: 'Malargüe'
+    en: 'Malargüe'
+  role: stay
+  pos: [-35.4747, -69.5853]
+  tags: [town, culture, sky]
+  nights: 2
+  appeal: { relax: 3, nature: 3, sky: 4, trek: 3, water: 1, culture: 4 }
+  crowd: [3, 3, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'La puerta del sur mendocino: planetario, cavernas, chivito y volcanes para todos lados.'
+    en: 'Gateway to southern Mendoza: a planetarium, caves, roast kid and volcanoes everywhere.'
+  todo:
+    es:
+      - 'Caverna de las Brujas, con guía y turno'
+      - 'Planetario'
+      - 'Chivito al asador'
+    en:
+      - 'Caverna de las Brujas, guided and booked'
+      - 'Planetarium'
+      - 'Roast kid over the coals'
+  occupancy:
+    percent: 80
+    month: 1
+    year: 2026
+    source:
+      {
+        title: 'A24, 2026',
+        url: 'https://www.a24.com/actualidad/vacaciones-verano-cuales-fueron-los-destinos-mas-elegidos-los-turistas-argentinos-enero-n1522657',
+      }
+  photos:
+    - 'Pozo de las Animas 202212.jpg'
+  wikipedia: 'Malargüe'
+  sources:
+    - {
+        title: 'A24, 2026',
+        url: 'https://www.a24.com/actualidad/vacaciones-verano-cuales-fueron-los-destinos-mas-elegidos-los-turistas-argentinos-enero-n1522657',
+      }
+    - { title: 'Wikipedia: Malargüe', url: 'https://es.wikipedia.org/wiki/Malarg%C3%BCe' }
+  draft: true
+
+- id: las-lenas
+  name:
+    es: 'Los Molles y Las Leñas'
+    en: 'Los Molles & Las Leñas'
+  role: stay
+  pos: [-35.1483, -70.0823]
+  tags: [mountain, water, trek]
+  nights: 2
+  appeal: { relax: 4, nature: 5, sky: 4, trek: 4, water: 3, culture: 1 }
+  crowd: [3, 3, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'En verano el valle del esquí es verde y vacío: lagunas, dolinas y ríos de deshielo.'
+    en: 'In summer the ski valley is green and empty: lakes, sinkholes and meltwater rivers.'
+  todo:
+    es:
+      - 'Laguna de la Niña Encantada'
+      - 'Pozo de las Ánimas'
+      - 'Valle Hermoso, solo con vehículo alto'
+    en:
+      - 'Laguna de la Niña Encantada'
+      - 'Pozo de las Ánimas sinkhole'
+      - 'Valle Hermoso, high vehicles only'
+  photos:
+    - 'Laguna de la Niña Encantada - 27362553565.jpg'
+  wikipedia: 'Las Leñas'
+  sources:
+    - { title: 'Wikipedia: Las Leñas', url: 'https://es.wikipedia.org/wiki/Las_Le%C3%B1as' }
+  draft: true
+
+- id: la-payunia
+  name:
+    es: 'La Payunia'
+    en: 'La Payunia'
+  role: visit
+  pos: [-36.05, -69.1]
+  tags: [desert, mountain, wildlife]
+  hours: 11
+  appeal: { relax: 2, nature: 5, sky: 5, trek: 3, culture: 2, wildlife: 3 }
+  crowd: [3, 2, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
+  access: tour
+  tour: { from: malargue, hours: 11 }
+  car: no
+  about:
+    es: 'Cientos de volcanes, pampas negras y guanacos corriendo sobre la lava.'
+    en: 'Hundreds of volcanoes, black plains and guanacos running over lava.'
+  todo:
+    es:
+      - 'Pampas Negras'
+      - 'Caminar sobre un cráter'
+    en:
+      - 'Pampas Negras'
+      - 'Walk on a crater'
+  tip:
+    es: 'Se visita en excursión de día completo con guía, en 4x4, desde Malargüe.'
+    en: 'Visited on a full-day guided 4x4 tour from Malargüe.'
+  photos:
+    - 'La Payunia - Payun Madru (2038933507).jpg'
+  wikipedia: 'Reserva La Payunia'
+  sources:
+    - {
+        title: 'Wikipedia: Reserva La Payunia',
+        url: 'https://es.wikipedia.org/wiki/Reserva_La_Payunia',
+      }
+  draft: true
+
+- id: general-alvear
+  name: { es: General Alvear, en: General Alvear }
+  role: stopover
+  pos: [-34.977, -67.691]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+
+- id: san-rafael
+  name: { es: San Rafael, en: San Rafael }
+  role: stopover
+  pos: [-34.6177, -68.3301]
+  tags: [city]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no

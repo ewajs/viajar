@@ -1,0 +1,9 @@
+- id: buenos-aires
+  name: { es: Buenos Aires, en: Buenos Aires }
+  role: stopover
+  pos: [-34.6118, -58.4173]
+  tags: [city]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no

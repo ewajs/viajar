@@ -1,0 +1,9 @@
+- id: realico
+  name: { es: Realicó, en: Realicó }
+  role: stopover
+  pos: [-35.036, -64.244]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
