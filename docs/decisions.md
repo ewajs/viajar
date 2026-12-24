@@ -49,6 +49,61 @@ ours and always shown as an estimate.
 Shown as Argentine territory and labelled in Spanish, as Argentine cartography does. The online
 street detail comes from OpenStreetMap and may label them its own way.
 
+## 0020. Photos are named after their content (2026-12-24)
+
+A photo is `public/photos/<place>-<n>-<hash>.webp`, where the hash comes from the original's
+checksum on Commons and the recipe (sizes, crop, quality). The service worker keeps photos for
+good, so a name must never show a different picture; and because the hash doesn't depend on
+the bytes our encoder writes, a contributor with another version of sharp gets the same names
+and no spurious diff. Hashing the output, the true content hash, was discarded for that.
+
+The credits live in `data/generated/photos.json`, one entry per photo with author, licence
+and page. A separate credits file would repeat it. Accepted licences are CC0, public domain,
+CC BY and CC BY-SA; an author cut short on Commons is refused too, since a credit has to be
+whole.
+
+## 0021. Climate: 2017 to 2025 from Open-Meteo, at half its free limits (2026-12-24)
+
+Monthly highs, lows and wet days are averaged from nine years of daily values of Open-Meteo's
+historical API. More years would average better, but before 2017 the API answers from ERA5,
+whose rain is on a 25 km grid; from 2017 it is ECMWF's 9 km model, which matters in the
+valleys of the Andes where much of the catalogue is. Nine years of one model were preferred
+to thirty of a coarser one or to a mix. A recent period is also what a traveller will meet.
+
+The free API weighs requests: a place costs 70 calls of the 10 000 a day. Several places in
+one request cost the same (the weight is per place), so each place is one request, which
+keeps the cache and the resuming simple. The script spends at most half of each limit, 70
+places a day, and stops; 300 places take five runs on five days. The other half is left for
+whoever else shares the address, and for mistakes.
+
+These are a model's values, not a station's (see the pipelines guide). The Servicio
+Meteorológico Nacional's normals were discarded: few stations, far from most places.
+
+## 0022. Popularity is page views of the Spanish Wikipedia (2026-12-24)
+
+Twelve full months of people's views of each place's article, and the rank that follows. It
+is public, CC0, the same measure for every place, and needs no key. It measures curiosity,
+not visits, and is inflated for cities and famous namesakes: one signal for ordering, never
+shown as visitors. The file keeps its period when places are added, so its numbers stay
+comparable; `--refresh` moves all of it forward.
+
+## 0023. The pipelines identify themselves without a contact (2026-12-24)
+
+Their User-Agent is `viajar-data/0.1 (open source trip planner build script)`: the repository
+is public and the scripts run on contributors' machines, so no person's name or address goes
+in it. The price is Wikimedia's lowest tier, about ten requests a minute, which the scripts
+absorb by waiting. A project address in the User-Agent would raise it to 200 if that ever
+hurts.
+
+## 0024. The forecast is asked from the traveller's device (2026-12-24)
+
+`src/providers/open-meteo.ts` asks Open-Meteo for sixteen days with the place's coordinates
+and nothing else, checks the answer (`src/core/weather.ts`) and keeps it an hour in memory.
+There is no server of ours in between: nothing to run, and the free tier's limits apply to
+each traveller's address instead of one shared one. It holds while the app has no ads or
+subscriptions, which is what Open-Meteo calls non-commercial. A day the answer leaves
+incomplete ends the forecast: the last of the sixteen often is.
+
 ## 0008. A road network of our own, small enough to carry (2026-12-24)
 
 Travel times come from OSRM over OpenStreetMap, run on our machine, reduced to the legs that
