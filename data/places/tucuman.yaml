@@ -40,7 +40,7 @@
   pos: [-26.852, -65.7108]
   tags: [town, mountain, water, culture]
   nights: 2
-  appeal: { relax: 4, nature: 4, trek: 3, water: 2, culture: 3 }
+  appeal: { relax: 4, nature: 4, trek: 3, culture: 3 }
   crowd: [4, 3, 2, 3, 2, 2, 4, 2, 2, 2, 2, 3]
   access: paved
   car: helps

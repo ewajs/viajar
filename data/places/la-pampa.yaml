@@ -38,7 +38,7 @@
   pos: [-36.9016, -64.2842]
   tags: [forest, wildlife, culture]
   hours: 4
-  appeal: { nature: 4, wildlife: 4, culture: 3, relax: 3, trek: 1 }
+  appeal: { nature: 4, wildlife: 4, culture: 3, relax: 3 }
   crowd: [2, 2, 3, 3, 2, 1, 2, 1, 2, 2, 2, 2]
   access: paved
   car: needed
@@ -202,7 +202,7 @@
   pos: [-38.0042, -65.5948]
   tags: [mountain, trek, wildlife, desert, culture]
   hours: 5
-  appeal: { nature: 4, trek: 3, wildlife: 3, sky: 3, relax: 3, culture: 2 }
+  appeal: { nature: 4, trek: 1, wildlife: 3, sky: 3, relax: 3 }
   crowd: [1, 1, 2, 2, 1, 1, 2, 1, 2, 2, 1, 1]
   access: gravel
   car: needed

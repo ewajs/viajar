@@ -6,7 +6,7 @@
   pos: [-31.6436, -69.4715]
   tags: [mountain, sky, trek, town, water]
   nights: 4
-  appeal: { relax: 4, nature: 4, sky: 5, trek: 3 }
+  appeal: { relax: 4, nature: 4, sky: 5, trek: 1 }
   crowd: [3, 3, 2, 2, 1, 1, 2, 1, 2, 2, 2, 2]
   access: paved
   car: needed

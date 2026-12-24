@@ -67,7 +67,7 @@ export default [
             allow('map', elements('map', 'core')),
             allow('map', packages('maplibre-gl', 'maplibre-gl/**')),
             allow('ui', elements('ui', 'core', 'i18n')),
-            allow('ui', packages('lit', 'lit/*', 'lit/**')),
+            allow('ui', packages('lit', 'lit/*', 'lit/**', 'lucide', 'sortablejs')),
             allow('i18n', elements('i18n', 'core')),
             // main.ts wires the siblings together; they never import each other.
             allow('app', elements('core', 'data', 'providers', 'map', 'ui', 'i18n')),

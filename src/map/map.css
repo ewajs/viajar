@@ -377,3 +377,12 @@
     animation: none;
   }
 }
+
+/* No picture (yet): the pin says so with color instead of looking like it's loading. */
+.vm-place .vm-body:not(:has(img)) {
+  background: radial-gradient(circle, var(--color-accent-strong) 0 28%, var(--color-surface) 30%);
+}
+.vm-trip .vm-body:not(:has(img)),
+.vm-stop .vm-body:not(:has(img)) {
+  background: var(--color-accent);
+}

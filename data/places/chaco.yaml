@@ -208,9 +208,9 @@
   pos: [-25.1806, -61.0962]
   tags: [forest, wildlife, water, trek]
   hours: 6
-  appeal: { nature: 5, wildlife: 4, trek: 3, water: 2, sky: 3 }
+  appeal: { nature: 5, wildlife: 4, trek: 2, sky: 3 }
   crowd: [1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
-  access: gravel
+  access: rough
   car: needed
   about:
     es: 'Un bloque enorme de monte chaqueño bien conservado, sobre lo que fue la estancia La Fidelidad. Se entra por el paraje La Armonía: senderos cortos por el monte, kayak en el río Bermejito con guías del lugar y camping agreste.'

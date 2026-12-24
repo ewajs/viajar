@@ -11,6 +11,8 @@ export interface RoadLeg extends Route {
   readonly b: string;
   /** Its shape, from `a` to `b`, as an encoded polyline. */
   readonly line: string;
+  /** Where there's fuel, in km from `a`; clusters are thinned out, gaps are exact. */
+  readonly fuel?: readonly number[];
 }
 
 /** What public/data/roads.json holds. */
@@ -126,6 +128,19 @@ export function createRoadTable(legs: readonly RoadLeg[]): TravelTable {
 
   return {
     route: (from, to, gravel) => treeFrom(from, gravel).routes.get(to) ?? null,
+    fuel(from, to, gravel) {
+      const { steps, routes } = treeFrom(from, gravel);
+      const marks: number[] = [];
+      for (let id = to; id !== from;) {
+        const step = steps.get(id);
+        if (!step) return [];
+        const { leg } = step;
+        const start = routes.get(step.from)!.km;
+        for (const km of leg.fuel ?? []) marks.push(start + (leg.b === id ? km : leg.km - km));
+        id = step.from;
+      }
+      return marks.sort((x, y) => x - y);
+    },
     line(from, to, gravel) {
       const { steps } = treeFrom(from, gravel);
       const parts: LatLng[][] = [];

@@ -36,6 +36,8 @@ export interface TravelTable {
   route(from: string, to: string, gravel: GravelTolerance): Route | null;
   /** Its line on the map; empty when the provider has none. */
   line(from: string, to: string, gravel: GravelTolerance): LatLng[];
+  /** Where there's fuel on the way, in km from the start, if the provider knows. */
+  fuel?(from: string, to: string, gravel: GravelTolerance): number[];
 }
 
 export interface TravelProvider {

@@ -113,6 +113,9 @@ function readFonts(el: HTMLElement): Fonts {
   };
 }
 
+/** How long a phone shows the whole credits, in ms. */
+const CREDITS_MS = 5_000;
+
 /** The credits, and how to fold them into their "©" button. */
 function creditsElement(): { el: HTMLElement; fold: (folded: boolean) => void } {
   const el = document.createElement('div');
@@ -228,9 +231,12 @@ async function create(container: HTMLElementLike, events: MapEvents): Promise<Ma
     if (!overlay.owns(e.originalEvent.target)) events.onSelect(null);
   });
   map.on('resize', () => map.setMaxBounds(bounds(viewLimits(aspect()))));
-  // On a phone the credits show until the map is first moved by hand, then fold into "©".
+  // On a phone the credits show for a moment, or until the map is moved by hand, then fold into "©".
   // (Wider maps never fold them: map.css.)
-  map.once('dragstart', () => creditsBox.fold(true));
+  const foldCredits = () => creditsBox.fold(true);
+  map.once('dragstart', foldCredits);
+  // Or a few seconds after the map shows: long enough to be read, and one tap away after.
+  map.once('load', () => setTimeout(foldCredits, CREDITS_MS));
 
   return {
     setMarkers: (markers: readonly MapMarker[]) => overlay.setMarkers(markers),

@@ -115,8 +115,11 @@ export interface Place {
   readonly appeal: Partial<Record<Appeal, number>>;
   /** How busy it gets each month, January first. */
   readonly crowd: readonly Level[];
-  /** The last stretch: all paved, some gravel an ordinary car can take, or no way in on your own. */
-  readonly access: 'paved' | 'gravel' | 'tour';
+  /**
+   * The last stretch: all paved; gravel an ordinary car can take with care; so rough that it
+   * asks for a high vehicle; or no way in on your own.
+   */
+  readonly access: 'paved' | 'gravel' | 'rough' | 'tour';
   /** For `tour`: the place it leaves from, and how long it takes, in hours. */
   readonly tour?: { readonly from: string; readonly hours: number };
   /** Whether you need your own car once there or to get there. */
@@ -230,7 +233,10 @@ function problemsOf(raw: unknown): string[] {
     isList(raw.crowd, (c) => isInt(c, 1, 5)) && (raw.crowd as unknown[]).length === 12,
     'crowd: twelve levels, 1 to 5, January first',
   );
-  need(['paved', 'gravel', 'tour'].includes(raw.access as string), 'access: paved, gravel or tour');
+  need(
+    ['paved', 'gravel', 'rough', 'tour'].includes(raw.access as string),
+    'access: paved, gravel, rough or tour',
+  );
   need(['no', 'helps', 'needed'].includes(raw.car as string), 'car: no, helps or needed');
   need((raw.access === 'tour') === has('tour'), 'tour goes with access: tour, and only with it');
   if (has('tour'))

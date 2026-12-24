@@ -5,7 +5,7 @@
 #   scripts/roads/network.sh up      # any road on :5055, paved first on :5056
 #   scripts/roads/network.sh down
 #
-# Needs Docker. Everything lands in .cache/roads (or $ROADS_DIR), which can be deleted afterwards.
+# Needs Docker and uv. Everything lands in .cache/roads (or $ROADS_DIR), which can be deleted afterwards.
 set -e
 here=$(cd "$(dirname "$0")" && pwd)
 dir=${ROADS_DIR:-$here/../../.cache/roads}
@@ -26,6 +26,7 @@ case "$1" in
       osrm osrm-partition /data/$network.osrm
       osrm osrm-customize /data/$network.osrm
     done
+    uv run --with osmium "$here/fuel.py" "$pbf" "$dir/fuel.json"
     ;;
   up)
     port=5055

@@ -40,7 +40,7 @@ export function splitDrive(
       !ends.has(p.id) &&
       !avoid.has(p.id) &&
       hoursBetween(world, query, from, p.id) + hoursBetween(world, query, p.id, to) <=
-        direct.hours * 1.25 + 1,
+        direct.hours * 1.12 + 1,
   );
   const price = new Map<string, number>([[to, 0]]);
   for (const p of towns)

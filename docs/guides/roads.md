@@ -12,7 +12,7 @@ from a small network of our own, computed once from OpenStreetMap.
    long way round to stay on asphalt.
 2. `npm run data:roads` asks both networks for the time between every two places, and keeps the
    legs that matter. This is a **greedy spanner**: going from the nearest pair to the farthest,
-   a pair gets its own leg only if chaining the legs already chosen would take over 3 % longer
+   a pair gets its own leg only if chaining the legs already chosen would take over 5 % longer
    than the real route. Buenos Aires to Mendoza ends up as a chain of legs between towns on
    route 7, which is also how one would draw it.
 3. In the app, [`src/core/roads.ts`](../../src/core/roads.ts) finds the cheapest chain between any
@@ -22,6 +22,10 @@ from a small network of our own, computed once from OpenStreetMap.
 
 For a driver who avoids gravel, each unpaved kilometre counts as twelve extra minutes when
 choosing. It never changes the time shown.
+
+Each leg also knows where there's fuel along it (stations within 5 km, so that a town the road goes round counts, from the same data, by
+[`fuel.py`](../../scripts/roads/fuel.py)). [`road-day.ts`](../../src/core/planner/road-day.ts)
+joins them to warn about long stretches without any.
 
 ## How good are the times?
 
