@@ -30,7 +30,9 @@ export type Screen =
       readonly proposals: readonly Proposal[];
       readonly shown: number;
     }
-  | { readonly name: 'trip'; readonly tab: 'plan' | 'places' };
+  | { readonly name: 'trip'; readonly tab: 'plan' | 'places' }
+  /** The map and every place, with no trip in between. */
+  | { readonly name: 'explore' };
 
 /**
  * All a component needs, given whole from the root and replaced on every change, so any
@@ -45,6 +47,10 @@ export interface Context {
   readonly state: State;
   /** The trip on screen. */
   readonly trip: Trip | undefined;
+  /** What places are judged by: the open trip's request, or the last one given. */
+  readonly query: TripQuery;
+  /** The hearts: the open trip's, or the wishlist. */
+  readonly loved: readonly string[];
   readonly today: string;
   dispatch(action: Action): void;
   /** Changes the open trip's plan, offering to undo it. */
@@ -53,6 +59,8 @@ export interface Context {
   back(): void;
   showPlace(id: string | null): void;
   propose(query: TripQuery, edit: boolean): void;
+  /** The setup for another trip, with the answers as they were left. */
+  startTrip(): void;
   addTrip(trip: SharedTrip): void;
   share(trip: Trip): void;
   toast(text: string): void;
@@ -74,6 +82,9 @@ export const shared = css`
   *::before,
   *::after {
     box-sizing: border-box;
+    /* Tapping twice is choosing twice, never zooming. Said on every element: iOS doesn't
+       take it from the page. */
+    touch-action: manipulation;
   }
   h1,
   h2,
@@ -119,6 +130,9 @@ export const shared = css`
     flex: none;
   }
   button {
+    -webkit-tap-highlight-color: transparent;
+    -webkit-user-select: none;
+    user-select: none;
     font: inherit;
     color: inherit;
     cursor: pointer;
@@ -222,7 +236,6 @@ export const shared = css`
     border-color: var(--color-accent-strong);
     background: var(--color-accent-soft);
     color: var(--color-accent-strong);
-    font-weight: 600;
   }
   .badge {
     display: inline-flex;

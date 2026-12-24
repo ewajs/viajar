@@ -146,3 +146,13 @@ A saved plan only has stops, nights, day trips and visits on the way. Days, driv
 problems are computed when shown, so nothing can contradict anything. Nights that only break a
 long drive are marked, and the planner works them out again after every change. A shared link
 carries the same plan and always becomes a new trip, never replaces one.
+
+## 0025. Answers and favourites are kept without a trip (2026-12-24)
+
+The setup holds nothing itself: each answer goes up at once, into the page's history and (for a
+new trip) into the saved state as `draft`. Going back, closing the app or starting another trip
+finds them as they were; "Empezar de cero" forgets them. Exploring needs no trip either: hearts go
+to a `wishlist`, which the next trip takes.
+
+A favourite outweighs any drive when proposing plans, because it was asked for by name. If none of
+the plans reaches it, the app says so.

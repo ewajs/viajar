@@ -13,11 +13,14 @@ test.beforeEach(({ page }) => {
 async function newTrip(page: Page) {
   await page.goto('./');
   await page.getByRole('button', { name: 'Nuevo viaje' }).click();
+  await page.getByRole('tab', { name: 'Dónde' }).click();
   await page.getByRole('button', { name: 'Donde sea' }).click();
   await page.getByRole('button', { name: 'Ver propuestas' }).click();
   await page.getByRole('button', { name: 'Elegir este viaje' }).click();
   await expect(page.getByRole('tab', { name: 'Itinerario' })).toBeVisible();
 }
+/** Unfolds the first stop. */
+const openStop = (page: Page) => page.locator('itinerary-view .title').first().click();
 const title = (page: Page) => page.getByLabel('Nombre del viaje');
 
 test('from a request to a trip that keeps to the limits', async ({ page }) => {
@@ -28,12 +31,14 @@ test('from a request to a trip that keeps to the limits', async ({ page }) => {
 
 test('a change can be undone, and survives a reload', async ({ page }) => {
   await newTrip(page);
+  await openStop(page);
   const nights = page.locator('itinerary-view .nights b').first();
   const before = await nights.innerText();
   await page.getByRole('button', { name: 'Una noche más' }).first().click();
   await expect(nights).not.toHaveText(before);
   const after = await nights.innerText();
   await page.reload();
+  await openStop(page);
   await expect(nights).toHaveText(after);
   await page.getByRole('button', { name: 'Una noche menos' }).first().click();
   await page.getByRole('button', { name: 'Deshacer' }).click();
@@ -72,6 +77,77 @@ test('a shared link adds a trip and leaves the others alone', async ({ page, bro
   await other.getByRole('button', { name: 'Tus viajes' }).click();
   await expect(other.locator('trips-view li')).toHaveCount(2);
   await expect(other.getByText('El de antes')).toBeVisible();
+});
+
+test('the setup remembers every answer', async ({ page }) => {
+  await page.goto('./');
+  await page.getByRole('button', { name: 'Nuevo viaje' }).click();
+  await page.getByRole('tab', { name: 'Dónde' }).click();
+  await page.getByRole('button', { name: 'Litoral' }).click();
+  await page.getByRole('tab', { name: 'Gustos' }).click();
+  await page.getByRole('button', { name: /^Fauna/ }).click();
+  await page.getByRole('button', { name: /^Fauna/ }).click();
+  const remembered = async () => {
+    await page.getByRole('tab', { name: 'Dónde' }).click();
+    await expect(page.getByRole('button', { name: 'Litoral' })).toHaveAttribute(
+      'aria-pressed',
+      'true',
+    );
+    await page.getByRole('tab', { name: 'Gustos' }).click();
+    await expect(page.getByRole('button', { name: 'Fauna: importante' })).toBeVisible();
+  };
+  // Back from the plans, back from the start, and another day.
+  await page.getByRole('button', { name: 'Ver propuestas' }).click();
+  await expect(page.locator('proposals-view')).toBeVisible();
+  await page.goBack();
+  await remembered();
+  await page.goBack();
+  await page.getByRole('button', { name: 'Nuevo viaje' }).click();
+  await remembered();
+  await page.reload();
+  await page.getByRole('button', { name: 'Nuevo viaje' }).click();
+  await remembered();
+  await page.getByRole('tab', { name: 'Cuándo' }).click();
+  await page.getByRole('button', { name: 'Empezar de cero' }).click();
+  await page.getByRole('tab', { name: 'Dónde' }).click();
+  await expect(page.getByRole('button', { name: 'Donde sea' })).toHaveAttribute(
+    'aria-pressed',
+    'true',
+  );
+});
+
+test('choosing never moves what’s around', async ({ page }) => {
+  await page.goto('./');
+  await page.getByRole('button', { name: 'Nuevo viaje' }).click();
+  await page.getByRole('tab', { name: 'Gustos' }).click();
+  const boxes = () =>
+    page.locator('setup-view .chip').evaluateAll((all) =>
+      all.map((x) => {
+        const { x: left, y, width, height } = x.getBoundingClientRect();
+        return [left, y, width, height].map(Math.round).join();
+      }),
+    );
+  // Once the screen has finished coming in.
+  await page.waitForTimeout(400);
+  const before = await boxes();
+  await page.getByRole('button', { name: 'Caminatas: no importa' }).click();
+  await page.getByRole('button', { name: 'Playa: no importa' }).click();
+  expect(await boxes()).toEqual(before);
+});
+
+test('explores without a trip, and starts one from the favourites', async ({ page }) => {
+  await page.goto('./');
+  await page.getByRole('button', { name: 'Explorar el mapa' }).click();
+  await page.getByPlaceholder('Buscar un lugar').fill('tilcara');
+  await expect(page.locator('places-view li')).toHaveCount(1);
+  await page.locator('places-view li .open').click();
+  await page.getByRole('button', { name: 'Favorito' }).click();
+  await page.goBack();
+  // The search is still there.
+  await expect(page.locator('places-view li')).toHaveCount(1);
+  await page.getByRole('button', { name: 'Armar viaje con 1 favorito' }).click();
+  await page.getByRole('button', { name: 'Ver propuestas' }).click();
+  await expect(page.locator('proposals-view h2').first()).toContainText('Tilcara');
 });
 
 test('a damaged link says so', async ({ page }) => {

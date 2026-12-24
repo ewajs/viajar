@@ -20,12 +20,18 @@ export interface State {
   readonly trips: readonly Trip[];
   /** The trip on screen; `null` shows the list of trips. */
   readonly current: string | null;
+  /** The setup's answers as they were left, so nobody has to give them twice. */
+  readonly draft: TripQuery | null;
+  /** Places marked while exploring, with no trip open: the next trip starts from them. */
+  readonly wishlist: readonly string[];
   readonly settings: Settings;
 }
 
 export const INITIAL: State = {
   trips: [],
   current: null,
+  draft: null,
+  wishlist: [],
   settings: { theme: 'argento', mode: 'auto', language: null },
 };
 
@@ -47,7 +53,10 @@ export type Action =
       readonly query: TripQuery;
       readonly plan: Plan;
     }
+  /** In the open trip, or in the wishlist when there's none. */
   | { readonly type: 'toggle-loved'; readonly place: string }
+  | { readonly type: 'set-draft'; readonly query: TripQuery | null }
+  | { readonly type: 'clear-wishlist' }
   | { readonly type: 'set-settings'; readonly settings: Partial<Settings> };
 
 export const currentTrip = (state: State): Trip | undefined =>
@@ -82,13 +91,19 @@ export function reduce(state: State, action: Action): State {
         plan: action.plan,
         updated: action.now,
       }));
-    case 'toggle-loved':
-      return change(state.current, (t) => ({
-        ...t,
-        loved: t.loved.includes(action.place)
-          ? t.loved.filter((id) => id !== action.place)
-          : [...t.loved, action.place],
-      }));
+    case 'toggle-loved': {
+      const toggle = (list: readonly string[]) =>
+        list.includes(action.place)
+          ? list.filter((id) => id !== action.place)
+          : [...list, action.place];
+      return state.current
+        ? change(state.current, (t) => ({ ...t, loved: toggle(t.loved) }))
+        : { ...state, wishlist: toggle(state.wishlist) };
+    }
+    case 'set-draft':
+      return { ...state, draft: action.query };
+    case 'clear-wishlist':
+      return { ...state, wishlist: [] };
     case 'set-settings':
       return { ...state, settings: { ...state.settings, ...action.settings } };
   }
@@ -114,6 +129,8 @@ export function readState(raw: unknown): State {
   return {
     trips,
     current: trips.some((t) => t.id === raw.current) ? (raw.current as string) : null,
+    draft: readQuery(raw.draft),
+    wishlist: Array.isArray(raw.wishlist) ? raw.wishlist.filter((x) => typeof x === 'string') : [],
     settings: {
       theme: THEMES.find((x) => x === theme) ?? INITIAL.settings.theme,
       mode: mode === 'light' || mode === 'dark' ? mode : 'auto',

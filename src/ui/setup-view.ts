@@ -12,31 +12,82 @@ import { icon } from './icons.ts';
 import { INTEREST_TEXT } from './texts.ts';
 
 /**
- * @component What the trip has to be: dates, where, tastes and limits. Used to start a trip
- * and to change one. It works on a draft of the query and hands it over at the end.
+ * @component What the trip has to be, in four short steps: dates, where, tastes and driving.
+ * Used to start a trip and to change one. It keeps nothing: every answer goes up at once, so
+ * leaving and coming back finds it as it was.
  *
- * Properties: `query`, where to start from; `edit`, whether a trip already exists.
- * Fires `keep-plan` (detail: the query) to save it without looking for new plans.
+ * Properties: `query`, the answers so far; `edit`, whether a trip already exists.
+ * Events: `query-change` (detail: the new query); `keep-plan`, to save it without looking for new
+ * plans; `start-over`, to forget the answers.
  */
 @customElement('setup-view')
 export class SetupView extends ViajarElement {
   @property({ attribute: false }) query!: TripQuery;
   @property({ type: Boolean }) edit = false;
-  @state() private draft!: TripQuery;
+  @state() private step = 0;
   @state() private more = false;
 
   static override styles = [
     shared,
     css`
       :host {
-        padding: 4px 16px 0;
+        display: flex;
+        flex-direction: column;
+        padding: 0 16px;
       }
-      section {
-        padding: 18px 0;
-        border-bottom: 1px solid var(--color-line);
+      .steps {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 6px;
+        padding-top: 8px;
       }
-      section:last-of-type {
+      .steps button {
+        min-height: 44px;
         border: 0;
+        border-top: 4px solid var(--color-line);
+        border-radius: 2px;
+        padding: 4px 0 0;
+        background: none;
+        color: var(--color-muted);
+        font-size: 0.85rem;
+        font-weight: 600;
+        transition: border-color var(--dur) var(--ease);
+      }
+      .steps .done {
+        border-color: var(--color-accent);
+      }
+      .steps [aria-selected='true'] {
+        border-color: var(--color-accent-strong);
+        color: var(--color-text);
+      }
+      .step {
+        flex: 1;
+        padding: 12px 0 20px;
+      }
+      /* Equal columns: a choice never changes its size, so nothing moves around it. */
+      .options {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 8px;
+      }
+      .options.three {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .options.three .chip {
+        justify-content: center;
+        text-align: center;
+      }
+      .options .chip {
+        justify-content: flex-start;
+        border-radius: var(--radius-small);
+        min-height: 48px;
+        padding: 6px 12px;
+        text-align: left;
+        white-space: normal;
+        line-height: 1.2;
+      }
+      .options .dots {
+        margin-left: auto;
       }
       h2 {
         margin-bottom: 4px;
@@ -45,7 +96,7 @@ export class SetupView extends ViajarElement {
         margin-bottom: 12px;
       }
       h2 + .fields,
-      h2 + .chips {
+      h2 + .options {
         margin-top: 12px;
       }
       .fields {
@@ -112,7 +163,7 @@ export class SetupView extends ViajarElement {
         position: sticky;
         bottom: 0;
         display: grid;
-        gap: 4px;
+        gap: 6px;
         margin: 0 -16px;
         padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
         border-top: 1px solid var(--color-line);
@@ -126,16 +177,13 @@ export class SetupView extends ViajarElement {
     `,
   ];
 
-  override willUpdate(changed: Map<string, unknown>) {
-    if (changed.has('query')) this.draft = this.query;
-  }
-
   #set(change: Partial<TripQuery>) {
-    this.draft = { ...this.draft, ...change };
+    const detail: TripQuery = { ...this.query, ...change };
+    this.dispatchEvent(new CustomEvent<TripQuery>('query-change', { detail }));
   }
 
   override render() {
-    const { draft } = this;
+    const { query: draft } = this;
     const total = nightsBetween(draft.start, draft.end);
     const problem =
       !draft.start || !draft.end || total < 1
@@ -146,39 +194,71 @@ export class SetupView extends ViajarElement {
         : total > 60
           ? t({ es: 'Hasta 60 noches por viaje.', en: 'Up to 60 nights per trip.' })
           : null;
+    const steps = [
+      { name: t({ es: 'Cuándo', en: 'When' }), body: () => this.#when(problem ? null : total) },
+      { name: t({ es: 'Dónde', en: 'Where' }), body: () => this.#where() },
+      { name: t({ es: 'Gustos', en: 'Tastes' }), body: () => this.#tastes() },
+      { name: t({ es: 'Manejo', en: 'Driving' }), body: () => this.#driving() },
+    ];
+    const last = this.step === steps.length - 1;
+    const propose = () => this.ctx.propose(draft, this.edit);
     return html`
-      ${this.#when(problem ? null : total)} ${this.#where()} ${this.#tastes()} ${this.#driving()}
+      <div class="steps" role="tablist">
+        ${steps.map(
+          ({ name }, i) =>
+            html`<button
+              role="tab"
+              aria-selected=${i === this.step}
+              class=${i < this.step ? 'done' : ''}
+              @click=${() => (this.step = i)}
+            >
+              ${name}
+            </button>`,
+        )}
+      </div>
+      <div class="step">${steps[this.step]!.body()}</div>
       <footer>
         ${problem ? html`<p class="error" role="alert">${problem}</p>` : nothing}
-        <button
-          class="button primary wide"
-          ?disabled=${problem !== null}
-          @click=${() => this.ctx.propose(draft, this.edit)}
-        >
-          ${icon('spark')}${
+        <div class="row">
+          ${
             this.edit
-              ? t({ es: 'Buscar propuestas nuevas', en: 'Find new plans' })
-              : t({ es: 'Ver propuestas', en: 'See plans' })
+              ? html`<button
+                  class="button grow"
+                  ?disabled=${problem !== null}
+                  @click=${() => this.dispatchEvent(new Event('keep-plan'))}
+                >
+                  ${t({ es: 'Guardar', en: 'Save' })}
+                </button>`
+              : last
+                ? nothing
+                : html`<button class="button grow" ?disabled=${problem !== null} @click=${propose}>
+                    ${t({ es: 'Ver propuestas', en: 'See plans' })}
+                  </button>`
           }
-        </button>
-        ${
-          this.edit
-            ? html`<button
-                class="button quiet wide"
-                ?disabled=${problem !== null}
-                @click=${() =>
-                  this.dispatchEvent(new CustomEvent<TripQuery>('keep-plan', { detail: draft }))}
-              >
-                ${t({ es: 'Guardar y mantener mis paradas', en: 'Save and keep my stops' })}
-              </button>`
-            : nothing
-        }
+          ${
+            this.edit || last
+              ? html`<button
+                  class="button primary grow"
+                  ?disabled=${problem !== null}
+                  @click=${propose}
+                >
+                  ${icon('spark')}${
+                    this.edit
+                      ? t({ es: 'Nuevas propuestas', en: 'New plans' })
+                      : t({ es: 'Ver propuestas', en: 'See plans' })
+                  }
+                </button>`
+              : html`<button class="button primary grow" @click=${() => this.step++}>
+                  ${t({ es: 'Siguiente', en: 'Next' })}${icon('next')}
+                </button>`
+          }
+        </div>
       </footer>
     `;
   }
 
   #when(total: number | null) {
-    const { draft, ctx } = this;
+    const { query: draft, ctx } = this;
     const towns = [...ctx.world.places.values()]
       .filter((p) => sleepable(p) && (p.tags.includes('city') || p.id === draft.origin))
       .sort((x, y) => t(x.name).localeCompare(t(y.name)));
@@ -227,11 +307,22 @@ export class SetupView extends ViajarElement {
           </select></label
         >
       </div>
+      ${
+        this.edit
+          ? nothing
+          : html`<button
+              class="button quiet"
+              style="margin:12px 0 0 -10px"
+              @click=${() => this.dispatchEvent(new Event('start-over'))}
+            >
+              ${icon('undo', 18)}${t({ es: 'Empezar de cero', en: 'Start afresh' })}
+            </button>`
+      }
     </section>`;
   }
 
   #where() {
-    const { regions } = this.draft;
+    const { regions } = this.query;
     const toggle = (region: Region) =>
       this.#set({
         regions: regions.includes(region)
@@ -243,7 +334,7 @@ export class SetupView extends ViajarElement {
       <p class="muted small">
         ${t({ es: 'Una zona, varias, o dejalo abierto.', en: 'One area, several, or leave it open.' })}
       </p>
-      <div class="chips">
+      <div class="options">
         <button
           class="chip"
           aria-pressed=${!regions.length}
@@ -266,7 +357,7 @@ export class SetupView extends ViajarElement {
   }
 
   #tastes() {
-    const { interests, pace } = this.draft;
+    const { interests, pace } = this.query;
     const words = [
       t({ es: 'no importa', en: 'doesn’t matter' }),
       t({ es: 'me gusta', en: 'I like it' }),
@@ -285,7 +376,7 @@ export class SetupView extends ViajarElement {
           en: 'Tap again to make it matter more.',
         })}
       </p>
-      <div class="chips">
+      <div class="options">
         ${INTERESTS.map((interest) => {
           const weight = interests[interest] ?? 0;
           const { icon: name, ...text } = INTEREST_TEXT[interest];
@@ -318,7 +409,7 @@ export class SetupView extends ViajarElement {
     value: TripQuery[K],
     options: [TripQuery[K], { es: string; en: string }][],
   ) {
-    return html`<div class="chips" role="radiogroup">
+    return html`<div class="options three" role="radiogroup">
       ${options.map(
         ([id, text]) =>
           html`<button
@@ -334,7 +425,7 @@ export class SetupView extends ViajarElement {
   }
 
   #driving() {
-    const { draft } = this;
+    const { query: draft } = this;
     const auto = suggestedBases(draft);
     return html`<section>
       <h2>${t({ es: '¿Cuánto querés manejar?', en: 'How much do you want to drive?' })}</h2>
@@ -358,7 +449,7 @@ export class SetupView extends ViajarElement {
         <p>${t({ es: 'Ripio', en: 'Gravel roads' })}</p>
         ${this.#choice('gravel', draft.gravel, [
           ['avoid', { es: 'Evitarlo', en: 'Avoid them' }],
-          ['some', { es: 'Un poco, si vale la pena', en: 'Some, if it’s worth it' }],
+          ['some', { es: 'Un poco', en: 'Some' }],
           ['any', { es: 'Sin problema', en: 'No problem' }],
         ])}
       </div>

@@ -135,9 +135,11 @@ export class PlacesView extends ViajarElement {
 
   #found(): Place[] {
     const { ctx } = this;
-    const { query, loved } = ctx.trip!;
+    const { query, loved } = ctx;
     const month = tripMonth(query);
-    const regions = this.region === null ? query.regions : this.region ? [this.region] : [];
+    // Exploring starts from the whole country; a trip, from its own regions.
+    const own = ctx.trip ? query.regions : [];
+    const regions = this.region === null ? own : this.region ? [this.region] : [];
     const found = [...ctx.world.places.values()].filter(
       (p) =>
         p.role !== 'stopover' &&
@@ -247,7 +249,7 @@ export class PlacesView extends ViajarElement {
   }
 
   #filters() {
-    const { regions } = this.ctx.trip!.query;
+    const regions = this.ctx.trip ? this.ctx.query.regions : [];
     const check = (key: 'paved' | 'calm' | 'lovedOnly', text: string) =>
       html`<button class="chip" aria-pressed=${this[key]} @click=${() => (this[key] = !this[key])}>
         ${text}
@@ -279,7 +281,7 @@ export class PlacesView extends ViajarElement {
           <option value="trip" ?selected=${this.region === null}>
             ${
               regions.length
-                ? t({ es: 'La de tu viaje', en: 'Your trip’s' })
+                ? t({ es: 'La que elegiste', en: 'The one you chose' })
                 : t({ es: 'Todo el país', en: 'The whole country' })
             }
           </option>
@@ -306,10 +308,9 @@ export class PlacesView extends ViajarElement {
 
   #place(p: Place) {
     const { ctx } = this;
-    const trip = ctx.trip!;
-    const loved = trip.loved.includes(p.id);
-    const used = usedIn(trip.plan).has(p.id);
-    const crowd = t(CROWD_TEXT[p.crowd[tripMonth(trip.query)]!]).toLowerCase();
+    const loved = ctx.loved.includes(p.id);
+    const used = ctx.trip ? usedIn(ctx.trip.plan).has(p.id) : false;
+    const crowd = t(CROWD_TEXT[p.crowd[tripMonth(ctx.query)]!]).toLowerCase();
     return html`<li>
       <button class="open" @click=${() => ctx.showPlace(p.id)}>
         ${thumb(ctx, p.id)}
@@ -318,7 +319,7 @@ export class PlacesView extends ViajarElement {
           ${used ? html`<span class="badge">${t({ es: 'En tu viaje', en: 'In your trip' })}</span>` : nothing}
           ${draftBadge(p.draft)}<br />
           <span class="small muted">${PROVINCES[p.province].name} · ${crowd}</span><br />
-          <span class="small">${why(fitOf(p, trip.query))}</span>
+          <span class="small">${why(fitOf(p, ctx.query))}</span>
         </span>
       </button>
       <button
