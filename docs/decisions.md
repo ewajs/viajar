@@ -49,6 +49,35 @@ ours and always shown as an estimate.
 Shown as Argentine territory and labelled in Spanish, as Argentine cartography does. The online
 street detail comes from OpenStreetMap and may label them its own way.
 
+## 0010. Our own base map, with OpenFreeMap as an extra (2026-12-24)
+
+The map is MapLibre drawing files we build and commit (`public/terrain/`, about 6.3 MB):
+elevation from the open Terrarium tiles as lossless WebP, and shapes from Natural Earth.
+Relief is tinted and shaded in the browser, so light and dark are one set of files. Streets
+and towns come from OpenFreeMap from zoom 7, only when there's signal, and nothing waits for
+them. Discarded: a hosted style (nothing offline, their look), raster tiles of someone else's
+map (the same, and heavier), PMTiles of the whole country's streets (hundreds of MB).
+
+Elevation is rounded to metres with the sea flattened, which is what makes it small. Beyond
+the detailed box around Argentina there is a coarse, wide tier, so a desktop window has
+relief to its edges. Terrain addresses carry a version (`TERRAIN_VERSION`), since browsers
+keep them forever.
+
+## 0011. What the map shows of the world (2026-12-24)
+
+Names on the base map are in Spanish in both languages, as printed here: they are proper
+names, and the map's contract carries no language. The Malvinas, Georgias del Sur and
+Sandwich del Sur are drawn as Argentine territory (0007). The map ends at 60° S, where the
+Antarctic Treaty begins: Antarctica is out of scope for a road trip, so it isn't drawn.
+
+## 0012. Markers are HTML; the map is told where they are (2026-12-24)
+
+Markers, line labels and base names are HTML over the canvas: real buttons, styled with the
+tokens, laid out by one pure function (`src/core/layout.ts`). Discarded: drawing them in
+MapLibre, which needs sprites and has no buttons. Two costs, both paid: the page is slow at
+moving hundreds of elements, so between layouts the layer moves as one; and MapLibre can't
+see HTML, so invisible stand-ins keep the online detail's names from under the markers.
+
 ## 0020. Photos are named after their content (2026-12-24)
 
 A photo is `public/photos/<place>-<n>-<hash>.webp`, where the hash comes from the original's
