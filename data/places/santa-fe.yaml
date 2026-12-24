@@ -1,7 +1,7 @@
 - id: rosario
   name:
-    es: 'Rosario'
-    en: 'Rosario'
+    es: Rosario
+    en: Rosario
   role: stay
   pos: [-32.9468, -60.6393]
   tags: [city, water, culture, beach]
@@ -9,43 +9,37 @@
   appeal: { relax: 3, culture: 4, water: 3, beach: 2 }
   crowd: [3, 3, 2, 3, 2, 2, 3, 2, 2, 3, 3, 2]
   access: paved
-  car: no
+  car: 'no'
   about:
     es: 'La tercera ciudad del país, volcada al Paraná: una seguidilla de parques sobre la barranca va del Monumento a la Bandera hasta el balneario La Florida. Buena para dos días de caminar, comer y mirar pasar los barcos.'
     en: 'The country’s third city, turned towards the Paraná: a string of parks along the bluff runs from the Flag Memorial to La Florida beach. Good for two days of walking, eating and watching the ships go by.'
   todo:
     es:
-      - 'Subir al mirador de la torre del Monumento a la Bandera, de 70 m'
-      - 'Caminar la costanera por el Parque de España y sus escalinatas'
-      - 'Ir al Parque de la Independencia y al museo Castagnino'
-      - 'Pasar una tarde de verano en La Florida'
+      - Ver el Monumento a la Bandera y su torre de 70 m
+      - Caminar los parques de la barranca, como el de España y sus escalinatas
+      - Ir al Parque de la Independencia y al museo Castagnino
+      - Pasar una tarde de verano en el balneario La Florida
     en:
-      - 'Go up the lookout of the Flag Memorial’s 70 m tower'
-      - 'Walk the riverfront through Parque de España and its stairways'
-      - 'Visit Parque de la Independencia and the Castagnino art museum'
-      - 'Spend a summer afternoon at La Florida'
+      - See the Flag Memorial and its 70 m tower
+      - Walk the bluff parks, such as Parque de España and its stairways
+      - Visit Parque de la Independencia and the Castagnino museum
+      - Spend a summer afternoon at La Florida beach
   tip:
     es: 'Queda a 291 km de Buenos Aires y a 404 de Córdoba: sirve como parada de ruta, pero rinde más quedándose una noche extra.'
     en: 'It is 291 km from Buenos Aires and 404 from Córdoba: it works as a stop on the road, but pays off with an extra night.'
   photos:
-    - 'Monumento Nacional a la Bandera - vista panorámica.jpg'
-    - 'Rosario de noche.jpg'
-  wikipedia: 'Rosario (Argentina)'
+    - Monumento Nacional a la Bandera - vista panorámica.jpg
+    - Rosario de noche.jpg
+  wikipedia: Rosario (Argentina)
   sources:
-    - {
-        title: 'Wikipedia: Rosario (Argentina)',
-        url: 'https://es.wikipedia.org/wiki/Rosario_(Argentina)',
-      }
-    - {
-        title: 'Wikipedia: Monumento histórico nacional a la Bandera',
-        url: 'https://es.wikipedia.org/wiki/Monumento_hist%C3%B3rico_nacional_a_la_Bandera',
-      }
-  draft: true
-
+    - title: 'Wikipedia: Rosario (Argentina)'
+      url: https://es.wikipedia.org/wiki/Rosario_(Argentina)
+    - title: 'Wikipedia: Monumento histórico nacional a la Bandera'
+      url: https://es.wikipedia.org/wiki/Monumento_hist%C3%B3rico_nacional_a_la_Bandera
 - id: santa-fe
   name:
-    es: 'Santa Fe'
-    en: 'Santa Fe'
+    es: Santa Fe
+    en: Santa Fe
   role: stay
   pos: [-31.6187, -60.702]
   tags: [city, water, culture]
@@ -53,37 +47,31 @@
   appeal: { relax: 2, culture: 3, water: 3 }
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
-  car: no
+  car: 'no'
   about:
-    es: 'La capital de la provincia, entre la laguna Setúbal y el río Salado, donde se firmó la Constitución de 1853. Tiene 12 km de costanera sobre la laguna, con el Puente Colgante como postal, y un casco histórico alrededor de la plaza 25 de Mayo.'
-    en: 'The provincial capital, between the Setúbal lagoon and the Salado river, where the 1853 Constitution was signed. It has 12 km of promenade along the lagoon, with the Suspension Bridge as its postcard, and a historic core around Plaza 25 de Mayo.'
+    es: Capital de la provincia, donde se redactó la Constitución de 1853, sobre la laguna Setúbal. Tiene una costanera de unos 12 km sobre la laguna, con el Puente Colgante, y un centro histórico con la Casa de Gobierno y la catedral.
+    en: The provincial capital, where the 1853 Constitution was drafted, on the Setúbal lagoon. It has a promenade of about 12 km along the lagoon, with the Suspension Bridge, and a historic centre with Government House and the cathedral.
   todo:
     es:
-      - 'Caminar la costanera hasta el Puente Colgante'
-      - 'Recorrer la plaza 25 de Mayo, la Casa de Gobierno y la catedral'
-      - 'Cruzar a Paraná por el túnel bajo el río'
+      - Caminar la costanera hasta el Puente Colgante
+      - Ver la Casa de Gobierno y la catedral
+      - Cruzar a Paraná por el túnel bajo el río
     en:
-      - 'Walk the promenade to the Suspension Bridge'
-      - 'See Plaza 25 de Mayo, Government House and the cathedral'
-      - 'Cross to Paraná through the tunnel under the river'
+      - Walk the promenade to the Suspension Bridge
+      - See Government House and the cathedral
+      - Cross to Paraná through the tunnel under the river
   photos:
-    - 'Vista de la ciudad de Santa Fe desde el río - 2.jpg'
-  wikipedia: 'Santa Fe (Argentina)'
+    - Vista de la ciudad de Santa Fe desde el río - 2.jpg
+  wikipedia: Santa Fe (Argentina)
   sources:
-    - {
-        title: 'Wikipedia: Santa Fe (Argentina)',
-        url: 'https://es.wikipedia.org/wiki/Santa_Fe_(Argentina)',
-      }
-    - {
-        title: 'Wikipedia: Paraná (Argentina)',
-        url: 'https://es.wikipedia.org/wiki/Paran%C3%A1_(Argentina)',
-      }
-  draft: true
-
+    - title: 'Wikipedia: Santa Fe (Argentina)'
+      url: https://es.wikipedia.org/wiki/Santa_Fe_(Argentina)
+    - title: 'Wikipedia: Paraná (Argentina)'
+      url: https://es.wikipedia.org/wiki/Paran%C3%A1_(Argentina)
 - id: cayasta
   name:
-    es: 'Cayastá (Santa Fe la Vieja)'
-    en: 'Cayastá (Old Santa Fe)'
+    es: Cayastá (Santa Fe la Vieja)
+    en: Cayastá (Old Santa Fe)
   role: visit
   pos: [-31.2092, -60.1608]
   tags: [culture, water]
@@ -92,67 +80,62 @@
   crowd: [1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
   access: paved
   car: needed
-  openDays: [0, 2, 3, 4, 5, 6]
   about:
-    es: 'Las ruinas de la primera Santa Fe, la que Garay fundó en 1573 y que se mudó un siglo después. Las excavaron desde 1949: se ven las plantas de las iglesias y las tumbas de los primeros vecinos, Hernandarias entre ellos, al borde de la barranca del río.'
-    en: 'The ruins of the first Santa Fe, founded by Garay in 1573 and moved a century later. Dug up from 1949 on: you see the footprints of the churches and the graves of the first settlers, Hernandarias among them, at the edge of the river bluff.'
+    es: 'Ruinas de la primera Santa Fe, fundada por Garay en 1573 y mudada de sitio después. Se excavan desde 1949: se ven iglesias y tumbas, entre ellas las del gobernador Hernandarias y su esposa.'
+    en: 'Ruins of the first Santa Fe, founded by Garay in 1573 and later moved. Excavated since 1949: you see churches and graves, including those of governor Hernandarias and his wife.'
   todo:
     es:
-      - 'Empezar por el museo de sitio'
-      - 'Ver las tumbas bajo la iglesia de San Francisco'
-      - 'Entrar a la casa ambientada del siglo XVII'
+      - Visitar el museo de sitio
+      - Ver las tumbas de la iglesia de San Francisco
+      - Recorrer los restos de las iglesias de Santo Domingo y La Merced
     en:
-      - 'Start at the site museum'
-      - 'See the graves under the church of San Francisco'
-      - 'Step into the furnished 17th-century house'
+      - Visit the site museum
+      - See the graves in the church of San Francisco
+      - Walk the remains of the Santo Domingo and La Merced churches
   tip:
-    es: 'Son 82 km desde Santa Fe por la RP 1; el parque está 1,5 km antes del pueblo.'
-    en: 'It is 82 km from Santa Fe on RP 1; the park is 1.5 km before the village.'
-  notes:
-    - es: 'Abre de martes a domingo y corta al mediodía; el horario cambia según la temporada. Confirmá por teléfono antes de ir: (03405) 493056.'
-      en: 'Open Tuesday to Sunday with a midday break; hours change with the season. Confirm by phone before you go: (03405) 493056.'
-      checked: '2026-12-24'
-      url: https://www.notife.com/nuevos-horarios-en-museo-etnografico-y-parque-arqueologico-en-cayasta
+    es: 'Queda a unos 80 km de Santa Fe por la RP 1, y las ruinas están 1,5 km antes del pueblo. Los horarios cambian según la temporada: confirmalos antes de ir.'
+    en: 'It is about 80 km from Santa Fe on RP 1, and the ruins are 1.5 km before the village. Hours change with the season: confirm them before you go.'
   photos:
-    - 'Sepulcros de la Iglesia de San Francisco - Santa Fe la Vieja; Cayastá; Santa Fe.jpg'
-  wikipedia: 'Cayastá'
+    - Sepulcros de la Iglesia de San Francisco - Santa Fe la Vieja; Cayastá; Santa Fe.jpg
+  wikipedia: Cayastá
   sources:
-    - { title: 'Wikipedia: Cayastá', url: 'https://es.wikipedia.org/wiki/Cayast%C3%A1' }
-    - {
-        title: 'Horarios del Parque Arqueológico (Notife)',
-        url: 'https://www.notife.com/nuevos-horarios-en-museo-etnografico-y-parque-arqueologico-en-cayasta',
-      }
-  draft: true
-
+    - title: 'Wikipedia: Cayastá'
+      url: https://es.wikipedia.org/wiki/Cayast%C3%A1
+    - title: Parque Arqueológico, ubicación en RP 1 km 78 (Notife, 2013)
+      url: https://www.notife.com/nuevos-horarios-en-museo-etnografico-y-parque-arqueologico-en-cayasta
 - id: reconquista
-  name: { es: Reconquista, en: Reconquista }
+  name:
+    es: Reconquista
+    en: Reconquista
   role: stopover
   pos: [-29.1444, -59.6438]
   tags: [city]
   appeal: {}
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
-  car: no
+  car: 'no'
   draft: true
-
 - id: rafaela
-  name: { es: Rafaela, en: Rafaela }
+  name:
+    es: Rafaela
+    en: Rafaela
   role: stopover
   pos: [-31.2527, -61.4917]
   tags: [city]
   appeal: {}
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
-  car: no
+  car: 'no'
   draft: true
-
 - id: ceres
-  name: { es: Ceres, en: Ceres }
+  name:
+    es: Ceres
+    en: Ceres
   role: stopover
   pos: [-29.8819, -61.9452]
   tags: [town]
   appeal: {}
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
-  car: no
+  car: 'no'
   draft: true

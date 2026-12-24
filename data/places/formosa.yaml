@@ -11,19 +11,19 @@
   access: paved
   car: no
   about:
-    es: 'Capital tranquila sobre una barranca del río Paraguay, con Alberdi (Paraguay) en la otra orilla. La vida pasa por la costanera, sobre todo en las noches de verano, y es el punto de partida hacia el Pilcomayo y la RN 81.'
-    en: 'A quiet capital on a bluff above the Paraguay river, with Alberdi (Paraguay) on the far bank. Life happens on the riverfront, above all on summer nights, and it is the starting point for the Pilcomayo and RN 81.'
+    es: 'Capital provincial sobre una barranca del río Paraguay, frente al pueblo paraguayo de Alberdi. Tiene una costanera donde sale la gente a caminar a la tarde, y de acá parte la RN 81 hacia Las Lomitas y Salta.'
+    en: 'Provincial capital on a bluff above the Paraguay river, facing the Paraguayan town of Alberdi. It has a riverfront where people stroll in the evening, and RN 81 starts here toward Las Lomitas and Salta.'
   todo:
     es:
       - 'Caminar la costanera hasta el mirador'
-      - 'Cruzar en lancha a Alberdi'
-      - 'Descansar en la plaza San Martín, de cuatro hectáreas'
-      - 'Ir a la reserva Laguna Oca'
+      - 'Cruzar en lancha a Alberdi desde el puerto'
+      - 'Sentarte en la plaza San Martín, de unas cuatro hectáreas'
+      - 'Ir a la laguna Oca, reserva de biósfera dentro de la ciudad'
     en:
       - 'Walk the riverfront to the lookout'
-      - 'Cross to Alberdi by boat'
-      - 'Rest in the four-hectare Plaza San Martín'
-      - 'Head to the Laguna Oca reserve'
+      - 'Cross to Alberdi by boat from the port'
+      - 'Sit in Plaza San Martín, about four hectares'
+      - 'Head to Laguna Oca, a biosphere reserve inside the city'
   photos:
     - 'Vista Costanera - panoramio.jpg'
   wikipedia: 'Formosa (ciudad)'
@@ -32,7 +32,6 @@
         title: 'Wikipedia: Formosa (ciudad)',
         url: 'https://es.wikipedia.org/wiki/Formosa_(ciudad)',
       }
-  draft: true
 
 - id: parque-nacional-rio-pilcomayo
   name:
@@ -47,25 +46,25 @@
   access: gravel
   car: needed
   about:
-    es: 'Sabanas con palmares, esteros e isletas de monte del Chaco húmedo, pegados a Paraguay. La Laguna Blanca, de 700 hectáreas, se recorre por pasarelas: atardeceres anchos y yacarés asomando entre los camalotes.'
-    en: 'Palm savannas, marshes and islands of woodland in the humid Chaco, right against Paraguay. The 700-hectare Laguna Blanca is explored on boardwalks: wide sunsets and caimans surfacing among the water hyacinths.'
+    es: 'Parque del Chaco húmedo pegado a la frontera con Paraguay, con 332 especies de aves registradas. La laguna Blanca, de 700 hectáreas, se recorre por pasarelas y es conocida por sus atardeceres y sus yacarés.'
+    en: 'A humid Chaco park against the Paraguayan border, with 332 recorded bird species. The 700-hectare Laguna Blanca is crossed on boardwalks and is known for its sunsets and caimans.'
   todo:
     es:
-      - 'Caminar las pasarelas de la Laguna Blanca al atardecer'
-      - 'Remar en la laguna con una embarcación sin motor'
-      - 'Pasar por el portal Estero Poí, a 15 km, y sus senderos'
+      - 'Caminar las pasarelas de la laguna Blanca al atardecer'
+      - 'Remar en la laguna en kayak, canoa o bote sin motor'
+      - 'Pasar por el portal Estero Poí, a unos 15 km, y sus senderos'
       - 'Manejar el camino Lata Cué (16 km) hasta el río Pilcomayo'
     en:
       - 'Walk the Laguna Blanca boardwalks at sunset'
-      - 'Paddle the lagoon in a boat without an engine'
-      - 'Stop by the Estero Poí gateway, 15 km away, and its trails'
-      - 'Drive the Lata Cué track (16 km) to the Pilcomayo river'
+      - 'Paddle the lagoon in a kayak, canoe or rowboat'
+      - 'Stop by the Estero Poí gateway, about 15 km away, and its trails'
+      - 'Drive the Lata Cué road (16 km) to the Pilcomayo river'
   tip:
-    es: 'Son 145 km desde Formosa por la RP 2 y la RN 86; el portal Laguna Blanca está a 10 km de Laguna Naineck. Después de lluvias fuertes preguntá por los accesos: el de Estero Poí puede quedar intransitable.'
-    en: 'It is 145 km from Formosa on RP 2 and RN 86; the Laguna Blanca gateway is 10 km from Laguna Naineck. After heavy rain ask about the access roads: the one to Estero Poí can become impassable.'
+    es: 'Son 145 km desde Formosa por la RP 2 y la RN 86 hasta el portal Laguna Blanca, que queda a 10 km de Laguna Naineck. Después de lluvias fuertes el acceso a Estero Poí puede quedar intransitable.'
+    en: 'It is 145 km from Formosa on RP 2 and RN 86 to the Laguna Blanca gateway, 10 km from Laguna Naineck. After heavy rain the Estero Poí access can become impassable.'
   notes:
-    - es: 'Se visita de 8 a 18 del 1 de mayo al 21 de septiembre y de 7 a 19 el resto del año. Hay áreas de acampe con sanitarios en los dos portales.'
-      en: 'Visiting hours are 8 to 18 from 1 May to 21 September and 7 to 19 the rest of the year. Both gateways have campsites with toilets.'
+    - es: 'Se visita de 8 a 18 del 1 de mayo al 21 de septiembre y de 7 a 19 el resto del año. Con lluvia y hasta 72 horas después se cierra el acceso de vehículos. Hay áreas de acampe con sanitarios en los dos portales.'
+      en: 'Visiting hours are 8 to 18 from 1 May to 21 September and 7 to 19 the rest of the year. Vehicle access is closed during rain and for up to 72 hours afterwards. Both gateways have campsites with toilets.'
       checked: '2026-12-24'
       url: https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-rio-pilcomayo/horarios-como-llegar
   photos:
@@ -80,7 +79,6 @@
         title: 'Actividades (Parques Nacionales)',
         url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-rio-pilcomayo/actividades',
       }
-  draft: true
 
 - id: las-lomitas
   name:
@@ -95,18 +93,18 @@
   access: paved
   car: needed
   about:
-    es: 'Pueblo sobre la RN 81, a 297 km de Formosa, que carga con el título de más caluroso del país. Importa por lo que tiene 45 km al norte: es la base para ver el Bañado La Estrella al amanecer o al atardecer.'
-    en: 'A town on RN 81, 297 km from Formosa, that carries the title of hottest in the country. It matters for what lies 45 km north: it is the base for seeing Bañado La Estrella at dawn or dusk.'
+    es: 'Pueblo sobre la RN 81, a 297 km de Formosa, que se presenta como el más caluroso del país. Sirve de base para el Bañado La Estrella, unos 45 km al norte por la RP 28.'
+    en: 'A town on RN 81, 297 km from Formosa, that bills itself as the hottest in the country. It is the base for Bañado La Estrella, about 45 km north on RP 28.'
   todo:
     es:
       - 'Ir al Bañado La Estrella por la RP 28'
-      - 'Preguntar en el pueblo por las salidas a Fortín La Soledad'
+      - 'Averiguar en el pueblo por las salidas a Fortín La Soledad'
     en:
       - 'Drive to Bañado La Estrella on RP 28'
-      - 'Ask in town about outings to Fortín La Soledad'
+      - 'Ask in town about trips to Fortín La Soledad'
   tip:
-    es: 'Vení entre mayo y septiembre. El récord del pueblo es de 46 °C, un 8 de noviembre.'
-    en: 'Come between May and September. The town’s record is 46 °C, on an 8 November.'
+    es: 'Evitá el verano: el récord del pueblo es de 46 °C, el 8 de noviembre de 2023. De mayo a septiembre el calor afloja.'
+    en: 'Avoid the summer: the town’s record is 46 °C, on 8 November 2023. From May to September the heat eases.'
   photos:
     - 'Acceso a Las Lomitas por la Ruta Nacional 81.jpg'
   wikipedia: 'Las Lomitas'
@@ -116,7 +114,6 @@
         title: 'Bañado La Estrella: cómo llegar y cuándo ir (Meteored)',
         url: 'https://www.meteored.com.ar/noticias/ocio/banado-la-estrella-una-de-las-7-maravillas-naturales-de-argentina-cuya-existencia-y-ubicacion-pocos-conocen.html',
       }
-  draft: true
 
 - id: banado-la-estrella
   name:
@@ -131,8 +128,8 @@
   access: paved
   car: needed
   about:
-    es: 'Un humedal de unas 400.000 hectáreas que arman los desbordes del Pilcomayo, el segundo del país después del Iberá. Su marca son los champales: árboles muertos que salen del agua cubiertos de enredaderas, con jabirúes posados arriba.'
-    en: 'A wetland of some 400,000 hectares built by the overflowing Pilcomayo, the country’s second after Iberá. Its signature is the champales: dead trees rising from the water draped in creepers, with jabiru storks perched on top.'
+    es: 'Humedal de hasta 400.000 hectáreas que se llena con las lluvias y los desbordes del Pilcomayo. Su imagen son los champales, árboles secos que salen del agua cubiertos de enredaderas, y los jabirúes que se posan en ellos.'
+    en: 'A wetland of up to 400,000 hectares fed by rain and the overflow of the Pilcomayo. Its image is the champales, dead trees rising from the water draped in creepers, and the jabiru storks that perch on them.'
   todo:
     es:
       - 'Parar en El Vertedero, donde la RP 28 cruza el bañado por un viaducto de unos 900 m'
@@ -143,8 +140,8 @@
       - 'Watch birds and caimans from the road, early or at sunset'
       - 'Go out by boat with guides from Fortín La Soledad, if you have another day'
   tip:
-    es: 'Lo mejor es de mayo a septiembre: baja el agua, la fauna se junta y el calor afloja. A Fortín La Soledad se llega por unos 70 km de tierra que se complican con lluvia.'
-    en: 'It is best from May to September: the water drops, wildlife gathers and the heat eases. Fortín La Soledad is reached along some 70 km of dirt that gets tricky after rain.'
+    es: 'Lo mejor es de mayo a septiembre, cuando baja el agua y se ve más fauna. A Fortín La Soledad se llega por unos 70 km de tierra y ripio por la RP 32, que se complican con lluvia.'
+    en: 'It is best from May to September, when the water drops and more wildlife shows. Fortín La Soledad is reached along some 70 km of dirt and gravel on RP 32, which get tricky after rain.'
   photos:
     - 'Jabirus.JPG'
   wikipedia: 'Bañado La Estrella'
@@ -157,8 +154,6 @@
         title: 'Wikipedia: Bañado La Estrella',
         url: 'https://es.wikipedia.org/wiki/Ba%C3%B1ado_La_Estrella',
       }
-    - { title: 'Wikipedia: Las Lomitas', url: 'https://es.wikipedia.org/wiki/Las_Lomitas' }
-  draft: true
 
 - id: ingeniero-juarez
   name: { es: Ingeniero Juárez, en: Ingeniero Juárez }
@@ -169,4 +164,3 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
-  draft: true
