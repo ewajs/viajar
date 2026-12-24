@@ -40,6 +40,9 @@ const port = Number(process.env.E2E_PORT ?? 4183);
 export default defineConfig({
   testDir: 'tests/e2e',
   fullyParallel: true,
+  // The map is drawn without a graphics card here, and several at once take their time.
+  timeout: 90_000,
+  expect: { timeout: 15_000 },
   reporter: 'list',
   use: { baseURL: `http://localhost:${port}/viajar/`, trace: 'off' },
   webServer: {

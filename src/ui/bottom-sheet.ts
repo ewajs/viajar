@@ -48,9 +48,6 @@ export class BottomSheet extends LitElement {
     ::slotted(*) {
       flex: none;
     }
-    :host([size='peek']) slot[name='foot'] {
-      display: none;
-    }
     /* What asks for it fills the sheet, so its footer stays at the bottom. */
     ::slotted(.under) {
       flex: 1 0 auto;
@@ -70,6 +67,9 @@ export class BottomSheet extends LitElement {
       }
       :host([size='peek']) {
         height: 118px;
+      }
+      :host([size='peek'][footed]) {
+        height: 188px;
       }
       :host([size='full']) {
         height: calc(100% - 12px);
@@ -117,7 +117,7 @@ export class BottomSheet extends LitElement {
         <slot name="head"></slot>
       </div>
       <div class="scroll"><slot></slot></div>
-      <slot name="foot"></slot>`;
+      <slot name="foot" @slotchange=${this.#footed}></slot>`;
   }
 
   /** How far down its content is, to come back to it later. */
@@ -141,6 +141,12 @@ export class BottomSheet extends LitElement {
         easing: 'cubic-bezier(0.2, 0.7, 0.2, 1)',
       });
   }
+
+  /** Lowered, the sheet leaves room for its footer. */
+  #footed = (event: Event) => {
+    const { length } = (event.target as HTMLSlotElement).assignedElements();
+    this.toggleAttribute('footed', length > 0);
+  };
 
   #start(event: PointerEvent) {
     if (this.locked || getComputedStyle(this).position !== 'absolute') return;
