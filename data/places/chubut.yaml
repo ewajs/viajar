@@ -91,13 +91,13 @@
   pos: [-42.5719, -64.2825]
   tags: [wildlife, beach, town, water]
   nights: 2
-  appeal: { wildlife: 5, nature: 5, relax: 4 }
+  appeal: { wildlife: 5, nature: 4, relax: 3 }
   crowd: [4, 3, 2, 1, 1, 2, 3, 3, 4, 4, 3, 3]
   access: paved
   car: needed
   about:
-    es: 'El único pueblo dentro de la Península Valdés, en una bahía del golfo Nuevo. De acá salen las lanchas para ver ballenas francas, y dormir en el pueblo te deja la península para vos antes de que lleguen las excursiones.'
-    en: 'The only village inside Península Valdés, in a bay on the Golfo Nuevo. The whale-watching boats leave from here, and sleeping in the village gives you the peninsula to yourself before the day tours arrive.'
+    es: El único pueblo dentro de la Península Valdés, en una bahía del golfo Nuevo. De acá salen los barcos para ver ballenas francas y es el único punto de la península con hoteles, comida, nafta y cajero.
+    en: The only village inside Península Valdés, in a bay on the Golfo Nuevo. The whale-watching boats leave from here, and it is the only place on the peninsula with hotels, food, fuel and a cash machine.
   todo:
     es:
       - 'Embarcarse a ver ballenas (de junio a diciembre)'
@@ -138,8 +138,8 @@
   access: gravel
   car: needed
   about:
-    es: 'La vuelta larga por la costa de mar abierto de la península, Patrimonio Mundial desde 1999: lobos y elefantes marinos en Punta Norte, pingüinos y más elefantes en Caleta Valdés, guanacos en el camino. Entre febrero y mayo las orcas se varan a propósito en Punta Norte para cazar.'
-    en: 'The long loop along the peninsula’s open-sea coast, a World Heritage site since 1999: sea lions and elephant seals at Punta Norte, penguins and more elephant seals at Caleta Valdés, guanacos along the road. Between February and May orcas strand themselves on purpose at Punta Norte to hunt.'
+    es: 'La vuelta larga por la costa de mar abierto de la península, Patrimonio Mundial desde 1999: lobos y elefantes marinos en Punta Norte, pingüinos y orcas en Caleta Valdés, y más elefantes marinos en Punta Cantor. Entre febrero y mayo las orcas varan a propósito en Punta Norte para cazar.'
+    en: 'The long loop along the peninsula’s open-sea coast, a World Heritage site since 1999: sea lions and elephant seals at Punta Norte, penguins and orcas at Caleta Valdés, and more elephant seals at Punta Cantor. Between February and May orcas strand themselves on purpose at Punta Norte to hunt.'
   todo:
     es:
       - 'Empezar por el centro de interpretación del istmo Ameghino'
@@ -150,13 +150,17 @@
       - 'Watch the Punta Norte colony from the walkways'
       - 'Follow the coast down to Caleta Valdés and Punta Cantor'
   tip:
-    es: 'Casi toda la península es de estancias privadas y los caminos son de ripio suelto: andá despacio, no te salgas de la traza y calculá el día entero.'
-    en: 'Almost all of the peninsula is private sheep farms and the roads are loose gravel: drive slowly, stay on the road and allow the whole day.'
+    es: 'El 98% de la península son estancias privadas y la mayoría de los caminos de adentro son de ripio: andá despacio, no te salgas de la traza y calculá el día entero.'
+    en: '98% of the peninsula is private sheep farms and most roads inside are gravel: drive slowly, stay on the road and allow the whole day.'
   notes:
-    - es: 'El puesto de ingreso de El Desempeño atiende las 24 horas y las unidades operativas (Punta Norte, Caleta Valdés) abren de 8 a 20. El folleto oficial de 2025 daba Punta Delgada como cerrada temporalmente.'
-      en: 'The El Desempeño entrance checkpoint is staffed 24 hours and the ranger units (Punta Norte, Caleta Valdés) open 8:00 to 20:00. The official 2025 brochure listed Punta Delgada as temporarily closed.'
-      checked: '2026-12-24'
+    - es: El puesto de ingreso de El Desempeño atiende las 24 horas. El folleto oficial de 2025 daba Punta Delgada como cerrada temporalmente.
+      en: The El Desempeño entrance checkpoint is staffed 24 hours. The official 2025 brochure listed Punta Delgada as temporarily closed.
+      checked: 2026-12-24
       url: https://peninsulavaldes.org.ar/wp-content/uploads/2025/02/Brochure-Peninsula-Valdes.pdf
+    - es: 'La entrada al área protegida se paga y la tarifa cambia de un año a otro: pedí el valor vigente a la administración.'
+      en: 'Entry to the protected area is paid and the fee changes from year to year: ask the administration for the current amount.'
+      checked: 2026-12-24
+      url: https://peninsulavaldes.org.ar
   photos:
     - 'Lobos marinos en Punta Norte por D2000.jpg'
     - 'Caleta Valdés.JPG'
@@ -170,7 +174,6 @@
         title: 'Wikipedia: Península Valdés',
         url: 'https://es.wikipedia.org/wiki/Pen%C3%ADnsula_Vald%C3%A9s',
       }
-  draft: true
 
 - id: punta-tombo
   name:
@@ -185,37 +188,41 @@
   access: gravel
   car: needed
   about:
-    es: 'Una lengua de piedra y arbustos sobre el mar donde cada primavera anidan cientos de miles de pingüinos de Magallanes. Caminás por pasarelas entre las cuevas, con los pingüinos cruzándote el paso camino al agua.'
-    en: 'A tongue of rock and scrub jutting into the sea where hundreds of thousands of Magellanic penguins nest each spring. You walk on boardwalks among the burrows, with penguins crossing your path on their way to the water.'
+    es: Una lengua de piedra y arbustos sobre el mar donde anida, entre septiembre y abril, una de las colonias más grandes de pingüinos de Magallanes. Se recorre por senderos y pasarelas entre las cuevas, con pingüinos cruzando camino al agua.
+    en: A tongue of rock and scrub jutting into the sea where one of the largest Magellanic penguin colonies nests between September and April. You walk trails and boardwalks among the burrows, with penguins crossing on their way to the water.
   todo:
     es:
-      - 'Recorrer las pasarelas hasta el mirador del mar'
-      - 'Buscar pichones en las cuevas (desde noviembre)'
+      - Recorrer los senderos y pasarelas entre las cuevas
+      - Buscar pichones desde mediados de noviembre
+      - Pasar por el centro de interpretación
     en:
-      - 'Follow the boardwalks to the sea lookout'
-      - 'Look for chicks in the burrows (from November)'
+      - Follow the trails and boardwalks among the burrows
+      - Look for chicks from mid-November
+      - Call at the interpretation centre
   tip:
-    es: 'El pingüino siempre tiene paso: frená, dejalo cruzar y no lo toques.'
-    en: 'Penguins always have right of way: stop, let them cross and don’t touch.'
+    es: 'El pingüino siempre tiene paso: frená, dejalo cruzar, mantené dos metros de distancia y no lo toques. El último tramo es de ripio: andá despacio.'
+    en: 'Penguins always have right of way: stop, let them cross, keep two metres away and don’t touch. The last stretch is gravel: drive slowly.'
   notes:
-    - es: 'Los pingüinos llegan en septiembre y se quedan hasta abril. La temporada 2024/2025 abrió el 16 de septiembre, con la reserva abierta todos los días de 8 a 18. Queda a 120 km de Trelew y 188 de Puerto Madryn.'
-      en: 'The penguins arrive in September and stay until April. The 2024/2025 season opened on 16 September, with the reserve open daily 8:00 to 18:00. It is 120 km from Trelew and 188 from Puerto Madryn.'
-      checked: '2026-12-24'
+    - es: Los pingüinos llegan en septiembre y se quedan hasta abril. La temporada 2024/2025 abrió el 16 de septiembre, con la reserva abierta todos los días de 8 a 18. Queda a unos 120 km de Trelew y entre 175 y 190 km de Puerto Madryn, según la fuente.
+      en: The penguins arrive in September and stay until April. The 2024/2025 season opened on 16 September, with the reserve open daily 8:00 to 18:00. It is about 120 km from Trelew and 175 to 190 km from Puerto Madryn, depending on the source.
+      checked: 2026-12-24
       url: https://www.lmneuquen.com/pais/chubut-inaugura-la-temporada-pinguinos-magallanes-punta-tombo-y-dos-bahias-dias-y-precios-n1140570
-    - es: 'En 2017 se contaron unos 150.000 nidos activos; en los mejores momentos de la temporada hay hasta 400.000 pingüinos.'
-      en: 'About 150,000 active nests were counted in 2017; at the season’s peak there are up to 400,000 penguins.'
-      checked: '2026-12-24'
+    - es: En 2017 se contaron unos 150.000 nidos activos y se estima hasta 400.000 pingüinos en total. La entrada se paga y cambia cada temporada.
+      en: About 150,000 active nests were counted in 2017, and up to 400,000 penguins in all are estimated. Entry is paid and changes each season.
+      checked: 2026-12-24
       url: https://es.wikipedia.org/wiki/Punta_Tombo
   photos:
     - 'Pingüinera Punta Tombo.jpg'
   wikipedia: 'Punta Tombo'
   sources:
-    - {
-        title: 'Temporada de pingüinos en Punta Tombo y Dos Bahías (LM Neuquén, 2024)',
-        url: 'https://www.lmneuquen.com/pais/chubut-inaugura-la-temporada-pinguinos-magallanes-punta-tombo-y-dos-bahias-dias-y-precios-n1140570',
-      }
-    - { title: 'Wikipedia: Punta Tombo', url: 'https://es.wikipedia.org/wiki/Punta_Tombo' }
-  draft: true
+    - title: Temporada de pingüinos en Punta Tombo y Dos Bahías (LM Neuquén, 2024)
+      url: https://www.lmneuquen.com/pais/chubut-inaugura-la-temporada-pinguinos-magallanes-punta-tombo-y-dos-bahias-dias-y-precios-n1140570
+    - title: Caminar entre los pingüinos de Punta Tombo (Diario Río Negro, 2023)
+      url: https://www.rionegro.com.ar/?p=3288534
+    - title: Pingüinera de Punta Tombo (Welcome Argentina)
+      url: https://www.welcomeargentina.com/camarones/reserva-provincial-punta-tombo.html
+    - title: 'Wikipedia: Punta Tombo'
+      url: https://es.wikipedia.org/wiki/Punta_Tombo
 
 - id: gaiman
   name:
@@ -326,25 +333,25 @@
   pos: [-44.7985, -65.7104]
   tags: [town, wildlife, beach, water]
   nights: 2
-  appeal: { relax: 5, wildlife: 4, nature: 4, water: 1 }
+  appeal: { relax: 4, wildlife: 4, nature: 3, water: 1 }
   crowd: [2, 3, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2]
   access: paved
   car: needed
   about:
-    es: 'Un pueblo de pescadores apartado de la ruta 3, a mitad de camino entre Rawson y Comodoro Rivadavia. A 28 km está Cabo Dos Bahías, una pingüinera con lobos marinos y guanacos donde casi nunca hay nadie más.'
-    en: 'A fishing village set back from Route 3, halfway between Rawson and Comodoro Rivadavia. Cabo Dos Bahías, 28 km away, is a penguin colony with sea lions and guanacos where there is hardly ever anyone else.'
+    es: Un pueblo de pescadores a 72 km de la ruta 3 por la provincial 30, más o menos a mitad de camino entre Rawson y Comodoro Rivadavia. A 28 km queda Cabo Dos Bahías, con pingüinos, lobos marinos y guanacos.
+    en: A fishing village 72 km off Route 3 along Provincial Route 30, roughly halfway between Rawson and Comodoro Rivadavia. Cabo Dos Bahías, 28 km away, has penguins, sea lions and guanacos.
   todo:
     es:
-      - 'Ir a la pingüinera de Cabo Dos Bahías (de septiembre a abril)'
-      - 'Caminar la costa del pueblo'
-      - 'Comer pescado del día'
+      - Ir a la pingüinera de Cabo Dos Bahías (de septiembre a abril)
+      - Visitar la Casa Rabal y el museo de la Familia Perón
+      - Salir en lancha hacia las islas Blancas a ver toninas
     en:
-      - 'Visit the penguin colony at Cabo Dos Bahías (September to April)'
-      - 'Walk the village shore'
-      - 'Eat the catch of the day'
+      - Visit the penguin colony at Cabo Dos Bahías (September to April)
+      - See the Casa Rabal and the Perón Family museum
+      - Take a boat towards the Islas Blancas to see dolphins
   tip:
-    es: 'En febrero se hace la Fiesta Nacional del Salmón y el pueblo se llena de pescadores: esos días, reservá.'
-    en: 'The National Salmon Festival is held in February and the village fills with anglers: book for those days.'
+    es: 'La nafta más cercana está en Garayalde, a 83 km por la ruta 3: cargá antes de meterte. En febrero se hace la Fiesta Nacional del Salmón: esos días, reservá.'
+    en: 'The nearest fuel is at Garayalde, 83 km along Route 3: fill up before turning in. The National Salmon Festival is held in February: book for those days.'
   notes:
     - es: 'La temporada 2024/2025 de Cabo Dos Bahías abrió el 21 de septiembre, con la reserva abierta todos los días de 8 a 18.'
       en: 'The 2024/2025 season at Cabo Dos Bahías opened on 21 September, with the reserve open daily 8:00 to 18:00.'
@@ -354,18 +361,14 @@
     - 'Panoramica de camarones.JPG'
   wikipedia: 'Camarones (Argentina)'
   sources:
-    - {
-        title: 'Wikipedia: Camarones (Argentina)',
-        url: 'https://es.wikipedia.org/wiki/Camarones_(Argentina)',
-      }
-    - {
-        title: 'Wikipedia: Cabo Dos Bahías',
-        url: 'https://es.wikipedia.org/wiki/Cabo_Dos_Bah%C3%ADas',
-      }
-    - {
-        title: 'Temporada de pingüinos en Punta Tombo y Dos Bahías (LM Neuquén, 2024)',
-        url: 'https://www.lmneuquen.com/pais/chubut-inaugura-la-temporada-pinguinos-magallanes-punta-tombo-y-dos-bahias-dias-y-precios-n1140570',
-      }
+    - title: 'Wikipedia: Camarones (Argentina)'
+      url: https://es.wikipedia.org/wiki/Camarones_(Argentina)
+    - title: 'Wikipedia: Cabo Dos Bahías'
+      url: https://es.wikipedia.org/wiki/Cabo_Dos_Bah%C3%ADas
+    - title: Temporada de pingüinos en Punta Tombo y Dos Bahías (LM Neuquén, 2024)
+      url: https://www.lmneuquen.com/pais/chubut-inaugura-la-temporada-pinguinos-magallanes-punta-tombo-y-dos-bahias-dias-y-precios-n1140570
+    - title: Cabo Dos Bahías y Camarones (Diario Río Negro)
+      url: https://www.rionegro.com.ar/voy-turismo/maravillas-de-la-patagonia-cabo-dos-bahias-y-camarones-pueblos-pesqueros-para-descubrir-en-chubut-3747128/
   draft: true
 
 - id: bahia-bustamante
@@ -546,22 +549,22 @@
   pos: [-42.8938, -71.6179]
   tags: [forest, water, mountain, trek]
   hours: 7
-  appeal: { nature: 5, trek: 1, water: 4, relax: 4 }
+  appeal: { nature: 5, trek: 1, water: 4, relax: 3 }
   crowd: [4, 3, 2, 1, 1, 1, 2, 1, 1, 1, 2, 2]
   access: paved
   car: needed
   about:
-    es: 'Un parque de lagos encadenados, ríos verdes y bosque húmedo, Patrimonio Mundial por sus alerces milenarios. La ruta 71 lo cruza de punta a punta, de Trevelin a Cholila, con playas y senderos a cada rato.'
-    en: 'A park of linked lakes, green rivers and wet forest, a World Heritage site for its ancient alerce trees. Route 71 crosses it end to end, from Trevelin to Cholila, with beaches and trails every few minutes.'
+    es: Un parque de nueve lagos, ríos verdes y bosque húmedo, Patrimonio Mundial desde 2017. La ruta 71 lo cruza unos 55 km entre las portadas Centro y Norte, con Villa Futalaufquen como único poblado.
+    en: A park of nine lakes, green rivers and wet forest, a World Heritage site since 2017. Route 71 crosses it for about 55 km between the Centre and North gates, with Villa Futalaufquen as its only settlement.
   todo:
     es:
-      - 'Pasar por el centro de visitantes de Villa Futalaufquen'
-      - 'Cruzar la pasarela del río Arrayanes y caminar por el bosque'
-      - 'Parar en las playas del lago Futalaufquen'
+      - Pasar por el centro de informes y museo de Villa Futalaufquen
+      - Cruzar la pasarela del río Arrayanes
+      - Cargar nafta en Villa Futalaufquen antes de seguir por la ruta 71
     en:
-      - 'Call at the visitor centre in Villa Futalaufquen'
-      - 'Cross the footbridge over the Arrayanes river and walk in the forest'
-      - 'Stop at the beaches on Lake Futalaufquen'
+      - Call at the information centre and museum in Villa Futalaufquen
+      - Cross the footbridge over the Arrayanes river
+      - Fill up at Villa Futalaufquen before continuing on Route 71
   tip:
     es: 'Cada sector tiene horario de entrada y de salida: si pensás cruzar el parque entero hacia Cholila, salí temprano y preguntá cómo está la ruta 71.'
     en: 'Each sector has entry and exit times: if you plan to cross the whole park towards Cholila, leave early and ask about the state of Route 71.'
@@ -575,15 +578,10 @@
     - 'Lago Futalaufquen-2020.jpg'
   wikipedia: 'Parque nacional Los Alerces'
   sources:
-    - {
-        title: 'Parque Nacional Los Alerces: horarios y cómo llegar (Parques Nacionales)',
-        url: 'https://www.argentina.gob.ar/node/154136',
-      }
-    - {
-        title: 'Wikipedia: Parque nacional Los Alerces',
-        url: 'https://es.wikipedia.org/wiki/Parque_nacional_Los_Alerces',
-      }
-  draft: true
+    - title: 'Parque Nacional Los Alerces: horarios y cómo llegar (Parques Nacionales)'
+      url: https://www.argentina.gob.ar/node/154136
+    - title: 'Wikipedia: Parque nacional Los Alerces'
+      url: https://es.wikipedia.org/wiki/Parque_nacional_Los_Alerces
 
 - id: trevelin
   name:
@@ -685,7 +683,7 @@
   pos: [-42.0603, -71.5979]
   tags: [water, forest, mountain, town, beach]
   nights: 2
-  appeal: { relax: 5, nature: 4, water: 4, trek: 1 }
+  appeal: { relax: 4, nature: 4, water: 3, trek: 1 }
   crowd: [5, 4, 2, 1, 1, 1, 2, 1, 1, 1, 2, 3]
   access: paved
   car: helps
@@ -727,7 +725,7 @@
   pos: [-42.5113, -71.4312]
   tags: [mountain, water, town, culture]
   nights: 2
-  appeal: { relax: 5, nature: 4, water: 3, trek: 2 }
+  appeal: { relax: 4, nature: 4, water: 3, trek: 2 }
   crowd: [3, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2]
   access: paved
   car: needed
@@ -767,7 +765,6 @@
   access: paved
   car: no
   wikipedia: 'Trelew'
-  draft: true
 
 - id: comodoro-rivadavia
   name: { es: Comodoro Rivadavia, en: Comodoro Rivadavia }
@@ -779,7 +776,6 @@
   access: paved
   car: no
   wikipedia: 'Comodoro Rivadavia'
-  draft: true
 
 - id: paso-de-indios
   name: { es: Paso de Indios, en: Paso de Indios }
@@ -791,7 +787,6 @@
   access: paved
   car: no
   wikipedia: 'Paso de Indios'
-  draft: true
 
 - id: gobernador-costa
   name: { es: Gobernador Costa, en: Gobernador Costa }
@@ -803,7 +798,6 @@
   access: paved
   car: no
   wikipedia: 'Gobernador Costa'
-  draft: true
 
 - id: rio-mayo
   name: { es: Río Mayo, en: Río Mayo }
@@ -815,4 +809,3 @@
   access: paved
   car: no
   wikipedia: 'Río Mayo (ciudad)'
-  draft: true

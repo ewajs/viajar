@@ -27,6 +27,11 @@ const STRETCH = 1.05;
 const SLACK_HOURS = 0.1;
 /** A place this far from any road isn't where we think it is, in metres. */
 const MAX_SNAP = 1500;
+/** Past this the map lacks the last stretch, and it's added as slow gravel, in metres. */
+const MISSING_METRES = 1000;
+/** A straight line's length to a winding track's, and how fast one drives it, in km/h. */
+const WINDING = 1.4;
+const TRACK_SPEED = 25;
 /** Shapes are simplified to this, in degrees: about 200 m, less than a pixel at zoom 9. */
 const TOLERANCE = 0.002;
 
@@ -138,17 +143,21 @@ async function legBetween(url: string, a: number, b: number): Promise<RoadLeg> {
       next++;
     });
   }
+  const track = missing[a]! + missing[b]!;
   const points = route.geometry.coordinates.map(([lng, lat]): LatLng => [lat, lng]);
   return {
     a: places[a]!.id,
     b: places[b]!.id,
-    hours: Math.round(route.duration / 36) / 100,
-    km: Math.round(route.distance / 100) / 10,
-    unpavedKm: Math.round(unpaved / 100) / 10,
+    hours: Math.round((route.duration / 3600 + track / TRACK_SPEED) * 100) / 100,
+    km: Math.round((route.distance / 1000 + track) * 10) / 10,
+    unpavedKm: Math.round((unpaved / 1000 + track) * 10) / 10,
     line: encodeLine(simplify(points)),
     fuel: fuelAlong(route.geometry.coordinates),
   };
 }
+
+/** Kilometres from each place to the nearest road the map has, when they matter. */
+let missing: number[] = places.map(() => 0);
 
 const index = new Map(places.map((p, i) => [p.id, i]));
 const legs: RoadLeg[] = EXTRA_LEGS.filter((l) => index.has(l.a) && index.has(l.b));
@@ -157,16 +166,23 @@ for (const { url, gravel } of NETWORKS) {
   const table = await ask<TableAnswer>(
     `${url}/table/v1/driving/${coordinates.join(';')}?annotations=duration`,
   );
+  if (!missing.some(Boolean))
+    missing = table.sources.map((s) =>
+      s.distance > MISSING_METRES ? (s.distance / 1000) * WINDING : 0,
+    );
   if (gravel === 'any')
     table.sources.forEach((s, i) => {
       if (s.distance > MAX_SNAP)
-        problems.push(`${places[i]!.id} is ${Math.round(s.distance / 100) / 10} km from a road`);
+        problems.push(
+          `${places[i]!.id} is ${Math.round(s.distance / 100) / 10} km from a road: that's added as a track`,
+        );
     });
   const pairs: { a: number; b: number; hours: number }[] = [];
   for (let a = 0; a < places.length; a++)
     for (let b = a + 1; b < places.length; b++) {
       const seconds = table.durations[a]![b];
-      if (seconds != null) pairs.push({ a, b, hours: seconds / 3600 });
+      if (seconds == null) continue;
+      pairs.push({ a, b, hours: seconds / 3600 + (missing[a]! + missing[b]!) / TRACK_SPEED });
     }
   pairs.sort((x, y) => x.hours - y.hours);
   let chosen = createRoadTable(legs);
