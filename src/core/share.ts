@@ -4,15 +4,18 @@
  * since a link can come from anyone.
  */
 import { isDate, nightsBetween } from './dates.ts';
+import { readBudget, readNotes } from './notebook.ts';
 import { REGIONS, type Region } from './places.ts';
 import { INTERESTS, type Plan, type Stop, type Trip, type TripQuery, type Weight } from './trip.ts';
 
 const VERSION = 1;
 
-export type SharedTrip = Pick<Trip, 'name' | 'query' | 'plan' | 'loved'>;
+/** Notes and money only travel when whoever shares says so. */
+export type SharedTrip = Pick<Trip, 'name' | 'query' | 'plan' | 'loved'> &
+  Partial<Pick<Trip, 'notes' | 'budget'>>;
 
-export const packTrip = ({ name, query, plan, loved }: SharedTrip): string =>
-  JSON.stringify({ v: VERSION, name, query, plan, loved });
+export const packTrip = ({ name, query, plan, loved, notes, budget }: SharedTrip): string =>
+  JSON.stringify({ v: VERSION, name, query, plan, loved, notes, budget });
 
 type Raw = Record<string, unknown>;
 const isObject = (x: unknown): x is Raw => typeof x === 'object' && x !== null && !Array.isArray(x);
@@ -82,7 +85,14 @@ export function unpackTrip(text: string): SharedTrip | null {
   const query = readQuery(raw.query);
   const plan = readPlan(raw.plan);
   if (!query || !plan || !isIds(raw.loved)) return null;
-  return { name: readName(raw.name), query, plan, loved: raw.loved };
+  return {
+    name: readName(raw.name),
+    query,
+    plan,
+    loved: raw.loved,
+    ...(raw.notes !== undefined && { notes: readNotes(raw.notes) }),
+    ...(raw.budget !== undefined && { budget: readBudget(raw.budget) }),
+  };
 }
 
 /** Leaves out the places this version of the catalogue doesn't have. */

@@ -23,6 +23,17 @@ async function newTrip(page: Page) {
 const openStop = (page: Page) => page.locator('itinerary-view .title').first().click();
 const title = (page: Page) => page.getByLabel('Nombre del viaje');
 
+/** Puts what the share button would send in the page's title instead. */
+const catchLinks = (page: Page) =>
+  page.evaluate(() => {
+    const catchLink = (url: string) => {
+      document.title = url;
+      return Promise.resolve();
+    };
+    Object.defineProperty(navigator, 'share', { value: ({ url }: ShareData) => catchLink(url!) });
+    Object.defineProperty(navigator, 'clipboard', { value: { writeText: catchLink } });
+  });
+
 test('from a request to a trip that keeps to the limits', async ({ page }) => {
   await newTrip(page);
   await expect(page.getByText('Ningún día pasa de 8 h al volante')).toBeVisible();
@@ -49,17 +60,7 @@ test('a shared link adds a trip and leaves the others alone', async ({ page, bro
   await newTrip(page);
   await title(page).fill('Mi viaje');
   await title(page).press('Enter');
-  // What the share button would send, caught before it leaves.
-  await page.evaluate(() => {
-    const catchLink = (url: string) => {
-      document.title = url;
-      return Promise.resolve();
-    };
-    Object.defineProperty(navigator, 'share', {
-      value: ({ url }: ShareData) => catchLink(url!),
-    });
-    Object.defineProperty(navigator, 'clipboard', { value: { writeText: catchLink } });
-  });
+  await catchLinks(page);
   await page.getByRole('button', { name: 'Compartir' }).click();
   await expect(page).toHaveTitle(/#viaje=/);
   const link = await page.title();
@@ -148,6 +149,64 @@ test('explores without a trip, and starts one from the favourites', async ({ pag
   await page.getByRole('button', { name: 'Armar viaje con 1 favorito' }).click();
   await page.getByRole('button', { name: 'Ver propuestas' }).click();
   await expect(page.locator('proposals-view h2').first()).toContainText('Tilcara');
+});
+
+test('keeps bookings and adds up the costs, and shares them only when asked', async ({ page }) => {
+  await newTrip(page);
+  await openStop(page);
+  await page.getByRole('button', { name: 'Reserva', exact: true }).click();
+  await page.getByLabel('Dónde me quedo').fill('Posada del Sol');
+  await page.getByLabel('Código o nombre').fill('ABC123');
+  await page.getByLabel('Costo de toda la estadía').fill('120000');
+  await page.getByRole('button', { name: 'Marcar como reservado' }).click();
+  await expect(page.getByText(/^Alojamiento: 1 de/)).toBeVisible();
+  await page.getByRole('tab', { name: 'Gastos' }).click();
+  await expect(page.locator('budget-view .total')).toContainText('120.000');
+  await page.getByLabel('Precio por litro').fill('1000');
+  await page.getByLabel('Precio por litro').blur();
+  await expect(page.locator('budget-view .total')).not.toContainText('$ 120.000');
+  // All there after a reload.
+  await page.reload();
+  await openStop(page);
+  await expect(page.getByText('Posada del Sol')).toBeVisible();
+
+  await catchLinks(page);
+  const shared = async (all: boolean) => {
+    await page.getByRole('button', { name: 'Compartir', exact: true }).first().click();
+    if (all) await page.getByRole('checkbox').check();
+    await page.locator('share-dialog').getByRole('button', { name: 'Compartir' }).click();
+    await expect(page).toHaveTitle(/#viaje=/);
+    const link = await page.title();
+    await page.evaluate(() => (document.title = 'Viajar'));
+    return link;
+  };
+  const [without, withAll] = [await shared(false), await shared(true)];
+  expect(withAll.length).toBeGreaterThan(without.length);
+});
+
+test('a pasted link opens in the app', async ({ page, browser }) => {
+  await newTrip(page);
+  await title(page).fill('Mi viaje');
+  await title(page).press('Enter');
+  await catchLinks(page);
+  await page.getByRole('button', { name: 'Compartir' }).click();
+  await expect(page).toHaveTitle(/#viaje=/);
+  const link = await page.title();
+
+  const app = await (await browser.newContext({ locale: 'es-AR' })).newPage();
+  await app.goto('./');
+  await app.getByRole('button', { name: 'Abrir un link' }).click();
+  // As it comes out of a chat, with words around it.
+  await app.getByLabel('O pegalo a mano').fill(`Mirá este viaje: ${link} ¿te gusta?`);
+  await app.getByRole('button', { name: 'Abrir', exact: true }).click();
+  await app.getByRole('button', { name: 'Guardar y abrir' }).click();
+  await expect(title(app)).toHaveValue('Mi viaje');
+
+  await app.getByRole('button', { name: 'Tus viajes' }).click();
+  await app.getByRole('button', { name: 'Abrir un link' }).click();
+  await app.getByLabel('O pegalo a mano').fill('hola');
+  await app.getByRole('button', { name: 'Abrir', exact: true }).click();
+  await expect(app.getByText('El link está incompleto o dañado')).toBeVisible();
 });
 
 test('a damaged link says so', async ({ page }) => {

@@ -156,3 +156,17 @@ to a `wishlist`, which the next trip takes.
 
 A favourite outweighs any drive when proposing plans, because it was asked for by name. If none of
 the plans reaches it, the app says so.
+
+## 0026. Bookings and money are kept by place, and stay home by default (2026-12-24)
+
+What the traveller writes (`src/core/notebook.ts`) hangs from the trip by place id, not from the
+plan's stops: the planner rebuilds those all the time. A town slept in twice shares one note.
+
+Every price is the traveller's and shows the day it was last changed; the app suggests none. Links
+leave all of this out unless asked, each time, since anyone with a link can read it.
+
+## 0027. A link can be pasted into the app (2026-12-24)
+
+An installed app isn't opened by links on every phone (never on an iPhone), and there it doesn't
+share storage with the browser. So "Abrir un link" takes whatever was copied, and a shared trip
+opened in a browser offers to copy itself for the app.

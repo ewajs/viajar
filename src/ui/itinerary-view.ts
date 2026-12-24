@@ -23,6 +23,7 @@ import {
   type Issue,
   type Leg,
 } from '../core/planner/read.ts';
+import { placesOf } from '../core/notebook.ts';
 import { roadDay, type RoadDay } from '../core/planner/road-day.ts';
 import { stopIdeas, swapIdeas, tripIdeas, wayIdeas } from '../core/planner/suggest.ts';
 import { tripMonth, usedIn, type Fit } from '../core/planner/world.ts';
@@ -46,6 +47,7 @@ import {
   weekday,
 } from './format.ts';
 import { icon, type IconName } from './icons.ts';
+import { contactLink } from './note-form.ts';
 import { thumb, why } from './parts.ts';
 import { googleMapsLeg } from './scene.ts';
 import './reorder-list.ts';
@@ -268,6 +270,30 @@ export class ItineraryView extends ViajarElement {
       .fold > div {
         min-height: 0;
         overflow: hidden;
+      }
+      .noted {
+        display: flex;
+        gap: 10px;
+        border-top: 1px solid var(--color-line);
+        padding: 10px 14px;
+        font-size: 0.92rem;
+      }
+      .noted .icon {
+        margin-top: 2px;
+        color: var(--color-accent-strong);
+      }
+      .noted .text {
+        white-space: pre-line;
+      }
+      .noted a {
+        overflow-wrap: anywhere;
+      }
+      note-form {
+        padding: 14px;
+        border-top: 1px solid var(--color-line);
+      }
+      .booked {
+        color: var(--color-good);
       }
       .acts {
         display: grid;
@@ -511,6 +537,9 @@ export class ItineraryView extends ViajarElement {
     const { ctx } = this;
     const all = issuesOf(ctx.world, trip.query, trip.plan);
     const toFix = all.filter((i) => i.level !== 'info');
+    const booked = (id: string) => trip.notes[id]?.booked === true;
+    const stays = placesOf(trip.plan).stays;
+    const done = stays.filter(booked).length;
     const fixed = fixPlan(ctx.world, trip.query, trip.plan);
     const left = toFix.length
       ? issuesOf(ctx.world, trip.query, fixed).filter((i) => i.level !== 'info').length
@@ -546,8 +575,18 @@ export class ItineraryView extends ViajarElement {
             </p>`
       }
       ${all
-        .filter((i) => i.level === 'info')
+        .filter((i) => i.kind === 'book-ahead')
+        .map((i) => ({ ...i, places: i.places.filter((id) => !booked(id)) }))
+        .filter((i) => i.places.length)
         .map((i) => html`<p class="note">${icon('info', 18)}<span>${this.#issue(i)}</span></p>`)}
+      <p class="note">
+        ${icon(done === stays.length ? 'good' : 'bed', 18)}<span
+          >${t({
+            es: `Alojamiento: ${done} de ${stays.length} reservados`,
+            en: `Places to stay: ${done} of ${stays.length} booked`,
+          })}</span
+        >
+      </p>
     `;
   }
 
@@ -840,6 +879,7 @@ export class ItineraryView extends ViajarElement {
             <span class="small muted"
               >${range(arrival, addDays(arrival, stop.nights))} · ${nights(stop.nights)}</span
             >
+            ${trip.notes[stop.id]?.booked ? html`<span class="small booked">· ${t({ es: 'reservado', en: 'booked' })}</span>` : nothing}
             ${summary ? html`<span class="small muted summary">${summary}</span>` : nothing}
           </span>
           <span class="turn">${icon('open')}</span>
@@ -900,11 +940,13 @@ export class ItineraryView extends ViajarElement {
             </ul>`
           : nothing
       }
+      ${this.#noted(trip, stop)}
       <div class="acts">
         <button class="text-button row" @click=${() => ctx.showPlace(place.id)}>
           ${icon('info', 16)}${t({ es: 'Ver', en: 'See' })}
         </button>
         ${free ? this.#toggle(`trip-${index}`, t({ es: 'Excursión', en: 'Day trip' })) : nothing}
+        ${this.#toggle(`note-${index}`, t({ es: 'Reserva', en: 'Booking' }), 'edit')}
         ${this.#toggle(`swap-${index}`, t({ es: 'Cambiar', en: 'Swap' }), 'swap')}
         <button
           class="text-button row danger"
@@ -946,6 +988,11 @@ export class ItineraryView extends ViajarElement {
           : nothing
       }
       ${
+        this.ideas === `note-${index}`
+          ? html`<note-form .ctx=${ctx} .place=${stop.id} stay></note-form>`
+          : nothing
+      }
+      ${
         this.ideas === `swap-${index}`
           ? this.#ideaList(
               swapIdeas(ctx.world, query, plan, index).map((i) => ({
@@ -958,6 +1005,28 @@ export class ItineraryView extends ViajarElement {
             )
           : nothing
       } `;
+  }
+
+  /** What's written about a stop, at a glance: what one needs at the reception desk. */
+  #noted(trip: Trip, stop: Stop) {
+    const note = trip.notes[stop.id];
+    if (!note) return nothing;
+    const link = note.contact ? contactLink(note.contact) : null;
+    return html`<div class="noted">
+      ${icon(note.booked ? 'good' : 'bed', 18)}
+      <div>
+        ${note.stay ? html`<b>${note.stay}</b><br />` : nothing}
+        ${note.ref ? html`<span>${t({ es: 'Reserva', en: 'Booking' })}: ${note.ref}</span><br />` : nothing}
+        ${
+          note.contact
+            ? link
+              ? html`<a href=${link} target="_blank" rel="noopener">${note.contact}</a><br />`
+              : html`<span>${note.contact}</span><br />`
+            : nothing
+        }
+        ${note.text ? html`<span class="text">${note.text}</span>` : nothing}
+      </div>
+    </div>`;
   }
 
   #day(trip: Trip, stop: Stop, d: Day) {

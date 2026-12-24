@@ -30,6 +30,38 @@ describe('sharing', () => {
   });
 });
 
+describe('the notebook', () => {
+  const note = {
+    type: 'set-note',
+    place: 'hills',
+    note: { stay: 'Posada', booked: true },
+  } as const;
+  it('stays when the plan changes, and goes when it’s emptied', () => {
+    const noted = reduce(add(), note);
+    const moved = reduce(noted, { type: 'set-plan', now: 2, plan: { stops: [], homeVia: [] } });
+    expect(currentTrip(moved)?.notes).toEqual({ hills: { stay: 'Posada', booked: true } });
+    const empty = { ...note, note: { stay: '', booked: false } };
+    expect(currentTrip(reduce(noted, empty))?.notes).toEqual({});
+  });
+  it('dates a change of price', () => {
+    const priced = reduce(add(), {
+      type: 'set-budget',
+      budget: { fuelPrice: 1500 },
+      today: '2026-01-05',
+    });
+    expect(currentTrip(priced)?.budget).toMatchObject({ fuelPrice: 1500, updated: '2026-01-05' });
+  });
+  it('travels in a link only when it’s put there', () => {
+    const { notes, budget, ...plain } = currentTrip(reduce(add(), note))!;
+    expect(unpackTrip(packTrip(plain))).not.toHaveProperty('notes');
+    expect(unpackTrip(packTrip({ ...plain, notes, budget }))).toMatchObject({ notes, budget });
+  });
+  it('is empty in trips saved before it existed', () => {
+    const old = { id: 'a', updated: 1, ...trip };
+    expect(readState({ trips: [old] }).trips[0]).toMatchObject({ notes: {} });
+  });
+});
+
 describe('reduce', () => {
   it('adds a trip next to the others, never over them', () => {
     const two = add(add(), 'b');

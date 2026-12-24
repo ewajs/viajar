@@ -18,6 +18,10 @@ export async function tripLink(trip: SharedTrip): Promise<string> {
 
 export const hasTrip = (hash: string): boolean => hash.startsWith(PREFIX);
 
+/** The trip's part of whatever was pasted: a link, or a message with one in it. */
+export const hashIn = (text: string): string =>
+  new RegExp(`${PREFIX}[\\w-]+`).exec(text)?.[0] ?? '';
+
 /** The trip in an address's hash; `null` when it's damaged or isn't one. */
 export async function tripFromHash(hash: string): Promise<SharedTrip | null> {
   try {

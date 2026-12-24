@@ -2,6 +2,14 @@
  * Everything the app remembers and the only way it changes: `reduce(state, action)`, pure.
  * Plans are edited with core/planner and arrive here whole, so undo is just the plan before.
  */
+import {
+  cleanNote,
+  NEW_BUDGET,
+  readBudget,
+  readNotes,
+  type Budget,
+  type PlaceNote,
+} from './notebook.ts';
 import { readName, readPlan, readQuery, type SharedTrip } from './share.ts';
 import type { Plan, Trip, TripQuery } from './trip.ts';
 
@@ -57,6 +65,10 @@ export type Action =
   | { readonly type: 'toggle-loved'; readonly place: string }
   | { readonly type: 'set-draft'; readonly query: TripQuery | null }
   | { readonly type: 'clear-wishlist' }
+  /** Changes some of a place's note; what's left empty goes. */
+  | { readonly type: 'set-note'; readonly place: string; readonly note: Partial<PlaceNote> }
+  /** `today`, when a price changed: prices show how old they are. */
+  | { readonly type: 'set-budget'; readonly budget: Partial<Budget>; readonly today?: string }
   | { readonly type: 'set-settings'; readonly settings: Partial<Settings> };
 
 export const currentTrip = (state: State): Trip | undefined =>
@@ -69,7 +81,13 @@ export function reduce(state: State, action: Action): State {
   });
   switch (action.type) {
     case 'add-trip': {
-      const trip: Trip = { ...action.trip, id: action.id, updated: action.now };
+      const trip: Trip = {
+        notes: {},
+        budget: NEW_BUDGET,
+        ...action.trip,
+        id: action.id,
+        updated: action.now,
+      };
       return { ...state, trips: [trip, ...state.trips], current: trip.id };
     }
     case 'open-trip':
@@ -100,6 +118,21 @@ export function reduce(state: State, action: Action): State {
         ? change(state.current, (t) => ({ ...t, loved: toggle(t.loved) }))
         : { ...state, wishlist: toggle(state.wishlist) };
     }
+    case 'set-note':
+      return change(state.current, (t) => {
+        const { [action.place]: before, ...others } = t.notes;
+        const note = cleanNote({ ...before, ...action.note });
+        return { ...t, notes: note ? { ...others, [action.place]: note } : others };
+      });
+    case 'set-budget':
+      return change(state.current, (t) => ({
+        ...t,
+        budget: readBudget({
+          ...t.budget,
+          ...action.budget,
+          ...(action.today && { updated: action.today }),
+        }),
+      }));
     case 'set-draft':
       return { ...state, draft: action.query };
     case 'clear-wishlist':
@@ -122,7 +155,8 @@ export function readState(raw: unknown): State {
     if (!query || !plan) return [];
     const loved = Array.isArray(t.loved) ? t.loved.filter((x) => typeof x === 'string') : [];
     const updated = typeof t.updated === 'number' ? t.updated : 0;
-    return [{ id: t.id, name: readName(t.name), query, plan, loved, updated }];
+    const [notes, budget] = [readNotes(t.notes), readBudget(t.budget)];
+    return [{ id: t.id, name: readName(t.name), query, plan, loved, notes, budget, updated }];
   });
   const saved = isObject(raw.settings) ? raw.settings : {};
   const { theme, mode, language } = saved;

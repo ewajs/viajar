@@ -17,6 +17,7 @@ import { language, t } from '../i18n/i18n.ts';
 import { placeIn, shared, ViajarElement } from './base.ts';
 import { count, day, hours, km, monthName, nights } from './format.ts';
 import { icon, type IconName } from './icons.ts';
+import './note-form.ts';
 import { BASE, draftBadge, why } from './parts.ts';
 import { ACCESS_TEXT, CAR_TEXT, CROWD_TEXT } from './texts.ts';
 
@@ -250,7 +251,7 @@ export class PlaceCard extends ViajarElement {
             : nothing
         }
         ${place.about ? html`<p>${t(place.about)}</p>` : nothing}
-        ${ctx.trip ? this.#actions(place) : this.#explore(place)}
+        ${ctx.trip ? this.#actions(place) : this.#explore(place)} ${this.#notes(place)}
         ${
           place.todo
             ? html`<div>
@@ -278,6 +279,19 @@ export class PlaceCard extends ViajarElement {
         }
       </div>
     `;
+  }
+
+  /** The traveller's own notes, for places that are in the trip. */
+  #notes(place: Place) {
+    const { ctx } = this;
+    if (!ctx.trip || !usedIn(ctx.trip.plan).has(place.id)) return nothing;
+    const stay = ctx.trip.plan.stops.some((s) => s.id === place.id);
+    return html`<details class="mine" ?open=${ctx.trip.notes[place.id] !== undefined}>
+      <summary>
+        ${stay ? t({ es: 'Mi reserva y notas', en: 'My booking and notes' }) : t({ es: 'Mis entradas y notas', en: 'My tickets and notes' })}
+      </summary>
+      <note-form .ctx=${ctx} .place=${place.id} ?stay=${stay}></note-form>
+    </details>`;
   }
 
   #warnings(place: Place) {
