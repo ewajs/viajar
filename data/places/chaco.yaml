@@ -1,0 +1,266 @@
+- id: resistencia
+  name:
+    es: 'Resistencia'
+    en: 'Resistencia'
+  role: stay
+  pos: [-27.4511, -58.9865]
+  tags: [city, culture]
+  nights: 1
+  appeal: { culture: 4, relax: 2 }
+  crowd: [2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  about:
+    es: 'La capital del Chaco es un museo al aire libre: más de 600 esculturas repartidas por veredas, plazas y bulevares, y una bienal internacional cada dos años desde 1988. Está a 18 km de Corrientes, puente de por medio.'
+    en: 'The capital of Chaco is an open-air museum: more than 600 sculptures spread over pavements, squares and boulevards, and an international biennial every two years since 1988. It is 18 km from Corrientes, across the bridge.'
+  todo:
+    es:
+      - 'Caminar el centro buscando esculturas, desde la plaza 25 de Mayo'
+      - 'Entrar al Fogón de los Arrieros'
+      - 'Visitar el Museo del Hombre Chaqueño'
+      - 'Pasear por la costanera del río Negro'
+    en:
+      - 'Walk the centre hunting for sculptures, starting at Plaza 25 de Mayo'
+      - 'Step into the Fogón de los Arrieros'
+      - 'Visit the Museo del Hombre Chaqueño'
+      - 'Stroll the Río Negro waterfront'
+  tip:
+    es: 'Es el cruce de las rutas 11 y 16: si venís del Litoral y seguís hacia Salta, acá se duerme antes de la recta larga del Chaco.'
+    en: 'It is where routes 11 and 16 meet: if you come from the Litoral and carry on towards Salta, this is where you sleep before the long straight across Chaco.'
+  photos:
+    - 'Paseo Costanero from Ávalos side.jpg'
+  wikipedia: 'Resistencia (ciudad)'
+  sources:
+    - {
+        title: 'Wikipedia: Resistencia (ciudad)',
+        url: 'https://es.wikipedia.org/wiki/Resistencia_(ciudad)',
+      }
+  draft: true
+
+- id: parque-nacional-chaco
+  name:
+    es: 'Parque Nacional Chaco'
+    en: 'Chaco National Park'
+  role: visit
+  pos: [-26.8084, -59.6067]
+  tags: [forest, wildlife, trek]
+  hours: 4
+  appeal: { nature: 3, wildlife: 3, trek: 2, relax: 3 }
+  crowd: [1, 1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'Un pedazo de Chaco húmedo protegido: quebrachos colorados enormes, selva de ribera sobre el río Negro, lagunas y palmares. Queda a 110 km de Resistencia y recibe poca gente.'
+    en: 'A protected piece of humid Chaco: huge red quebracho trees, riverside forest on the Río Negro, lagoons and palm groves. It is 110 km from Resistencia and sees few visitors.'
+  todo:
+    es:
+      - 'Cruzar el puente colgante y caminar el sendero del río Negro'
+      - 'Ir en auto a las lagunas Carpincho y Yacaré y subir a los miradores'
+      - 'Buscar el quebracho gigante del sendero del Abuelo'
+      - 'Ver el atardecer desde el mirador del Palmar'
+    en:
+      - 'Cross the suspension bridge and walk the Río Negro trail'
+      - 'Drive to the Carpincho and Yacaré lagoons and climb the lookouts'
+      - 'Find the giant quebracho on the Abuelo trail'
+      - 'Watch the sunset from the Palmar lookout'
+  tip:
+    es: 'Se entra por Capitán Solari; desde ahí son 5 km de camino vecinal. Con lluvias fuertes algunos senderos quedan intransitables.'
+    en: 'The way in is through Capitán Solari; from there it is 5 km on a local road. After heavy rain some trails become impassable.'
+  notes:
+    - es: 'Abre todos los días del año, de 7 a 19.'
+      en: 'Open every day of the year, 7 to 19.'
+      checked: '2026-12-24'
+      url: https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-chaco/horarios-como-llegar
+  photos:
+    - 'Panoramic view of Carpincho lake.JPG'
+    - 'Negro river in Parque Nacional Chaco seen from suspension bridge.JPG'
+  wikipedia: 'Parque nacional Chaco'
+  sources:
+    - {
+        title: 'Horarios y cómo llegar (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-chaco/horarios-como-llegar',
+      }
+    - {
+        title: 'Actividades (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-chaco/actividades',
+      }
+    - {
+        title: 'Wikipedia: Parque nacional Chaco',
+        url: 'https://es.wikipedia.org/wiki/Parque_nacional_Chaco',
+      }
+  draft: true
+
+- id: presidencia-roque-saenz-pena
+  name:
+    es: 'Presidencia Roque Sáenz Peña'
+    en: 'Presidencia Roque Sáenz Peña'
+  role: stay
+  pos: [-26.7912, -60.4411]
+  tags: [city, spa, wildlife]
+  nights: 1
+  appeal: { relax: 3, culture: 1, wildlife: 2 }
+  crowd: [2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'La segunda ciudad del Chaco, en el cruce de las rutas 16 y 95, conocida como «La Termal»: el agua caliente apareció por casualidad en un pozo de 800 m y el complejo funciona desde 1981. Es la noche lógica antes de Campo del Cielo o del Impenetrable.'
+    en: 'Chaco’s second city, where routes 16 and 95 cross, known as “La Termal”: hot water turned up by chance in an 800 m well and the baths have run since 1981. It is the logical night before Campo del Cielo or El Impenetrable.'
+  todo:
+    es:
+      - 'Aflojar el cuerpo en el complejo termal después de la ruta'
+      - 'Recorrer el Complejo Ecológico, 150 hectáreas con unos 2.000 animales'
+    en:
+      - 'Loosen up at the thermal baths after the drive'
+      - 'Walk the Complejo Ecológico, 150 hectares with about 2,000 animals'
+  tip:
+    es: 'En verano el calor es serio: el récord de la ciudad es de 46,1 °C. Manejá temprano.'
+    en: 'Summer heat is serious: the city’s record is 46.1 °C. Drive early.'
+  photos:
+    - "Path in Saenz Peña's Zoo.jpg"
+  wikipedia: 'Presidencia Roque Sáenz Peña'
+  sources:
+    - {
+        title: 'Wikipedia: Presidencia Roque Sáenz Peña',
+        url: 'https://es.wikipedia.org/wiki/Presidencia_Roque_S%C3%A1enz_Pe%C3%B1a',
+      }
+  draft: true
+
+- id: campo-del-cielo
+  name:
+    es: 'Campo del Cielo'
+    en: 'Campo del Cielo'
+  role: visit
+  pos: [-27.6087, -61.6848]
+  tags: [culture, sky]
+  hours: 2.5
+  appeal: { culture: 4, nature: 2, sky: 3 }
+  crowd: [1, 1, 1, 1, 1, 2, 2, 1, 1, 1, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'Hace unos 4.000 años cayó acá una lluvia de meteoritos de hierro. En la reserva Pigüen N’onaxá se camina entre cráteres y se ve de cerca El Chaco, una mole de casi 29 toneladas, junto al Gancedo, de más de 30: dos de los meteoritos más grandes del mundo.'
+    en: 'About 4,000 years ago a shower of iron meteorites fell here. At the Pigüen N’onaxá reserve you walk among craters and stand next to El Chaco, a lump of almost 29 tonnes, next to Gancedo, of more than 30: two of the largest meteorites in the world.'
+  todo:
+    es:
+      - 'Ver de cerca los meteoritos El Chaco y Gancedo'
+      - 'Hacer la visita guiada del centro de interpretación'
+      - 'Caminar el circuito de cráteres'
+    en:
+      - 'See the El Chaco and Gancedo meteorites up close'
+      - 'Take the guided tour of the interpretation centre'
+      - 'Walk the crater circuit'
+  tip:
+    es: 'Desde Gancedo son 15 km de ripio. Se paga entrada. Está lejos de todo: salí con el tanque lleno y con agua.'
+    en: 'From Gancedo it is 15 km of gravel. There is an entry fee. It is far from everything: leave with a full tank and water.'
+  wikipedia: 'Campo del Cielo'
+  sources:
+    - { title: 'Wikipedia: Campo del Cielo', url: 'https://es.wikipedia.org/wiki/Campo_del_Cielo' }
+    - {
+        title: 'Cómo visitar Campo del Cielo (Meteored)',
+        url: 'https://www.meteored.com.ar/noticias/actualidad/como-visitar-campo-del-cielo-meteoritos-chaco-turismo.html',
+      }
+  draft: true
+
+- id: juan-jose-castelli
+  name:
+    es: 'Juan José Castelli'
+    en: 'Juan José Castelli'
+  role: stay
+  pos: [-25.9467, -60.62]
+  tags: [town]
+  nights: 1
+  appeal: { relax: 1, culture: 1 }
+  crowd: [1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Ciudad de servicios en el noroeste chaqueño, poblada en los años treinta por alemanes del Volga, y durante años el «Portal del Impenetrable». No se viene por ella: se duerme acá para salir temprano al parque nacional.'
+    en: 'A service town in north-west Chaco, settled in the 1930s by Volga Germans, and for years the “Gateway to El Impenetrable”. You do not come for the town: you sleep here to leave early for the national park.'
+  todo:
+    es:
+      - 'Cargar nafta, agua y comida para el día en el monte'
+      - 'Salir al amanecer hacia Miraflores y La Armonía'
+    en:
+      - 'Stock up on fuel, water and food for the day in the bush'
+      - 'Leave at dawn for Miraflores and La Armonía'
+  tip:
+    es: 'Está a 112 km de Sáenz Peña por la RN 95. El asfalto sigue por la RP 9 hasta Miraflores, el último pueblo con servicios.'
+    en: 'It is 112 km from Sáenz Peña on RN 95. The tarmac continues on RP 9 as far as Miraflores, the last village with services.'
+  photos:
+    - 'Plaza principal de Juan José Castelli, Chaco.JPG'
+  wikipedia: 'Juan José Castelli (Chaco)'
+  sources:
+    - {
+        title: 'Wikipedia: Juan José Castelli (Chaco)',
+        url: 'https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_Castelli_(Chaco)',
+      }
+    - {
+        title: 'Wikipedia: Miraflores (Chaco)',
+        url: 'https://es.wikipedia.org/wiki/Miraflores_(Chaco)',
+      }
+  draft: true
+
+- id: parque-nacional-el-impenetrable
+  name:
+    es: 'Parque Nacional El Impenetrable'
+    en: 'El Impenetrable National Park'
+  role: visit
+  pos: [-25.1806, -61.0962]
+  tags: [forest, wildlife, water, trek]
+  hours: 6
+  appeal: { nature: 5, wildlife: 4, trek: 3, water: 2, sky: 3 }
+  crowd: [1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'Un bloque enorme de monte chaqueño bien conservado, sobre lo que fue la estancia La Fidelidad. Se entra por el paraje La Armonía: senderos cortos por el monte, kayak en el río Bermejito con guías del lugar y camping agreste.'
+    en: 'A huge, well-preserved block of Chaco forest, on what was the La Fidelidad ranch. The way in is the hamlet of La Armonía: short trails through the bush, kayaking on the Bermejito river with local guides and basic camping.'
+  todo:
+    es:
+      - 'Caminar los senderos Pozo del Yacaré (1,5 km) y Riacho del Casco (2,5 km)'
+      - 'Remar en kayak por el Bermejito con los vecinos de La Armonía'
+      - 'Manejar los caminos internos al Breal y al Casco'
+      - 'Acampar una noche en el camping agreste'
+    en:
+      - 'Walk the Pozo del Yacaré (1.5 km) and Riacho del Casco (2.5 km) trails'
+      - 'Kayak the Bermejito with the neighbours of La Armonía'
+      - 'Drive the inner roads to El Breal and El Casco'
+      - 'Camp a night at the basic campsite'
+  tip:
+    es: 'Desde Miraflores son 60 km de tierra, algo más de una hora. Parques Nacionales recomienda vehículo alto, mejor camioneta: hay arenales y huellas profundas, y con lluvia el camino se anega. Casi no hay señal de teléfono.'
+    en: 'From Miraflores it is 60 km of dirt, a little over an hour. The parks service recommends a high-clearance vehicle, ideally a pickup: there are sandy patches and deep ruts, and rain floods the road. There is hardly any phone signal.'
+  notes:
+    - es: 'Abre de 7 a 19 de octubre a marzo y de 8 a 18 de abril a septiembre. Consultá el estado del camino antes de salir de Castelli o Miraflores.'
+      en: 'Open 7 to 19 from October to March and 8 to 18 from April to September. Ask about the road before leaving Castelli or Miraflores.'
+      checked: '2026-12-24'
+      url: https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-el-impenetrable/horarios-como-llegar
+  wikipedia: 'Parque nacional El Impenetrable'
+  sources:
+    - {
+        title: 'Horarios y cómo llegar (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-el-impenetrable/horarios-como-llegar',
+      }
+    - {
+        title: 'Actividades (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-el-impenetrable/actividades',
+      }
+    - {
+        title: 'Wikipedia: Parque nacional El Impenetrable',
+        url: 'https://es.wikipedia.org/wiki/Parque_nacional_El_Impenetrable',
+      }
+    - {
+        title: 'Wikipedia: Miraflores (Chaco)',
+        url: 'https://es.wikipedia.org/wiki/Miraflores_(Chaco)',
+      }
+  draft: true
+
+- id: taco-pozo
+  name: { es: Taco Pozo, en: Taco Pozo }
+  role: stopover
+  pos: [-25.615, -63.2649]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  draft: true
