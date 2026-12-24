@@ -6,7 +6,7 @@ import { EMPTY_PLAN, fixPlan } from '../core/planner/edit.ts';
 import { planName, proposePlans, type Proposal } from '../core/planner/propose.ts';
 import { daysOf } from '../core/planner/read.ts';
 import type { World } from '../core/planner/world.ts';
-import { APPEALS, REGIONS, type Region } from '../core/places.ts';
+import { APPEALS, PROVINCES, REGIONS, type Region } from '../core/places.ts';
 import type { Credit, MapPadding, WeatherProvider } from '../core/providers.ts';
 import type { SharedTrip } from '../core/share.ts';
 import { currentTrip, type Action, type State } from '../core/state.ts';
@@ -745,7 +745,14 @@ export class ViajarApp extends LitElement {
       framing = `proposal ${screen.shown}`;
     } else if (screen.name === 'trip' && trip) {
       ({ query, plan } = trip);
-      others = this.listed ?? everything;
+      // Around the trip's own regions, unless the places tab says otherwise.
+      const { regions } = query;
+      others =
+        this.listed ??
+        everything.filter(
+          (id) =>
+            !regions.length || regions.includes(PROVINCES[world.places.get(id)!.province].region),
+        );
       // Framed again when the route changes, not when a tab does.
       framing = `trip ${trip.id} ${plan.stops.map((s) => s.id).join()}`;
     } else others = everything;
