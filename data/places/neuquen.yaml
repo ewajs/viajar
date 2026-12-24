@@ -610,6 +610,9 @@
   tip:
     es: 'El agua sale muy caliente: probá antes de meterte y no te quedes mucho rato. Cerca de las surgencias, quema.'
     en: 'The water comes out very hot: test it before getting in and don’t stay long. Near the vents, it scalds.'
+  photos:
+    - 'Águas Calientes - panoramio.jpg'
+    - 'Cañon do rio Atreucó - panoramio.jpg'
   sources:
     - {
         title: 'Norte neuquino: cascadas, lagunas y volcanes (Diario Río Negro, 2022)',
