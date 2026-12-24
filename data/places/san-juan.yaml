@@ -5,57 +5,44 @@
   role: stay
   pos: [-31.6436, -69.4715]
   tags: [mountain, sky, trek, town, water]
-  nights: 4
+  nights: 3
   appeal: { relax: 4, nature: 4, sky: 5, trek: 1 }
   crowd: [3, 3, 2, 2, 1, 1, 2, 1, 2, 2, 2, 2]
   access: paved
   car: needed
   about:
-    es: 'Pueblo de álamos y acequias frente a la cordillera de Ansilta. De día, río y cerros de colores; de noche, uno de los cielos más limpios del país.'
-    en: 'A village of poplars and irrigation channels facing the Ansilta range. River and coloured hills by day, one of the clearest skies in the country by night.'
+    es: 'Pueblo de alamedas sobre el río de los Patos, con la cordillera de Ansilta como telón. Está a 34 km del parque nacional El Leoncito, que le da fama por sus cielos oscuros.'
+    en: 'A village of poplar avenues on the Río de los Patos, with the Ansilta range as a backdrop. It lies 34 km from El Leoncito National Park, which gives it its dark-sky fame.'
   todo:
     es:
-      - 'Caminar el cerro El Alcázar al atardecer'
-      - 'Río de los Patos: flotada o mate en la orilla'
-      - 'Día en la Pampa del Leoncito y los observatorios'
+      - 'Caminar por las alamedas con la cordillera de fondo'
+      - 'Hacer una excursión de día a El Leoncito y sus observatorios'
+      - 'Salir de noche a mirar estrellas lejos de las luces del pueblo'
     en:
-      - 'Walk Cerro El Alcázar at sunset'
-      - 'Río de los Patos: float it or picnic on the bank'
-      - 'A day at Pampa del Leoncito and the observatories'
+      - 'Walk the poplar avenues with the range behind you'
+      - 'Take a day trip to El Leoncito and its observatories'
+      - 'Go out at night to watch stars away from the village lights'
   notes:
-    - es: 'Desde Mendoza parece cerca por Uspallata, pero ese tramo tiene unos 38 km de ripio con serrucho y piedras grandes. Con auto bajo, entrá por San Juan: todo asfalto.'
-      en: 'From Mendoza it looks close via Uspallata, but that stretch has about 38 km of washboard gravel with big stones. In a low car, come in through San Juan: all paved.'
-      checked: '2026-12-23'
+    - es: 'Entre Barreal y Uspallata (Mendoza) quedan unos 37 km de ripio, todos del lado mendocino; el tramo sanjuanino ya está asfaltado. Con auto bajo, conviene llegar desde San Juan.'
+      en: 'Between Barreal and Uspallata (Mendoza) about 37 km are still gravel, all on the Mendoza side; the San Juan stretch is already paved. In a low car, come in from San Juan.'
+      checked: '2026-12-24'
       url: https://www.diariodecuyo.com.ar/san-juan/ruta-nacional-149-casi-mil-firmas-una-comision-vecinos-y-un-nuevo-intento-pavimentar-37-km-barreal-y-uspallata-n6581116
-  occupancy:
-    percent: 91
-    month: 1
-    year: 2023
-    source:
-      {
-        title: 'Diario de Cuyo, 2023',
-        url: 'https://diariodecuyo.com.ar/sanjuan/Cifras-que-dejo-el-turismo-en-enero-ocupacion-del-75-y-gastos-por-mas-de-2-100-millones-20230131-0053.html',
-      }
   photos:
     - 'Barreal, San Juan, Argentina.jpg'
     - 'Pico de la Cordillaera de Ansilta desde Barreal, San Juan, Argentina.jpg'
   wikipedia: 'Barreal (Argentina)'
   sources:
     - {
-        title: 'Ruta 149 (Diario de Cuyo)',
+        title: 'Ruta 149 (Diario de Cuyo, 2026)',
         url: 'https://www.diariodecuyo.com.ar/san-juan/ruta-nacional-149-casi-mil-firmas-una-comision-vecinos-y-un-nuevo-intento-pavimentar-37-km-barreal-y-uspallata-n6581116',
-      }
-    - {
-        title: 'Estado de la ruta (Ruta0)',
-        url: 'https://www.ruta0.com/rutas_argentinas.aspx?desde=107&hasta=331&tipo=4&TipoQ=1',
-      }
-    - {
-        title: 'Diario de Cuyo, 2023',
-        url: 'https://diariodecuyo.com.ar/sanjuan/Cifras-que-dejo-el-turismo-en-enero-ocupacion-del-75-y-gastos-por-mas-de-2-100-millones-20230131-0053.html',
       }
     - {
         title: 'Wikipedia: Barreal (Argentina)',
         url: 'https://es.wikipedia.org/wiki/Barreal_(Argentina)',
+      }
+    - {
+        title: 'Wikipedia: Parque nacional El Leoncito',
+        url: 'https://es.wikipedia.org/wiki/Parque_nacional_El_Leoncito',
       }
 
 - id: el-leoncito
@@ -70,23 +57,25 @@
   crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
   access: gravel
   car: needed
-  openDays: [0, 1, 5, 6]
   about:
-    es: 'Parque nacional con dos observatorios y un barreal blanco, plano como una mesa, donde corren carros a vela. Cielo despejado unos 270 días al año.'
-    en: 'National park with two observatories and a white dry lake bed, flat as a table, where land yachts race. Clear skies about 270 days a year.'
+    es: 'Parque nacional de casi 90.000 hectáreas donde una ley provincial de 1987 prohíbe las luces artificiales para cuidar el cielo. Adentro hay dos observatorios, un sendero corto a una cascada y una pista de carrovelismo sobre el fondo del antiguo valle.'
+    en: 'A national park of almost 90,000 hectares where a 1987 provincial law bans artificial lights to protect the sky. Inside are two observatories, a short trail to a waterfall and a land-yacht track on the old valley floor.'
   todo:
     es:
-      - 'Observación nocturna en el CASLEO (con reserva)'
-      - 'Pampa del Leoncito a última hora'
-      - 'Sendero corto a la cascada'
+      - 'Visitar el observatorio CASLEO en horario de día o de noche, con reserva'
+      - 'Caminar los 500 m hasta la cascada El Rincón'
+      - 'Mirar el cielo desde el observatorio Cesco, de jueves a domingo'
     en:
-      - 'Night observation at CASLEO (book ahead)'
-      - 'Pampa del Leoncito in the last light'
-      - 'Short trail to the waterfall'
+      - 'Visit the CASLEO observatory by day or by night, booking ahead'
+      - 'Walk the 500 m to El Rincón waterfall'
+      - 'Look at the sky from the Cesco observatory, Thursday to Sunday'
+  tip:
+    es: 'El único ingreso habilitado está sobre la ruta 149, a unos 34 km de Barreal. No pudimos confirmar el estado del camino interno hasta los observatorios: preguntá en Barreal antes de subir con auto bajo.'
+    en: 'The only open entrance is on Route 149, about 34 km from Barreal. We could not confirm the state of the internal road up to the observatories: ask in Barreal before going up in a low car.'
   notes:
-    - es: 'Las noches de observación son viernes, sábado, domingo y lunes, con cupo chico y reserva previa. De día se visita de viernes a martes. Confirmá en la web antes de ir.'
-      en: 'Observation nights run Friday to Monday, with few places and advance booking. Daytime visits are Friday to Tuesday. Confirm on their site before you go.'
-      checked: '2026-12-23'
+    - es: 'El observatorio CASLEO abre de viernes a martes, con visitas de día a las 10:30, 11:30, 14:30, 15:30 y 16:30. El Cesco abre de jueves a domingo, de 10 a 12 y de 16 a 18. Las visitas nocturnas de ambos se reservan por la web. Los horarios cambian entre verano e invierno.'
+      en: 'The CASLEO observatory is open Friday to Tuesday, with day visits at 10:30, 11:30, 14:30, 15:30 and 16:30. Cesco is open Thursday to Sunday, 10 to 12 and 16 to 18. Night visits at both are booked on their websites. Hours change between summer and winter.'
+      checked: '2026-12-24'
       url: https://www.argentina.gob.ar/interior/ambiente/parquesnacionales/elleoncito/actividades
   photos:
     - 'Pampa del Leoncito en enero de 2023 - BugWarp 04.jpg'
@@ -96,7 +85,6 @@
         title: 'Visitas (Parques Nacionales)',
         url: 'https://www.argentina.gob.ar/interior/ambiente/parquesnacionales/elleoncito/actividades',
       }
-    - { title: 'CASLEO', url: 'https://casleo.conicet.gov.ar' }
     - {
         title: 'Wikipedia: Parque nacional El Leoncito',
         url: 'https://es.wikipedia.org/wiki/Parque_nacional_El_Leoncito',
@@ -110,26 +98,27 @@
   pos: [-30.2117, -69.1355]
   tags: [water, mountain, sky, town]
   nights: 2
-  appeal: { relax: 3, nature: 3, water: 4, sky: 2 }
+  appeal: { relax: 3, nature: 3, water: 4, sky: 1 }
   crowd: [3, 2, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
   access: paved
   car: needed
   about:
-    es: 'Un embalse turquesa entre rocas ocres, con viento todas las tardes: meca del windsurf y el kite. A la mañana es un espejo.'
-    en: 'A turquoise reservoir among ochre rocks, windy every afternoon: a windsurf and kite mecca. In the morning it is a mirror.'
+    es: 'Pueblo de alamedas al pie de la cordillera, a 195 km de San Juan. Al lado está el embalse Cuesta del Viento, conocido por el windsurf y el kitesurf: sopla fuerte casi todo el año.'
+    en: 'A village of poplar avenues at the foot of the Andes, 195 km from San Juan. Next to it is the Cuesta del Viento reservoir, known for windsurfing and kitesurfing: it blows hard most of the year.'
   todo:
     es:
-      - 'Lago temprano, antes de que se levante el viento'
-      - 'Clase de windsurf o kite'
-      - 'Ruta 150 a Jáchal, colgada sobre el río'
+      - 'Hacer windsurf o kite en el embalse'
+      - 'Pescar o remar en kayak a la mañana, cuando el viento afloja'
+      - 'Ver la iglesia de Santo Domingo de Guzmán y el Museo Arqueológico'
     en:
-      - 'The lake early, before the wind picks up'
-      - 'Windsurf or kite lesson'
-      - 'Route 150 to Jáchal, hanging over the river'
+      - 'Windsurf or kite at the reservoir'
+      - 'Fish or kayak in the morning, when the wind eases'
+      - 'See the Santo Domingo de Guzmán church and the Archaeological Museum'
   notes:
-    - es: 'En la primera quincena de enero de 2026, Iglesia fue el departamento más lleno de San Juan. Hay pocas camas: reservá.'
-      en: 'In early January 2026 this was the fullest district in San Juan. There are few beds: book.'
-      checked: '2026-12-23'
+    - es: 'En la primera quincena de enero de 2026, Iglesia fue el departamento con más ocupación de San Juan (90 %). En los primeros días de enero hay fiesta de la Semilla y la Manzana en Rodeo.'
+      en: 'In the first half of January 2026, Iglesia was the fullest department in San Juan (90 %). The Fiesta de la Semilla y la Manzana takes place in Rodeo in early January.'
+      checked: '2026-12-24'
+      url: https://www.tiempodesanjuan.com/san-juan/verano-san-juan-cual-fue-el-departamento-mas-visitado-la-primera-quincena-enero-y-que-n421136
   occupancy:
     percent: 90
     month: 1
@@ -149,10 +138,13 @@
         url: 'https://www.tiempodesanjuan.com/san-juan/verano-san-juan-cual-fue-el-departamento-mas-visitado-la-primera-quincena-enero-y-que-n421136',
       }
     - {
+        title: 'Cuesta del Viento (Argentina.travel)',
+        url: 'https://www.argentina.travel/en/activities/cuesta-del-viento',
+      }
+    - {
         title: 'Wikipedia: Rodeo (San Juan)',
         url: 'https://es.wikipedia.org/wiki/Rodeo_(San_Juan)',
       }
-  draft: true
 
 - id: san-juan
   name:
@@ -162,33 +154,36 @@
   pos: [-31.5375, -68.5364]
   tags: [city, wine, water]
   nights: 1
-  appeal: { wine: 3, culture: 3, water: 2 }
+  appeal: { wine: 2, culture: 3, water: 2 }
   crowd: [2, 2, 3, 3, 2, 2, 3, 2, 3, 3, 3, 2]
   access: paved
   car: no
   about:
-    es: 'Ciudad baja, arbolada y calurosa, con el dique de Ullum a un paso y bodegas de syrah en Pocito y Zonda. Buena bisagra entre la cordillera y los parques.'
-    en: 'A low, leafy, hot city, with the Ullum reservoir next door and syrah wineries in Pocito and Zonda. A good hinge between the Andes and the parks.'
+    es: 'Capital provincial con plaza 25 de Mayo, fundada en 1562 y mudada al sitio actual en 1593. Sirve de base para el dique de Ullum, la quebrada de Zonda y las rutas del vino de la provincia.'
+    en: 'Provincial capital around Plaza 25 de Mayo, founded in 1562 and moved to its current site in 1593. A base for the Ullum reservoir, the Zonda gorge and the province’s wine routes.'
   todo:
     es:
-      - 'Tarde de agua en el dique Ullum'
-      - 'Bodegas de Pocito y Zonda'
-      - 'Museo Casa Natal de Sarmiento'
+      - 'Recorrer la Casa Natal de Sarmiento, una casa de adobe con biblioteca'
+      - 'Pasar una tarde en el dique de Ullum, a unos 20 km'
+      - 'Salir a las bodegas de la ruta del vino'
     en:
-      - 'Afternoon swim at Ullum reservoir'
-      - 'Wineries in Pocito and Zonda'
-      - 'Sarmiento’s birthplace museum'
+      - 'Tour Sarmiento’s birthplace, an adobe house with a library'
+      - 'Spend an afternoon at the Ullum reservoir, about 20 km away'
+      - 'Head out to the wineries on the wine route'
+  notes:
+    - es: 'La Casa Natal de Sarmiento figura abierta todos los días con horarios que varían; la propia casa pide consultar por teléfono antes de ir.'
+      en: 'Sarmiento’s birthplace is listed as open every day with varying hours; the museum itself asks you to phone before going.'
+      checked: '2026-12-24'
+      url: https://www.welcomeargentina.com/sanjuan/casa-sarmiento.html
   occupancy:
     percent: 60
     month: 1
     year: 2023
     source:
       {
-        title: 'Diario de Cuyo, 2023',
+        title: 'Diario de Cuyo, 2023 (Gran San Juan)',
         url: 'https://diariodecuyo.com.ar/sanjuan/Cifras-que-dejo-el-turismo-en-enero-ocupacion-del-75-y-gastos-por-mas-de-2-100-millones-20230131-0053.html',
       }
-  photos:
-    - 'Dique Ullum (11426810254).jpg'
   wikipedia: 'San Juan (Argentina)'
   sources:
     - {
@@ -196,10 +191,13 @@
         url: 'https://diariodecuyo.com.ar/sanjuan/Cifras-que-dejo-el-turismo-en-enero-ocupacion-del-75-y-gastos-por-mas-de-2-100-millones-20230131-0053.html',
       }
     - {
+        title: 'Casa Natal de Sarmiento (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/sanjuan/casa-sarmiento.html',
+      }
+    - {
         title: 'Wikipedia: San Juan (Argentina)',
         url: 'https://es.wikipedia.org/wiki/San_Juan_(Argentina)',
       }
-  draft: true
 
 - id: valle-fertil
   name:
@@ -214,17 +212,17 @@
   access: paved
   car: needed
   about:
-    es: 'Verde inesperado al pie de las sierras, con un dique para refrescarse. La base más cómoda para Ischigualasto.'
-    en: 'Unexpected green at the foot of the hills, with a reservoir to cool off. The easiest base for Ischigualasto.'
+    es: 'Villa San Agustín, fundada en 1776 a 250 km de la capital, al pie de las sierras de Valle Fértil y junto a un dique. Casi toda su economía gira en torno al alojamiento de quienes van a Ischigualasto.'
+    en: 'Villa San Agustín, founded in 1776, 250 km from the capital at the foot of the Valle Fértil hills and beside a reservoir. Most of its economy is lodging for people heading to Ischigualasto.'
   todo:
     es:
-      - 'Dique San Agustín al atardecer'
-      - 'Ischigualasto en el primer turno'
-      - 'Quebradas y morteros indígenas cerca del pueblo'
+      - 'Ir al dique San Agustín'
+      - 'Ver los morteros diaguitas junto al dique y seguir hasta Piedra Pintada'
+      - 'Dormir acá y salir temprano para Ischigualasto'
     en:
-      - 'San Agustín reservoir at sunset'
-      - 'Ischigualasto on the first tour of the day'
-      - 'Gorges and indigenous mortars near the village'
+      - 'Go to the San Agustín reservoir'
+      - 'See the Diaguita mortars by the reservoir and go on to Piedra Pintada'
+      - 'Sleep here and leave early for Ischigualasto'
   occupancy:
     percent: 89
     month: 1
@@ -243,17 +241,20 @@
         url: 'https://diariodecuyo.com.ar/sanjuan/Cifras-que-dejo-el-turismo-en-enero-ocupacion-del-75-y-gastos-por-mas-de-2-100-millones-20230131-0053.html',
       }
     - {
+        title: 'La ruta de los ancestros (Diario de Cuyo, 2011)',
+        url: 'https://www.diariodecuyo.com.ar/noticias/la-ruta-de-los-ancestros-840292.html',
+      }
+    - {
         title: 'Wikipedia: Villa San Agustín',
         url: 'https://es.wikipedia.org/wiki/Villa_San_Agust%C3%ADn',
       }
-  draft: true
 
 - id: ischigualasto
   name:
     es: 'Ischigualasto (Valle de la Luna)'
     en: 'Ischigualasto (Valley of the Moon)'
   role: visit
-  pos: [-30.164, -67.841]
+  pos: [-30.1634, -67.8425]
   tags: [desert, culture, sky]
   hours: 4
   appeal: { nature: 5, culture: 4, sky: 2 }
@@ -261,21 +262,24 @@
   access: paved
   car: needed
   about:
-    es: 'Patrimonio Mundial: 40 km de geoformas y capas del Triásico. Vas en tu auto, en caravana detrás del guía, con cinco paradas.'
-    en: 'World Heritage: 40 km of rock formations and Triassic layers. You drive your own car in a convoy behind the guide, with five stops.'
+    es: 'Parque provincial de 275.000 hectáreas con capas del Triásico, de entre 200 y 250 millones de años, a la vista. El circuito clásico, de unos 40 km y tres horas, se hace en tu auto, en fila detrás del guía.'
+    en: 'A provincial park of 275,000 hectares with Triassic layers, 200 to 250 million years old, laid bare. The classic circuit, about 40 km and three hours, is done in your own car, in a line behind the guide.'
   todo:
     es:
-      - 'Circuito clásico, unas 3 horas'
-      - 'Museo de sitio'
-      - 'Circuito nocturno de luna llena'
+      - 'Hacer el circuito clásico: Valle Pintado, Cancha de Bochas, El Submarino y El Hongo'
+      - 'Ver el museo de sitio William Sill'
+      - 'Reservar el circuito nocturno de luna llena, una vez por mes'
     en:
-      - 'Classic circuit, about 3 hours'
-      - 'Site museum'
-      - 'Full moon night circuit'
+      - 'Do the classic circuit: Valle Pintado, Cancha de Bochas, El Submarino and El Hongo'
+      - 'See the William Sill site museum'
+      - 'Book the full moon night circuit, once a month'
+  tip:
+    es: 'En temporada alta cada caravana se cierra al llegar a unos 30 autos: llegá temprano para no esperar.'
+    en: 'In high season each convoy closes at about 30 cars: arrive early so you don’t wait.'
   notes:
-    - es: 'Entrada para residentes: $48.000 desde octubre de 2026. El circuito de luna llena suele salir desde dos noches antes hasta una después, y se reserva.'
-      en: 'Resident ticket: ARS 48,000 since October 2026. The full moon circuit usually runs from two nights before to one after, and needs booking.'
-      checked: '2026-12-23'
+    - es: 'Entrada general desde el 1 de octubre de 2026: residentes argentinos $48.000 y extranjeros $68.000. La luna llena se reserva con anticipación.'
+      en: 'General ticket from 1 October 2026: Argentine residents ARS 48,000 and foreigners ARS 68,000. The full moon circuit needs booking ahead.'
+      checked: '2026-12-24'
       url: https://www.ruta0.com/novedades/ischigualasto-un-viaje-a-la-prehistoria/
   photos:
     - 'A - Valle de la Luna, el hongo, San Juan, Argentina.jpg'
@@ -292,7 +296,7 @@
     es: 'Difunta Correa'
     en: 'Difunta Correa'
   role: visit
-  pos: [-31.7381, -67.9877]
+  pos: [-31.7344, -67.9827]
   tags: [culture]
   hours: 1
   appeal: { culture: 4 }
@@ -300,38 +304,249 @@
   access: paved
   car: helps
   about:
-    es: 'El santuario popular más famoso del país: botellas de agua, patentes, maquetas de casas y vestidos de novia en medio del desierto. Parada corta, inolvidable.'
-    en: 'Argentina’s most famous folk shrine: water bottles, licence plates, model houses and wedding dresses in the middle of the desert. A short, unforgettable stop.'
+    es: 'Santuario de culto popular en Vallecito, a unos 63 km de San Juan, con capillas sobre una loma y más de un millón de visitas por año. Los fieles dejan botellas de agua, porque según la leyenda ella murió de sed.'
+    en: 'A folk-devotion shrine at Vallecito, about 63 km from San Juan, with chapels on a hill and over a million visits a year. Pilgrims leave bottles of water, because according to the legend she died of thirst.'
   todo:
     es:
-      - 'Subir a la gruta'
-      - 'Dejar una botella de agua, como manda la tradición'
+      - 'Recorrer las capillas de la loma'
+      - 'Entrar al Museo de la Fe, con las donaciones principales'
+      - 'Dejar una botella de agua'
     en:
-      - 'Climb to the grotto'
-      - 'Leave a bottle of water, as tradition asks'
+      - 'Walk the chapels on the hill'
+      - 'Go into the Museo de la Fe, with the main donations'
+      - 'Leave a bottle of water'
+  tip:
+    es: 'Semana Santa, el 2 de noviembre y las vacaciones de invierno juntan multitudes, y la cabalgata de la fe, entre fines de marzo y principios de abril, es el pico del año.'
+    en: 'Holy Week, 2 November and the winter holidays draw crowds, and the Cabalgata de la Fe, between late March and early April, is the peak of the year.'
+  notes:
+    - es: 'El paraje está abierto las 24 horas; los horarios del museo y de las capillas conviene consultarlos antes de ir.'
+      en: 'The site is open 24 hours; check the museum and chapel hours before you go.'
+      checked: '2026-12-24'
+      url: https://www.interpatagonia.com/sanjuan/difunta-correa-vallecito-santuario.html
   photos:
     - 'Difunta Correa, Vallecito, San Juan.jpg'
   wikipedia: 'Difunta Correa'
   sources:
     - { title: 'Wikipedia: Difunta Correa', url: 'https://es.wikipedia.org/wiki/Difunta_Correa' }
-  draft: true
+    - {
+        title: 'Santuario Difunta Correa (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/sanjuan/difunta-correa-vallecito-santuario.html',
+      }
 
 - id: jachal
   name: { es: Jáchal, en: Jáchal }
-  role: stopover
+  role: stay
   pos: [-30.2406, -68.7469]
-  tags: [town]
-  appeal: {}
-  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  tags: [town, culture]
+  nights: 1
+  appeal: { relax: 1, culture: 2 }
+  crowd: [2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 3, 2]
   access: paved
-  car: no
+  car: needed
+  about:
+    es: 'Ciudad de estilo colonial en un oasis agrícola, a unos 153 km al norte de San Juan. Es la parada natural para dormir antes o después de subir a Rodeo y a la ruta 150.'
+    en: 'A colonial-style town in a farming oasis, about 153 km north of San Juan. The natural place to sleep before or after heading up to Rodeo and Route 150.'
+  todo:
+    es:
+      - 'Ver el templo de San José, monumento nacional desde 1978'
+      - 'Mirar el Cristo Negro, de cuero y traído de Perú'
+      - 'Pasar por el Museo Prieto, con piezas arqueológicas de la región'
+    en:
+      - 'See the San José church, a national monument since 1978'
+      - 'Look at the Cristo Negro, made of leather and brought from Peru'
+      - 'Drop by the Prieto Museum, with archaeological pieces from the region'
+  tip:
+    es: 'El clima es de semidesierto: en enero hay máximas de más de 32 °C, y en julio son frecuentes las heladas.'
+    en: 'The climate is semi-desert: January highs top 32 °C, and July frosts are common.'
+  notes:
+    - es: 'La Fiesta Provincial de la Tradición se hace cada noviembre y llena las plazas.'
+      en: 'The Fiesta Provincial de la Tradición is held each November and fills the squares.'
+      checked: '2026-12-24'
+      url: https://es.wikipedia.org/wiki/San_Jos%C3%A9_de_J%C3%A1chal
+  occupancy:
+    percent: 82
+    month: 1
+    year: 2023
+    source:
+      {
+        title: 'Diario de Cuyo, 2023',
+        url: 'https://diariodecuyo.com.ar/sanjuan/Cifras-que-dejo-el-turismo-en-enero-ocupacion-del-75-y-gastos-por-mas-de-2-100-millones-20230131-0053.html',
+      }
+  wikipedia: 'San José de Jáchal'
+  sources:
+    - {
+        title: 'Wikipedia: San José de Jáchal',
+        url: 'https://es.wikipedia.org/wiki/San_Jos%C3%A9_de_J%C3%A1chal',
+      }
+    - {
+        title: 'Diario de Cuyo, 2023',
+        url: 'https://diariodecuyo.com.ar/sanjuan/Cifras-que-dejo-el-turismo-en-enero-ocupacion-del-75-y-gastos-por-mas-de-2-100-millones-20230131-0053.html',
+      }
+  draft: true
 
 - id: calingasta
   name: { es: Calingasta, en: Calingasta }
-  role: stopover
+  role: visit
   pos: [-31.334, -69.416]
-  tags: [town]
-  appeal: {}
-  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  tags: [town, culture]
+  hours: 1.5
+  appeal: { culture: 2, relax: 1 }
+  crowd: [3, 3, 2, 2, 1, 1, 2, 1, 2, 2, 2, 2]
   access: paved
-  car: no
+  car: needed
+  about:
+    es: 'Pueblo a 1.515 m sobre el río de los Patos, cerca de donde nace el río San Juan, de camino a Barreal. Tiene una capilla de adobe de 1739 y dos museos chicos.'
+    en: 'A village at 1,515 m on the Río de los Patos, near where the San Juan river begins, on the way to Barreal. It has an adobe chapel from 1739 and two small museums.'
+  todo:
+    es:
+      - 'Ver la capilla de Catalve, de 1739'
+      - 'Mirar la momia de más de 500 años del museo arqueológico'
+      - 'Visitar el museo Cora Esquivel, de arte e historia regional'
+    en:
+      - 'See the Catalve chapel, from 1739'
+      - 'Look at the 500-year-old mummy in the archaeological museum'
+      - 'Visit the Cora Esquivel museum of art and regional history'
+  occupancy:
+    percent: 91
+    month: 1
+    year: 2023
+    source:
+      {
+        title: 'Diario de Cuyo, 2023 (departamento Calingasta)',
+        url: 'https://diariodecuyo.com.ar/sanjuan/Cifras-que-dejo-el-turismo-en-enero-ocupacion-del-75-y-gastos-por-mas-de-2-100-millones-20230131-0053.html',
+      }
+  photos:
+    - 'Río Los Patos, Calingasta, San Juan, Argentina.jpg'
+  wikipedia: 'Calingasta'
+  sources:
+    - { title: 'Wikipedia: Calingasta', url: 'https://es.wikipedia.org/wiki/Calingasta' }
+    - {
+        title: 'Diario de Cuyo, 2023',
+        url: 'https://diariodecuyo.com.ar/sanjuan/Cifras-que-dejo-el-turismo-en-enero-ocupacion-del-75-y-gastos-por-mas-de-2-100-millones-20230131-0053.html',
+      }
+  draft: true
+
+- id: pismanta
+  name:
+    es: 'Termas de Pismanta'
+    en: 'Pismanta hot springs'
+  role: visit
+  pos: [-30.2778, -69.2289]
+  tags: [spa, mountain]
+  hours: 3
+  appeal: { relax: 3 }
+  crowd: [2, 2, 2, 2, 2, 3, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Hotel termal al pie de la cordillera, a 13 km de Rodeo. Tiene piletas individuales y una pileta grande al aire libre, alimentadas por agua volcánica.'
+    en: 'A thermal hotel at the foot of the Andes, 13 km from Rodeo. It has individual pools and a large outdoor pool fed by volcanic water.'
+  todo:
+    es:
+      - 'Pasar la tarde en las piletas termales'
+      - 'Combinarlo con el embalse Cuesta del Viento, camino a Rodeo'
+    en:
+      - 'Spend the afternoon in the thermal pools'
+      - 'Pair it with the Cuesta del Viento reservoir on the way to Rodeo'
+  wikipedia: 'Pismanta'
+  sources:
+    - { title: 'Wikipedia: Pismanta', url: 'https://es.wikipedia.org/wiki/Pismanta' }
+  draft: true
+
+- id: dique-ullum
+  name:
+    es: 'Dique de Ullum'
+    en: 'Ullum reservoir'
+  role: visit
+  pos: [-31.4667, -68.6667]
+  tags: [water, mountain]
+  hours: 3
+  appeal: { water: 3, relax: 2 }
+  crowd: [4, 3, 2, 2, 1, 1, 1, 1, 2, 2, 3, 4]
+  access: paved
+  car: needed
+  about:
+    es: 'Embalse de 3.200 hectáreas en el río San Juan, a unos 20 km de la capital, inaugurado en 1980. Tiene playas, clubes de vela y remo y campings con parrilla.'
+    en: 'A 3,200-hectare reservoir on the San Juan river, about 20 km from the capital, opened in 1980. It has beaches, sailing and rowing clubs and campsites with grills.'
+  todo:
+    es:
+      - 'Bañarte en las playas del lago, como Punta Tabasco'
+      - 'Salir a navegar desde los clubes náuticos'
+      - 'Caminar o andar en bici por las sierras de alrededor'
+    en:
+      - 'Swim at the lake beaches, such as Punta Tabasco'
+      - 'Go sailing from the nautical clubs'
+      - 'Hike or cycle in the surrounding hills'
+  photos:
+    - 'Dique Ullum (11426810254).jpg'
+  wikipedia: 'Represa Ullum'
+  sources:
+    - { title: 'Wikipedia: Represa Ullum', url: 'https://es.wikipedia.org/wiki/Represa_Ullum' }
+  draft: true
+
+- id: zonda
+  name:
+    es: 'Quebrada de Zonda'
+    en: 'Zonda gorge'
+  role: visit
+  pos: [-31.5526, -68.7295]
+  tags: [mountain, wine, town]
+  hours: 2.5
+  appeal: { relax: 1, wine: 2 }
+  crowd: [4, 3, 2, 2, 1, 1, 1, 1, 2, 2, 3, 4]
+  access: paved
+  car: needed
+  about:
+    es: 'Pie de sierra a 20 o 23 km de la capital, adonde los sanjuaninos van de veraneo desde fines del siglo XIX. Tiene bodegas y, en las cumbres de atrás, se ven cóndores y guanacos.'
+    en: 'A mountain foot 20 to 23 km from the capital, where San Juan locals have summered since the late 19th century. It has wineries, and condors and guanacos can be seen on the peaks behind.'
+  todo:
+    es:
+      - 'Pasar el día en la quebrada, como hacen los sanjuaninos en verano'
+      - 'Visitar una de las bodegas del departamento'
+    en:
+      - 'Spend the day in the gorge, as the locals do in summer'
+      - 'Visit one of the department’s wineries'
+  tip:
+    es: 'El viento zonda es cálido y seco y baja desde el oeste; en verano las temperaturas llegan a unos 40 °C.'
+    en: 'The zonda wind is warm and dry and blows down from the west; summer temperatures reach about 40 °C.'
+  wikipedia: 'Departamento Zonda'
+  sources:
+    - {
+        title: 'Wikipedia: Departamento Zonda',
+        url: 'https://es.wikipedia.org/wiki/Departamento_Zonda',
+      }
+  draft: true
+
+- id: ruta-de-los-ancestros
+  name:
+    es: 'Ruta de los ancestros (Valle Fértil)'
+    en: 'Ancestors route (Valle Fértil)'
+  role: visit
+  pos: [-30.6346, -67.468]
+  tags: [culture, trek]
+  hours: 2
+  appeal: { culture: 2, nature: 1 }
+  crowd: [2, 2, 2, 3, 2, 2, 3, 2, 2, 2, 2, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'Circuito de sitios diaguitas alrededor de San Agustín: los morteros de piedra junto al dique, Piedra Pintada, los petroglifos de Usno y los trapiches de Chucuma.'
+    en: 'A circuit of Diaguita sites around San Agustín: the stone mortars by the reservoir, Piedra Pintada, the Usno petroglyphs and the Chucuma mills.'
+  todo:
+    es:
+      - 'Ver los morteros que usaron los diaguitas hace unos 500 años'
+      - 'Caminar unos 500 m junto al río hasta Piedra Pintada'
+      - 'Subir el sendero de Usno hasta los petroglifos'
+    en:
+      - 'See the mortars the Diaguita used some 500 years ago'
+      - 'Walk about 500 m along the river to Piedra Pintada'
+      - 'Take the Usno trail to the petroglyphs'
+  tip:
+    es: 'No pudimos confirmar el estado de los caminos a Usno y Chucuma ni cuánto tardás en cada sitio: preguntá en San Agustín.'
+    en: 'We could not confirm the state of the roads to Usno and Chucuma, nor how long each site takes: ask in San Agustín.'
+  sources:
+    - {
+        title: 'La ruta de los ancestros (Diario de Cuyo, 2011)',
+        url: 'https://www.diariodecuyo.com.ar/noticias/la-ruta-de-los-ancestros-840292.html',
+      }
+  draft: true
