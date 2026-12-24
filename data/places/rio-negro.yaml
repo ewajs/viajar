@@ -1,0 +1,565 @@
+- id: bariloche
+  name:
+    es: 'San Carlos de Bariloche'
+    en: 'San Carlos de Bariloche'
+  role: stay
+  pos: [-41.1337, -71.3103]
+  tags: [mountain, water, forest, city, trek]
+  nights: 4
+  appeal: { relax: 3, nature: 5, trek: 5, water: 4, beach: 2, culture: 3 }
+  crowd: [5, 5, 3, 2, 2, 3, 5, 4, 4, 3, 3, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'La ciudad grande de los lagos, sobre la costa sur del Nahuel Huapi y dentro del parque nacional. Tiene de todo y mucha gente, pero alcanza con alejarse unos kilómetros para estar entre bosque, cerros y playas de piedra.'
+    en: 'The big city of the lakes, on the south shore of Nahuel Huapi and inside the national park. It has everything and plenty of people, yet a few kilometres out you are among forest, peaks and pebble beaches.'
+  todo:
+    es:
+      - 'Dar la vuelta al Circuito Chico y subir al cerro Campanario'
+      - 'Ir a Pampa Linda, al pie del Tronador'
+      - 'Navegar desde Puerto Pañuelo a la isla Victoria'
+      - 'Esquiar o caminar en el cerro Catedral'
+    en:
+      - 'Drive the Circuito Chico and go up Cerro Campanario'
+      - 'Go to Pampa Linda, at the foot of Tronador'
+      - 'Sail from Puerto Pañuelo to Isla Victoria'
+      - 'Ski or hike on Cerro Catedral'
+  tip:
+    es: 'Dormir sobre la avenida Bustillo, hacia el oeste, te deja más cerca del lago y de los senderos que el centro.'
+    en: 'Sleeping along Avenida Bustillo, to the west, puts you closer to the lake and the trails than the centre does.'
+  photos:
+    - 'Vista panorámica de San Carlos de Bariloche.jpg'
+    - 'Bariloche 01.jpg'
+  wikipedia: 'San Carlos de Bariloche'
+  sources:
+    - {
+        title: 'Wikipedia: San Carlos de Bariloche',
+        url: 'https://es.wikipedia.org/wiki/San_Carlos_de_Bariloche',
+      }
+    - {
+        title: 'Circuito Chico (La Nación, 2009, actualizado en 2020)',
+        url: 'https://lanacion.com.ar/turismo/bariloche-circuito-chico-nid1963120',
+      }
+  draft: true
+
+- id: circuito-chico
+  name:
+    es: 'Circuito Chico y Llao Llao'
+    en: 'Circuito Chico & Llao Llao'
+  role: visit
+  pos: [-41.0717, -71.5224]
+  tags: [water, forest, mountain, trek]
+  hours: 5
+  appeal: { relax: 3, nature: 5, trek: 3, water: 3, beach: 2 }
+  crowd: [5, 5, 3, 2, 2, 2, 4, 3, 3, 3, 3, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Una vuelta asfaltada de 60 km desde el centro de Bariloche, bordeando el Nahuel Huapi hasta la península Llao Llao y volviendo por el lago Moreno. Junta en medio día los miradores más conocidos de la ciudad.'
+    en: 'A 60 km paved loop from the centre of Bariloche, along Nahuel Huapi to the Llao Llao peninsula and back by Lake Moreno. It packs the city’s best-known lookouts into half a day.'
+  todo:
+    es:
+      - 'Subir en aerosilla al cerro Campanario, en el km 17'
+      - 'Caminar entre coihues y arrayanes en la península Llao Llao'
+      - 'Parar en Bahía López y en el Punto Panorámico'
+      - 'Desviarse a Colonia Suiza por el camino consolidado'
+    en:
+      - 'Take the chairlift up Cerro Campanario, at km 17'
+      - 'Walk among coihue and arrayán trees on the Llao Llao peninsula'
+      - 'Stop at Bahía López and the Punto Panorámico'
+      - 'Detour to Colonia Suiza on the gravel side road'
+  tip:
+    es: 'Hacelo temprano o a última hora: al mediodía coinciden todos los micros de excursión en los mismos miradores.'
+    en: 'Go early or late: around midday every tour coach is at the same lookouts.'
+  photos:
+    - 'Llao Llao Peninsula.jpg'
+    - 'Llao Llao Peninsula Panorama.jpg'
+  wikipedia: 'Península Llao Llao'
+  sources:
+    - {
+        title: 'Circuito Chico (La Nación, 2009, actualizado en 2020)',
+        url: 'https://lanacion.com.ar/turismo/bariloche-circuito-chico-nid1963120',
+      }
+    - {
+        title: 'Wikipedia: Península Llao Llao',
+        url: 'https://es.wikipedia.org/wiki/Pen%C3%ADnsula_Llao_Llao',
+      }
+  draft: true
+
+- id: tronador
+  name:
+    es: 'Cerro Tronador y Pampa Linda'
+    en: 'Mount Tronador & Pampa Linda'
+  role: visit
+  pos: [-41.2306, -71.7732]
+  tags: [mountain, forest, trek, water]
+  hours: 8
+  appeal: { nature: 5, trek: 5, relax: 2, water: 2 }
+  crowd: [4, 4, 3, 2, 1, 1, 2, 1, 2, 2, 3, 3]
+  access: gravel
+  car: needed
+  about:
+    es: 'El Tronador, un volcán gastado por sus propios glaciares, se mira desde Pampa Linda, al final de un camino de ripio dentro del Parque Nacional Nahuel Huapi. Un poco más adelante está el Ventisquero Negro, un glaciar oscuro al pie de la pared.'
+    en: 'Tronador, a volcano worn down by its own glaciers, is seen from Pampa Linda, at the end of a gravel road inside Nahuel Huapi National Park. A little further on is the Ventisquero Negro, a dark glacier at the foot of the wall.'
+  todo:
+    es:
+      - 'Llegar hasta el Ventisquero Negro y la base del cerro'
+      - 'Almorzar en Pampa Linda mirando los glaciares'
+      - 'Caminar alguno de los senderos que salen de Pampa Linda (con registro de trekking)'
+    en:
+      - 'Carry on to the Ventisquero Negro and the base of the mountain'
+      - 'Have lunch at Pampa Linda facing the glaciers'
+      - 'Hike one of the trails that start at Pampa Linda (register your trek)'
+  tip:
+    es: 'El camino tiene horarios de mano única que te arman el día: entrás a la mañana y no podés volver hasta la tarde. Llevá comida y abrigo.'
+    en: 'The road runs one-way by timetable, which shapes your day: you go in during the morning and cannot return until the afternoon. Bring food and warm clothes.'
+  notes:
+    - es: 'De Los Rápidos a Pampa Linda son unos 50 km de ripio. Se sube de 10:30 a 14 y se baja de 16 a 18; hay doble mano de 19:30 a 9.'
+      en: 'From Los Rápidos to Pampa Linda it is about 50 km of gravel. Traffic goes up from 10:30 to 14:00 and down from 16:00 to 18:00; it is two-way from 19:30 to 9:00.'
+      checked: '2026-12-24'
+      url: https://www.argentina.gob.ar/parquesnacionales/regionpatagonia/parque-nacional-nahuel-huapi/horarios-como-llegar
+    - es: 'El tramo de Pampa Linda al Ventisquero Negro reabrió el 5 de diciembre de 2026, tras la crecida del río Manso, para todo tipo de vehículos menos midibuses. El Saltillo de las Nalcas sigue cerrado por un puente dañado.'
+      en: 'The stretch from Pampa Linda to the Ventisquero Negro reopened on 5 December 2026, after the Manso river flood, for all vehicles except midibuses. The Saltillo de las Nalcas remains closed because of a damaged bridge.'
+      checked: '2026-12-24'
+      url: https://www.anbariloche.com.ar/noticias/2026/12/05/124655-restablecen-el-camino-al-ventisquero-negro-y-la-base-del-cerro-tronador
+  photos:
+    - 'Cerro Tronador - panoramio.jpg'
+    - 'Cerro Tronador - cordillera de los Andes.JPG'
+  wikipedia: 'Cerro Tronador'
+  sources:
+    - {
+        title: 'Cómo llegar al Nahuel Huapi (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/regionpatagonia/parque-nacional-nahuel-huapi/horarios-como-llegar',
+      }
+    - {
+        title: 'Reabren el camino al Ventisquero Negro (ANBariloche, 2026)',
+        url: 'https://www.anbariloche.com.ar/noticias/2026/12/05/124655-restablecen-el-camino-al-ventisquero-negro-y-la-base-del-cerro-tronador',
+      }
+    - { title: 'Wikipedia: Cerro Tronador', url: 'https://es.wikipedia.org/wiki/Cerro_Tronador' }
+  draft: true
+
+- id: el-bolson
+  name:
+    es: 'El Bolsón'
+    en: 'El Bolsón'
+  role: stay
+  pos: [-41.9649, -71.5348]
+  tags: [mountain, forest, town, trek, water]
+  nights: 3
+  appeal: { relax: 4, nature: 5, trek: 5, water: 3, culture: 3 }
+  crowd: [5, 4, 3, 2, 1, 1, 2, 1, 1, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Un pueblo en un valle hondo al pie del cerro Piltriquitrón, rodeado de chacras de lúpulo y fruta fina. Se viene por la feria de artesanos, la cerveza y, sobre todo, por los senderos que suben a los refugios de montaña.'
+    en: 'A town in a deep valley at the foot of Cerro Piltriquitrón, ringed by hop and berry farms. People come for the craft fair, the beer and, above all, the trails that climb to the mountain huts.'
+  todo:
+    es:
+      - 'Caminar al Cajón del Azul o a otro refugio del río Azul'
+      - 'Recorrer la feria regional en la plaza Pagano'
+      - 'Subir al Piltriquitrón hasta el Bosque Tallado'
+      - 'Bajar a pasar la tarde al lago Puelo'
+    en:
+      - 'Hike to Cajón del Azul or another hut on the Azul river'
+      - 'Browse the regional fair on Plaza Pagano'
+      - 'Go up Piltriquitrón to the Bosque Tallado carved forest'
+      - 'Spend an afternoon down at Lake Puelo'
+  tip:
+    es: 'En enero los refugios se llenan: si querés dormir arriba, reservá antes de subir.'
+    en: 'In January the huts fill up: if you want to sleep up there, book before you go.'
+  photos:
+    - 'Piltri.jpg'
+    - 'Plaza pagano - El Bolzon.jpg'
+  wikipedia: 'El Bolsón'
+  sources:
+    - { title: 'Wikipedia: El Bolsón', url: 'https://es.wikipedia.org/wiki/El_Bols%C3%B3n' }
+    - {
+        title: 'Lo que hay que saber para ir al Cajón del Azul (Diario Río Negro, 2023)',
+        url: 'https://www.rionegro.com.ar/?p=2722355',
+      }
+  draft: true
+
+- id: cajon-del-azul
+  name:
+    es: 'Cajón del Azul'
+    en: 'Cajón del Azul'
+  role: visit
+  pos: [-41.8581, -71.5549]
+  tags: [trek, water, forest, mountain]
+  hours: 8
+  appeal: { nature: 5, trek: 5, water: 4, relax: 2 }
+  crowd: [5, 5, 3, 2, 1, 1, 1, 1, 1, 2, 2, 3]
+  access: gravel
+  car: helps
+  about:
+    es: 'Una caminata por el bosque hasta donde el río Azul, transparente y helado, se mete en una grieta angosta de roca. Son unos 20 km ida y vuelta desde la chacra de Wharton, con refugios en el camino para comer o dormir.'
+    en: 'A forest hike to where the Azul river, clear and icy, squeezes into a narrow rock cleft. It is about 20 km there and back from the Wharton farm, with huts along the way for a meal or a night.'
+  todo:
+    es:
+      - 'Caminar hasta el cajón y el refugio'
+      - 'Parar a bañarse en La Playita, a unos 7 km del inicio'
+      - 'Quedarse a dormir en el refugio (con reserva) y volver al otro día'
+    en:
+      - 'Hike to the gorge and the hut'
+      - 'Stop for a dip at La Playita, about 7 km from the start'
+      - 'Stay the night at the hut (book ahead) and return the next day'
+  tip:
+    es: 'A los pocos minutos de salir hay una bajada empinada que a la vuelta es subida: es lo más duro del día, guardá piernas. Salí a eso de las 9.'
+    en: 'Minutes after the start there is a steep descent that becomes a climb on the way back: it is the hardest part of the day, so save your legs. Set off around 9.'
+  notes:
+    - es: 'Hay que registrarse antes en la web del área protegida (anprale.com). En 2023 el cupo era de mil personas por día para ir y volver en el día; quienes duermen en refugios o campings no cuentan. El sendero arranca en Wharton, a 17 km del centro, con los últimos 2 km de tierra y estacionamientos pagos.'
+      en: 'You must register beforehand on the protected area’s website (anprale.com). In 2023 the cap was a thousand day-hikers a day; those sleeping at huts or campsites do not count. The trail starts at Wharton, 17 km from the centre, with the last 2 km unpaved and paid car parks.'
+      checked: '2026-12-24'
+      url: https://www.rionegro.com.ar/?p=2722355
+  photos:
+    - 'Río Azul.jpg'
+  wikipedia: 'Área natural protegida Río Azul-Lago Escondido'
+  sources:
+    - {
+        title: 'Lo que hay que saber para ir al Cajón del Azul (Diario Río Negro, 2023)',
+        url: 'https://www.rionegro.com.ar/?p=2722355',
+      }
+    - {
+        title: 'Wikipedia: Área natural protegida Río Azul-Lago Escondido',
+        url: 'https://es.wikipedia.org/wiki/%C3%81rea_natural_protegida_R%C3%ADo_Azul-Lago_Escondido',
+      }
+  draft: true
+
+- id: las-grutas
+  name:
+    es: 'Las Grutas'
+    en: 'Las Grutas'
+  role: stay
+  pos: [-40.8031, -65.0812]
+  tags: [beach, water, town]
+  nights: 3
+  appeal: { relax: 4, beach: 5, water: 4, nature: 3, wildlife: 2 }
+  crowd: [5, 5, 3, 2, 1, 1, 1, 1, 1, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'El balneario grande de la costa rionegrina, sobre el golfo San Matías, con acantilados cavados por el mar y agua templada para ser la Patagonia. La marea manda: con bajamar la playa llega a tener un kilómetro de ancho.'
+    en: 'The big beach resort of the Río Negro coast, on the San Matías gulf, with sea-carved cliffs and water that is warm for Patagonia. The tide rules: at low water the beach is up to a kilometre wide.'
+  todo:
+    es:
+      - 'Bajar a la playa con la tabla de mareas en la mano'
+      - 'Caminar hacia el sur hasta las playas más vacías'
+      - 'Ir a pasar el día a Punta Perdices'
+      - 'Hacer un bautismo de buceo o una salida de pesca'
+    en:
+      - 'Go down to the beach with the tide table in hand'
+      - 'Walk south to the emptier beaches'
+      - 'Take a day trip to Punta Perdices'
+      - 'Try a first dive or a fishing trip'
+  tip:
+    es: 'El agua es templada porque el sol calienta el fondo que la marea deja al descubierto dos veces por día: el mejor baño es cuando vuelve a subir.'
+    en: 'The water is warm because the sun heats the seabed the tide uncovers twice a day: the best swim is as it comes back in.'
+  photos:
+    - 'Primera bajada de las grutas enero del 2019.jpg'
+    - 'Marea baja playa El Buque.jpg'
+  wikipedia: 'Las Grutas'
+  sources:
+    - {
+        title: 'Por qué Las Grutas tiene el agua más cálida (Diario Río Negro, 2024)',
+        url: 'https://www.rionegro.com.ar/?p=3799258',
+      }
+    - { title: 'Wikipedia: Las Grutas', url: 'https://es.wikipedia.org/wiki/Las_Grutas' }
+  draft: true
+
+- id: punta-perdices
+  name:
+    es: 'Punta Perdices'
+    en: 'Punta Perdices'
+  role: visit
+  pos: [-40.7889, -64.8555]
+  tags: [beach, water]
+  hours: 4
+  appeal: { beach: 4, water: 4, relax: 4, nature: 3 }
+  crowd: [5, 5, 3, 1, 1, 1, 1, 1, 1, 1, 2, 3]
+  access: gravel
+  car: needed
+  about:
+    es: 'Una playa de conchillas blancas y agua turquesa transparente junto al puerto de San Antonio Este, a unos 65 km de Las Grutas. Le dicen el Caribe patagónico, y con marea alta y sin viento se entiende por qué.'
+    en: 'A beach of white shells and clear turquoise water next to the port of San Antonio Este, about 65 km from Las Grutas. They call it the Patagonian Caribbean, and at high tide with no wind you can see why.'
+  todo:
+    es:
+      - 'Meterse al agua con marea alta'
+      - 'Caminar la costa de conchillas hacia la punta'
+    en:
+      - 'Swim at high tide'
+      - 'Walk the shell shore towards the point'
+  tip:
+    es: 'Llevá calzado para el agua, porque las conchillas cortan, y cargá nafta antes: no hay estación de servicio en San Antonio Este.'
+    en: 'Bring water shoes, as the shells cut, and fill up beforehand: there is no petrol station in San Antonio Este.'
+  notes:
+    - es: 'Desde el verano 2026/2027 los autos estacionan solo en un sector marcado, con baños y seguridad, para cuidar el manto de conchillas. Es pago para quienes no viven en la zona.'
+      en: 'Since the 2026/2027 summer cars park only in a marked area, with toilets and security, to protect the shell bed. It is paid for those who do not live locally.'
+      checked: '2026-12-24'
+      url: https://www.interpatagonia.com/noticias/2026/12/18/451-punta-perdices-el-caribe-patagonico-ordeno-su-estacionamiento-para-cuidar-las-conchillas-este-verano
+  wikipedia: 'San Antonio Este'
+  sources:
+    - {
+        title: 'Punta Perdices ordenó su estacionamiento (Interpatagonia, 2026)',
+        url: 'https://www.interpatagonia.com/noticias/2026/12/18/451-punta-perdices-el-caribe-patagonico-ordeno-su-estacionamiento-para-cuidar-las-conchillas-este-verano',
+      }
+    - {
+        title: 'Wikipedia: San Antonio Este',
+        url: 'https://es.wikipedia.org/wiki/San_Antonio_Este',
+      }
+  draft: true
+
+- id: playas-doradas
+  name:
+    es: 'Playas Doradas'
+    en: 'Playas Doradas'
+  role: stay
+  pos: [-41.6308, -65.0298]
+  tags: [beach, water, town]
+  nights: 2
+  appeal: { relax: 5, beach: 4, water: 3, nature: 3 }
+  crowd: [4, 3, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Una villa chica sobre el golfo San Matías, a 28 km de Sierra Grande, con una playa ancha de arena fina y poca gente. Es la parada de mar más tranquila de la ruta 3 entre Las Grutas y Puerto Madryn.'
+    en: 'A small village on the San Matías gulf, 28 km from Sierra Grande, with a wide beach of fine sand and few people. It is the quietest seaside stop on Route 3 between Las Grutas and Puerto Madryn.'
+  todo:
+    es:
+      - 'Caminar la playa con marea baja'
+      - 'Ver cómo el mar entra y sale del arroyo Salado'
+      - 'Pescar desde la costa'
+    en:
+      - 'Walk the beach at low tide'
+      - 'Watch the sea run in and out of the Salado stream'
+      - 'Fish from the shore'
+  tip:
+    es: 'El pueblo con más servicios es Sierra Grande, sobre la ruta 3: resolvé ahí lo que necesites antes de bajar a la costa.'
+    en: 'The town with more services is Sierra Grande, on Route 3: sort out what you need there before heading down to the coast.'
+  photos:
+    - 'Playas Doradas - Provincia de Río Negro.jpg'
+    - 'Panoramica de playas doradas.JPG'
+  wikipedia: 'Playas Doradas'
+  sources:
+    - { title: 'Wikipedia: Playas Doradas', url: 'https://es.wikipedia.org/wiki/Playas_Doradas' }
+    - {
+        title: 'Playas Doradas, lista para el verano (Gobierno de Río Negro, 2025)',
+        url: 'https://rionegro.gov.ar/articulo/57058/playas-doradas-lista-para-una-nueva-temporada-de-verano',
+      }
+  draft: true
+
+- id: balneario-el-condor
+  name:
+    es: 'Balneario El Cóndor'
+    en: 'El Cóndor'
+  role: stay
+  pos: [-41.0415, -62.8277]
+  tags: [beach, wildlife, town]
+  nights: 2
+  appeal: { relax: 4, beach: 4, wildlife: 4, nature: 3 }
+  crowd: [4, 4, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Un balneario de playa enorme donde el río Negro desemboca en el mar, cerca de Viedma. En los acantilados que empiezan después del faro anida la colonia de loros barranqueros más grande del mundo.'
+    en: 'A resort with a huge beach where the Negro river meets the sea, near Viedma. The cliffs that start past the lighthouse hold the largest burrowing-parrot colony in the world.'
+  todo:
+    es:
+      - 'Ver el ir y venir de los loros en los acantilados'
+      - 'Caminar hasta el faro Río Negro, en servicio desde 1887'
+      - 'Seguir por el Camino de la Costa hasta la lobería de Punta Bermeja'
+    en:
+      - 'Watch the parrots come and go at the cliffs'
+      - 'Walk to the Río Negro lighthouse, working since 1887'
+      - 'Carry on along the coast road to the sea lion colony at Punta Bermeja'
+  tip:
+    es: 'Los loros anidan en primavera: es cuando más movimiento hay en la barranca.'
+    en: 'The parrots nest in spring: that is when the cliff is busiest.'
+  notes:
+    - es: 'La provincia contaba en 2022 más de 175.000 loros anidando en los primeros 12 km de barrancas después del balneario.'
+      en: 'In 2022 the province counted over 175,000 parrots nesting in the first 12 km of cliffs past the resort.'
+      checked: '2026-12-24'
+      url: https://rionegro.gov.ar/articulo/43443/mas-de-180-km-de-playa-del-camino-de-la-costa-invitan-a-disfrutar-el-avistaje-de-fauna-marina-y-costera
+  photos:
+    - 'Zonadelosacantiladoselcondor.JPG'
+    - 'El Cóndor - Río Negro.jpg'
+  wikipedia: 'El Cóndor (Río Negro)'
+  sources:
+    - {
+        title: 'Camino de la Costa (Gobierno de Río Negro, 2022)',
+        url: 'https://rionegro.gov.ar/articulo/43443/mas-de-180-km-de-playa-del-camino-de-la-costa-invitan-a-disfrutar-el-avistaje-de-fauna-marina-y-costera',
+      }
+    - {
+        title: 'Wikipedia: El Cóndor (Río Negro)',
+        url: 'https://es.wikipedia.org/wiki/El_C%C3%B3ndor_(R%C3%ADo_Negro)',
+      }
+  draft: true
+
+- id: punta-bermeja
+  name:
+    es: 'La Lobería (Punta Bermeja)'
+    en: 'La Lobería (Punta Bermeja)'
+  role: visit
+  pos: [-41.1564, -63.1566]
+  tags: [wildlife, beach]
+  hours: 2
+  appeal: { wildlife: 4, nature: 3, beach: 2 }
+  crowd: [3, 3, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Una reserva provincial a unos 45 km de Viedma donde miles de lobos marinos de un pelo descansan al pie de acantilados rojizos. Se los mira desde arriba, y en las mismas paredes anidan loros barranqueros.'
+    en: 'A provincial reserve about 45 km from Viedma where thousands of South American sea lions haul out below reddish cliffs. You watch them from above, and burrowing parrots nest in the same walls.'
+  todo:
+    es:
+      - 'Mirar la colonia desde los miradores del acantilado'
+      - 'Pasar por el centro de interpretación'
+      - 'Bajar a la playa de La Lobería, antes de la reserva'
+    en:
+      - 'Watch the colony from the cliff-top lookouts'
+      - 'Call at the interpretation centre'
+      - 'Go down to La Lobería beach, just before the reserve'
+  tip:
+    es: 'Llevá binoculares: los lobos se ven desde arriba del acantilado, lejos.'
+    en: 'Bring binoculars: you see the sea lions from the cliff top, far below.'
+  notes:
+    - es: 'En 2022 la provincia contaba más de 4.000 lobos marinos y decía que la reproducción se protege de noviembre a marzo: preguntá en Viedma qué miradores están habilitados en esos meses.'
+      en: 'In 2022 the province counted over 4,000 sea lions and said breeding is protected from November to March: ask in Viedma which lookouts are open in those months.'
+      checked: '2026-12-24'
+      url: https://rionegro.gov.ar/articulo/43443/mas-de-180-km-de-playa-del-camino-de-la-costa-invitan-a-disfrutar-el-avistaje-de-fauna-marina-y-costera
+  photos:
+    - 'Acantilados de la Loberia.jpg'
+  wikipedia: 'Área natural protegida Punta Bermeja'
+  sources:
+    - {
+        title: 'Wikipedia: Área natural protegida Punta Bermeja',
+        url: 'https://es.wikipedia.org/wiki/%C3%81rea_natural_protegida_Punta_Bermeja',
+      }
+    - {
+        title: 'Camino de la Costa (Gobierno de Río Negro, 2022)',
+        url: 'https://rionegro.gov.ar/articulo/43443/mas-de-180-km-de-playa-del-camino-de-la-costa-invitan-a-disfrutar-el-avistaje-de-fauna-marina-y-costera',
+      }
+  draft: true
+
+- id: meseta-de-somuncura
+  name:
+    es: 'Meseta de Somuncurá'
+    en: 'Somuncurá plateau'
+  role: visit
+  pos: [-40.9605, -66.6422]
+  tags: [desert, wildlife, sky]
+  hours: 10
+  appeal: { nature: 5, sky: 4, wildlife: 3, trek: 2 }
+  crowd: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  access: tour
+  tour: { from: valcheta, hours: 10 }
+  car: no
+  about:
+    es: 'Una meseta de basalto a más de mil metros, del tamaño de un país chico y casi sin gente: conos volcánicos, lagunas temporarias y guanacos. En los manantiales tibios donde nace el arroyo Valcheta vive la mojarra desnuda, un pez que no existe en ningún otro lugar.'
+    en: 'A basalt plateau over a thousand metres up, the size of a small country and almost empty: volcanic cones, seasonal lagoons and guanacos. The warm springs where the Valcheta stream rises are home to the naked characin, a fish found nowhere else.'
+  todo:
+    es:
+      - 'Subir con guía desde Valcheta, por Chipauquil'
+      - 'Ver los manantiales del arroyo Valcheta'
+      - 'Quedarse a ver el cielo de noche, si la salida incluye pernocte'
+    en:
+      - 'Go up with a guide from Valcheta, via Chipauquil'
+      - 'See the springs of the Valcheta stream'
+      - 'Stay for the night sky, if the trip includes an overnight'
+  tip:
+    es: 'No subas solo: el acceso es difícil y el clima, riguroso. En Valcheta, la municipalidad y el museo te contactan con guías y baqueanos.'
+    en: 'Don’t go up alone: access is difficult and the climate harsh. In Valcheta, the town hall and the museum put you in touch with guides and local trackers.'
+  notes:
+    - es: 'La mayoría de las excursiones sale de Valcheta. Hasta el cerro Corona, el punto más alto, son unos 160 km: se hace en un día largo o con una noche arriba.'
+      en: 'Most trips leave from Valcheta. It is about 160 km to Cerro Corona, the highest point: a long day, or one night up there.'
+      checked: '2026-12-24'
+      url: https://www.patagonia-argentina.com/en/somuncuras-plateau/
+  photos:
+    - 'Meseta de Somuncurá II.JPG'
+    - 'Cerro Puntudo.jpg'
+  wikipedia: 'Meseta de Somuncurá'
+  sources:
+    - {
+        title: 'Meseta de Somuncurá (Gobierno de Río Negro)',
+        url: 'https://rionegro.gov.ar/programa/421/meseta-de-somuncura',
+      }
+    - {
+        title: 'Somuncurá Plateau (Patagonia-Argentina.com)',
+        url: 'https://www.patagonia-argentina.com/en/somuncuras-plateau/',
+      }
+    - {
+        title: 'Wikipedia: Meseta de Somuncurá',
+        url: 'https://es.wikipedia.org/wiki/Meseta_de_Somuncur%C3%A1',
+      }
+  draft: true
+
+- id: viedma
+  name: { es: Viedma, en: Viedma }
+  role: stopover
+  pos: [-40.8084, -62.9947]
+  tags: [city]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  wikipedia: 'Viedma'
+  draft: true
+
+- id: rio-colorado
+  name: { es: Río Colorado, en: Río Colorado }
+  role: stopover
+  pos: [-38.9908, -64.0958]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  wikipedia: 'Río Colorado (Río Negro)'
+  draft: true
+
+- id: choele-choel
+  name: { es: Choele Choel, en: Choele Choel }
+  role: stopover
+  pos: [-39.2932, -65.6616]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  wikipedia: 'Choele Choel'
+  draft: true
+
+- id: valcheta
+  name: { es: Valcheta, en: Valcheta }
+  role: stopover
+  pos: [-40.6761, -66.1661]
+  tags: [town]
+  appeal: {}
+  crowd: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  access: paved
+  car: no
+  wikipedia: 'Valcheta'
+  draft: true
+
+- id: los-menucos
+  name: { es: Los Menucos, en: Los Menucos }
+  role: stopover
+  pos: [-40.8428, -68.0859]
+  tags: [town]
+  appeal: {}
+  crowd: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  access: paved
+  car: no
+  wikipedia: 'Los Menucos'
+  draft: true
+
+- id: ingeniero-jacobacci
+  name: { es: Ingeniero Jacobacci, en: Ingeniero Jacobacci }
+  role: stopover
+  pos: [-41.3295, -69.5466]
+  tags: [town]
+  appeal: {}
+  crowd: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  access: paved
+  car: no
+  wikipedia: 'Ingeniero Jacobacci'
+  draft: true
