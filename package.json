@@ -20,6 +20,7 @@
     "format:check": "prettier --check .",
     "e2e": "npm run build && playwright test",
     "data": "node scripts/data/build.ts",
+    "data:roads": "node scripts/roads/build.ts",
     "data:photos": "node scripts/data/photos.ts",
     "icons": "node scripts/icons.ts"
   },
