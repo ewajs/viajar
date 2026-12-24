@@ -1,0 +1,459 @@
+- id: salta
+  name:
+    es: 'Salta'
+    en: 'Salta'
+  role: stay
+  pos: [-24.7892, -65.4103]
+  tags: [city, culture]
+  nights: 3
+  appeal: { relax: 3, nature: 2, culture: 5, wine: 1 }
+  crowd: [3, 3, 2, 3, 2, 2, 4, 3, 3, 2, 2, 2]
+  access: paved
+  car: no
+  about:
+    es: 'Ciudad grande con un centro colonial que se camina, alrededor de la plaza 9 de Julio, y la puerta de entrada a los Valles Calchaquíes y a la Puna. En el museo MAAM, frente a la plaza, están los Niños del Llullaillaco: tres chicos que los incas dejaron como ofrenda hace 500 años en la cima del volcán.'
+    en: 'A big city with a walkable colonial centre around Plaza 9 de Julio, and the gateway to the Calchaquí Valleys and the Puna. The MAAM museum, on the square, holds the Children of Llullaillaco: three children the Incas left as an offering 500 years ago on the volcano’s summit.'
+  todo:
+    es:
+      - 'Visitar el MAAM, el museo de arqueología de alta montaña'
+      - 'Subir al cerro San Bernardo en teleférico'
+      - 'Caminar la plaza 9 de Julio y la calle Balcarce'
+    en:
+      - 'Visit MAAM, the high-mountain archaeology museum'
+      - 'Ride the cable car up Cerro San Bernardo'
+      - 'Walk Plaza 9 de Julio and Calle Balcarce'
+  tip:
+    es: 'Cafayate, Cachi y Purmamarca se ofrecen como excursiones de un día desde acá, pero son muchas horas de ruta. Rinde más dormir en cada lugar.'
+    en: 'Cafayate, Cachi and Purmamarca are sold as day trips from here, but they mean many hours on the road. Sleeping in each place pays off.'
+  photos:
+    - 'Salta Tram (Teleferico) 2070.JPG'
+    - 'Salta-Square5.jpg'
+  wikipedia: 'Salta'
+  sources:
+    - { title: 'Wikipedia: Salta', url: 'https://es.wikipedia.org/wiki/Salta' }
+  draft: true
+
+- id: cafayate
+  name:
+    es: 'Cafayate'
+    en: 'Cafayate'
+  role: stay
+  pos: [-26.0729, -65.976]
+  tags: [town, wine, mountain, desert]
+  nights: 3
+  appeal: { relax: 4, nature: 4, trek: 2, wine: 5, culture: 3 }
+  crowd: [4, 3, 2, 3, 2, 2, 4, 2, 2, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Pueblo de viñedos a 1.683 m sobre la ruta 40, en el sur de los Valles Calchaquíes, conocido por su torrontés. Las bodegas están en el pueblo o muy cerca, y la Quebrada de las Conchas empieza apenas se sale por la ruta 68.'
+    en: 'A vineyard town at 1,683 m on Route 40, in the south of the Calchaquí Valleys, known for its torrontés. The wineries are in town or very close, and the Quebrada de las Conchas begins as soon as you leave on Route 68.'
+  todo:
+    es:
+      - 'Visitar bodegas y probar torrontés'
+      - 'Entrar al Museo de la Vid y el Vino'
+      - 'Recorrer la Quebrada de las Conchas a la tarde'
+    en:
+      - 'Visit wineries and taste torrontés'
+      - 'See the Museum of Vine and Wine'
+      - 'Drive the Quebrada de las Conchas in the afternoon'
+  photos:
+    - 'Cafayatemountains.jpg'
+    - 'Bodega Michel Torino - Near Cafayate - Argentina 01.jpg'
+  wikipedia: 'Cafayate'
+  sources:
+    - { title: 'Wikipedia: Cafayate', url: 'https://es.wikipedia.org/wiki/Cafayate' }
+    - {
+        title: 'Wikipedia: Quebrada de las Conchas',
+        url: 'https://es.wikipedia.org/wiki/Quebrada_de_las_Conchas',
+      }
+  draft: true
+
+- id: cachi
+  name:
+    es: 'Cachi'
+    en: 'Cachi'
+  role: stay
+  pos: [-25.1199, -66.1619]
+  tags: [town, mountain, desert, culture]
+  nights: 2
+  appeal: { relax: 4, nature: 4, trek: 2, sky: 3, culture: 3 }
+  crowd: [3, 2, 2, 3, 2, 2, 4, 2, 2, 2, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Pueblo de casas de adobe a 2.531 m, al pie del Nevado de Cachi y a orillas del río Calchaquí. El viaje desde Salta, por la cuesta del Obispo y la recta del Tin Tin, es la mitad del plan.'
+    en: 'A village of adobe houses at 2,531 m, at the foot of the Nevado de Cachi and beside the Calchaquí river. The drive from Salta, over the Cuesta del Obispo and along the Tin Tin straight, is half the point.'
+  todo:
+    es:
+      - 'Caminar el centro, alrededor de la plaza y la iglesia'
+      - 'Subir al mirador sobre el pueblo'
+      - 'Seguir por la ruta 40 hacia Seclantás y Molinos'
+    en:
+      - 'Walk the centre, around the square and the church'
+      - 'Climb to the viewpoint above the village'
+      - 'Carry on along Route 40 to Seclantás and Molinos'
+  tip:
+    es: 'Siempre se llega con algo de ripio: la cuesta del Obispo viniendo de Salta, la ruta 40 viniendo de Cafayate. Ninguno de los dos se hace rápido.'
+    en: 'You always arrive on some gravel: the Cuesta del Obispo from Salta, Route 40 from Cafayate. Neither is fast.'
+  photos:
+    - 'Mirador de Cachi.jpg'
+    - 'Calle en Cachi.JPG'
+  wikipedia: 'Cachi (localidad)'
+  sources:
+    - {
+        title: 'Wikipedia: Cachi (localidad)',
+        url: 'https://es.wikipedia.org/wiki/Cachi_(localidad)',
+      }
+    - {
+        title: 'Wikipedia: Cuesta del Obispo',
+        url: 'https://es.wikipedia.org/wiki/Cuesta_del_Obispo',
+      }
+    - {
+        title: 'Por la ruta 40, de Cachi a Cafayate (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/cachi/ruta-40-cachi.html',
+      }
+  draft: true
+
+- id: molinos
+  name:
+    es: 'Molinos'
+    en: 'Molinos'
+  role: stay
+  pos: [-25.4371, -66.2946]
+  tags: [town, desert, culture]
+  nights: 1
+  appeal: { relax: 4, nature: 3, sky: 3, culture: 3 }
+  crowd: [2, 2, 1, 2, 1, 1, 3, 1, 1, 1, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'Pueblo chico de los Valles Calchaquíes sobre la ruta 40, 50 km al sur de Cachi, con una iglesia del siglo XVIII declarada lugar histórico. Parte en dos el camino de ripio entre Cachi y Cafayate, que de un tirón se hace largo.'
+    en: 'A small village in the Calchaquí Valleys on Route 40, 50 km south of Cachi, with an 18th-century church listed as a historic site. It splits the gravel road between Cachi and Cafayate, which is a long haul in one go.'
+  todo:
+    es:
+      - 'Ver la iglesia de San Pedro Nolasco'
+      - 'Parar en Seclantás, a 18 km, donde se teje el poncho salteño'
+      - 'Salir temprano hacia la Quebrada de las Flechas'
+    en:
+      - 'See the church of San Pedro Nolasco'
+      - 'Stop in Seclantás, 18 km away, where the Salta poncho is woven'
+      - 'Set off early for the Quebrada de las Flechas'
+  photos:
+    - 'Molinos 496.JPG'
+  wikipedia: 'Molinos (Argentina)'
+  sources:
+    - {
+        title: 'Wikipedia: Molinos (Argentina)',
+        url: 'https://es.wikipedia.org/wiki/Molinos_(Argentina)',
+      }
+    - { title: 'Wikipedia: Seclantás', url: 'https://es.wikipedia.org/wiki/Seclant%C3%A1s' }
+    - {
+        title: 'Por la ruta 40, de Cachi a Cafayate (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/cachi/ruta-40-cachi.html',
+      }
+  draft: true
+
+- id: iruya
+  name:
+    es: 'Iruya'
+    en: 'Iruya'
+  role: stay
+  pos: [-22.7923, -65.2165]
+  tags: [town, mountain, trek, culture]
+  nights: 2
+  appeal: { relax: 4, nature: 5, trek: 4, culture: 3 }
+  crowd: [3, 2, 1, 2, 1, 1, 3, 2, 2, 2, 1, 1]
+  access: gravel
+  car: helps
+  about:
+    es: 'Pueblo colgado de la ladera a 2.780 m, con callecitas angostas y empinadas, al final de un camino de ripio de casi 50 km que sale de la ruta 9 al norte de Humahuaca y cruza el abra del Cóndor, a unos 3.940 m. Es Salta, pero se entra por Jujuy.'
+    en: 'A village hanging on the hillside at 2,780 m, with narrow, steep lanes, at the end of an almost 50 km gravel road that leaves Route 9 north of Humahuaca and crosses the Cóndor pass at about 3,940 m. It is in Salta, but you get in through Jujuy.'
+  todo:
+    es:
+      - 'Subir a los miradores sobre el pueblo'
+      - 'Caminar por el río hasta San Isidro, a unos 8 km'
+      - 'Perderte por las callecitas de la parte vieja'
+    en:
+      - 'Climb to the viewpoints above the village'
+      - 'Walk along the river to San Isidro, about 8 km away'
+      - 'Lose yourself in the lanes of the old part'
+  tip:
+    es: 'El camino es angosto, con cornisa, curvas cerradas y vados. Las tormentas de verano lo pueden cortar; de junio a octubre es cuando mejor está. Si no querés manejarlo, hay colectivo desde Humahuaca.'
+    en: 'The road is narrow, with drop-offs, hairpins and fords. Summer storms can close it; June to October is when it is at its best. If you would rather not drive it, there is a bus from Humahuaca.'
+  photos:
+    - 'Iruya 1.jpg'
+    - 'Iruya - Salta 12.jpg'
+  wikipedia: 'Iruya'
+  sources:
+    - {
+        title: 'The road to Iruya (dangerousroads.org)',
+        url: 'https://dangerousroads.org/south-america/argentina/936-iruya-road-argentina.html',
+      }
+    - { title: 'Wikipedia: Iruya', url: 'https://es.wikipedia.org/wiki/Iruya' }
+  draft: true
+
+- id: san-antonio-de-los-cobres
+  name:
+    es: 'San Antonio de los Cobres'
+    en: 'San Antonio de los Cobres'
+  role: stay
+  pos: [-24.2177, -66.3179]
+  tags: [town, mountain, desert]
+  nights: 1
+  appeal: { relax: 1, nature: 4, sky: 4, culture: 2 }
+  crowd: [2, 2, 1, 2, 1, 1, 3, 2, 1, 1, 1, 1]
+  access: paved
+  car: helps
+  about:
+    es: 'Pueblo de la Puna a 3.775 m, 164 km al noroeste de Salta por la ruta 51, que sube por la quebrada del Toro. Se duerme acá para ver el viaducto La Polvorilla sin apuro y para aclimatarse antes de seguir por la Puna.'
+    en: 'A town on the Puna at 3,775 m, 164 km north-west of Salta on Route 51, which climbs the Quebrada del Toro. You sleep here to see the La Polvorilla viaduct unhurried and to acclimatise before going further across the Puna.'
+  todo:
+    es:
+      - 'Ir al viaducto La Polvorilla, a 17 km'
+      - 'Parar en las ruinas de Tastil a la ida o a la vuelta'
+      - 'Caminar el pueblo despacio, para medir cómo te cae la altura'
+    en:
+      - 'Go to the La Polvorilla viaduct, 17 km away'
+      - 'Stop at the Tastil ruins on the way up or back'
+      - 'Walk the town slowly, to see how the altitude treats you'
+  tip:
+    es: 'Hace frío y hay viento todo el año, y a esta altura cuesta dormir la primera noche. Subí después de un par de días en Salta o en la Quebrada, no directo desde el llano.'
+    en: 'It is cold and windy all year, and at this altitude the first night’s sleep is hard. Come up after a couple of days in Salta or the Quebrada, not straight from the lowlands.'
+  photos:
+    - 'San Antonio de los Cobres (1).JPG'
+  wikipedia: 'San Antonio de los Cobres'
+  sources:
+    - {
+        title: 'Wikipedia: San Antonio de los Cobres',
+        url: 'https://es.wikipedia.org/wiki/San_Antonio_de_los_Cobres',
+      }
+    - {
+        title: 'San Antonio de los Cobres (C5N, 2025)',
+        url: 'https://www.c5n.com/lifestyle/viajar-salta-el-pueblito-rodeado-cerros-que-parte-del-recorrido-del-tren-las-nubes-n210899',
+      }
+  draft: true
+
+- id: quebrada-de-las-conchas
+  name:
+    es: 'Quebrada de las Conchas'
+    en: 'Quebrada de las Conchas'
+  role: visit
+  pos: [-25.8491, -65.7018]
+  tags: [desert, mountain]
+  hours: 3
+  appeal: { relax: 2, nature: 5, trek: 2 }
+  crowd: [4, 3, 2, 3, 2, 2, 4, 2, 2, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'El tramo de la ruta 68 que llega a Cafayate siguiendo el río las Conchas, entre paredones rojizos con formas que tienen nombre propio. Las paradas están al borde del asfalto; la Garganta del Diablo y el Anfiteatro son las dos donde hay que bajarse.'
+    en: 'The stretch of Route 68 that follows the Las Conchas river into Cafayate, between reddish walls whose shapes have names of their own. The stops are right by the tarmac; the Garganta del Diablo and the Anfiteatro are the two where you have to get out.'
+  todo:
+    es:
+      - 'Entrar caminando a la Garganta del Diablo y al Anfiteatro'
+      - 'Parar en el mirador Tres Cruces'
+      - 'Buscar El Sapo y Los Castillos desde la ruta'
+    en:
+      - 'Walk into the Garganta del Diablo and the Anfiteatro'
+      - 'Stop at the Tres Cruces viewpoint'
+      - 'Look out for El Sapo and Los Castillos from the road'
+  tip:
+    es: 'Viniendo de Salta la tenés de paso. Desde Cafayate conviene ir de un tirón hasta la Garganta del Diablo y volver parando.'
+    en: 'Coming from Salta it is on your way. From Cafayate, drive straight to the Garganta del Diablo and make the stops on the way back.'
+  photos:
+    - 'Quebrada de las Conchas.jpg'
+    - 'Quebrada las conchas-los castillos.jpg'
+  wikipedia: 'Quebrada de las Conchas'
+  sources:
+    - {
+        title: 'Wikipedia: Quebrada de las Conchas',
+        url: 'https://es.wikipedia.org/wiki/Quebrada_de_las_Conchas',
+      }
+  draft: true
+
+- id: cuesta-del-obispo
+  name:
+    es: 'Cuesta del Obispo y Los Cardones'
+    en: 'Cuesta del Obispo & Los Cardones'
+  role: visit
+  pos: [-25.1779, -65.8526]
+  tags: [mountain, desert]
+  hours: 2
+  appeal: { nature: 5, trek: 2 }
+  crowd: [3, 2, 2, 3, 2, 2, 4, 2, 2, 2, 2, 2]
+  access: gravel
+  car: helps
+  about:
+    es: 'La ruta provincial 33, de Salta a Cachi, trepa en zigzag desde el valle de Lerma hasta la Piedra del Molino, a 3.348 m. Del otro lado entra al Parque Nacional Los Cardones, que cruza por 38 km de asfalto, con la recta del Tin Tin en medio de un campo de cardones.'
+    en: 'Provincial Route 33, from Salta to Cachi, zigzags up from the Lerma valley to the Piedra del Molino, at 3,348 m. On the far side it enters Los Cardones National Park, which it crosses on 38 km of tarmac, with the Tin Tin straight in the middle of a field of giant cacti.'
+  todo:
+    es:
+      - 'Parar en la Piedra del Molino, el punto más alto'
+      - 'Caminar un sendero corto entre los cardones'
+      - 'Manejar la recta del Tin Tin'
+    en:
+      - 'Stop at the Piedra del Molino, the highest point'
+      - 'Walk a short trail among the cacti'
+      - 'Drive the Tin Tin straight'
+  tip:
+    es: 'La cuesta es de ripio ancho y mantenido, pero con muchísimas curvas. Calculá más tiempo del que marca el mapa y hacela de día.'
+    en: 'The climb is wide, maintained gravel, but with a great many bends. Allow more time than the map says and drive it in daylight.'
+  notes:
+    - es: 'La entrada al Parque Nacional Los Cardones es gratis.'
+      en: 'Entry to Los Cardones National Park is free.'
+      checked: '2026-12-24'
+      url: https://www.argentina.gob.ar/parquesnacionales/loscardones
+  photos:
+    - 'Los Cardones national park.jpg'
+    - 'Los cardones 356.JPG'
+  wikipedia: 'Cuesta del Obispo'
+  sources:
+    - {
+        title: 'Wikipedia: Cuesta del Obispo',
+        url: 'https://es.wikipedia.org/wiki/Cuesta_del_Obispo',
+      }
+    - {
+        title: 'Wikipedia: Parque nacional Los Cardones',
+        url: 'https://es.wikipedia.org/wiki/Parque_nacional_Los_Cardones',
+      }
+    - {
+        title: 'Parque Nacional Los Cardones (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/loscardones',
+      }
+  draft: true
+
+- id: quebrada-de-las-flechas
+  name:
+    es: 'Quebrada de las Flechas'
+    en: 'Quebrada de las Flechas'
+  role: visit
+  pos: [-25.7021, -66.1448]
+  tags: [desert, mountain]
+  hours: 1
+  appeal: { nature: 4, trek: 1 }
+  crowd: [2, 2, 1, 2, 1, 1, 3, 1, 1, 1, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'Unos 20 km de la ruta 40, entre Angastaco y San Carlos, donde las capas de arenisca quedaron inclinadas como puntas de flecha y el camino pasa pegado a las paredes. Es el tramo más raro del ripio que une Cachi con Cafayate.'
+    en: 'About 20 km of Route 40, between Angastaco and San Carlos, where the sandstone layers were left tilted like arrowheads and the road squeezes past the walls. It is the strangest stretch of the gravel road between Cachi and Cafayate.'
+  todo:
+    es:
+      - 'Parar en el mirador y en los pasos angostos'
+      - 'Desviarte al pueblo de Angastaco'
+    en:
+      - 'Stop at the viewpoint and in the narrow passes'
+      - 'Detour into the village of Angastaco'
+  tip:
+    es: 'El camino alterna ripio, arena y tierra. Andá despacio y salí con el tanque lleno de Cachi o de Cafayate.'
+    en: 'The road alternates gravel, sand and dirt. Go slowly and leave Cachi or Cafayate with a full tank.'
+  photos:
+    - 'Quebrada de las Flechas RN 40, Argentine..JPG'
+    - 'Quebrada de las Flechas - Argentina.jpg'
+  wikipedia: 'Quebrada de Las Flechas'
+  sources:
+    - {
+        title: 'Por la ruta 40, de Cachi a Cafayate (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/cachi/ruta-40-cachi.html',
+      }
+    - {
+        title: 'Wikipedia: Quebrada de Las Flechas',
+        url: 'https://es.wikipedia.org/wiki/Quebrada_de_Las_Flechas',
+      }
+  draft: true
+
+- id: viaducto-la-polvorilla
+  name:
+    es: 'Viaducto La Polvorilla'
+    en: 'La Polvorilla Viaduct'
+  role: visit
+  pos: [-24.2039, -66.4143]
+  tags: [mountain, desert, culture]
+  hours: 1
+  appeal: { nature: 3, culture: 4 }
+  crowd: [2, 2, 1, 2, 1, 1, 3, 2, 1, 1, 1, 1]
+  access: gravel
+  car: helps
+  about:
+    es: 'Un viaducto ferroviario de acero de 223,5 m de largo y 63 m de alto, plantado a 4.200 m en la Puna: el final del recorrido del Tren a las Nubes. En auto se llega por 17 km de ripio desde San Antonio de los Cobres.'
+    en: 'A steel railway viaduct 223.5 m long and 63 m high, standing at 4,200 m on the Puna: the end of the line for the Train to the Clouds. By car it is 17 km of gravel from San Antonio de los Cobres.'
+  todo:
+    es:
+      - 'Mirarlo desde abajo, al pie de los pilares'
+      - 'Recorrer los puestos de artesanías'
+    en:
+      - 'Look up at it from the foot of the piers'
+      - 'Browse the craft stalls'
+  tip:
+    es: 'A 4.200 m todo cansa: caminá despacio y no te quedes de más si te duele la cabeza.'
+    en: 'At 4,200 m everything is tiring: walk slowly and do not linger if you get a headache.'
+  photos:
+    - 'Viaducto La Polvorilla 01.jpg'
+    - 'The viaduct La Polvorilla, Salta Argentina.jpg'
+  wikipedia: 'Viaducto La Polvorilla'
+  sources:
+    - {
+        title: 'Wikipedia: Viaducto La Polvorilla',
+        url: 'https://es.wikipedia.org/wiki/Viaducto_La_Polvorilla',
+      }
+    - {
+        title: 'San Antonio de los Cobres (C5N, 2025)',
+        url: 'https://www.c5n.com/lifestyle/viajar-salta-el-pueblito-rodeado-cerros-que-parte-del-recorrido-del-tren-las-nubes-n210899',
+      }
+  draft: true
+
+- id: santa-rosa-de-tastil
+  name:
+    es: 'Santa Rosa de Tastil'
+    en: 'Santa Rosa de Tastil'
+  role: visit
+  pos: [-24.4509, -65.9526]
+  tags: [culture, mountain, desert]
+  hours: 1.5
+  appeal: { nature: 3, trek: 1, culture: 4 }
+  crowd: [2, 2, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Las ruinas de un poblado prehispánico que, se calcula, superó los 2.000 habitantes a fines del siglo XV, sobre un cerro de la quebrada del Toro. Están junto a la ruta 51, a 106 km de Salta y a 3.110 m, de camino a San Antonio de los Cobres.'
+    en: 'The ruins of a pre-Hispanic settlement thought to have passed 2,000 inhabitants in the late 15th century, on a hill in the Quebrada del Toro. They are beside Route 51, 106 km from Salta and at 3,110 m, on the way to San Antonio de los Cobres.'
+  todo:
+    es:
+      - 'Pasar por el museo del pueblo'
+      - 'Subir caminando a las ruinas'
+    en:
+      - 'Call at the village museum'
+      - 'Walk up to the ruins'
+  photos:
+    - 'Ruinas de Tastil.jpg'
+    - 'Tastil.jpg'
+  wikipedia: 'Santa Rosa de Tastil'
+  sources:
+    - {
+        title: 'Wikipedia: Santa Rosa de Tastil',
+        url: 'https://es.wikipedia.org/wiki/Santa_Rosa_de_Tastil',
+      }
+  draft: true
+
+- id: rosario-de-la-frontera
+  name: { es: Rosario de la Frontera, en: Rosario de la Frontera }
+  role: stopover
+  pos: [-25.7986, -64.9739]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  draft: true
+
+- id: tartagal
+  name: { es: Tartagal, en: Tartagal }
+  role: stopover
+  pos: [-22.5194, -63.7986]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  draft: true

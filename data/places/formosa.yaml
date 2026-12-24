@@ -1,0 +1,172 @@
+- id: formosa
+  name:
+    es: 'Formosa'
+    en: 'Formosa'
+  role: stay
+  pos: [-26.1853, -58.1745]
+  tags: [city, water]
+  nights: 1
+  appeal: { relax: 3, culture: 2, water: 2, nature: 2 }
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  about:
+    es: 'Capital tranquila sobre una barranca del río Paraguay, con Alberdi (Paraguay) en la otra orilla. La vida pasa por la costanera, sobre todo en las noches de verano, y es el punto de partida hacia el Pilcomayo y la RN 81.'
+    en: 'A quiet capital on a bluff above the Paraguay river, with Alberdi (Paraguay) on the far bank. Life happens on the riverfront, above all on summer nights, and it is the starting point for the Pilcomayo and RN 81.'
+  todo:
+    es:
+      - 'Caminar la costanera hasta el mirador'
+      - 'Cruzar en lancha a Alberdi'
+      - 'Descansar en la plaza San Martín, de cuatro hectáreas'
+      - 'Ir a la reserva Laguna Oca'
+    en:
+      - 'Walk the riverfront to the lookout'
+      - 'Cross to Alberdi by boat'
+      - 'Rest in the four-hectare Plaza San Martín'
+      - 'Head to the Laguna Oca reserve'
+  photos:
+    - 'Vista Costanera - panoramio.jpg'
+  wikipedia: 'Formosa (ciudad)'
+  sources:
+    - {
+        title: 'Wikipedia: Formosa (ciudad)',
+        url: 'https://es.wikipedia.org/wiki/Formosa_(ciudad)',
+      }
+  draft: true
+
+- id: parque-nacional-rio-pilcomayo
+  name:
+    es: 'Parque Nacional Río Pilcomayo'
+    en: 'Río Pilcomayo National Park'
+  role: visit
+  pos: [-25.1743, -58.1288]
+  tags: [water, wildlife, forest]
+  hours: 5
+  appeal: { nature: 4, wildlife: 4, water: 3, relax: 3, trek: 1 }
+  crowd: [2, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'Sabanas con palmares, esteros e isletas de monte del Chaco húmedo, pegados a Paraguay. La Laguna Blanca, de 700 hectáreas, se recorre por pasarelas: atardeceres anchos y yacarés asomando entre los camalotes.'
+    en: 'Palm savannas, marshes and islands of woodland in the humid Chaco, right against Paraguay. The 700-hectare Laguna Blanca is explored on boardwalks: wide sunsets and caimans surfacing among the water hyacinths.'
+  todo:
+    es:
+      - 'Caminar las pasarelas de la Laguna Blanca al atardecer'
+      - 'Remar en la laguna con una embarcación sin motor'
+      - 'Pasar por el portal Estero Poí, a 15 km, y sus senderos'
+      - 'Manejar el camino Lata Cué (16 km) hasta el río Pilcomayo'
+    en:
+      - 'Walk the Laguna Blanca boardwalks at sunset'
+      - 'Paddle the lagoon in a boat without an engine'
+      - 'Stop by the Estero Poí gateway, 15 km away, and its trails'
+      - 'Drive the Lata Cué track (16 km) to the Pilcomayo river'
+  tip:
+    es: 'Son 145 km desde Formosa por la RP 2 y la RN 86; el portal Laguna Blanca está a 10 km de Laguna Naineck. Después de lluvias fuertes preguntá por los accesos: el de Estero Poí puede quedar intransitable.'
+    en: 'It is 145 km from Formosa on RP 2 and RN 86; the Laguna Blanca gateway is 10 km from Laguna Naineck. After heavy rain ask about the access roads: the one to Estero Poí can become impassable.'
+  notes:
+    - es: 'Se visita de 8 a 18 del 1 de mayo al 21 de septiembre y de 7 a 19 el resto del año. Hay áreas de acampe con sanitarios en los dos portales.'
+      en: 'Visiting hours are 8 to 18 from 1 May to 21 September and 7 to 19 the rest of the year. Both gateways have campsites with toilets.'
+      checked: '2026-12-24'
+      url: https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-rio-pilcomayo/horarios-como-llegar
+  photos:
+    - '2006.11.23 23 Yacaré Río Pilcomayo Argentina.jpg'
+  wikipedia: 'Parque nacional Río Pilcomayo'
+  sources:
+    - {
+        title: 'Horarios y cómo llegar (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-rio-pilcomayo/horarios-como-llegar',
+      }
+    - {
+        title: 'Actividades (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-rio-pilcomayo/actividades',
+      }
+  draft: true
+
+- id: las-lomitas
+  name:
+    es: 'Las Lomitas'
+    en: 'Las Lomitas'
+  role: stay
+  pos: [-24.7075, -60.5943]
+  tags: [town, wildlife]
+  nights: 1
+  appeal: { relax: 1, nature: 2, wildlife: 2 }
+  crowd: [1, 1, 1, 1, 2, 2, 2, 2, 1, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Pueblo sobre la RN 81, a 297 km de Formosa, que carga con el título de más caluroso del país. Importa por lo que tiene 45 km al norte: es la base para ver el Bañado La Estrella al amanecer o al atardecer.'
+    en: 'A town on RN 81, 297 km from Formosa, that carries the title of hottest in the country. It matters for what lies 45 km north: it is the base for seeing Bañado La Estrella at dawn or dusk.'
+  todo:
+    es:
+      - 'Ir al Bañado La Estrella por la RP 28'
+      - 'Preguntar en el pueblo por las salidas a Fortín La Soledad'
+    en:
+      - 'Drive to Bañado La Estrella on RP 28'
+      - 'Ask in town about outings to Fortín La Soledad'
+  tip:
+    es: 'Vení entre mayo y septiembre. El récord del pueblo es de 46 °C, un 8 de noviembre.'
+    en: 'Come between May and September. The town’s record is 46 °C, on an 8 November.'
+  photos:
+    - 'Acceso a Las Lomitas por la Ruta Nacional 81.jpg'
+  wikipedia: 'Las Lomitas'
+  sources:
+    - { title: 'Wikipedia: Las Lomitas', url: 'https://es.wikipedia.org/wiki/Las_Lomitas' }
+    - {
+        title: 'Bañado La Estrella: cómo llegar y cuándo ir (Meteored)',
+        url: 'https://www.meteored.com.ar/noticias/ocio/banado-la-estrella-una-de-las-7-maravillas-naturales-de-argentina-cuya-existencia-y-ubicacion-pocos-conocen.html',
+      }
+  draft: true
+
+- id: banado-la-estrella
+  name:
+    es: 'Bañado La Estrella'
+    en: 'Bañado La Estrella'
+  role: visit
+  pos: [-24.3723, -60.3592]
+  tags: [water, wildlife]
+  hours: 3
+  appeal: { nature: 5, wildlife: 4, water: 3, sky: 3 }
+  crowd: [1, 1, 1, 1, 2, 2, 3, 2, 2, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Un humedal de unas 400.000 hectáreas que arman los desbordes del Pilcomayo, el segundo del país después del Iberá. Su marca son los champales: árboles muertos que salen del agua cubiertos de enredaderas, con jabirúes posados arriba.'
+    en: 'A wetland of some 400,000 hectares built by the overflowing Pilcomayo, the country’s second after Iberá. Its signature is the champales: dead trees rising from the water draped in creepers, with jabiru storks perched on top.'
+  todo:
+    es:
+      - 'Parar en El Vertedero, donde la RP 28 cruza el bañado por un viaducto de unos 900 m'
+      - 'Mirar aves y yacarés desde la ruta, temprano o al atardecer'
+      - 'Navegar con guías desde Fortín La Soledad, si tenés un día más'
+    en:
+      - 'Stop at El Vertedero, where RP 28 crosses the wetland on a viaduct of about 900 m'
+      - 'Watch birds and caimans from the road, early or at sunset'
+      - 'Go out by boat with guides from Fortín La Soledad, if you have another day'
+  tip:
+    es: 'Lo mejor es de mayo a septiembre: baja el agua, la fauna se junta y el calor afloja. A Fortín La Soledad se llega por unos 70 km de tierra que se complican con lluvia.'
+    en: 'It is best from May to September: the water drops, wildlife gathers and the heat eases. Fortín La Soledad is reached along some 70 km of dirt that gets tricky after rain.'
+  photos:
+    - 'Jabirus.JPG'
+  wikipedia: 'Bañado La Estrella'
+  sources:
+    - {
+        title: 'Bañado La Estrella: cómo llegar y cuándo ir (Meteored)',
+        url: 'https://www.meteored.com.ar/noticias/ocio/banado-la-estrella-una-de-las-7-maravillas-naturales-de-argentina-cuya-existencia-y-ubicacion-pocos-conocen.html',
+      }
+    - {
+        title: 'Wikipedia: Bañado La Estrella',
+        url: 'https://es.wikipedia.org/wiki/Ba%C3%B1ado_La_Estrella',
+      }
+    - { title: 'Wikipedia: Las Lomitas', url: 'https://es.wikipedia.org/wiki/Las_Lomitas' }
+  draft: true
+
+- id: ingeniero-juarez
+  name: { es: Ingeniero Juárez, en: Ingeniero Juárez }
+  role: stopover
+  pos: [-23.8988, -61.8546]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  draft: true

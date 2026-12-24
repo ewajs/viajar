@@ -1,0 +1,71 @@
+- id: santiago-del-estero
+  name: { es: Santiago del Estero, en: Santiago del Estero }
+  role: stopover
+  pos: [-27.7877, -64.2597]
+  tags: [city]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  draft: true
+
+- id: termas-de-rio-hondo
+  name:
+    es: 'Termas de Río Hondo'
+    en: 'Termas de Río Hondo'
+  role: stay
+  pos: [-27.4959, -64.8641]
+  tags: [city, spa, water]
+  nights: 2
+  appeal: { relax: 4, water: 3, nature: 1, culture: 1 }
+  crowd: [1, 1, 1, 2, 3, 4, 4, 4, 3, 2, 1, 1]
+  access: paved
+  car: helps
+  about:
+    es: 'El principal centro termal del país: la ciudad está parada sobre una napa de agua caliente mineralizada que abarca 12 km a la redonda. Queda a orillas del río Dulce, junto al embalse de Río Hondo, y tiene un autódromo internacional.'
+    en: 'The country’s main hot-spring resort: the town stands on a layer of hot mineral water that extends 12 km around. It lies on the Dulce river, beside the Río Hondo reservoir, and has an international racing circuit.'
+  todo:
+    es:
+      - 'Elegir un hotel con pileta termal propia'
+      - 'Caminar por el dique frontal del embalse'
+      - 'Pasar por el autódromo'
+    en:
+      - 'Pick a hotel with its own thermal pool'
+      - 'Walk along the reservoir’s dam'
+      - 'Drop by the racing circuit'
+  tip:
+    es: 'Es un destino de invierno: en verano hace demasiado calor para meterse en agua caliente.'
+    en: 'It is a winter destination: in summer it is too hot to get into hot water.'
+  wikipedia: 'Termas de Río Hondo'
+  sources:
+    - {
+        title: 'Wikipedia: Termas de Río Hondo',
+        url: 'https://es.wikipedia.org/wiki/Termas_de_R%C3%ADo_Hondo',
+      }
+    - {
+        title: 'Wikipedia: Embalse de Río Hondo',
+        url: 'https://es.wikipedia.org/wiki/Embalse_de_R%C3%ADo_Hondo',
+      }
+  draft: true
+
+- id: villa-ojo-de-agua
+  name: { es: Villa Ojo de Agua, en: Villa Ojo de Agua }
+  role: stopover
+  pos: [-29.5028, -63.695]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  draft: true
+
+- id: pinto
+  name: { es: Pinto, en: Pinto }
+  role: stopover
+  pos: [-29.1421, -62.6547]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  draft: true

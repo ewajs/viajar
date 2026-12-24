@@ -1,0 +1,223 @@
+- id: san-miguel-de-tucuman
+  name:
+    es: 'San Miguel de Tucumán'
+    en: 'San Miguel de Tucumán'
+  role: stay
+  pos: [-26.8305, -65.2039]
+  tags: [city, culture]
+  nights: 1
+  appeal: { relax: 2, nature: 2, culture: 4 }
+  crowd: [2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  about:
+    es: 'Ciudad grande y movida, donde se declaró la independencia en 1816. Vale una noche para ver la Casa Histórica y cortar el viaje antes de subir a Tafí del Valle.'
+    en: 'A big, busy city, where independence was declared in 1816. Worth a night to see the Casa Histórica and break the drive before climbing to Tafí del Valle.'
+  todo:
+    es:
+      - 'Visitar la Casa Histórica de la Independencia'
+      - 'Caminar la plaza Independencia y sus alrededores'
+      - 'Subir al cerro San Javier a ver la ciudad desde arriba'
+    en:
+      - 'Visit the Casa Histórica, the house of independence'
+      - 'Walk Plaza Independencia and the streets around it'
+      - 'Drive up Cerro San Javier to see the city from above'
+  photos:
+    - 'TucumanStreet2.jpg'
+  wikipedia: 'San Miguel de Tucumán'
+  sources:
+    - {
+        title: 'Wikipedia: San Miguel de Tucumán',
+        url: 'https://es.wikipedia.org/wiki/San_Miguel_de_Tucum%C3%A1n',
+      }
+  draft: true
+
+- id: tafi-del-valle
+  name:
+    es: 'Tafí del Valle'
+    en: 'Tafí del Valle'
+  role: stay
+  pos: [-26.852, -65.7108]
+  tags: [town, mountain, water, culture]
+  nights: 2
+  appeal: { relax: 4, nature: 4, trek: 3, water: 2, culture: 3 }
+  crowd: [4, 3, 2, 3, 2, 2, 4, 2, 2, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Villa de montaña a 2.014 m, en un valle verde con un lago, a 126 km de San Miguel de Tucumán. Acá empezó la tradición de quesos de la zona, con los jesuitas, y de acá son los menhires que los antiguos habitantes tallaron hace más de dos mil años.'
+    en: 'A mountain town at 2,014 m, in a green valley with a lake, 126 km from San Miguel de Tucumán. The area’s cheese-making began here, with the Jesuits, and so did the standing stones its early inhabitants carved more than two thousand years ago.'
+  todo:
+    es:
+      - 'Probar los quesos del valle'
+      - 'Ver los menhires en El Mollar, junto al lago La Angostura'
+      - 'Subir al abra del Infiernillo, donde el verde se corta y empiezan los cardones'
+    en:
+      - 'Taste the valley’s cheeses'
+      - 'See the standing stones at El Mollar, by La Angostura lake'
+      - 'Drive up to the Infiernillo pass, where the green stops and the cacti begin'
+  tip:
+    es: 'Es donde veranea medio Tucumán: en enero y en vacaciones de invierno reservá. Llevá abrigo también en verano.'
+    en: 'Half of Tucumán spends the summer here: book ahead in January and in the winter holidays. Bring warm clothes even in summer.'
+  photos:
+    - 'Lago La Angostura, Tafí del Valle, Tucumán, Argentina.jpg'
+    - 'TafidelValle Tucuman.JPG'
+  wikipedia: 'Tafí del Valle'
+  sources:
+    - {
+        title: 'Wikipedia: Tafí del Valle',
+        url: 'https://es.wikipedia.org/wiki/Taf%C3%AD_del_Valle',
+      }
+  draft: true
+
+- id: amaicha-del-valle
+  name:
+    es: 'Amaicha del Valle'
+    en: 'Amaicha del Valle'
+  role: stay
+  pos: [-26.5937, -65.92]
+  tags: [town, desert, culture]
+  nights: 1
+  appeal: { relax: 3, nature: 3, sky: 3, wine: 1, culture: 4 }
+  crowd: [3, 3, 1, 2, 1, 1, 3, 2, 1, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Pueblo de una comunidad indígena calchaquí a 2.000 m, del lado seco de las cumbres, a 57 km de Tafí del Valle. Es la base para las ruinas de Quilmes y para seguir por la ruta 40 hacia Cafayate.'
+    en: 'The village of a Calchaquí indigenous community at 2,000 m, on the dry side of the mountains, 57 km from Tafí del Valle. It is the base for the Quilmes ruins and for carrying on along Route 40 to Cafayate.'
+  todo:
+    es:
+      - 'Visitar el Museo Pachamama'
+      - 'Ir a las ruinas de Quilmes a primera hora'
+      - 'Probar el vino casero del lugar'
+    en:
+      - 'Visit the Pachamama Museum'
+      - 'Go to the Quilmes ruins first thing'
+      - 'Try the local home-made wine'
+  photos:
+    - 'Amaicha del Valle al atardecer.jpg'
+    - 'Amaicha del Valle.JPG'
+  wikipedia: 'Amaicha del Valle'
+  sources:
+    - {
+        title: 'Wikipedia: Amaicha del Valle',
+        url: 'https://es.wikipedia.org/wiki/Amaicha_del_Valle',
+      }
+  draft: true
+
+- id: ruinas-de-quilmes
+  name:
+    es: 'Ruinas de Quilmes'
+    en: 'Quilmes Ruins'
+  role: visit
+  pos: [-26.465, -66.0365]
+  tags: [culture, desert, mountain]
+  hours: 2
+  appeal: { nature: 3, trek: 2, culture: 5 }
+  crowd: [3, 2, 1, 2, 1, 1, 3, 2, 1, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Los restos del asentamiento precolombino más extenso del país: unas cien hectáreas de recintos de piedra que trepan la ladera del cerro Alto del Rey. Los quilmes resistieron a los españoles hasta 1667; a los vencidos los deportaron cerca de Buenos Aires, al lugar que hoy lleva su nombre.'
+    en: 'The remains of the largest pre-Columbian settlement in the country: about a hundred hectares of stone enclosures climbing the slope of Cerro Alto del Rey. The Quilmes held out against the Spanish until 1667; the defeated were deported to near Buenos Aires, to the place that now bears their name.'
+  todo:
+    es:
+      - 'Subir por los senderos de los costados para verlas desde arriba'
+      - 'Pasar por el museo de la entrada'
+    en:
+      - 'Climb the side paths to see the ruins from above'
+      - 'Call at the museum by the entrance'
+  tip:
+    es: 'No hay sombra. Andá temprano o a última hora, con agua y gorro.'
+    en: 'There is no shade. Go early or late in the day, with water and a hat.'
+  photos:
+    - 'Ruinas de quilmes costado.jpg'
+    - 'RuinasdeQuilmes6.JPG'
+  wikipedia: 'Ruinas de Quilmes'
+  sources:
+    - {
+        title: 'Wikipedia: Ruinas de Quilmes',
+        url: 'https://es.wikipedia.org/wiki/Ruinas_de_Quilmes',
+      }
+  draft: true
+
+- id: quebrada-de-los-sosa
+  name:
+    es: 'Quebrada de los Sosa'
+    en: 'Quebrada de los Sosa'
+  role: visit
+  pos: [-27.0565, -65.6707]
+  tags: [forest, mountain, water]
+  hours: 1
+  appeal: { nature: 4, trek: 1, water: 1 }
+  crowd: [3, 2, 2, 2, 1, 1, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'El camino de entrada a Tafí del Valle: la ruta provincial 307 sube pegada al río Los Sosa, por una quebrada de selva de montaña que es reserva provincial. Entre los km 20 y 38 pasa de unos 650 a 1.750 m, y el bosque va cambiando con la altura.'
+    en: 'The way in to Tafí del Valle: Provincial Route 307 climbs beside the Los Sosa river, through a gorge of mountain forest that is a provincial reserve. Between km 20 and 38 it goes from about 650 to 1,750 m, and the forest changes with the height.'
+  todo:
+    es:
+      - 'Parar en el monumento al Indio'
+      - 'Frenar en los miradores sobre el río'
+    en:
+      - 'Stop at the El Indio monument'
+      - 'Pull over at the viewpoints above the river'
+  tip:
+    es: 'Es angosta y con curvas cerradas. Subila de día y sin apuro.'
+    en: 'It is narrow, with tight bends. Drive it in daylight and without hurry.'
+  photos:
+    - 'Quebrada de Los Sosa (3).JPG'
+    - 'Selva montana, quebrada de Los Sosa, RP 307.JPG'
+  wikipedia: 'Quebrada de Los Sosa'
+  sources:
+    - {
+        title: 'Wikipedia: Quebrada de Los Sosa',
+        url: 'https://es.wikipedia.org/wiki/Quebrada_de_Los_Sosa',
+      }
+  draft: true
+
+- id: san-pedro-de-colalao
+  name:
+    es: 'San Pedro de Colalao'
+    en: 'San Pedro de Colalao'
+  role: stay
+  pos: [-26.2349, -65.4949]
+  tags: [town, mountain, water, forest]
+  nights: 1
+  appeal: { relax: 4, nature: 3, trek: 2, water: 2, culture: 2 }
+  crowd: [4, 3, 2, 2, 1, 1, 3, 1, 1, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Villa de veraneo a 92 km de San Miguel de Tucumán, en un valle arbolado al pie de las Cumbres Calchaquíes, a la que se llega por asfalto desde Trancas y la ruta 9. Fuera de Tucumán casi nadie la conoce: río, caminatas cortas y siesta.'
+    en: 'A summer village 92 km from San Miguel de Tucumán, in a wooded valley at the foot of the Cumbres Calchaquíes, reached on tarmac from Trancas and Route 9. Hardly known outside Tucumán: a river, short walks and siestas.'
+  todo:
+    es:
+      - 'Caminar hasta la Piedra Pintada'
+      - 'Visitar la Gruta de Lourdes'
+      - 'Pasar la tarde en el río'
+    en:
+      - 'Walk to the Piedra Pintada'
+      - 'Visit the Lourdes grotto'
+      - 'Spend the afternoon by the river'
+  photos:
+    - 'Piedra Pintada SPC.jpg'
+  wikipedia: 'San Pedro de Colalao'
+  sources:
+    - {
+        title: 'Wikipedia: San Pedro de Colalao',
+        url: 'https://es.wikipedia.org/wiki/San_Pedro_de_Colalao',
+      }
+  draft: true
+
+- id: concepcion-tucuman
+  name: { es: Concepción, en: Concepción }
+  role: stopover
+  pos: [-27.3459, -65.5927]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  draft: true
