@@ -49,6 +49,7 @@ The map ends at the border, so the way to Tierra del Fuego, through Chile, is wr
 scripts/roads/network.sh build   # once; about 10 minutes, 5 GB of disk
 scripts/roads/network.sh up
 OSM_DATE=2026-12-23 npm run data:roads
+OSM_DATE=2026-12-23 npm run data:fuel    # every station, for "near me"
 scripts/roads/network.sh down
 ```
 

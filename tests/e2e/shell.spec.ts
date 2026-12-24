@@ -169,6 +169,19 @@ test('compares the plans, all of them on the map', async ({ page }) => {
   await expect(page.locator('itinerary-view h3').first()).toHaveText(start);
 });
 
+test('says what’s ahead on the road', async ({ page, context }) => {
+  await context.grantPermissions(['geolocation']);
+  // Route 7 at Junín, on the way from Buenos Aires to Mendoza.
+  await context.setGeolocation({ latitude: -34.585, longitude: -60.95 });
+  await page.goto('./');
+  await page.getByRole('button', { name: 'Explorar el mapa' }).click();
+  await page.getByRole('button', { name: 'Cerca mío' }).click();
+  await expect(page.locator('near-view').getByText(/^Nafta a/)).toBeVisible();
+  await expect(page.locator('near-view').getByText('Junín', { exact: true }).first()).toBeVisible();
+  await page.goBack();
+  await expect(page.locator('places-view')).toBeVisible();
+});
+
 test('keeps bookings and adds up the costs, and shares them only when asked', async ({ page }) => {
   await newTrip(page);
   await openStop(page);

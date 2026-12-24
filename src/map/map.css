@@ -386,3 +386,19 @@
 .vm-stop .vm-body:not(:has(img)) {
   background: var(--color-accent);
 }
+
+/* Where the traveller is. */
+.vm-here {
+  width: 20px;
+  height: 20px;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: #1a73e8;
+  box-shadow:
+    0 0 0 8px rgb(26 115 232 / 0.22),
+    0 1px 5px rgb(0 0 0 / 0.4);
+  pointer-events: none;
+}
+.vm-here[data-vague='true'] {
+  opacity: 0.6;
+}

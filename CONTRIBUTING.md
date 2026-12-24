@@ -24,6 +24,7 @@ purpose per pull request. `npm run check` must pass, and UI changes are tried in
 | `npm run data:popularity` | Fetches each place's Wikipedia page views                                            |
 | `npm run data:balance`    | Plans hundreds of different trips and shows whether some region or place is favoured |
 | `npm run data:roads`      | Chooses the road network's legs; see the roads guide first                           |
+| `npm run data:fuel`       | Every fuel station, for "near me"; see the roads guide                               |
 | `npm run e2e`             | Builds, then the browser tests on two phones and a desktop                           |
 | `npm run icons`           | Redraws the icon                                                                     |
 

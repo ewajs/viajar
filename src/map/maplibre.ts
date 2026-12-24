@@ -3,7 +3,7 @@
  * what is drawn is in style.ts, markers in markers.ts, lines in lines.ts and the online extra
  * in detail.ts. docs/guides/map.md explains how they fit.
  */
-import { Map as MapLibre, setWorkerUrl, type LngLatBoundsLike } from 'maplibre-gl';
+import { Map as MapLibre, Marker, setWorkerUrl, type LngLatBoundsLike } from 'maplibre-gl';
 // MapLibre parses tiles in workers. Their code is a file of its own, which Vite copies next
 // to the app's (so it is precached with it) and gives us the address of.
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
@@ -240,6 +240,7 @@ async function create(container: HTMLElementLike, events: MapEvents): Promise<Ma
   map.once('load', () => setTimeout(foldCredits, CREDITS_MS));
 
   let lastPadding = '';
+  let here: Marker | null = null;
   return {
     setMarkers: (markers: readonly MapMarker[]) => overlay.setMarkers(markers),
     setLines(next: readonly MapLine[]) {
@@ -286,6 +287,15 @@ async function create(container: HTMLElementLike, events: MapEvents): Promise<Ma
         zoom: zoom ?? Math.max(map.getZoom(), 9),
         maxDuration: 1600,
       });
+    },
+    setPosition(pos: LatLng | null, accuracy = 0) {
+      here?.remove();
+      here = null;
+      if (!pos) return;
+      const element = document.createElement('div');
+      element.className = 'vm-here';
+      element.dataset.vague = String(accuracy > 1000);
+      here = new Marker({ element }).setLngLat([pos[1], pos[0]]).addTo(map);
     },
     zoomBy: (delta) => void map.easeTo({ zoom: map.getZoom() + delta, duration: 220 }),
     setDark(next: boolean) {

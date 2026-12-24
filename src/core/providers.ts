@@ -126,6 +126,8 @@ export interface MapView {
   flyTo(pos: LatLng, zoom?: number): void;
   /** Zooms in (positive) or out by that many levels: the buttons are the UI's. */
   zoomBy(delta: number): void;
+  /** Shows where the traveller is, with how many metres it may be off; `null` hides it. */
+  setPosition(pos: LatLng | null, accuracy?: number): void;
   setDark(dark: boolean): void;
   destroy(): void;
 }
