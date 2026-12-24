@@ -3,29 +3,35 @@
     es: 'Mina Clavero y Nono'
     en: 'Mina Clavero & Nono'
   role: stay
-  pos: [-31.721, -65.0062]
+  pos: [-31.7211, -65.0041]
   tags: [water, mountain, town]
   nights: 3
-  appeal: { relax: 4, nature: 4, sky: 3, trek: 3, water: 5, culture: 2 }
-  crowd: [4, 4, 2, 3, 1, 1, 3, 2, 2, 2, 2, 3]
+  appeal: { relax: 3, nature: 3, trek: 2, water: 5, culture: 1 }
+  crowd: [5, 4, 2, 3, 1, 1, 3, 1, 2, 2, 2, 3]
   access: paved
   car: helps
   about:
-    es: 'Ríos de agua tibia entre rocas lisas del otro lado de las Altas Cumbres. Nono es la versión tranquila.'
-    en: 'Warm rivers over smooth rocks on the far side of the Altas Cumbres. Nono is the calm version.'
+    es: 'El centro de veraneo de Traslasierra, al pie de las Sierras Grandes: el río Mina Clavero baja de las Altas Cumbres, cruza la ciudad y se junta con el Panaholma, de agua más tibia, para formar el río Los Sauces. Nono, unos kilómetros al sur, tiene los mismos ríos con menos movimiento.'
+    en: 'The summer hub of Traslasierra, at the foot of the Sierras Grandes: the Mina Clavero river comes down from the Altas Cumbres, crosses the town and joins the warmer Panaholma to form the Los Sauces river. Nono, a few kilometres south, has the same rivers with less bustle.'
   todo:
     es:
-      - 'Los Elefantes y Nido del Águila'
-      - 'Reserva Los Cajones'
-      - 'Museo Rocsen, en Nono'
+      - 'Pasar el día en un balneario del río Mina Clavero, como Nido del Águila'
+      - 'Nadar en las ollas del río Chico y caminar hasta la juntura de los ríos, en Nono'
+      - 'Recorrer el Museo Rocsen, en Nono'
+      - 'Cruzar el Camino de las Altas Cumbres con tiempo para parar'
     en:
-      - 'Los Elefantes and Nido del Águila pools'
-      - 'Los Cajones reserve'
-      - 'Rocsen museum, in Nono'
+      - 'Spend the day at a river beach on the Mina Clavero, such as Nido del Águila'
+      - 'Swim in the pools of the Chico river and walk to the meeting of the rivers, in Nono'
+      - 'Visit the Rocsen museum, in Nono'
+      - 'Drive the Altas Cumbres road with time to stop'
+  tip:
+    es: 'Hay balnearios con todos los servicios y otros agrestes: si querés menos gente, alejate del centro o andá a Nono.'
+    en: 'Some river beaches have every service and others are wild: for fewer people, move away from the centre or go to Nono.'
   notes:
-    - es: 'En enero de 2026 Nono llegó al 98 % y Mina Clavero al 90 %. Sin reserva, no.'
-      en: 'In January 2026 Nono hit 98% and Mina Clavero 90%. Not without a booking.'
-      checked: '2026-12-23'
+    - es: 'En enero de 2026 la ocupación llegó al 98 % en Nono y al 90 % en Mina Clavero: en verano, reservá.'
+      en: 'In January 2026 occupancy reached 98% in Nono and 90% in Mina Clavero: book ahead in summer.'
+      checked: '2026-12-24'
+      url: https://www.a24.com/actualidad/vacaciones-verano-cuales-fueron-los-destinos-mas-elegidos-los-turistas-argentinos-enero-n1522657
   occupancy:
     percent: 90
     month: 1
@@ -37,14 +43,22 @@
       }
   photos:
     - 'Río Mina Clavero este.jpg'
+    - 'Balneario Nido de Águila III.jpg'
   wikipedia: 'Mina Clavero'
   sources:
+    - {
+        title: 'Mina Clavero (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/localidades/mina-clavero/',
+      }
+    - {
+        title: 'Nono (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/localidades/nono/',
+      }
     - {
         title: 'A24, 2026',
         url: 'https://www.a24.com/actualidad/vacaciones-verano-cuales-fueron-los-destinos-mas-elegidos-los-turistas-argentinos-enero-n1522657',
       }
     - { title: 'Wikipedia: Mina Clavero', url: 'https://es.wikipedia.org/wiki/Mina_Clavero' }
-  draft: true
 
 - id: quebrada-del-condorito
   name:
@@ -54,30 +68,54 @@
   pos: [-31.6196, -64.716]
   tags: [trek, mountain, wildlife]
   hours: 6
-  appeal: { relax: 2, nature: 5, sky: 3, trek: 5, water: 2, culture: 1, wildlife: 3 }
-  crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 1, 2]
+  appeal: { nature: 4, trek: 4, wildlife: 3, sky: 2 }
+  crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
   access: gravel
-  car: needed
+  car: helps
   about:
-    es: 'Pampa de altura que se abre de golpe en un tajo de 800 metros, con cóndores que pasan a la altura de los ojos.'
-    en: 'A high plain that suddenly opens into an 800-metre gash, with condors passing at eye level.'
+    es: 'Parque nacional sobre la Pampa de Achala, en lo alto de las Sierras Grandes: un pastizal de altura que termina en una quebrada en V de unos 800 metros de profundidad. Ahí anidan cóndores andinos y se los ve volar desde los balcones.'
+    en: 'A national park on the Pampa de Achala, high in the Sierras Grandes: an upland grassland that ends in a V-shaped gorge some 800 metres deep. Andean condors nest there and can be watched flying from the viewpoints.'
   todo:
     es:
-      - 'Balcón Norte, ida y vuelta en el día'
-      - 'Bajar al río si hay piernas'
+      - 'Caminar al Balcón Norte: 10 km y unas 5 horas entre ida y vuelta'
+      - 'Bajar al río de los Condoritos, dos horas más y de dificultad alta'
+      - 'Llevar binoculares para los cóndores'
     en:
-      - 'Balcón Norte and back in a day'
-      - 'Down to the river if your legs allow'
+      - 'Walk to Balcón Norte: 10 km and about 5 hours there and back'
+      - 'Go down to the Condoritos river, two more hours and hard'
+      - 'Bring binoculars for the condors'
   tip:
-    es: 'Queda sobre las Altas Cumbres, entre Carlos Paz y Mina Clavero. Hay niebla y tormentas de tarde: salí temprano.'
-    en: 'It sits on the Altas Cumbres road between Carlos Paz and Mina Clavero. Fog and afternoon storms: start early.'
+    es: 'La entrada está en el km 59,5 de la ruta de las Altas Cumbres (RP 34), en una curva muy cerrada; desde ahí son 2,5 km de ripio hasta el estacionamiento. Si venís de Córdoba y llegás al hotel El Cóndor, te pasaste 6 km.'
+    en: 'The entrance is at km 59.5 of the Altas Cumbres road (RP 34), on a very tight bend; from there it is 2.5 km of gravel to the car park. Coming from Córdoba, if you reach the El Cóndor hotel you have gone 6 km too far.'
+  notes:
+    - es: 'La tranquera abre de 8 a 20 de octubre a marzo y de 9 a 18 de abril a septiembre. Para caminar sin guía hay que completar antes el registro en línea.'
+      en: 'The gate opens 8 am to 8 pm from October to March and 9 am to 6 pm from April to September. To walk without a guide you must fill in the online register beforehand.'
+      checked: '2026-12-24'
+      url: https://www.argentina.gob.ar/interior/ambiente/parquesnacionales/quebradadelcondorito/como-llegar
+    - es: 'La RP 34 suele cerrarse por hielo en invierno y por niebla densa en verano: consultá el estado de la ruta antes de salir.'
+      en: 'RP 34 is often closed by ice in winter and by thick fog in summer: check the road before leaving.'
+      checked: '2026-12-24'
+      url: https://www.argentina.gob.ar/interior/ambiente/parquesnacionales/quebradadelcondorito/como-llegar
   photos:
     - 'PN Quebrada del Condorito.jpg'
+    - 'QuebradaCondorito.jpg'
   wikipedia: 'Parque nacional Quebrada del Condorito'
   sources:
     - {
-        title: 'Wikipedia: Parque nacional Quebrada del Condorito',
-        url: 'https://es.wikipedia.org/wiki/Parque_nacional_Quebrada_del_Condorito',
+        title: 'Parque Nacional Quebrada del Condorito (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/quebradadelcondorito',
+      }
+    - {
+        title: 'Horarios y cómo llegar (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/interior/ambiente/parquesnacionales/quebradadelcondorito/como-llegar',
+      }
+    - {
+        title: 'Actividades (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/centro/parque-nacional-quebrada-del-condorito/actividades',
+      }
+    - {
+        title: 'Quebrada del Condorito (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/destinos/quebrada-del-condorito/',
       }
   draft: true
 
@@ -87,31 +125,38 @@
     en: 'La Cumbrecita'
   role: stay
   pos: [-31.899, -64.7737]
-  tags: [town, trek, water]
+  tags: [town, trek, water, forest]
   nights: 2
-  appeal: { relax: 5, nature: 4, sky: 2, trek: 4, water: 4, culture: 2 }
-  crowd: [4, 4, 2, 2, 1, 1, 3, 1, 2, 2, 2, 3]
+  appeal: { relax: 4, nature: 3, trek: 3, water: 2, culture: 1 }
+  crowd: [5, 4, 2, 3, 1, 1, 4, 2, 2, 3, 2, 3]
   access: paved
   car: helps
   about:
-    es: 'Pueblo peatonal en el bosque, con cascadas a diez minutos de la torta.'
-    en: 'A car-free village in the woods, with waterfalls ten minutes from the cake.'
+    es: 'Pueblo de montaña fundado por una familia alemana en la década de 1930, entre bosques de pinos en el valle de Calamuchita. Es peatonal desde 1996: los autos quedan en la playa de la entrada y todo se recorre a pie.'
+    en: 'A mountain village founded by a German family in the 1930s, among pine woods in the Calamuchita valley. It has been car-free since 1996: cars stay in the car park at the entrance and everything is done on foot.'
   todo:
     es:
-      - 'La Olla'
-      - 'La Cascada'
-      - 'Cerro Wank'
+      - 'Caminar a la Cascada Grande'
+      - 'Subir al cerro Wank'
+      - 'Recorrer el casco histórico, la capilla y el arroyo Almbach'
+      - 'Probar goulash con spätzle o una torta en una casa de té'
     en:
-      - 'La Olla pool'
-      - 'La Cascada waterfall'
-      - 'Cerro Wank'
+      - 'Walk to the Cascada Grande waterfall'
+      - 'Climb Cerro Wank'
+      - 'Stroll the old centre, the chapel and the Almbach stream'
+      - 'Try goulash with spätzle or a cake in a tea house'
   tip:
-    es: 'El auto queda en la entrada. De noche, cuando se van los del día, es otro lugar.'
-    en: 'Cars stay at the entrance. At night, once the day visitors leave, it is another place.'
+    es: 'No hay bancos ni cajeros automáticos. La mayoría viene por el día: si dormís ahí, la tarde y la mañana son más tranquilas.'
+    en: 'There are no banks or cash machines. Most visitors come for the day: if you sleep there, evenings and mornings are quieter.'
   photos:
-    - 'La Cumbresita, bridge.jpg'
+    - 'La Cumbrecita.jpg'
+    - 'La Cumbrecita Arroyo.jpg'
   wikipedia: 'La Cumbrecita'
   sources:
+    - {
+        title: 'La Cumbrecita (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/localidades/la-cumbrecita/',
+      }
     - { title: 'Wikipedia: La Cumbrecita', url: 'https://es.wikipedia.org/wiki/La_Cumbrecita' }
   draft: true
 
@@ -122,21 +167,26 @@
   role: stay
   pos: [-31.9789, -64.5594]
   tags: [town, culture]
-  nights: 1
-  appeal: { relax: 3, nature: 2, sky: 1, trek: 2, water: 2, culture: 3 }
-  crowd: [4, 4, 2, 3, 1, 1, 3, 2, 2, 2, 2, 3]
+  nights: 2
+  appeal: { relax: 3, nature: 2, trek: 1, water: 1, culture: 3 }
+  crowd: [4, 4, 2, 3, 1, 1, 4, 2, 2, 5, 2, 3]
   access: paved
-  car: no
+  car: helps
   about:
-    es: 'Cerveza, madera tallada y centro lleno. Práctica como base de Calamuchita, no como escape.'
-    en: 'Beer, carved wood and a busy centre. Practical as a base for Calamuchita, not as an escape.'
+    es: 'Pueblo del valle de Calamuchita que empezó a formarse en 1932 con inmigrantes alemanes, suizos y austríacos, y creció con los marineros del Graf Spee. Centro de madera y flores, cocina centroeuropea y una fiesta de la cerveza que lo llena cada octubre.'
+    en: 'A town in the Calamuchita valley that began in 1932 with German, Swiss and Austrian immigrants and grew with the sailors of the Graf Spee. A centre of timber and flowers, Central European cooking and a beer festival that fills it every October.'
   todo:
     es:
-      - 'Cervecerías'
-      - 'Cerro Pico Alemán'
+      - 'Recorrer el centro y sus cervecerías'
+      - 'Subir al cerro Pico Alemán o al cerro de la Virgen'
+      - 'Usarlo de base para La Cumbrecita, Los Reartes y los ríos del valle'
     en:
-      - 'Breweries'
-      - 'Cerro Pico Alemán'
+      - 'Walk the centre and its breweries'
+      - 'Climb Cerro Pico Alemán or Cerro de la Virgen'
+      - 'Use it as a base for La Cumbrecita, Los Reartes and the valley rivers'
+  tip:
+    es: 'Las fiestas marcan el calendario: la de la Cerveza en octubre, la de la Masa Vienesa en Semana Santa y la del Chocolate Alpino en las vacaciones de invierno. En esas fechas se llena.'
+    en: 'Festivals set the calendar: beer in October, Viennese pastry at Easter and Alpine chocolate in the winter holidays. It fills up on those dates.'
   occupancy:
     percent: 95
     month: 1
@@ -151,6 +201,10 @@
   wikipedia: 'Villa General Belgrano'
   sources:
     - {
+        title: 'Villa General Belgrano (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/localidades/villa-general-belgrano/',
+      }
+    - {
         title: 'A24, 2026',
         url: 'https://www.a24.com/actualidad/vacaciones-verano-cuales-fueron-los-destinos-mas-elegidos-los-turistas-argentinos-enero-n1522657',
       }
@@ -158,39 +212,50 @@
         title: 'Wikipedia: Villa General Belgrano',
         url: 'https://es.wikipedia.org/wiki/Villa_General_Belgrano',
       }
-  draft: true
 
 - id: cordoba
   name:
     es: 'Córdoba ciudad'
     en: 'Córdoba city'
   role: stay
-  pos: [-31.4201, -64.1888]
+  pos: [-31.4167, -64.1836]
   tags: [city, culture]
-  nights: 1
-  appeal: { relax: 2, water: 1, wine: 1, culture: 5 }
+  nights: 2
+  appeal: { culture: 4, relax: 1 }
   crowd: [3, 3, 4, 4, 3, 3, 4, 3, 3, 4, 4, 3]
   access: paved
   car: no
   about:
-    es: 'La Manzana Jesuítica, Güemes de noche y un corte lógico entre Buenos Aires y las sierras.'
-    en: 'The Jesuit Block, Güemes at night and a logical break between Buenos Aires and the hills.'
+    es: 'La capital provincial, fundada en 1573, es una de las ciudades más antiguas del país. En el centro está la Manzana Jesuítica, Patrimonio de la Humanidad desde 2000 junto con las estancias jesuíticas, a pocas cuadras de la Catedral, el Cabildo y la plaza San Martín.'
+    en: 'The provincial capital, founded in 1573, is one of the oldest cities in the country. The Jesuit Block, a World Heritage site since 2000 together with the Jesuit estancias, is in the centre, a few blocks from the Cathedral, the Cabildo and Plaza San Martín.'
   todo:
     es:
-      - 'Manzana Jesuítica'
-      - 'Güemes y el Paseo de las Artes'
+      - 'Visitar la Manzana Jesuítica'
+      - 'Caminar de la plaza San Martín a la Catedral y el Cabildo'
+      - 'Ir a la feria del Paseo de las Artes, en barrio Güemes'
+      - 'Pasar por el Palacio Ferreyra y el Museo Caraffa'
     en:
-      - 'Jesuit Block'
-      - 'Güemes and the Paseo de las Artes'
+      - 'Visit the Jesuit Block'
+      - 'Walk from Plaza San Martín to the Cathedral and the Cabildo'
+      - 'Go to the Paseo de las Artes fair, in the Güemes neighbourhood'
+      - 'See the Ferreyra Palace and the Caraffa museum'
   photos:
-    - 'Catedral de Córdoba, Argentina - panoramio.jpg'
+    - 'Cathedral Main Square.jpg'
+    - 'Colegio Nacional de Monserrat I.JPG'
   wikipedia: 'Córdoba (Argentina)'
   sources:
+    - {
+        title: 'Córdoba Capital (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/localidades/cordoba-capital-2/',
+      }
+    - {
+        title: 'Manzana Jesuítica (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/destinos/manzana-jesuitica-2/',
+      }
     - {
         title: 'Wikipedia: Córdoba (Argentina)',
         url: 'https://es.wikipedia.org/wiki/C%C3%B3rdoba_(Argentina)',
       }
-  draft: true
 
 - id: villa-carlos-paz
   name:
@@ -199,21 +264,25 @@
   role: stay
   pos: [-31.4241, -64.4978]
   tags: [city, water]
-  nights: 1
-  appeal: { relax: 2, nature: 1, trek: 1, water: 4, culture: 2 }
-  crowd: [5, 4, 2, 3, 1, 1, 3, 2, 2, 2, 2, 3]
+  nights: 2
+  appeal: { relax: 2, nature: 1, trek: 1, water: 3, culture: 2 }
+  crowd: [5, 5, 3, 3, 2, 2, 4, 2, 2, 3, 3, 3]
   access: paved
   car: no
   about:
-    es: 'Teatro, lago y multitud. Si buscás silencio, seguí de largo.'
-    en: 'Theatre, lake and crowds. If you want silence, keep driving.'
+    es: 'La ciudad turística más grande de las sierras, a media hora de Córdoba y sobre el lago San Roque. Teatros de verano, parques de diversiones y balnearios sobre el río San Antonio: mucha oferta y mucha gente.'
+    en: 'The largest resort town in the hills, half an hour from Córdoba on the San Roque lake. Summer theatres, amusement parks and river beaches on the San Antonio: plenty on offer and plenty of people.'
   todo:
     es:
-      - 'Lago San Roque'
-      - 'Teatro de verano'
+      - 'Caminar la costanera del lago San Roque'
+      - 'Subir al cerro La Cruz'
+      - 'Bañarte en los balnearios del río San Antonio'
+      - 'Ver una obra en la temporada de teatro'
     en:
-      - 'San Roque lake'
-      - 'Summer theatre shows'
+      - 'Walk the San Roque lakefront'
+      - 'Climb Cerro La Cruz'
+      - 'Swim at the river beaches on the San Antonio'
+      - 'See a show in the theatre season'
   occupancy:
     percent: 88
     month: 1
@@ -228,6 +297,10 @@
   wikipedia: 'Villa Carlos Paz'
   sources:
     - {
+        title: 'Villa Carlos Paz (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/localidades/villa-carlos-paz/',
+      }
+    - {
         title: 'A24, 2026',
         url: 'https://www.a24.com/actualidad/vacaciones-verano-cuales-fueron-los-destinos-mas-elegidos-los-turistas-argentinos-enero-n1522657',
       }
@@ -235,7 +308,6 @@
         title: 'Wikipedia: Villa Carlos Paz',
         url: 'https://es.wikipedia.org/wiki/Villa_Carlos_Paz',
       }
-  draft: true
 
 - id: capilla-del-monte
   name:
@@ -243,67 +315,88 @@
     en: 'Capilla del Monte'
   role: stay
   pos: [-30.8609, -64.5253]
-  tags: [mountain, trek, town, sky]
+  tags: [mountain, trek, town]
   nights: 2
-  appeal: { relax: 3, nature: 4, sky: 3, trek: 5, water: 3, culture: 3 }
-  crowd: [4, 4, 2, 2, 1, 1, 3, 1, 2, 2, 2, 3]
+  appeal: { relax: 2, nature: 3, trek: 4, water: 2, culture: 2 }
+  crowd: [4, 4, 2, 3, 1, 1, 3, 2, 2, 2, 2, 3]
   access: paved
   car: helps
   about:
-    es: 'El Uritorco, los Terrones y una industria local de ovnis que se toma en serio a sí misma.'
-    en: 'Mount Uritorco, Los Terrones and a local UFO industry that takes itself seriously.'
+    es: 'Ciudad del norte de Punilla al pie del Uritorco, de 1.979 metros, el cerro más alto de las Sierras Chicas. Se viene a subirlo, a caminar entre las formaciones rojizas de Los Terrones y, no pocos, por los relatos de ovnis de la zona.'
+    en: 'A town in northern Punilla at the foot of Uritorco, at 1,979 metres the highest peak of the Sierras Chicas. People come to climb it, to walk among the reddish rock shapes of Los Terrones and, quite a few, for the local UFO stories.'
   todo:
     es:
-      - 'Cerro Uritorco, saliendo temprano'
-      - 'Los Terrones'
-      - 'El Zapato'
+      - 'Subir al cerro Uritorco'
+      - 'Caminar por Los Terrones'
+      - 'Ir hasta El Zapato, con vista al lago El Cajón'
+      - 'Refrescarte en el balneario La Toma, sobre el río Calabalumba'
     en:
-      - 'Mount Uritorco, early start'
-      - 'Los Terrones'
-      - 'El Zapato'
+      - 'Climb Mount Uritorco'
+      - 'Walk through Los Terrones'
+      - 'Go to El Zapato rock, overlooking El Cajón lake'
+      - 'Cool off at La Toma, on the Calabalumba river'
+  tip:
+    es: 'Antes de subir al Uritorco hay que completar una declaración jurada: es zona de riesgo según la ley provincial 9856.'
+    en: 'Before climbing Uritorco you must fill in a sworn statement: it is a risk area under provincial law 9856.'
   photos:
     - 'Vista al cerro uritorco desde capilla del monte - panoramio.jpg'
+    - 'CerroUritorco.jpg'
   wikipedia: 'Capilla del Monte'
   sources:
+    - {
+        title: 'Capilla del Monte (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/localidades/capilla-del-monte/',
+      }
+    - {
+        title: 'Cerro Uritorco (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/destinos/cerro-uritorco-2/',
+      }
     - {
         title: 'Wikipedia: Capilla del Monte',
         url: 'https://es.wikipedia.org/wiki/Capilla_del_Monte',
       }
-  draft: true
 
 - id: san-marcos-sierras
   name:
     es: 'San Marcos Sierras'
     en: 'San Marcos Sierras'
   role: stay
-  pos: [-30.779, -64.642]
+  pos: [-30.7831, -64.6361]
   tags: [town, water, culture]
   nights: 2
-  appeal: { relax: 5, nature: 3, sky: 3, trek: 2, water: 4, culture: 4 }
-  crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 1, 2]
+  appeal: { relax: 4, nature: 2, trek: 1, water: 3, culture: 2, sky: 1 }
+  crowd: [4, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
   access: paved
-  car: needed
+  car: helps
   about:
-    es: 'Miel, ríos y herencia hippie. Calles de tierra y cero apuro.'
-    en: 'Honey, rivers and a hippie legacy. Dirt streets and zero rush.'
+    es: 'Pueblo de calles de tierra cerca de Cruz del Eje, con una capilla de 1734 frente a la plaza y una colonia hippie que dejó museo propio. Dos ríos para bañarse, el San Marcos y el Quilpo, y miel: es la Capital Provincial de la Miel.'
+    en: 'A village of dirt streets near Cruz del Eje, with a 1734 chapel on the square and a hippie colony that left its own museum. Two rivers to swim in, the San Marcos and the Quilpo, and honey: it is the provincial honey capital.'
   todo:
     es:
-      - 'Río Quilpo'
-      - 'Miel y aceite de los productores'
-      - 'Museo Hippie'
+      - 'Pasar el día en las playas y ollas del río Quilpo'
+      - 'Subir al cerro de la Cruz al atardecer'
+      - 'Recorrer la feria de artesanos de la plaza Cacique Tulián'
+      - 'Visitar el Museo Hippie'
     en:
-      - 'Quilpo river'
-      - 'Honey and olive oil from producers'
-      - 'Hippie museum'
+      - 'Spend the day at the beaches and pools of the Quilpo river'
+      - 'Climb Cerro de la Cruz at sunset'
+      - 'Browse the craft fair on Plaza Cacique Tulián'
+      - 'Visit the Hippie museum'
+  tip:
+    es: 'Solo la avenida de acceso está asfaltada y hay poca iluminación pública: de noche, llevá linterna.'
+    en: 'Only the access avenue is paved and there is little street lighting: carry a torch at night.'
   photos:
     - 'Vista aérea de San Marcos Sierras - Niamfrifruli - 07.jpg'
   wikipedia: 'San Marcos Sierras'
   sources:
     - {
+        title: 'San Marcos Sierras (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/localidades/san-marcos-sierras/',
+      }
+    - {
         title: 'Wikipedia: San Marcos Sierras',
         url: 'https://es.wikipedia.org/wiki/San_Marcos_Sierras',
       }
-  draft: true
 
 - id: miramar-de-ansenuza
   name:
@@ -313,63 +406,683 @@
   pos: [-30.9139, -62.6761]
   tags: [water, wildlife, town]
   nights: 2
-  appeal: { relax: 4, nature: 4, sky: 3, water: 4, culture: 3, wildlife: 3 }
+  appeal: { relax: 3, nature: 3, water: 2, culture: 2, wildlife: 4 }
   crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
   access: paved
-  car: needed
+  car: helps
   about:
-    es: 'Un mar interior salado, con flamencos y un hotel abandonado frente al agua. Raro y hermoso.'
-    en: 'An inland salt sea with flamingos and an abandoned hotel facing the water. Strange and beautiful.'
+    es: 'El único pueblo sobre la costa de la laguna Mar Chiquita, uno de los humedales salados más grandes del mundo, en el noreste cordobés. Se viene por los flamencos y las demás aves, los atardeceres sobre el agua y el Gran Hotel Viena, de los años 40, hoy museo.'
+    en: 'The only town on the shore of Mar Chiquita, one of the largest salt wetlands in the world, in north-eastern Córdoba. People come for the flamingos and other birds, the sunsets over the water and the 1940s Gran Hotel Viena, now a museum.'
   todo:
     es:
-      - 'Avistaje de flamencos en lancha'
-      - 'Gran Hotel Viena'
-      - 'Atardecer sobre la laguna'
+      - 'Mirar aves desde la costanera y el mirador de madera'
+      - 'Navegar hasta la desembocadura del río Xanaes'
+      - 'Visitar el museo Gran Hotel Viena'
+      - 'Quedarte en la playa hasta el atardecer'
     en:
-      - 'Flamingo spotting by boat'
-      - 'Gran Hotel Viena'
-      - 'Sunset over the lagoon'
+      - 'Watch birds from the waterfront and the wooden lookout'
+      - 'Take a boat to the mouth of the Xanaes river'
+      - 'Visit the Gran Hotel Viena museum'
+      - 'Stay on the beach until sunset'
   photos:
     - 'Laguna de Mar Chiquita, Córdoba.jpg'
   wikipedia: 'Miramar (Córdoba)'
   sources:
     - {
+        title: 'Miramar de Ansenuza (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/localidades/miramar-de-ansenuza/',
+      }
+    - {
         title: 'Wikipedia: Miramar (Córdoba)',
         url: 'https://es.wikipedia.org/wiki/Miramar_(C%C3%B3rdoba)',
       }
-  draft: true
 
 - id: cerro-colorado
   name:
     es: 'Cerro Colorado'
     en: 'Cerro Colorado'
   role: stay
-  pos: [-30.092, -63.93]
-  tags: [culture, trek, water]
+  pos: [-30.0971, -63.9323]
+  tags: [culture, trek, town]
   nights: 1
-  appeal: { relax: 4, nature: 4, sky: 4, trek: 3, water: 3, culture: 5 }
-  crowd: [3, 2, 1, 1, 1, 1, 2, 1, 1, 1, 1, 2]
+  appeal: { relax: 3, nature: 2, trek: 2, water: 1, culture: 4 }
+  crowd: [3, 2, 1, 2, 1, 1, 2, 1, 1, 1, 1, 2]
   access: paved
   car: needed
   about:
-    es: 'Miles de pinturas comechingonas bajo aleros rojos, un río y la casa de Atahualpa Yupanqui.'
-    en: 'Thousands of Comechingón paintings under red overhangs, a river and Atahualpa Yupanqui’s house.'
+    es: 'Caserío del norte cordobés dentro de una reserva de unas 3.000 hectáreas con cientos de aleros de roca rojiza pintados por sanavirones y comechingones: uno de los conjuntos de arte rupestre más importantes del país. Acá vivió Atahualpa Yupanqui y su casa es museo.'
+    en: 'A hamlet in northern Córdoba inside a reserve of about 3,000 hectares with hundreds of red rock shelters painted by the Sanavirón and Comechingón peoples: one of the most important rock art sites in the country. Atahualpa Yupanqui lived here and his house is a museum.'
   todo:
     es:
-      - 'Visita guiada a los aleros'
-      - 'Casa Museo Yupanqui'
-      - 'Río Los Tártagos'
+      - 'Hacer la visita guiada a los aleros con pinturas'
+      - 'Visitar la casa museo de Atahualpa Yupanqui y caminar el sendero El Silencio'
+      - 'Pasar por el Museo Arqueológico'
+      - 'Bajar al río Los Tártagos'
     en:
-      - 'Guided tour of the rock shelters'
-      - 'Yupanqui house museum'
-      - 'Los Tártagos river'
+      - 'Take the guided visit to the painted rock shelters'
+      - 'Visit the Atahualpa Yupanqui house museum and walk the El Silencio trail'
+      - 'Stop at the Archaeological museum'
+      - 'Go down to the Los Tártagos river'
+  tip:
+    es: 'A las pinturas solo se entra con un guía habilitado y se ven algunos aleros, no todos. Se llega por la RN 9 hasta Santa Elena y de ahí por la RP 21, asfaltada.'
+    en: 'The paintings can only be visited with an authorised guide and only some shelters are open. Take RN 9 to Santa Elena and then the paved RP 21.'
   photos:
     - 'Cerro Colorado 095.JPG'
   wikipedia: 'Cerro Colorado (Córdoba)'
   sources:
     - {
+        title: 'Cerro Colorado (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/localidades/cerro-colorado-2/',
+      }
+    - {
+        title: 'Cómo llegar a Cerro Colorado (Ámbito)',
+        url: 'https://www.ambito.com/la-reserva-natural-argentina-pictografias-1500-anos-antiguedad-cual-es-donde-esta-y-como-llegar-n6054743',
+      }
+    - {
         title: 'Wikipedia: Cerro Colorado (Córdoba)',
         url: 'https://es.wikipedia.org/wiki/Cerro_Colorado_(C%C3%B3rdoba)',
+      }
+
+- id: san-javier-yacanto
+  name:
+    es: 'San Javier y Yacanto'
+    en: 'San Javier & Yacanto'
+  role: stay
+  pos: [-32.0265, -65.03]
+  tags: [town, mountain, trek, wine]
+  nights: 2
+  appeal: { relax: 4, nature: 3, trek: 3, wine: 2, culture: 1 }
+  crowd: [3, 3, 2, 2, 1, 1, 3, 1, 1, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Dos pueblos unidos en la falda de las Sierras Grandes, a unos 1.000 metros, en el sur de Traslasierra: calles de tierra, ranchos de adobe y casonas de estilo inglés del siglo XIX. Es una de las bases para subir al Champaquí y tiene tres bodegas para visitar.'
+    en: 'Two joined villages on the slope of the Sierras Grandes, at about 1,000 metres, in southern Traslasierra: dirt streets, adobe houses and nineteenth-century English-style mansions. It is one of the bases for climbing Champaquí and has three wineries to visit.'
+  todo:
+    es:
+      - 'Caminar la Quebrada de Ambrosio o el sendero del Faldeo'
+      - 'Subir al cerro de la Cruz'
+      - 'Visitar una bodega: Aráoz de Lamadrid, La Matilde o El Noble'
+      - 'Recorrer la Ecoferia, los miércoles y fines de semana largos'
+    en:
+      - 'Walk the Quebrada de Ambrosio or the Faldeo trail'
+      - 'Climb Cerro de la Cruz'
+      - 'Visit a winery: Aráoz de Lamadrid, La Matilde or El Noble'
+      - 'Browse the Ecoferia, on Wednesdays and long weekends'
+  tip:
+    es: 'El Champaquí desde acá es de dificultad alta: se hace con guía y hay que completar la declaración jurada de zona de riesgo.'
+    en: 'Champaquí from here is a hard climb: go with a guide and fill in the risk-area sworn statement.'
+  wikipedia: 'San Javier y Yacanto'
+  sources:
+    - {
+        title: 'San Javier y Yacanto (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/localidades/san-javier-y-yacanto/',
+      }
+    - {
+        title: 'Cerro Champaquí (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/destinos/cerro-champaqui-2/',
+      }
+
+- id: villa-de-las-rosas
+  name:
+    es: 'Villa de Las Rosas'
+    en: 'Villa de Las Rosas'
+  role: stay
+  pos: [-31.9471, -65.0521]
+  tags: [town, mountain, trek]
+  nights: 2
+  appeal: { relax: 3, nature: 2, trek: 3, water: 1, culture: 2 }
+  crowd: [3, 3, 2, 2, 1, 1, 3, 1, 1, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Pueblo de Traslasierra al pie del Champaquí, con uno de los accesos más cortos al cerro desde el oeste. Los sábados la plaza San Martín se llena con la feria de artesanos y productores, y cerca hay bodegas, olivares y plantaciones de frambuesa que reciben visitas.'
+    en: 'A Traslasierra village at the foot of Champaquí, with one of the shortest ways up the mountain from the west. On Saturdays Plaza San Martín fills with the craft and produce fair, and nearby wineries, olive groves and raspberry farms take visitors.'
+  todo:
+    es:
+      - 'Recorrer la feria de los sábados en la plaza'
+      - 'Caminar los senderos La Calandria, El Picahueso o Los Jilgueros'
+      - 'Ir al dique La Viña al atardecer'
+      - 'Hacer una visita con degustación en una bodega o una olivícola'
+    en:
+      - 'Browse the Saturday fair on the square'
+      - 'Walk the La Calandria, El Picahueso or Los Jilgueros trails'
+      - 'Go to the La Viña dam at sunset'
+      - 'Take a tasting visit at a winery or an olive mill'
+  photos:
+    - 'Villa de Las Rosas 05.jpg'
+  wikipedia: 'Villa de las Rosas'
+  sources:
+    - {
+        title: 'Villa de Las Rosas (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/localidades/villa-de-las-rosas/',
+      }
+    - {
+        title: 'Cerro Champaquí (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/destinos/cerro-champaqui-2/',
+      }
+
+- id: alta-gracia
+  name:
+    es: 'Alta Gracia'
+    en: 'Alta Gracia'
+  role: stay
+  pos: [-31.6577, -64.435]
+  tags: [city, culture]
+  nights: 1
+  appeal: { relax: 2, nature: 1, culture: 4 }
+  crowd: [3, 3, 2, 3, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  about:
+    es: 'Ciudad del valle de Paravachasca, a 38 km de Córdoba por la RP 5, crecida alrededor de una de las estancias jesuíticas declaradas Patrimonio de la Humanidad: la iglesia, la residencia hecha museo y el Tajamar están en pleno centro. También está la casa donde pasó su infancia el Che Guevara.'
+    en: 'A town in the Paravachasca valley, 38 km from Córdoba on RP 5, grown around one of the Jesuit estancias listed as World Heritage: the church, the residence turned museum and the Tajamar reservoir are right in the centre. The house where Che Guevara spent his childhood is here too.'
+  todo:
+    es:
+      - 'Visitar el Museo Nacional Estancia Jesuítica y Casa del Virrey Liniers'
+      - 'Caminar alrededor del Tajamar y el Reloj Público'
+      - 'Entrar al Museo Casa del Che'
+      - 'Pasar por el Museo Manuel de Falla'
+    en:
+      - 'Visit the Jesuit Estancia National Museum and Viceroy Liniers House'
+      - 'Walk around the Tajamar and the Public Clock'
+      - 'See the Che Guevara house museum'
+      - 'Stop at the Manuel de Falla museum'
+  photos:
+    - 'Estancia Jesuítica de Alta Gracia, Córdoba.JPG'
+    - 'AltaGracia-Tajamar.jpg'
+  wikipedia: 'Alta Gracia'
+  sources:
+    - {
+        title: 'Alta Gracia (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/localidades/alta-gracia/',
+      }
+
+- id: santa-rosa-de-calamuchita
+  name:
+    es: 'Santa Rosa de Calamuchita'
+    en: 'Santa Rosa de Calamuchita'
+  role: stay
+  pos: [-32.0645, -64.5396]
+  tags: [town, water]
+  nights: 2
+  appeal: { relax: 3, nature: 2, trek: 1, water: 4, culture: 1 }
+  crowd: [5, 4, 2, 3, 1, 1, 3, 1, 2, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Ciudad de veraneo del valle de Calamuchita atravesada por el río Santa Rosa, con playas y balnearios a lo largo de la costa. Es de las más llenas de la provincia en enero y la puerta hacia Villa Yacanto y el Champaquí por la RP 228.'
+    en: 'A summer town in the Calamuchita valley crossed by the Santa Rosa river, with beaches and bathing spots along its banks. It is among the fullest in the province in January and the gateway to Villa Yacanto and Champaquí on RP 228.'
+  todo:
+    es:
+      - 'Pasar el día en las playas del río Santa Rosa'
+      - 'Caminar o pedalear hasta el Calicanto Jesuita'
+      - 'Hacer el sendero de la Reserva Natural La Cascada'
+      - 'Recorrer la costanera y la capilla vieja'
+    en:
+      - 'Spend the day on the beaches of the Santa Rosa river'
+      - 'Walk or cycle to the Jesuit Calicanto'
+      - 'Hike in La Cascada nature reserve'
+      - 'Stroll the riverfront and the old chapel'
+  notes:
+    - es: 'En enero de 2026 la ocupación llegó al 97 %: en verano, reservá.'
+      en: 'In January 2026 occupancy reached 97%: book ahead in summer.'
+      checked: '2026-12-24'
+      url: https://www.a24.com/actualidad/vacaciones-verano-cuales-fueron-los-destinos-mas-elegidos-los-turistas-argentinos-enero-n1522657
+  occupancy:
+    percent: 97
+    month: 1
+    year: 2026
+    source:
+      {
+        title: 'A24, 2026',
+        url: 'https://www.a24.com/actualidad/vacaciones-verano-cuales-fueron-los-destinos-mas-elegidos-los-turistas-argentinos-enero-n1522657',
+      }
+  photos:
+    - 'Foto aérea de Santa Rosa de Calamuchita.jpg'
+  wikipedia: 'Santa Rosa de Calamuchita'
+  sources:
+    - {
+        title: 'Santa Rosa de Calamuchita (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/localidades/santa-rosa-de-calamuchita/',
+      }
+    - {
+        title: 'A24, 2026',
+        url: 'https://www.a24.com/actualidad/vacaciones-verano-cuales-fueron-los-destinos-mas-elegidos-los-turistas-argentinos-enero-n1522657',
+      }
+
+- id: villa-yacanto
+  name:
+    es: 'Villa Yacanto'
+    en: 'Villa Yacanto'
+  role: stay
+  pos: [-32.1058, -64.7541]
+  tags: [town, mountain, water, forest]
+  nights: 2
+  appeal: { relax: 4, nature: 3, trek: 3, water: 3 }
+  crowd: [3, 3, 1, 2, 1, 1, 2, 1, 1, 1, 1, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Pueblo chico del suroeste de Calamuchita, entre pinares y ríos, a 122 km de Córdoba por la RP 5 y la RP 228. De acá sale el único camino para vehículos hacia el Champaquí, por el cerro Los Linderos, y alrededor hay parajes con playas de río: San Miguel de los Ríos, El Durazno, Río Grande.'
+    en: 'A small village in south-western Calamuchita, among pine woods and rivers, 122 km from Córdoba on RP 5 and RP 228. The only vehicle track towards Champaquí, via Cerro Los Linderos, starts here, and around it are hamlets with river beaches: San Miguel de los Ríos, El Durazno, Río Grande.'
+  todo:
+    es:
+      - 'Bañarte en El Durazno o San Miguel de los Ríos'
+      - 'Subir al Champaquí en una excursión en 4x4 por Los Linderos'
+      - 'Ver la capilla Nuestra Señora de la Merced, de 1877'
+      - 'Pedalear hacia el lago Cerro Pelado'
+    en:
+      - 'Swim at El Durazno or San Miguel de los Ríos'
+      - 'Go up Champaquí on a 4x4 trip via Los Linderos'
+      - 'See the 1877 chapel of Nuestra Señora de la Merced'
+      - 'Cycle towards Cerro Pelado lake'
+  tip:
+    es: 'El camino a Los Linderos es de tierra y de montaña: las excursiones lo hacen en 4x4 y desde arriba queda una caminata corta hasta la cumbre.'
+    en: 'The Los Linderos road is a mountain dirt track: tours drive it in 4x4s and from the top a short walk reaches the summit.'
+  photos:
+    - 'Villa Yacanto.jpg'
+  wikipedia: 'Villa Yacanto'
+  sources:
+    - {
+        title: 'Villa Yacanto (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/localidades/villa-yacanto/',
+      }
+    - {
+        title: 'Cerro Champaquí (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/destinos/cerro-champaqui-2/',
+      }
+
+- id: tanti
+  name:
+    es: 'Tanti'
+    en: 'Tanti'
+  role: stay
+  pos: [-31.3548, -64.5925]
+  tags: [town, water, trek]
+  nights: 2
+  appeal: { relax: 3, nature: 3, trek: 3, water: 3 }
+  crowd: [4, 4, 2, 2, 1, 1, 3, 1, 1, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Pueblo de Punilla a unos 50 km de Córdoba, pasando Villa Carlos Paz por la RP 28, con casi una decena de balnearios sobre el arroyo Tanti. Es la salida hacia Los Gigantes y tiene cerca la reserva Los Chorrillos, con una cascada de 115 metros.'
+    en: 'A Punilla village about 50 km from Córdoba, past Villa Carlos Paz on RP 28, with nearly ten bathing spots on the Tanti stream. It is the way out to Los Gigantes and has the Los Chorrillos reserve nearby, with a 115-metre waterfall.'
+  todo:
+    es:
+      - 'Bañarte en El Diquecito, El Remanso o La Cascada'
+      - 'Caminar a la cascada de la reserva Los Chorrillos'
+      - 'Buscar cóndores en la reserva Cerro Blanco, sobre el río Yuspe'
+      - 'Visitar la capilla Nuestra Señora del Rosario, de 1880'
+    en:
+      - 'Swim at El Diquecito, El Remanso or La Cascada'
+      - 'Walk to the waterfall in Los Chorrillos reserve'
+      - 'Look for condors in Cerro Blanco reserve, on the Yuspe river'
+      - 'Visit the 1880 chapel of Nuestra Señora del Rosario'
+  photos:
+    - 'Tanti 10.jpg'
+  wikipedia: 'Tanti'
+  sources:
+    - {
+        title: 'Tanti (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/localidades/tanti/',
+      }
+
+- id: cuesta-blanca
+  name:
+    es: 'Cuesta Blanca'
+    en: 'Cuesta Blanca'
+  role: visit
+  pos: [-31.4798, -64.578]
+  tags: [water, town]
+  hours: 5
+  appeal: { relax: 3, nature: 2, trek: 1, water: 4 }
+  crowd: [5, 4, 2, 2, 1, 1, 2, 1, 1, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Comuna sobre el río San Antonio, a 46 km de Córdoba por la RP 14, dentro de la Reserva Hídrica Los Gigantes. Agua clara y playas de arena fina entre monte nativo; la más buscada es la Playa de los Hippies, a la que se llega caminando por un cerro o en bote.'
+    en: 'A village on the San Antonio river, 46 km from Córdoba on RP 14, inside the Los Gigantes water reserve. Clear water and fine sand beaches among native woodland; the best known is Playa de los Hippies, reached by a walk over a hill or by boat.'
+  todo:
+    es:
+      - 'Caminar hasta la Playa de los Hippies'
+      - 'Bañarte en El Diquecito'
+      - 'Seguir hasta las Tres Cascadas o la Laguna Negra'
+    en:
+      - 'Walk to Playa de los Hippies'
+      - 'Swim at El Diquecito'
+      - 'Go on to the Tres Cascadas or the Laguna Negra'
+  tip:
+    es: 'Hay poco alojamiento en la comuna; hay más en Icho Cruz y Tala Huasi, al lado.'
+    en: 'There is little lodging in the village; there is more in Icho Cruz and Tala Huasi, next door.'
+  wikipedia: 'Cuesta Blanca'
+  sources:
+    - {
+        title: 'Cuesta Blanca (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/localidades/cuesta-blanca/',
+      }
+
+- id: la-falda
+  name:
+    es: 'La Falda'
+    en: 'La Falda'
+  role: stay
+  pos: [-31.0946, -64.4829]
+  tags: [city, culture, trek]
+  nights: 2
+  appeal: { relax: 2, nature: 2, trek: 2, water: 1, culture: 3 }
+  crowd: [4, 4, 2, 3, 1, 1, 4, 2, 2, 3, 3, 3]
+  access: paved
+  car: no
+  about:
+    es: 'Ciudad del centro de Punilla, entre Huerta Grande y Valle Hermoso, que nació alrededor del Hotel Edén, hoy museo y Monumento Histórico Nacional. Tiene calendario de festivales todo el año, del Tango en julio a La Falda Bajo las Estrellas en verano.'
+    en: 'A town in central Punilla, between Huerta Grande and Valle Hermoso, born around the Eden Hotel, now a museum and National Historic Monument. It has festivals all year, from Tango in July to La Falda Bajo las Estrellas in summer.'
+  todo:
+    es:
+      - 'Hacer la visita guiada del Museo Hotel Edén'
+      - 'Subir al cerro La Banderita'
+      - 'Pasar la tarde en el dique La Falda o en Siete Cascadas'
+      - 'Salir a la Pampa de Oláen'
+    en:
+      - 'Take the guided visit of the Eden Hotel museum'
+      - 'Climb Cerro La Banderita'
+      - 'Spend the afternoon at La Falda dam or Siete Cascadas'
+      - 'Head out to the Pampa de Oláen'
+  notes:
+    - es: 'En enero de 2026 la ocupación fue del 85 %.'
+      en: 'In January 2026 occupancy was 85%.'
+      checked: '2026-12-24'
+      url: https://www.a24.com/actualidad/vacaciones-verano-cuales-fueron-los-destinos-mas-elegidos-los-turistas-argentinos-enero-n1522657
+  occupancy:
+    percent: 85
+    month: 1
+    year: 2026
+    source:
+      {
+        title: 'A24, 2026',
+        url: 'https://www.a24.com/actualidad/vacaciones-verano-cuales-fueron-los-destinos-mas-elegidos-los-turistas-argentinos-enero-n1522657',
+      }
+  photos:
+    - 'La Falda 043.JPG'
+    - 'Dique La Falda.jpg'
+  wikipedia: 'La Falda'
+  sources:
+    - {
+        title: 'La Falda (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/localidades/la-falda-2/',
+      }
+    - {
+        title: 'A24, 2026',
+        url: 'https://www.a24.com/actualidad/vacaciones-verano-cuales-fueron-los-destinos-mas-elegidos-los-turistas-argentinos-enero-n1522657',
+      }
+
+- id: la-cumbre
+  name:
+    es: 'La Cumbre'
+    en: 'La Cumbre'
+  role: stay
+  pos: [-30.9803, -64.4888]
+  tags: [town, culture, trek]
+  nights: 2
+  appeal: { relax: 4, nature: 2, trek: 2, water: 1, culture: 2 }
+  crowd: [3, 3, 2, 2, 1, 1, 3, 1, 1, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'La localidad más alta del valle de Punilla, de casonas de estilo inglés, golf y buena mesa. Más pausada que sus vecinas, suma la casa museo de Manuel Mujica Lainez en Cruz Chica y el despegue de parapentes y alas delta de Cuchi Corral.'
+    en: 'The highest town in the Punilla valley, with English-style mansions, golf and good food. Slower than its neighbours, it adds the Manuel Mujica Lainez house museum in Cruz Chica and the paraglider and hang-glider launch at Cuchi Corral.'
+  todo:
+    es:
+      - 'Subir por el sendero al Cristo Redentor'
+      - 'Visitar la casa museo de Mujica Lainez, en Cruz Chica'
+      - 'Ir al mirador de Cuchi Corral y bajar al río Pintos'
+      - 'Salir a cabalgar: hay salidas de medio día a varias jornadas'
+    en:
+      - 'Walk up the trail to the Cristo Redentor'
+      - 'Visit the Mujica Lainez house museum, in Cruz Chica'
+      - 'Go to the Cuchi Corral lookout and down to the Pintos river'
+      - 'Go horse riding: outings run from half a day to several days'
+  photos:
+    - 'La Cumbre desde el cristo.jpg'
+  wikipedia: 'La Cumbre (Córdoba)'
+  sources:
+    - {
+        title: 'La Cumbre (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/localidades/la-cumbre/',
+      }
+
+- id: los-gigantes
+  name:
+    es: 'Los Gigantes'
+    en: 'Los Gigantes'
+  role: visit
+  pos: [-31.4392, -64.7701]
+  tags: [mountain, trek]
+  hours: 7
+  appeal: { nature: 4, trek: 4, sky: 2 }
+  crowd: [2, 2, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'El extremo norte de las Sierras Grandes: un macizo de bloques de granito separados por pastizales, arroyos y quebradas, con el cerro Mogote de 2.374 metros como techo. Es terreno de caminantes y escaladores, a 28 km al oeste de Tanti por la RP 28.'
+    en: 'The northern end of the Sierras Grandes: a massif of granite blocks split by grassland, streams and gullies, topped by the 2,374-metre Cerro Mogote. It is walking and climbing country, 28 km west of Tanti on RP 28.'
+  todo:
+    es:
+      - 'Subir al cerro Mogote: unos 15 km entre ida y vuelta'
+      - 'Caminar entre los bloques de granito y los tabaquillos'
+      - 'Escalar, si es lo tuyo'
+    en:
+      - 'Climb Cerro Mogote: about 15 km there and back'
+      - 'Walk among the granite blocks and tabaquillo trees'
+      - 'Climb, if that is your thing'
+  tip:
+    es: 'Desde Tanti son 27 km de ripio: salí temprano, con combustible y agua, y preguntá por el estado del camino si llovió. Entre las rocas es fácil desorientarse; con niebla, peor.'
+    en: 'From Tanti it is 27 km of gravel: leave early, with fuel and water, and ask about the road after rain. It is easy to lose your bearings among the rocks, more so in fog.'
+  photos:
+    - 'LosGigantes.jpg'
+    - 'Los Gigantes Mayo 2026 0004.jpg'
+  wikipedia: 'Los Gigantes'
+  sources:
+    - {
+        title: 'Macizo Los Gigantes (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/villacarlospaz/macizo-los-gigantes-y-ruta-de-la-sierra-alta.html',
+      }
+    - {
+        title: 'Tanti (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/localidades/tanti/',
+      }
+    - { title: 'Wikipedia: Los Gigantes', url: 'https://es.wikipedia.org/wiki/Los_Gigantes' }
+
+- id: ongamira
+  name:
+    es: 'Ongamira'
+    en: 'Ongamira'
+  role: visit
+  pos: [-30.7744, -64.4054]
+  tags: [mountain, culture, trek]
+  hours: 4
+  appeal: { nature: 3, trek: 3, culture: 3, relax: 2 }
+  crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Valle de arenisca rojiza del período cretácico, a 25 km de Capilla del Monte, con grutas donde los comechingones resistieron a los españoles. Las cuevas son paredones enormes con morteros indígenas; enfrente, el cerro Colchiquí da la vista de todo el valle.'
+    en: 'A valley of reddish Cretaceous sandstone, 25 km from Capilla del Monte, with caves where the Comechingón people held out against the Spanish. The caves are huge walls with indigenous grinding holes; opposite, Cerro Colchiquí looks over the whole valley.'
+  todo:
+    es:
+      - 'Recorrer las tres grutas; en la última hay ocho morteros'
+      - 'Subir al cerro Colchiquí, unas tres horas de marcha'
+      - 'Visitar el museo Deodoro Roca'
+    en:
+      - 'Walk the three caves; the last has eight grinding holes'
+      - 'Climb Cerro Colchiquí, about three hours of walking'
+      - 'Visit the Deodoro Roca museum'
+  tip:
+    es: 'Las grutas están en un predio privado y se paga entrada. No llega transporte público: sin auto hay que contratar un traslado en Capilla del Monte.'
+    en: 'The caves are on private land and charge an entrance fee. No public transport gets there: without a car, hire a transfer in Capilla del Monte.'
+  photos:
+    - 'Vista General, Cuevas de Ongamira, Cordoba.jpg'
+    - 'Cerro Colchiquí - Ongamira.jpg'
+  wikipedia: 'Ongamira'
+  sources:
+    - {
+        title: 'Ongamira (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/localidades/ongamira/',
+      }
+    - {
+        title: 'Cuevas de Ongamira (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/destinos/cuevas-de-ongamira-2/',
+      }
+  draft: true
+
+- id: rio-ceballos
+  name:
+    es: 'Río Ceballos'
+    en: 'Río Ceballos'
+  role: stay
+  pos: [-31.1709, -64.3161]
+  tags: [town, water, trek, forest]
+  nights: 1
+  appeal: { relax: 2, nature: 3, trek: 3, water: 2 }
+  crowd: [3, 3, 2, 2, 1, 1, 2, 1, 2, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Ciudad de las Sierras Chicas a 32 km de Córdoba por la ruta E 53, con dos reservas hídricas pegadas al casco urbano. A siete kilómetros está el dique La Quebrada, dentro de una reserva de 4.200 hectáreas con senderos hacia varias cascadas.'
+    en: 'A town in the Sierras Chicas 32 km from Córdoba on route E 53, with two water reserves right beside it. Seven kilometres away is La Quebrada dam, inside a 4,200-hectare reserve with trails to several waterfalls.'
+  todo:
+    es:
+      - 'Caminar a la cascada de Los Hornillos desde el dique La Quebrada'
+      - 'Recorrer la reserva Los Manantiales, a 400 metros de la plaza'
+      - 'Subir al Cristo Ñu Porá'
+    en:
+      - 'Walk to the Los Hornillos waterfall from La Quebrada dam'
+      - 'Explore Los Manantiales reserve, 400 metres from the square'
+      - 'Climb to the Ñu Porá Christ'
+  photos:
+    - 'Rio Ceballos 141.JPG'
+    - 'Rio Ceballos desde el mirador Las Pisaditas.jpg'
+  wikipedia: 'Río Ceballos'
+  sources:
+    - {
+        title: 'Río Ceballos (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/localidades/rio-ceballos/',
+      }
+
+- id: jesus-maria
+  name:
+    es: 'Jesús María'
+    en: 'Jesús María'
+  role: stay
+  pos: [-30.9702, -64.0976]
+  tags: [city, culture, wine]
+  nights: 1
+  appeal: { culture: 4, wine: 1, relax: 2 }
+  crowd: [5, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  about:
+    es: 'Ciudad del norte cordobés a 50 km de la capital por la RN 9, sobre el antiguo Camino Real. Su estancia jesuítica, Patrimonio de la Humanidad, tuvo viñedos y bodega y hoy es el Museo Jesuítico Nacional; cada enero el Festival Nacional de Doma y Folklore llena la ciudad.'
+    en: 'A town in northern Córdoba 50 km from the capital on RN 9, on the old Camino Real. Its Jesuit estancia, a World Heritage site, had vineyards and a winery and is now the National Jesuit Museum; every January the National Rodeo and Folklore Festival fills the town.'
+  todo:
+    es:
+      - 'Visitar el Museo Jesuítico Nacional'
+      - 'Subir a la Torre Céspedes y pasar por el Museo de la Ciudad'
+      - 'Caminar por la reserva Parque del Oeste, sobre el río Guanusacate'
+      - 'Seguir a la estancia Santa Catalina'
+    en:
+      - 'Visit the National Jesuit Museum'
+      - 'Go up the Céspedes tower and stop at the City museum'
+      - 'Walk in Parque del Oeste reserve, on the Guanusacate river'
+      - 'Continue to the Santa Catalina estancia'
+  tip:
+    es: 'Durante el festival de enero conviene reservar con mucha anticipación o venir solo por el día.'
+    en: 'During the January festival, book well ahead or come just for the day.'
+  photos:
+    - 'Estancia Jesús María.JPG'
+  wikipedia: 'Jesús María (Argentina)'
+  sources:
+    - {
+        title: 'Jesús María (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/localidades/jesus-maria/',
+      }
+    - {
+        title: 'Estancia Santa Catalina y Jesús María (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/experiencias/estancia-santa-catalina/',
+      }
+
+- id: estancia-santa-catalina
+  name:
+    es: 'Estancia Santa Catalina'
+    en: 'Santa Catalina Estancia'
+  role: visit
+  pos: [-30.8714, -64.2352]
+  tags: [culture]
+  hours: 2
+  appeal: { culture: 4, relax: 2 }
+  crowd: [2, 2, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'El conjunto más grande que levantaron los jesuitas fuera de la ciudad de Córdoba, iniciado en 1622 y Patrimonio de la Humanidad: una iglesia de dos torres con fachada barroca, claustros con tres patios, noviciado y ranchería. Sigue siendo propiedad privada y se recorre con guía.'
+    en: 'The largest complex the Jesuits built outside the city of Córdoba, begun in 1622 and a World Heritage site: a twin-towered church with a baroque front, cloisters with three courtyards, novitiate and workers’ quarters. It is still private property and is visited with a guide.'
+  todo:
+    es:
+      - 'Hacer la visita guiada de la iglesia y los claustros'
+      - 'Mirar la fachada, el cementerio y su portal'
+    en:
+      - 'Take the guided visit of the church and cloisters'
+      - 'Look at the church front, the cemetery and its gateway'
+  tip:
+    es: 'Se llega desde Jesús María por el camino a Ascochinga; el tramo final de la E 53 es de ripio.'
+    en: 'It is reached from Jesús María on the Ascochinga road; the last stretch of E 53 is gravel.'
+  notes:
+    - es: 'Según una nota de 2023, la visita completa (iglesia y claustros) se hace de martes a viernes; los fines de semana solo se ve la iglesia. Confirmá días y horarios antes de ir.'
+      en: 'According to a 2023 article, the full visit (church and cloisters) runs Tuesday to Friday; at weekends only the church is shown. Confirm days and times before going.'
+      checked: '2026-12-24'
+      url: https://www.lanacion.com.ar/revista-lugares/santa-catalina-la-estancia-que-es-patrimonio-cultural-de-la-humanidad-y-casa-de-fin-de-semana-para-nid05092023/
+  sources:
+    - {
+        title: 'Estancia Santa Catalina (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/experiencias/estancia-santa-catalina/',
+      }
+    - {
+        title: 'Santa Catalina (La Nación, 2023)',
+        url: 'https://www.lanacion.com.ar/revista-lugares/santa-catalina-la-estancia-que-es-patrimonio-cultural-de-la-humanidad-y-casa-de-fin-de-semana-para-nid05092023/',
+      }
+
+- id: villa-tulumba
+  name:
+    es: 'Villa Tulumba'
+    en: 'Villa Tulumba'
+  role: visit
+  pos: [-30.3957, -64.1221]
+  tags: [town, culture]
+  hours: 3
+  appeal: { culture: 3, relax: 3 }
+  crowd: [2, 2, 1, 1, 1, 1, 2, 1, 1, 2, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Uno de los pueblos más antiguos de Córdoba, sobre el viejo Camino Real, a 150 km de la capital: calles empedradas, faroles y casonas de los siglos XVIII y XIX. La iglesia guarda un tabernáculo barroco, y en la casa de los Reynafé se planeó el asesinato de Facundo Quiroga.'
+    en: 'One of the oldest villages in Córdoba, on the old Camino Real, 150 km from the capital: cobbled streets, lanterns and eighteenth- and nineteenth-century houses. The church keeps a baroque tabernacle, and the murder of Facundo Quiroga was planned in the Reynafé house.'
+  todo:
+    es:
+      - 'Entrar a la iglesia Nuestra Señora del Rosario'
+      - 'Caminar la Calle Real y las Cuatro Esquinas'
+      - 'Seguir el río Suncho a pie'
+    en:
+      - 'Go into the church of Nuestra Señora del Rosario'
+      - 'Walk the Calle Real and the Cuatro Esquinas'
+      - 'Follow the Suncho river on foot'
+  tip:
+    es: 'Las fiestas patronales son el segundo domingo de octubre.'
+    en: 'The patron saint festival is on the second Sunday of October.'
+  wikipedia: 'Villa Tulumba'
+  sources:
+    - {
+        title: 'Villa Tulumba (Agencia Córdoba Turismo)',
+        url: 'https://www.cordobaturismo.gov.ar/localidades/villa-tulumba-2/',
       }
   draft: true
 

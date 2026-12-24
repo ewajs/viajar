@@ -3,31 +3,59 @@
     es: 'Villa de Merlo'
     en: 'Villa de Merlo'
   role: stay
-  pos: [-32.3436, -65.0139]
+  pos: [-32.3426, -65.0137]
   tags: [mountain, town, trek]
-  nights: 2
-  appeal: { relax: 4, nature: 3, sky: 3, trek: 4, water: 2, culture: 2 }
-  crowd: [4, 4, 2, 2, 1, 1, 3, 1, 2, 2, 2, 3]
+  nights: 3
+  appeal: { relax: 3, nature: 3, trek: 3, water: 1, culture: 1 }
+  crowd: [4, 4, 2, 3, 1, 1, 4, 2, 2, 2, 2, 3]
   access: paved
   car: helps
   about:
-    es: 'Sierra de los Comechingones a un lado, el valle entero al otro. Senderos, algarrobos viejos y microclima.'
-    en: 'The Comechingones range on one side, the whole valley on the other. Trails, ancient carob trees and a mild microclimate.'
+    es: 'El destino más elegido de San Luis, al pie de la sierra de los Comechingones y frente al valle de Conlara, conocido por su microclima. Desde la ciudad un camino de montaña sube al filo de la sierra, con miradores a 1.470 metros y más arriba.'
+    en: 'The most popular destination in San Luis, at the foot of the Comechingones range facing the Conlara valley, known for its microclimate. From town a mountain road climbs to the ridge, with lookouts at 1,470 metres and higher.'
   todo:
     es:
-      - 'Mirador del Sol al atardecer'
-      - 'Salto del Tabaquillo a pie'
-      - 'Algarrobo Abuelo'
+      - 'Subir al Mirador del Sol y seguir al Mirador de los Cóndores'
+      - 'Caminar con guía al Salto del Tabaquillo, una cascada de 18 metros'
+      - 'Ver el Algarrobo Abuelo, en Piedra Blanca'
+      - 'Recorrer las reservas Rincón del Este o Mogote Bayo'
     en:
-      - 'Mirador del Sol at sunset'
-      - 'Hike to Salto del Tabaquillo'
-      - 'The Algarrobo Abuelo tree'
+      - 'Drive up to Mirador del Sol and on to Mirador de los Cóndores'
+      - 'Hike with a guide to Salto del Tabaquillo, an 18-metre waterfall'
+      - 'See the Algarrobo Abuelo tree, in Piedra Blanca'
+      - 'Explore the Rincón del Este or Mogote Bayo reserves'
+  notes:
+    - es: 'En enero de 2026 la ocupación fue del 71 %.'
+      en: 'In January 2026 occupancy was 71%.'
+      checked: '2026-12-24'
+      url: https://www.a24.com/actualidad/vacaciones-verano-cuales-fueron-los-destinos-mas-elegidos-los-turistas-argentinos-enero-n1522657
+  occupancy:
+    percent: 71
+    month: 1
+    year: 2026
+    source:
+      {
+        title: 'A24, 2026',
+        url: 'https://www.a24.com/actualidad/vacaciones-verano-cuales-fueron-los-destinos-mas-elegidos-los-turistas-argentinos-enero-n1522657',
+      }
   photos:
     - 'Arroyo Merlo San Luis.JPG'
+    - 'Algarrobo Abuelo por D2000.JPG'
   wikipedia: 'Villa de Merlo'
   sources:
+    - {
+        title: 'Filo Serrano y miradores (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/merlo/filo-serrano-mirador-del-sol-y-mirador-de-los-condores.html',
+      }
+    - {
+        title: 'Salto del Tabaquillo (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/merlo/trekking-rappel-salto-tabaquillo.html',
+      }
+    - {
+        title: 'San Luis en verano (La Capital)',
+        url: 'https://www.lacapital.com.ar/turismo/pasear-disfrutar-y-descubrir-n10008046.html',
+      }
     - { title: 'Wikipedia: Villa de Merlo', url: 'https://es.wikipedia.org/wiki/Villa_de_Merlo' }
-  draft: true
 
 - id: sierra-de-las-quijadas
   name:
@@ -35,31 +63,53 @@
     en: 'Sierra de las Quijadas'
   role: visit
   pos: [-32.4936, -67.006]
-  tags: [desert, trek, sky]
+  tags: [desert, trek, wildlife]
   hours: 4
-  appeal: { relax: 2, nature: 5, sky: 5, trek: 4, culture: 3 }
-  crowd: [2, 2, 2, 3, 2, 2, 3, 2, 2, 2, 2, 1]
-  access: gravel
+  appeal: { nature: 4, trek: 3, sky: 2, culture: 2, wildlife: 2 }
+  crowd: [2, 2, 2, 3, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
   car: needed
   about:
-    es: 'Un anfiteatro rojo de paredones que casi nadie visita. Cóndores, huellas de dinosaurio y silencio.'
-    en: 'A red amphitheatre of cliffs that hardly anyone visits. Condors, dinosaur tracks and silence.'
+    es: 'Parque nacional del noroeste puntano: farallones rojizos que encierran el Potrero de la Aguada, un anfiteatro natural enorme. Hay huellas de saurópodo, se encontraron fósiles de pterosaurios y vuelan cóndores y águilas coronadas.'
+    en: 'A national park in north-western San Luis: reddish cliffs enclosing the Potrero de la Aguada, a huge natural amphitheatre. There are sauropod tracks, pterosaur fossils were found here and condors and crowned eagles fly overhead.'
   todo:
     es:
-      - 'Mirador del Potrero de la Aguada'
-      - 'Sendero guiado a los Farallones'
-      - 'Quedarse a ver las estrellas'
+      - 'Caminar el sendero autoguiado de los miradores: 2,2 km y una hora y media'
+      - 'Bajar con guía al sendero de la huella de saurópodo'
+      - 'Hacer con guía el sendero de los Farallones: 9 km y unas 4 horas'
     en:
-      - 'Potrero de la Aguada viewpoint'
-      - 'Guided trail to the Farallones'
-      - 'Stay for the stars'
+      - 'Walk the self-guided lookout trail: 2.2 km and an hour and a half'
+      - 'Go down with a guide on the sauropod track trail'
+      - 'Take the guided Farallones trail: 9 km and about 4 hours'
   tip:
-    es: 'Queda de paso entre San Luis y San Juan. En verano, al amanecer o al atardecer: al mediodía superan los 35 °C.'
-    en: 'It is on the way between San Luis and San Juan. In summer go at dawn or dusk: midday tops 35 °C.'
+    es: 'La entrada está en Hualtarán, km 922 de la RN 147, a 120 km de San Luis. Cargá combustible, agua y comida antes: lo más cercano está a 100 km o más.'
+    en: 'The entrance is at Hualtarán, km 922 of RN 147, 120 km from San Luis. Fill up on fuel, water and food first: the nearest supplies are 100 km away or more.'
+  notes:
+    - es: 'Abre todos los días de 8 a 19; se entra hasta las 17. En diciembre, enero y febrero los senderos largos solo se inician temprano a la mañana o a media tarde.'
+      en: 'Open daily 8 am to 7 pm; last entry 5 pm. In December, January and February the longer trails can only be started early in the morning or mid-afternoon.'
+      checked: '2026-12-24'
+      url: https://www.argentina.gob.ar/parquesnacionales/centro/parque-nacional-sierra-de-las-quijadas/actividades
+    - es: 'El área de acampe no está habilitada.'
+      en: 'The camping area is not open.'
+      checked: '2026-12-24'
+      url: https://www.argentina.gob.ar/parquesnacionales/centro/parque-nacional-sierra-de-las-quijadas/alojamiento
   photos:
-    - 'Sierra de las Quijadas rock formations.jpg'
+    - 'Potrero de la Aguada Parque Nacional Sierra de las Quijadas.jpg'
+    - 'PN Sierra de las Quijadas San Luis Argentina 03.JPG'
   wikipedia: 'Parque nacional Sierra de las Quijadas'
   sources:
+    - {
+        title: 'Actividades (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/centro/parque-nacional-sierra-de-las-quijadas/actividades',
+      }
+    - {
+        title: 'Horarios y cómo llegar (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/centro/parque-nacional-sierra-de-las-quijadas/horarios-como-llegar',
+      }
+    - {
+        title: 'Panorámica (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/centro/parque-nacional-sierra-de-las-quijadas/panoramica',
+      }
     - {
         title: 'Wikipedia: Parque nacional Sierra de las Quijadas',
         url: 'https://es.wikipedia.org/wiki/Parque_nacional_Sierra_de_las_Quijadas',
@@ -71,34 +121,43 @@
     es: 'La Carolina'
     en: 'La Carolina'
   role: stay
-  pos: [-32.8122, -66.0925]
+  pos: [-32.8111, -66.0922]
   tags: [town, culture, mountain]
   nights: 1
-  appeal: { relax: 4, nature: 3, sky: 4, trek: 2, water: 3, culture: 5 }
-  crowd: [3, 2, 1, 1, 1, 1, 2, 1, 1, 1, 1, 2]
+  appeal: { relax: 3, nature: 2, trek: 2, culture: 4 }
+  crowd: [3, 3, 2, 2, 1, 1, 3, 1, 1, 2, 2, 2]
   access: paved
   car: needed
   about:
-    es: 'Una calle de piedra, una mina de oro y un museo de poesía a 1.600 metros. El pueblo más quieto de esta lista.'
-    en: 'One stone street, a gold mine and a poetry museum at 1,600 metres. The quietest village on this list.'
+    es: 'Pueblo minero fundado en 1792 al pie del cerro Tomolasta, a unos 1.600 metros y 86 km de San Luis por la RP 9: una calle larga empedrada entre casas de piedra. Quedan los socavones de la fiebre del oro, que se recorren con guía, y en 2023 ONU Turismo lo eligió entre los mejores pueblos turísticos del mundo.'
+    en: 'A mining village founded in 1792 at the foot of Cerro Tomolasta, at about 1,600 metres and 86 km from San Luis on RP 9: one long cobbled street between stone houses. The gold rush tunnels remain and are visited with a guide, and in 2023 UN Tourism named it one of the best tourism villages in the world.'
   todo:
     es:
-      - 'Entrar a la mina con casco'
-      - 'Lavar oro en el arroyo'
-      - 'Gruta de Inti Huasi'
+      - 'Entrar a la mina con un guía local'
+      - 'Visitar el Museo de la Poesía Manuscrita, casa de Juan Crisóstomo Lafinur'
+      - 'Subir al cerro Tomolasta'
+      - 'Seguir hasta la gruta de Inti Huasi'
     en:
-      - 'Go down the mine in a helmet'
-      - 'Pan for gold in the stream'
-      - 'Inti Huasi cave'
+      - 'Go into the mine with a local guide'
+      - 'Visit the Museum of Handwritten Poetry, the house of Juan Crisóstomo Lafinur'
+      - 'Climb Cerro Tomolasta'
+      - 'Continue to the Inti Huasi cave'
   photos:
     - 'Carolina-San Luis-Argentina - 19713458920.jpg'
   wikipedia: 'La Carolina (San Luis)'
   sources:
     - {
+        title: 'La Carolina (Best Tourism Villages, UN Tourism)',
+        url: 'https://tourism-villages.unwto.org/en/villages/la-carolina/',
+      }
+    - {
+        title: 'Turismo minero en La Carolina (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/sanluis/turismo-minero.html',
+      }
+    - {
         title: 'Wikipedia: La Carolina (San Luis)',
         url: 'https://es.wikipedia.org/wiki/La_Carolina_(San_Luis)',
       }
-  draft: true
 
 - id: potrero-de-los-funes
   name:
@@ -106,30 +165,204 @@
     en: 'Potrero de los Funes'
   role: stay
   pos: [-33.219, -66.228]
-  tags: [water, mountain]
+  tags: [water, mountain, town]
   nights: 1
-  appeal: { relax: 4, nature: 3, sky: 2, trek: 3, water: 4, culture: 1 }
-  crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 1, 2]
+  appeal: { relax: 3, nature: 2, trek: 2, water: 3 }
+  crowd: [4, 3, 2, 2, 1, 1, 3, 1, 1, 2, 2, 2]
   access: paved
   car: helps
   about:
-    es: 'Lago entre sierras a 15 minutos de San Luis, con un circuito de carreras alrededor. Buen lugar para cortar el viaje.'
-    en: 'A lake among hills 15 minutes from San Luis, with a racing circuit around it. A good place to break the journey.'
+    es: 'Villa turística alrededor de un embalse entre sierras, a 17 km de San Luis por la Quebrada de los Cóndores. El lago está rodeado por un circuito de carreras de 6,25 km y en el agua solo se permiten deportes sin motor.'
+    en: 'A resort village around a reservoir among hills, 17 km from San Luis through the Quebrada de los Cóndores. The lake is ringed by a 6.25 km racing circuit and only motor-free water sports are allowed.'
   todo:
     es:
-      - 'Vuelta al lago'
-      - 'Salto de la Moneda a pie'
+      - 'Dar la vuelta al lago a pie o en bici'
+      - 'Caminar al Salto de la Moneda'
+      - 'Remar en kayak o pescar pejerrey'
     en:
-      - 'Loop around the lake'
-      - 'Walk to Salto de la Moneda'
+      - 'Go round the lake on foot or by bike'
+      - 'Walk to the Salto de la Moneda waterfall'
+      - 'Kayak or fish for pejerrey'
+  notes:
+    - es: 'En enero de 2026 la ocupación fue del 74 %.'
+      en: 'In January 2026 occupancy was 74%.'
+      checked: '2026-12-24'
+      url: https://www.a24.com/actualidad/vacaciones-verano-cuales-fueron-los-destinos-mas-elegidos-los-turistas-argentinos-enero-n1522657
+  occupancy:
+    percent: 74
+    month: 1
+    year: 2026
+    source:
+      {
+        title: 'A24, 2026',
+        url: 'https://www.a24.com/actualidad/vacaciones-verano-cuales-fueron-los-destinos-mas-elegidos-los-turistas-argentinos-enero-n1522657',
+      }
   photos:
     - 'Lago Potrero de los Funes.jpg'
   wikipedia: 'Potrero de los Funes'
   sources:
     - {
+        title: 'Potrero de los Funes (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/sanluis/villa-turistica-potrero-funes.html',
+      }
+    - {
+        title: 'Salto de la Moneda (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/sanluis/salto-de-la-moneda.html',
+      }
+    - {
         title: 'Wikipedia: Potrero de los Funes',
         url: 'https://es.wikipedia.org/wiki/Potrero_de_los_Funes',
       }
+
+- id: el-trapiche
+  name:
+    es: 'El Trapiche'
+    en: 'El Trapiche'
+  role: stay
+  pos: [-33.1085, -66.0642]
+  tags: [town, water, mountain]
+  nights: 2
+  appeal: { relax: 3, nature: 2, trek: 1, water: 3 }
+  crowd: [4, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Villa de veraneo en un valle de las sierras de San Luis, a unos 40 km de la capital por las autopistas provinciales 20 y 9, atravesada por el río Trapiche. Debe el nombre al molino que en 1792 trituraba el mineral de oro de La Carolina; en la entrada está el embalse La Florida.'
+    en: 'A summer village in a valley of the San Luis hills, about 40 km from the capital on provincial motorways 20 and 9, crossed by the Trapiche river. It is named after the mill that crushed gold ore from La Carolina in 1792; La Florida reservoir is at its entrance.'
+  todo:
+    es:
+      - 'Bañarte en el río Trapiche'
+      - 'Pasar la tarde en el embalse La Florida'
+      - 'Seguir por la RP 9 hasta La Carolina'
+    en:
+      - 'Swim in the Trapiche river'
+      - 'Spend the afternoon at La Florida reservoir'
+      - 'Continue on RP 9 to La Carolina'
+  photos:
+    - 'Dique La Florida - Trapiche - San Luis - Argentina - 17321907708.jpg'
+  wikipedia: 'El Trapiche (Argentina)'
+  sources:
+    - {
+        title: 'El Trapiche (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/sanluis/villa-turistica-el-trapiche.html',
+      }
+    - {
+        title: 'Wikipedia: El Trapiche (Argentina)',
+        url: 'https://es.wikipedia.org/wiki/El_Trapiche_(Argentina)',
+      }
+  draft: true
+
+- id: salinas-del-bebedero
+  name:
+    es: 'Salinas del Bebedero'
+    en: 'Salinas del Bebedero'
+  role: visit
+  pos: [-33.5015, -66.6515]
+  tags: [desert]
+  hours: 2
+  appeal: { nature: 3, relax: 1 }
+  crowd: [2, 2, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Salar de unos 5 por 15 kilómetros cerca de Balde, 45 km al sudoeste de San Luis por ruta pavimentada. Se explota desde principios del siglo XX: las parvas de sal, que se ponen rosadas al atardecer, son la postal del lugar.'
+    en: 'A salt flat of about 5 by 15 kilometres near Balde, 45 km south-west of San Luis on a paved road. It has been mined since the early twentieth century: the salt piles, which turn pink at sunset, are the picture people come for.'
+  todo:
+    es:
+      - 'Caminar sobre el salar'
+      - 'Quedarte hasta el atardecer'
+    en:
+      - 'Walk on the salt flat'
+      - 'Stay until sunset'
+  tip:
+    es: 'La planta que procesa la sal no se visita, y durante la cosecha no se llega a la laguna.'
+    en: 'The salt works cannot be visited, and during the harvest you cannot reach the lagoon.'
+  photos:
+    - 'Salinas del Bebedero.jpg'
+    - 'Argentina - San Luis - Salinas del Bebedero.JPG'
+  wikipedia: 'Salinas del Bebedero'
+  sources:
+    - {
+        title: 'Salinas del Bebedero (La Nación, 2024)',
+        url: 'https://www.lanacion.com.ar/revista-lugares/las-impresionantes-salinas-que-se-ubican-cerca-de-una-capital-y-recien-asoman-al-turismo-nid19032024/',
+      }
+    - {
+        title: 'Salinas del Bebedero (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/sanluis/salinas-laguna-bebedero.html',
+      }
+  draft: true
+
+- id: inti-huasi
+  name:
+    es: 'Gruta de Inti Huasi'
+    en: 'Inti Huasi cave'
+  role: visit
+  pos: [-32.8349, -65.9629]
+  tags: [culture, mountain]
+  hours: 1
+  appeal: { culture: 3, nature: 2 }
+  crowd: [3, 2, 1, 2, 1, 1, 2, 1, 1, 1, 1, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Una gran arcada de roca volcánica en las sierras de San Luis, a unos 20 km de La Carolina, habitada hace miles de años: es uno de los sitios arqueológicos más importantes del país. En 2024 fue declarada patrimonio histórico cultural de la provincia.'
+    en: 'A great arch of volcanic rock in the San Luis hills, about 20 km from La Carolina, lived in thousands of years ago: it is one of the most important archaeological sites in the country. In 2024 it was declared provincial historic and cultural heritage.'
+  todo:
+    es:
+      - 'Recorrer la gruta y sus dos socavones'
+      - 'Combinarla con La Carolina en el mismo día'
+    en:
+      - 'Walk the cave and its two hollows'
+      - 'Combine it with La Carolina on the same day'
+  photos:
+    - 'Inti Huasi San Luis.JPG'
+  wikipedia: 'Gruta de Inti Huasi'
+  sources:
+    - {
+        title: 'Inti Huasi (Billiken)',
+        url: 'https://billiken.lat/mi-pais/inti-huasi-en-que-provincia-de-argentina-se-encuentra-esta-gruta-increible/',
+      }
+    - {
+        title: 'La Carolina (Best Tourism Villages, UN Tourism)',
+        url: 'https://tourism-villages.unwto.org/en/villages/la-carolina/',
+      }
+    - {
+        title: 'Wikipedia: Gruta de Inti Huasi',
+        url: 'https://es.wikipedia.org/wiki/Gruta_de_Inti_Huasi',
+      }
+  draft: true
+
+- id: cortaderas
+  name:
+    es: 'Cortaderas'
+    en: 'Cortaderas'
+  role: stay
+  pos: [-32.5052, -64.9921]
+  tags: [town, mountain, water, trek]
+  nights: 2
+  appeal: { relax: 4, nature: 3, trek: 2, water: 2 }
+  crowd: [3, 3, 1, 2, 1, 1, 2, 1, 1, 1, 1, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Pueblo chico al pie de los Comechingones, al sur de Merlo, sobre la costa serrana del valle de Conlara. La quebrada de Villa Elena, con bosque nativo, saltos y ollas, es su paseo principal.'
+    en: 'A small village at the foot of the Comechingones, south of Merlo, on the hill side of the Conlara valley. The Villa Elena gorge, with native woodland, waterfalls and pools, is its main outing.'
+  todo:
+    es:
+      - 'Caminar la Reserva Natural Quebrada de Villa Elena'
+      - 'Pasar el día en el balneario Arroyo Benítez'
+      - 'Ir al dique Piscu Yaco'
+    en:
+      - 'Hike the Quebrada de Villa Elena nature reserve'
+      - 'Spend the day at the Arroyo Benítez bathing spot'
+      - 'Go to the Piscu Yaco dam'
+  wikipedia: 'Cortaderas'
+  sources:
+    - {
+        title: 'Cortaderas (Ámbito, 2026)',
+        url: 'https://www.ambito.com/lifestyle/refugio-paz-el-pueblo-escondido-san-luis-que-pocos-conocen-y-enamora-su-tranquilidad-n6268082',
+      }
+    - { title: 'Wikipedia: Cortaderas', url: 'https://es.wikipedia.org/wiki/Cortaderas' }
   draft: true
 
 - id: villa-mercedes
