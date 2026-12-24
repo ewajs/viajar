@@ -2,6 +2,7 @@
  * What the app remembers: trips, each with what was asked for (the query) and the answer
  * being worked on (the plan). Plain data, so it can be stored, compared and put in a link.
  */
+import type { Budget, Notes } from './notebook.ts';
 import { APPEALS, type Appeal, type Region } from './places.ts';
 import type { GravelTolerance } from './providers.ts';
 
@@ -56,6 +57,9 @@ export interface Trip {
   readonly plan: Plan;
   /** Places the traveller marked: the planner prefers them. */
   readonly loved: readonly string[];
+  /** Bookings and notes, by place. */
+  readonly notes: Notes;
+  readonly budget: Budget;
   /** When it was last changed, ms. */
   readonly updated: number;
 }

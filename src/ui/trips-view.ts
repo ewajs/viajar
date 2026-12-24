@@ -10,7 +10,7 @@ import { BASE, thumb } from './parts.ts';
 
 /**
  * @component The first screen: the trips saved on this device, and how to start another.
- * Fires `try-example` and `delete-trip`.
+ * Fires `try-example`, `paste-link` and `delete-trip`.
  */
 @customElement('trips-view')
 export class TripsView extends ViajarElement {
@@ -59,6 +59,9 @@ export class TripsView extends ViajarElement {
         align-items: center;
         margin-top: 10px;
         overflow: hidden;
+      }
+      .where {
+        padding: 14px 6px 0;
       }
       .open {
         display: flex;
@@ -118,6 +121,9 @@ export class TripsView extends ViajarElement {
           <button class="button" @click=${() => this.ctx.go({ name: 'explore' })}>
             ${icon('map')}${t({ es: 'Explorar el mapa', en: 'Explore the map' })}
           </button>
+          <button class="button" @click=${() => this.dispatchEvent(new Event('paste-link'))}>
+            ${icon('download')}${t({ es: 'Abrir un link', en: 'Open a link' })}
+          </button>
           ${
             trips.length
               ? nothing
@@ -133,6 +139,16 @@ export class TripsView extends ViajarElement {
       <ul>
         ${trips.map((trip) => this.#trip(trip))}
       </ul>
+      ${
+        trips.length
+          ? html`<p class="small muted where">
+              ${t({
+                es: 'Se guardan solos, y solo en este dispositivo. Borrar los datos del navegador los borra: para tener una copia, mandate el link a vos.',
+                en: 'They save themselves, on this device only. Clearing the browser’s data deletes them: to keep a copy, share the link with yourself.',
+              })}
+            </p>`
+          : nothing
+      }
     `;
   }
 

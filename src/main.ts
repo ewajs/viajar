@@ -6,9 +6,8 @@ import type { Place } from './core/places.ts';
 import type { MapView } from './core/providers.ts';
 import { keepKnown, type SharedTrip } from './core/share.ts';
 import { reduce, type Action, type State } from './core/state.ts';
-import type { Trip } from './core/trip.ts';
 import { reloadAllowed, UPDATE_CHECK_MS, updateNow } from './core/updates.ts';
-import { hasTrip, tripFromHash, tripLink } from './data/link.ts';
+import { hashIn, hasTrip, tripFromHash, tripLink } from './data/link.ts';
 import { loadState, onOtherTab, saveState } from './data/storage.ts';
 import { language, pickLanguage, setLanguage, t } from './i18n/i18n.ts';
 import { createOpenMeteo } from './providers/open-meteo.ts';
@@ -36,6 +35,8 @@ const app = document.createElement('viajar-app');
 
 function dispatch(action: Action) {
   setState(reduce(state, action));
+  // The first trip is worth asking the browser not to throw anything away.
+  if (action.type === 'add-trip') void navigator.storage?.persist?.();
   if (!saveState(state))
     app.notify(
       t({
@@ -107,9 +108,21 @@ async function startMap() {
 
 // ---- Sharing
 
-app.addEventListener('share-trip', (event) => void share((event as CustomEvent<Trip>).detail));
+app.addEventListener(
+  'share-trip',
+  (event) => void share((event as CustomEvent<SharedTrip>).detail),
+);
 
-async function share(trip: Trip) {
+async function copyLink(trip: SharedTrip) {
+  try {
+    await navigator.clipboard.writeText(await tripLink(trip));
+    app.notify(t({ es: 'Link copiado', en: 'Link copied' }));
+  } catch {
+    app.notify(t({ es: 'No se pudo copiar', en: 'It couldn’t be copied' }));
+  }
+}
+
+async function share(trip: SharedTrip) {
   const url = await tripLink(trip);
   try {
     // A phone's share sheet; on computers, the clipboard is handier.
@@ -117,8 +130,7 @@ async function share(trip: Trip) {
       await navigator.share({ title: trip.name, url });
       return;
     }
-    await navigator.clipboard.writeText(url);
-    app.notify(t({ es: 'Link copiado', en: 'Link copied' }));
+    await copyLink(trip);
   } catch (error) {
     if (error instanceof DOMException && error.name === 'AbortError') return;
     app.notify(t({ es: 'No se pudo compartir', en: 'It couldn’t be shared' }));
@@ -126,15 +138,31 @@ async function share(trip: Trip) {
 }
 
 async function receive() {
-  if (!hasTrip(location.hash)) return;
-  const trip: SharedTrip | null = await tripFromHash(location.hash);
+  const { hash } = location;
+  if (!hasTrip(hash)) return;
   // Out of the address, so reloading doesn't offer it again.
   history.replaceState(history.state, '', location.pathname + location.search);
+  await offer(hash);
+}
+
+async function offer(hash: string) {
+  const trip: SharedTrip | null = await tripFromHash(hash);
   const known = (id: string) => app.world.places.has(id);
   if (trip && known(trip.query.origin)) await app.offer(keepKnown(trip, known));
-  else app.notify(t({ es: 'El link está incompleto o dañado', en: 'The link is damaged' }));
+  else
+    app.notify(
+      t({ es: 'El link está incompleto o dañado', en: 'The link is incomplete or damaged' }),
+    );
 }
 addEventListener('hashchange', () => void receive());
+app.addEventListener(
+  'open-link',
+  (event) => void offer(hashIn((event as CustomEvent<string>).detail)),
+);
+app.addEventListener(
+  'copy-link',
+  (event) => void copyLink((event as CustomEvent<SharedTrip>).detail),
+);
 
 // ---- Offline copy: the service worker keeps whatever is fetched
 

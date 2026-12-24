@@ -9,9 +9,14 @@ import { icon } from './icons.ts';
 import { thumb } from './parts.ts';
 import { dialogStyles } from './settings-dialog.ts';
 
+/** Whether this is the installed app and not a browser's tab. */
+const installed = () => matchMedia('(display-mode: standalone)').matches;
+
 /**
  * @component A trip that arrived in a link: what it is, and whether to keep it. Keeping it adds
  * it to the others. `open(trip)` shows it.
+ *
+ * Fires `copy-link` (detail: the trip), to take it to the installed app.
  */
 @customElement('shared-dialog')
 export class SharedDialog extends ViajarElement {
@@ -31,6 +36,12 @@ export class SharedDialog extends ViajarElement {
       .thumb {
         width: 48px;
         height: 48px;
+      }
+      .app {
+        display: grid;
+        gap: 8px;
+        border-top: 1px solid var(--color-line);
+        padding-top: 12px;
       }
       .box {
         display: grid;
@@ -92,6 +103,27 @@ export class SharedDialog extends ViajarElement {
               >
                 ${icon('download', 18)}${t({ es: 'Guardar y abrir', en: 'Save and open' })}
               </button>
+              ${
+                installed()
+                  ? nothing
+                  : html`<div class="app">
+                      <p class="small muted">
+                        ${t({
+                          es: '¿Tenés Viajar instalada? Copiá el link y, en la app, tocá Abrir un link.',
+                          en: 'Is Viajar installed? Copy the link and, in the app, tap Open a link.',
+                        })}
+                      </p>
+                      <button
+                        class="button wide"
+                        @click=${() =>
+                          this.dispatchEvent(
+                            new CustomEvent<SharedTrip>('copy-link', { detail: trip }),
+                          )}
+                      >
+                        ${icon('copy', 18)}${t({ es: 'Copiar el link para la app', en: 'Copy the link for the app' })}
+                      </button>
+                    </div>`
+              }
               <button class="button quiet wide" @click=${() => this.dialog.close()}>
                 ${t({ es: 'Ahora no', en: 'Not now' })}
               </button>

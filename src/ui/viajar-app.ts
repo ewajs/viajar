@@ -4,6 +4,7 @@ import { calendarFile, type CalendarEntry } from '../core/calendar.ts';
 import { addDays, nightsBetween, weekdayOf } from '../core/dates.ts';
 import { EMPTY_PLAN, fixPlan } from '../core/planner/edit.ts';
 import { planName, proposePlans, type Proposal } from '../core/planner/propose.ts';
+import { hasNotebook } from '../core/notebook.ts';
 import { daysOf } from '../core/planner/read.ts';
 import type { World } from '../core/planner/world.ts';
 import { APPEALS, PROVINCES, REGIONS, type Region } from '../core/places.ts';
@@ -12,21 +13,26 @@ import type { SharedTrip } from '../core/share.ts';
 import { currentTrip, type Action, type State } from '../core/state.ts';
 import type { Plan, Trip, TripQuery } from '../core/trip.ts';
 import { onLanguageChange, t } from '../i18n/i18n.ts';
-import { placeIn, shared, type Context, type Photo, type Screen } from './base.ts';
+import { placeIn, shared, type Context, type Photo, type Screen, type TripTab } from './base.ts';
 import type { BottomSheet, SheetSize } from './bottom-sheet.ts';
 import { count, list, range } from './format.ts';
 import { icon } from './icons.ts';
 import { BASE } from './parts.ts';
 import { googleMapsLink, sceneOf, type Scene } from './scene.ts';
 import type { SettingsDialog } from './settings-dialog.ts';
+import type { LinkDialog } from './link-dialog.ts';
+import type { ShareDialog } from './share-dialog.ts';
 import type { SharedDialog } from './shared-dialog.ts';
 import './bottom-sheet.ts';
+import './budget-view.ts';
 import './itinerary-view.ts';
+import './link-dialog.ts';
 import './place-card.ts';
 import './places-view.ts';
 import './proposals-view.ts';
 import './settings-dialog.ts';
 import './setup-view.ts';
+import './share-dialog.ts';
 import './shared-dialog.ts';
 import './trips-view.ts';
 
@@ -62,8 +68,8 @@ export interface MapState {
  * The map lives in its `map` slot and hears through `map-state` events.
  *
  * Properties: the data it works with, and `state`, which `main.ts` keeps and saves.
- * Events: `action` (detail: an `Action`), `map-state`, `share-trip` (detail: the trip), `zoom`
- * (detail: 1 or -1).
+ * Events: `action` (detail: an `Action`), `map-state`, `share-trip` (detail: what to share), `zoom`
+ * (detail: 1 or -1), `open-link` (detail: what was pasted), `copy-link` (detail: the trip).
  */
 @customElement('viajar-app')
 export class ViajarApp extends LitElement {
@@ -91,6 +97,8 @@ export class ViajarApp extends LitElement {
   #drawn = '';
   @query('bottom-sheet') private sheet!: BottomSheet;
   @query('settings-dialog') private settings!: SettingsDialog;
+  @query('link-dialog') private linkDialog!: LinkDialog;
+  @query('share-dialog') private shareDialog!: ShareDialog;
   @query('shared-dialog') private sharedDialog!: SharedDialog;
 
   static override styles = [
@@ -407,10 +415,18 @@ export class ViajarApp extends LitElement {
       propose: (query, edit) => void this.#propose(query, edit),
       startTrip: () => this.#go({ name: 'setup', edit: false, query: this.#newQuery() }),
       addTrip: (shared) => this.#add(shared),
-      share: (shared) =>
-        this.dispatchEvent(new CustomEvent<Trip>('share-trip', { detail: shared })),
+      share: (shared) => {
+        if (hasNotebook(shared.notes, shared.budget)) void this.shareDialog.open(shared);
+        else this.#share(shared, false);
+      },
       toast: (text) => this.notify(text),
     };
+  }
+
+  #share(trip: Trip, all: boolean) {
+    const { name, query, plan, loved, notes, budget } = trip;
+    const detail: SharedTrip = { name, query, plan, loved, ...(all && { notes, budget }) };
+    this.dispatchEvent(new CustomEvent<SharedTrip>('share-trip', { detail }));
   }
 
   #edit(plan: Plan, done: string) {
@@ -445,6 +461,12 @@ export class ViajarApp extends LitElement {
       const names = planName(this.world, plan).map((id) => t(this.world.places.get(id)!.name));
       this.#add({ name: list(names), query, plan, loved: this.state.wishlist });
       this.#dispatch({ type: 'clear-wishlist' });
+      this.notify(
+        t({
+          es: 'Viaje guardado en este dispositivo: lo encontrás en Tus viajes',
+          en: 'Trip saved on this device: find it under Your trips',
+        }),
+      );
       return;
     }
     this.#dispatch({ type: 'set-query', now: Date.now(), query, plan });
@@ -579,7 +601,21 @@ export class ViajarApp extends LitElement {
         .version=${this.version}
         .saveOffline=${this.saveOffline}
       ></settings-dialog>
-      <shared-dialog .ctx=${ctx}></shared-dialog>
+      <share-dialog
+        .ctx=${ctx}
+        @share=${(e: CustomEvent<{ trip: Trip; all: boolean }>) =>
+          this.#share(e.detail.trip, e.detail.all)}
+      ></share-dialog>
+      <shared-dialog
+        .ctx=${ctx}
+        @copy-link=${(e: CustomEvent<SharedTrip>) =>
+          this.dispatchEvent(new CustomEvent<SharedTrip>('copy-link', { detail: e.detail }))}
+      ></shared-dialog>
+      <link-dialog
+        .ctx=${ctx}
+        @open-link=${(e: CustomEvent<string>) =>
+          this.dispatchEvent(new CustomEvent<string>('open-link', { detail: e.detail }))}
+      ></link-dialog>
     `;
   }
 
@@ -682,6 +718,7 @@ export class ViajarApp extends LitElement {
         return html`<trips-view
           .ctx=${ctx}
           @try-example=${() => this.#example()}
+          @paste-link=${() => this.linkDialog.open()}
           @delete-trip=${(e: CustomEvent<Trip>) => this.#delete(e.detail)}
         ></trips-view>`;
       case 'setup':
@@ -758,6 +795,7 @@ export class ViajarApp extends LitElement {
     const tabs = [
       ['plan', t({ es: 'Itinerario', en: 'Itinerary' })],
       ['places', t({ es: 'Lugares', en: 'Places' })],
+      ['costs', t({ es: 'Gastos', en: 'Costs' })],
     ] as const;
     return html`<div slot="head" class="tabs" role="tablist">
       ${tabs.map(
@@ -773,7 +811,7 @@ export class ViajarApp extends LitElement {
     </div>`;
   }
 
-  #trip(ctx: Context, trip: Trip, tab: 'plan' | 'places') {
+  #trip(ctx: Context, trip: Trip, tab: TripTab) {
     const { query } = trip;
     return html`${
       tab === 'plan'
@@ -795,10 +833,12 @@ export class ViajarApp extends LitElement {
                 window.open(googleMapsLink(this.world, query, trip.plan), '_blank', 'noopener')}
               @calendar=${() => this.#calendar(trip)}
             ></itinerary-view>`
-        : html`<places-view
-            .ctx=${ctx}
-            @places-shown=${(e: CustomEvent<string[]>) => (this.listed = e.detail)}
-          ></places-view>`
+        : tab === 'costs'
+          ? html`<budget-view .ctx=${ctx}></budget-view>`
+          : html`<places-view
+              .ctx=${ctx}
+              @places-shown=${(e: CustomEvent<string[]>) => (this.listed = e.detail)}
+            ></places-view>`
     }`;
   }
 

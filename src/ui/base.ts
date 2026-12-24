@@ -19,6 +19,8 @@ export interface Photo {
   readonly page: string;
 }
 
+export type TripTab = 'plan' | 'places' | 'costs';
+
 export type Screen =
   | { readonly name: 'trips' }
   /** `edit`: changing the open trip's query instead of starting another. */
@@ -30,7 +32,7 @@ export type Screen =
       readonly proposals: readonly Proposal[];
       readonly shown: number;
     }
-  | { readonly name: 'trip'; readonly tab: 'plan' | 'places' }
+  | { readonly name: 'trip'; readonly tab: TripTab }
   /** The map and every place, with no trip in between. */
   | { readonly name: 'explore' };
 
