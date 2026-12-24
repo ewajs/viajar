@@ -14,7 +14,12 @@ const DRAW_MS = 520;
 
 const feature = (line: MapLine, points: readonly LatLng[]) => ({
   type: 'Feature' as const,
-  properties: { kind: line.kind, over: line.over },
+  properties: {
+    kind: line.kind,
+    over: line.over,
+    tone: line.tone ?? 0,
+    faded: line.faded ?? false,
+  },
   geometry: { type: 'LineString' as const, coordinates: points.map(([lat, lng]) => [lng, lat]) },
 });
 const collection = (features: ReturnType<typeof feature>[]) => ({
@@ -40,7 +45,9 @@ export class Lines {
     const before = this.seen;
     this.seen = new Map(lines.map((line) => [line.id, signature(line)]));
     this.lines = lines;
-    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // Comparing plans goes back and forth: drawing them on every time would be tiring.
+    const still =
+      lines.some((line) => line.tone) || matchMedia('(prefers-reduced-motion: reduce)').matches;
     const fresh = still
       ? []
       : lines.filter((line) => before.get(line.id) !== this.seen.get(line.id));

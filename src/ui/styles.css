@@ -29,6 +29,10 @@
   --color-danger: light-dark(#b9302f, #f78e91);
   --color-danger-soft: light-dark(#fbe3e2, #4a2430);
   --color-route: light-dark(#1f62a6, #8cc0ee);
+  /* Plans being compared. The same in every theme: they have to be told apart. */
+  --color-plan-1: light-dark(#1f62a6, #8cc0ee);
+  --color-plan-2: light-dark(#b4461b, #ff9d6b);
+  --color-plan-3: light-dark(#6a3fa8, #c9a6ff);
 }
 [data-theme='yerba'] {
   --color-bg: light-dark(#f5f0e1, #141a0f);

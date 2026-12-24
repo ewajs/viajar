@@ -1,5 +1,6 @@
 /** The words for core's values, in one place so every view says the same. */
 import type { FitLevel } from '../core/planner/world.ts';
+import type { Measure } from '../core/planner/compare.ts';
 import type { Highlight } from '../core/planner/propose.ts';
 import type { Bilingual, Level, Tag } from '../core/places.ts';
 import type { Interest } from '../core/trip.ts';
@@ -76,6 +77,15 @@ export const HIGHLIGHT_TEXT: Record<Highlight, Bilingual> = {
   'least-driving': { es: 'La de menos manejo', en: 'Least driving' },
   quietest: { es: 'La más tranquila', en: 'The quietest' },
   'most-to-see': { es: 'La de más para ver', en: 'Most to see' },
+};
+
+export const MEASURE_TEXT: Record<Measure, Bilingual> = {
+  hours: { es: 'Manejo entre paradas', en: 'Driving between stops' },
+  longest: { es: 'El día más largo', en: 'The longest day' },
+  stays: { es: 'Lugares para quedarse', en: 'Places to stay in' },
+  sights: { es: 'Lugares para conocer', en: 'Places to see' },
+  crowd: { es: 'Gente', en: 'People' },
+  gravel: { es: 'Ripio', en: 'Gravel' },
 };
 
 export const ACCESS_TEXT = {

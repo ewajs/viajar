@@ -12,7 +12,8 @@ const FLICK = 0.5;
  *
  * Properties: `size`; `locked`, always full and without a handle (screens with no map).
  * Events: `resized` (detail: the new size), after a drag or a tap on the handle.
- * Slots: `head`, which also drags; the default one scrolls.
+ * Slots: `head`, which also drags; `foot`, always in sight at the bottom (don't use a sticky
+ * element for that: over the map, Chrome stops painting some of it); the default one scrolls.
  */
 @customElement('bottom-sheet')
 export class BottomSheet extends LitElement {
@@ -67,6 +68,9 @@ export class BottomSheet extends LitElement {
       :host([size='peek']) {
         height: 118px;
       }
+      :host([size='peek'][footed]) {
+        height: 188px;
+      }
       :host([size='full']) {
         height: calc(100% - 12px);
       }
@@ -112,7 +116,8 @@ export class BottomSheet extends LitElement {
         <button class="handle" aria-label="↕" @click=${this.#cycle}></button>
         <slot name="head"></slot>
       </div>
-      <div class="scroll"><slot></slot></div>`;
+      <div class="scroll"><slot></slot></div>
+      <slot name="foot" @slotchange=${this.#footed}></slot>`;
   }
 
   /** How far down its content is, to come back to it later. */
@@ -136,6 +141,12 @@ export class BottomSheet extends LitElement {
         easing: 'cubic-bezier(0.2, 0.7, 0.2, 1)',
       });
   }
+
+  /** Lowered, the sheet leaves room for its footer. */
+  #footed = (event: Event) => {
+    const { length } = (event.target as HTMLSlotElement).assignedElements();
+    this.toggleAttribute('footed', length > 0);
+  };
 
   #start(event: PointerEvent) {
     if (this.locked || getComputedStyle(this).position !== 'absolute') return;
