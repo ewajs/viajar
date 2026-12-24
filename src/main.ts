@@ -3,11 +3,13 @@ import '@fontsource-variable/inter/wght.css';
 import '@fontsource-variable/overpass/wght.css';
 import { registerSW } from 'virtual:pwa-register';
 import type { Place } from './core/places.ts';
-import type { MapView } from './core/providers.ts';
+import { readStations, type FuelFile } from './core/nearby.ts';
+import type { LatLng, MapView } from './core/providers.ts';
 import { keepKnown, type SharedTrip } from './core/share.ts';
 import { reduce, type Action, type State } from './core/state.ts';
 import { reloadAllowed, UPDATE_CHECK_MS, updateNow } from './core/updates.ts';
 import { hashIn, hasTrip, tripFromHash, tripLink } from './data/link.ts';
+import { followPosition } from './data/position.ts';
 import { loadState, onOtherTab, saveState } from './data/storage.ts';
 import { language, pickLanguage, setLanguage, t } from './i18n/i18n.ts';
 import { createOpenMeteo } from './providers/open-meteo.ts';
@@ -105,6 +107,38 @@ async function startMap() {
   map.setDark(isDark());
   drawMap();
 }
+
+// ---- Where the phone is: followed only while "Cerca mío" is open
+
+let stopFollowing: (() => void) | undefined;
+let here: LatLng | undefined;
+
+app.addEventListener('locate', () => {
+  if (here) map?.flyTo(here, 9);
+  if (stopFollowing && here) return;
+  stopFollowing?.();
+  app.at = 'looking';
+  let first = true;
+  stopFollowing = followPosition(
+    ({ pos, accuracy }) => {
+      here = pos;
+      app.at = pos;
+      map?.setPosition(pos, accuracy);
+      if (first) map?.flyTo(pos, 9);
+      first = false;
+    },
+    (why) => {
+      // Losing the signal for a moment doesn't undo what's known.
+      if (why === 'denied' || !here) app.at = why;
+    },
+  );
+});
+app.addEventListener('locate-stop', () => {
+  stopFollowing?.();
+  stopFollowing = undefined;
+  here = undefined;
+  map?.setPosition(null);
+});
 
 // ---- Sharing
 
@@ -270,6 +304,10 @@ async function start() {
   });
   document.body.replaceChildren(app);
   await receive();
+  // Not needed to start, but fetched right away so it's there without signal.
+  void load<FuelFile>('fuel.json')
+    .then((file) => (app.stations = readStations(file)))
+    .catch(() => undefined);
   await startMap();
 }
 

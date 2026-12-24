@@ -8,7 +8,7 @@ import { hasNotebook } from '../core/notebook.ts';
 import { daysOf } from '../core/planner/read.ts';
 import type { World } from '../core/planner/world.ts';
 import { APPEALS, PROVINCES, REGIONS, type Region } from '../core/places.ts';
-import type { Credit, MapPadding, WeatherProvider } from '../core/providers.ts';
+import type { Credit, LatLng, MapPadding, WeatherProvider } from '../core/providers.ts';
 import type { SharedTrip } from '../core/share.ts';
 import { currentTrip, type Action, type State } from '../core/state.ts';
 import type { Plan, Trip, TripQuery } from '../core/trip.ts';
@@ -21,12 +21,14 @@ import { BASE } from './parts.ts';
 import { compareScene, googleMapsLink, sceneOf, type Scene } from './scene.ts';
 import type { SettingsDialog } from './settings-dialog.ts';
 import type { LinkDialog } from './link-dialog.ts';
+import type { Whereabouts } from './near-view.ts';
 import type { ShareDialog } from './share-dialog.ts';
 import type { SharedDialog } from './shared-dialog.ts';
 import './bottom-sheet.ts';
 import './budget-view.ts';
 import './itinerary-view.ts';
 import './link-dialog.ts';
+import './near-view.ts';
 import './place-card.ts';
 import './places-view.ts';
 import './proposals-view.ts';
@@ -69,7 +71,7 @@ export interface MapState {
  *
  * Properties: the data it works with, and `state`, which `main.ts` keeps and saves.
  * Events: `action` (detail: an `Action`), `map-state`, `share-trip` (detail: what to share), `zoom`
- * (detail: 1 or -1), `open-link` (detail: what was pasted), `copy-link` (detail: the trip).
+ * (detail: 1 or -1), `locate` and `locate-stop`, `open-link` (detail: what was pasted), `copy-link` (detail: the trip).
  */
 @customElement('viajar-app')
 export class ViajarApp extends LitElement {
@@ -80,6 +82,9 @@ export class ViajarApp extends LitElement {
   @property({ attribute: false }) state!: State;
   @property({ attribute: false }) credits: readonly Credit[] = [];
   @property({ attribute: false }) saveOffline!: (progress: (done: number) => void) => Promise<void>;
+  /** Where the phone is, while it's being followed. */
+  @property({ attribute: false }) at: Whereabouts = 'looking';
+  @property({ attribute: false }) stations: readonly LatLng[] | null = null;
   @property() today = '';
   @property() version = '';
 
@@ -564,6 +569,16 @@ export class ViajarApp extends LitElement {
                   ${icon(delta > 0 ? 'plus' : 'minus')}
                 </button>`,
             )}
+            <button
+              class="icon-button"
+              aria-label=${t({ es: 'Cerca mío', en: 'Near me' })}
+              @click=${() => {
+                if (this.screen.name !== 'near') this.#go({ name: 'near' });
+                this.dispatchEvent(new Event('locate'));
+              }}
+            >
+              ${icon('locate')}
+            </button>
           </div>
         </div>
         <bottom-sheet
@@ -652,13 +667,15 @@ export class ViajarApp extends LitElement {
         <span class="title"
           ><b
             >${
-              screen.name === 'explore'
-                ? t({ es: 'Explorar', en: 'Explore' })
-                : screen.name === 'proposals'
-                  ? t({ es: 'Propuestas', en: 'Plans' })
-                  : editing(screen)
-                    ? t({ es: 'Cambiar el pedido', en: 'Change the request' })
-                    : t({ es: 'Nuevo viaje', en: 'New trip' })
+              screen.name === 'near'
+                ? t({ es: 'Cerca mío', en: 'Near me' })
+                : screen.name === 'explore'
+                  ? t({ es: 'Explorar', en: 'Explore' })
+                  : screen.name === 'proposals'
+                    ? t({ es: 'Propuestas', en: 'Plans' })
+                    : editing(screen)
+                      ? t({ es: 'Cambiar el pedido', en: 'Change the request' })
+                      : t({ es: 'Nuevo viaje', en: 'New trip' })
             }</b
           ></span
         >${settings}
@@ -769,6 +786,8 @@ export class ViajarApp extends LitElement {
           .ctx=${ctx}
           @places-shown=${(e: CustomEvent<string[]>) => (this.listed = e.detail)}
         ></places-view>`;
+      case 'near':
+        return html`<near-view .ctx=${ctx} .at=${this.at} .stations=${this.stations}></near-view>`;
       case 'trip':
         return ctx.trip ? this.#trip(ctx, ctx.trip, screen.tab) : nothing;
     }
@@ -862,6 +881,9 @@ export class ViajarApp extends LitElement {
     const { screen, place } = this;
     const drawn = `${screen.name} ${screen.name === 'trip' ? screen.tab : ''} ${place ?? ''}`;
     if (this.#drawn && drawn !== this.#drawn) this.sheet?.appear();
+    // Following the position costs battery: only while it's being looked at.
+    if (this.#drawn.startsWith('near') && screen.name !== 'near')
+      this.dispatchEvent(new Event('locate-stop'));
     this.#drawn = drawn;
     this.dispatchEvent(new CustomEvent<MapState>('map-state', { detail: this.#mapState() }));
   }
@@ -880,7 +902,7 @@ export class ViajarApp extends LitElement {
       query = screen.query;
       plan = screen.proposals[screen.shown]?.plan;
       framing = `proposals ${screen.proposals.map((p) => p.plan.stops.map((s) => s.id).join()).join()}`;
-    } else if (screen.name === 'trip' && trip) {
+    } else if ((screen.name === 'trip' || screen.name === 'near') && trip) {
       ({ query, plan } = trip);
       // Around the trip's own regions, unless the places tab says otherwise.
       const { regions } = query;

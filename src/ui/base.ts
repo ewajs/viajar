@@ -34,7 +34,9 @@ export type Screen =
     }
   | { readonly name: 'trip'; readonly tab: TripTab }
   /** The map and every place, with no trip in between. */
-  | { readonly name: 'explore' };
+  | { readonly name: 'explore' }
+  /** What's ahead on the road, from where the phone is. */
+  | { readonly name: 'near' };
 
 /**
  * All a component needs, given whole from the root and replaced on every change, so any

@@ -177,3 +177,12 @@ Proposals are columns of one table (`src/core/planner/compare.ts`), and all thei
 map, each in a color that's the same in every theme. What's best in a row is ticked, unless the
 difference is too small to choose by. The number of places to stay in is never ticked: more isn't
 better, it's a taste.
+
+## 0029. "Near me" works from what the app carries (2026-12-24)
+
+Routes, places and all 6,070 fuel stations (34 KB) are on the phone, so what's ahead is worked out
+there (`src/core/nearby.ts`), without signal. The position is only followed while that screen is
+open, and it's never stored or sent; the online map does ask for tiles of the area on screen.
+
+A trip often comes back by the road it went out on, so the day's drive is the first guess and the
+traveller can say otherwise. Off the trip's roads, distances are straight lines plus 30 %.
