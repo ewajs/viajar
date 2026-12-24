@@ -86,6 +86,10 @@ export const shared = css`
        take it from the page. */
     touch-action: manipulation;
   }
+  /* Always wins, even over a component's own display. */
+  [hidden] {
+    display: none !important;
+  }
   h1,
   h2,
   h3,
