@@ -11,22 +11,22 @@
   access: paved
   car: no
   about:
-    es: 'La ciudad más antigua del nordeste, fundada en 1588, con una costanera larga sobre el Paraná, playas de río y el puente a Resistencia de fondo. En enero es la capital del chamamé y en verano, también del carnaval.'
-    en: 'The oldest city in the north-east, founded in 1588, with a long promenade on the Paraná, river beaches and the bridge to Resistencia as a backdrop. In January it is the capital of chamamé music and in summer, of carnival too.'
+    es: 'Capital provincial fundada en 1588, con una costanera sobre el Paraná y una playa de río al pie del puente que cruza a Resistencia. Es la sede de la Fiesta Nacional del Chamamé y de uno de los carnavales más grandes del país.'
+    en: 'Provincial capital founded in 1588, with a promenade on the Paraná and a river beach at the foot of the bridge to Resistencia. It hosts the National Chamamé Festival and one of the biggest carnivals in the country.'
   todo:
     es:
-      - 'Caminar la costanera y sus puntas al atardecer'
-      - 'Bajar a la playa Arazatí, al pie del puente'
-      - 'Recorrer el casco viejo: plaza 25 de Mayo, convento de San Francisco y Teatro Vera'
-      - 'Buscar los murales, hay más de 45'
+      - 'Caminar la costanera al atardecer'
+      - 'Bajar a la playa Arazatí, al pie del puente Belgrano'
+      - 'Recorrer la plaza 25 de Mayo, el convento de San Francisco y el teatro Vera'
+      - 'Buscar los murales de la ciudad'
     en:
-      - 'Walk the promenade and its headlands at sunset'
-      - 'Go down to Arazatí beach, at the foot of the bridge'
-      - 'Wander the old centre: Plaza 25 de Mayo, San Francisco convent and Teatro Vera'
-      - 'Look for the murals, there are more than 45'
+      - 'Walk the promenade at sunset'
+      - 'Go down to Arazatí beach, at the foot of the Belgrano bridge'
+      - 'See Plaza 25 de Mayo, the San Francisco convent and the Vera theatre'
+      - 'Look for the city murals'
   tip:
-    es: 'La Fiesta Nacional del Chamamé es en enero, en el anfiteatro Cocomarola: esos días la ciudad se llena y conviene reservar.'
-    en: 'The National Chamamé Festival is in January at the Cocomarola amphitheatre: the city fills up on those days, so book ahead.'
+    es: 'La Fiesta Nacional del Chamamé es en enero, en el anfiteatro Cocomarola: esos días la ciudad se llena, así que reservá alojamiento con tiempo.'
+    en: 'The National Chamamé Festival is in January at the Cocomarola amphitheatre: the city fills up on those days, so book your lodging early.'
   photos:
     - 'Puente General Belgrano desde Playa Arazaty - Corrientes Capital.jpg'
     - 'Costanera Correntina.JPG'
@@ -51,20 +51,20 @@
   access: paved
   car: helps
   about:
-    es: 'Villa de veraneo a unos 40 km de Corrientes, justo donde el río Paraguay entra en el Paraná. Playas de arena, casas de fin de semana y la pesca del dorado, que tiene acá su fiesta nacional desde 1963.'
-    en: 'A summer village about 40 km from Corrientes, right where the Paraguay river joins the Paraná. Sandy beaches, weekend houses and dorado fishing, which has had its national festival here since 1963.'
+    es: 'Pueblo sobre el Paraná a unos 40 km de Corrientes, frente a la desembocadura del río Paraguay. Vive del veraneo en sus playas y de la pesca del dorado, que tiene acá una fiesta nacional desde 1963.'
+    en: 'A town on the Paraná about 40 km from Corrientes, facing the mouth of the Paraguay river. It lives off summer holidays on its beaches and dorado fishing, which has had a national festival here since 1963.'
   todo:
     es:
       - 'Pasar el día en la playa Pelícano'
-      - 'Salir a pescar con guía'
-      - 'Navegar hasta la confluencia de los dos ríos'
+      - 'Pescar dorado'
+      - 'Mirar la desembocadura del Paraguay desde la costa'
     en:
       - 'Spend the day at Pelícano beach'
-      - 'Go fishing with a guide'
-      - 'Take a boat to where the two rivers meet'
+      - 'Fish for dorado'
+      - 'Look at the mouth of the Paraguay river from the shore'
   tip:
-    es: 'En enero está repleto; en otoño y primavera tenés las mismas playas casi para vos.'
-    en: 'It is packed in January; in autumn and spring you get the same beaches almost to yourself.'
+    es: 'Enero es el mes más concurrido: si querés las playas más tranquilas, andá fuera del verano.'
+    en: 'January is the busiest month: for quieter beaches, go outside the summer.'
   photos:
     - 'Playa Pelícano in Paso de la Patria.jpg'
   wikipedia: 'Paso de la Patria'
@@ -88,23 +88,23 @@
   access: gravel
   car: needed
   about:
-    es: 'Las estancias donde un botánico danés cuidó el monte durante medio siglo, hoy parque nacional: palmares de yatay, esteros y montes en el borde del Iberá, con más de 300 especies de aves. Es gratis y recibe muy poca gente.'
-    en: 'The ranches where a Danish botanist looked after the land for half a century, now a national park: yatay palm groves, marshes and woods on the edge of Iberá, with more than 300 bird species. It is free and sees very few visitors.'
+    es: 'Parque de más de 17.000 hectáreas en el borde del Iberá, que nació en 2001 de estancias donadas por un matrimonio de científicos. Tiene esteros, senderos cortos y más de 300 especies de aves, con entrada gratuita.'
+    en: 'A park of over 17,000 hectares on the edge of Iberá, created in 2001 from ranches donated by a couple of scientists. It has marshes, short trails and more than 300 bird species, with free entry.'
   todo:
     es:
       - 'Caminar el sendero Yatay hasta el estero Santa Lucía (6,6 km ida y vuelta)'
-      - 'Hacer el sendero Che Roga, 4,4 km ida y vuelta'
-      - 'Mirar aves alrededor del casco Santa Teresa, donde está el centro de visitantes'
+      - 'Hacer el sendero Che Roga, de 4,4 km ida y vuelta'
+      - 'Mirar aves cerca del centro de visitantes, en el casco de la estancia Santa Teresa'
     en:
       - 'Walk the Yatay trail to the Santa Lucía marsh (6.6 km return)'
       - 'Do the Che Roga trail, 4.4 km return'
-      - 'Watch birds around the Santa Teresa homestead, where the visitor centre is'
+      - 'Watch birds near the visitor centre, in the Santa Teresa ranch house'
   tip:
-    es: 'Los últimos 25 km desde el pueblo de Mburucuyá son de ripio y arena, sin ningún comercio. Cargá nafta, agua y comida antes, y preguntá por el camino si llovió.'
-    en: 'The last 25 km from the village of Mburucuyá are gravel and sand, with no shops at all. Fill up on fuel, water and food first, and ask about the road if it has rained.'
+    es: 'Desde el pueblo de Mburucuyá son 25 km de ripio y arena, sin comercios en el camino. La proveeduría del parque está en el centro de visitantes; si llovió, averiguá el estado del camino antes de salir.'
+    en: 'From the village of Mburucuyá it is 25 km of gravel and sand with no shops on the way. The park shop is at the visitor centre; if it has rained, ask about the road before setting off.'
   notes:
-    - es: 'Abre todos los días de 7:30 a 20. En los senderos se puede estar hasta las 18 de mayo a septiembre y hasta las 19 el resto del año. La entrada es gratuita.'
-      en: 'Open daily 7:30 to 20. Trails must be left by 18 from May to September and by 19 the rest of the year. Entry is free.'
+    - es: 'Abre todos los días de 7:30 a 20. En los senderos se puede estar hasta las 18 de mayo a septiembre y hasta las 19 el resto del año.'
+      en: 'Open daily 7:30 to 20. Trails must be left by 18 from May to September and by 19 the rest of the year.'
       checked: '2026-12-24'
       url: https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-mburucuya/horarios-como-llegar
   photos:
@@ -123,7 +123,6 @@
         title: 'Parque Nacional Mburucuyá (Parques Nacionales)',
         url: 'https://www.argentina.gob.ar/interior/ambiente/parquesnacionales/mburucuya',
       }
-  draft: true
 
 - id: concepcion-del-yaguarete-cora
   name:
@@ -138,25 +137,23 @@
   access: paved
   car: needed
   about:
-    es: 'Pueblo de 1796 con casas viejas de galería, y la entrada oeste al Iberá: el portal Carambola queda a 27 km de ripio. Acá los esteros se recorren en canoa tirada por un caballo.'
-    en: 'A village from 1796 with old verandahed houses, and the western way into Iberá: the Carambola gateway is 27 km of gravel away. Here the marshes are crossed in a canoe pulled by a horse.'
+    es: 'Pueblo fundado en 1796, con casas bajas de galería, a 189 km de Corrientes. Es la base para el portal Carambola del Iberá, a 27 km de ripio, donde hay paseos en canoa tirada por caballos.'
+    en: 'A village founded in 1796, with low houses with street galleries, 189 km from Corrientes. It is the base for the Carambola gateway to Iberá, 27 km of gravel away, where you can ride a horse-drawn canoe.'
   todo:
     es:
-      - 'Ir al portal Carambola y navegar en canoa tirada por caballos'
+      - 'Ir al portal Carambola y pasear en canoa tirada por caballos'
       - 'Salir en kayak o en lancha con los guías del pueblo'
       - 'Visitar el centro de interpretación del Iberá y el museo histórico'
-      - 'Caminar el pueblo a la hora de la siesta, cuando no pasa nadie'
     en:
       - 'Go to the Carambola gateway and ride a horse-drawn canoe'
       - 'Head out by kayak or boat with the village guides'
       - 'Visit the Iberá interpretation centre and the history museum'
-      - 'Walk the village at siesta time, when nobody is about'
   tip:
-    es: 'En el portal no hay proveeduría: llevá agua y comida. Las excursiones al agua son con guía y conviene arreglarlas antes, en el pueblo.'
-    en: 'There is no shop at the gateway: bring water and food. Trips on the water need a guide and are best arranged beforehand, in the village.'
+    es: 'En Carambola no hay proveeduría: llevá agua y comida. Las salidas en lancha y kayak son con guía.'
+    en: 'There is no shop at Carambola: bring water and food. Boat and kayak trips go with a guide.'
   notes:
-    - es: 'El portal Carambola abre de 6:30 a 19:30 de octubre a marzo y de 7:30 a 18 el resto del año. El camino es transitable con cualquier vehículo salvo que haya llovido mucho en los días previos. Entrada gratuita.'
-      en: 'The Carambola gateway opens 6:30 to 19:30 from October to March and 7:30 to 18 the rest of the year. The road is fine for any vehicle unless it has rained hard in the days before. Free entry.'
+    - es: 'El portal Carambola abre de 6:30 a 19:30 de octubre a marzo y de 7:30 a 18 el resto del año. Se llega en cualquier vehículo; después de lluvias fuertes conviene averiguar antes. Entrada gratuita.'
+      en: 'The Carambola gateway opens 6:30 to 19:30 from October to March and 7:30 to 18 the rest of the year. Any vehicle can get there; after heavy rain it is worth asking first. Free entry.'
       checked: '2026-12-24'
       url: https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-ibera/horarios-como-llegar
   photos:
@@ -175,7 +172,10 @@
         title: 'Actividades en el Iberá (Parques Nacionales)',
         url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-ibera/actividades',
       }
-  draft: true
+    - {
+        title: 'Servicios en el Iberá (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-ibera/servicios',
+      }
 
 - id: ituzaingo-corrientes
   name:
@@ -190,17 +190,17 @@
   access: paved
   car: needed
   about:
-    es: 'Ciudad de playas y barrancas sobre el Paraná, al lado de la represa de Yacyretá, donde veranean posadeños y correntinos. Es también la puerta norte del Iberá: el camino al portal Cambyretá sale de la RN 12, 15 km al sur.'
-    en: 'A town of beaches and bluffs on the Paraná, next to the Yacyretá dam, where people from Posadas and Corrientes spend the summer. It is also the northern door to Iberá: the road to the Cambyretá gateway leaves RN 12 15 km to the south.'
+    es: 'Balneario del Paraná con playas, costanera y barrancas, sede argentina de la represa Yacyretá, donde veranea gente de Posadas. Desde acá se llega al portal Cambyretá del Iberá: 15 km al sur por la RN 12 y luego 29 de ripio.'
+    en: 'A Paraná resort town with beaches, a promenade and bluffs, the Argentine seat of the Yacyretá dam, where people from Posadas spend the summer. From here you reach the Cambyretá gateway to Iberá: 15 km south on RN 12, then 29 km of gravel.'
   todo:
     es:
-      - 'Dedicar un día entero al portal Cambyretá'
+      - 'Dedicar un día al portal Cambyretá'
       - 'Bajar a las playas y caminar la costanera'
-      - 'Ver los corsos, a fines de enero y principios de febrero'
+      - 'Ver los corsos de carnaval'
     en:
-      - 'Give a whole day to the Cambyretá gateway'
+      - 'Give a day to the Cambyretá gateway'
       - 'Go down to the beaches and walk the promenade'
-      - 'See the carnival parades, in late January and early February'
+      - 'See the carnival parades'
   photos:
     - 'Pescando el amanecer (26710974384).jpg'
   wikipedia: 'Ituzaingó (Corrientes)'
@@ -228,20 +228,20 @@
   access: gravel
   car: needed
   about:
-    es: 'La entrada norte al Parque Nacional Iberá y la más fácil de combinar con un viaje a Misiones: 29 km de ripio desde la RN 12, aptos para cualquier auto. Se recorre a pie o en bicicleta por senderos de dificultad baja y media, mirando aves y fauna de los esteros.'
-    en: 'The northern entrance to Iberá National Park and the easiest to combine with a trip to Misiones: 29 km of gravel from RN 12, fine for any car. You explore it on foot or by bike along easy to moderate trails, watching the birds and wildlife of the marshes.'
+    es: 'Entrada norte al Parque Nacional Iberá, a 29 km de ripio de la RN 12, que se toma unos 15 km al sur de Ituzaingó. Se recorre a pie o en bicicleta, sin guía obligatorio, y se puede acampar en las áreas habilitadas.'
+    en: 'The northern entrance to Iberá National Park, 29 km of gravel off RN 12, which you take about 15 km south of Ituzaingó. You explore it on foot or by bike, no guide required, and you can camp in the designated areas.'
   todo:
     es:
       - 'Manejar despacio el camino de acceso, parando a mirar fauna'
       - 'Caminar o pedalear los senderos'
-      - 'Hacer picnic o acampar en el área agreste'
+      - 'Acampar en el área de acampe agreste'
     en:
       - 'Drive the access road slowly, stopping to watch wildlife'
       - 'Walk or cycle the trails'
-      - 'Picnic or camp at the basic campsite'
+      - 'Camp at the rustic campsite'
   tip:
-    es: 'El desvío está en el km 1242 de la RN 12. No hay proveeduría ni transporte público: llevá agua y comida. El camino cruza campos privados, así que solo se baja del auto para abrir y cerrar la tranquera.'
-    en: 'The turn-off is at km 1242 on RN 12. There is no shop and no public transport: bring water and food. The road crosses private land, so you only get out of the car to open and close the gate.'
+    es: 'El desvío está en el km 1242 de la RN 12. No hay proveeduría ni transporte público: llevá agua y comida.'
+    en: 'The turn-off is at km 1242 on RN 12. There is no shop and no public transport: bring water and food.'
   notes:
     - es: 'Abre de 6:30 a 19:30 de octubre a marzo y de 7:30 a 18 el resto del año. Entrada gratuita, con registro al llegar. Después de varios días de lluvia, consultá el estado del camino.'
       en: 'Open 6:30 to 19:30 from October to March and 7:30 to 18 the rest of the year. Free entry; you register on arrival. After several days of rain, ask about the road.'
@@ -263,7 +263,6 @@
         title: 'Servicios en el Iberá (Parques Nacionales)',
         url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-ibera/servicios',
       }
-  draft: true
 
 - id: colonia-carlos-pellegrini
   name:
@@ -275,28 +274,28 @@
   nights: 3
   appeal: { nature: 5, wildlife: 5, water: 4 }
   crowd: [2, 2, 2, 3, 2, 2, 4, 3, 3, 3, 2, 2]
-  access: gravel
+  access: rough
   car: helps
   about:
-    es: 'Un pueblo de unos mil habitantes en una península de la laguna Iberá, en el corazón de los esteros. Desde las posadas se sale en lancha entre yacarés, carpinchos y ciervos de los pantanos; hay más de 350 especies de aves.'
-    en: 'A village of about a thousand people on a peninsula in the Iberá lagoon, at the heart of the wetlands. From the lodges you go out by boat among caimans, capybaras and marsh deer; there are more than 350 bird species.'
+    es: 'Pueblo de unos 1.100 habitantes sobre una península de la laguna Iberá, dentro de la reserva provincial. Se sale en lancha entre yacarés, carpinchos y ciervos de los pantanos, y hay más de 350 especies de aves.'
+    en: 'A village of about 1,100 people on a peninsula of the Iberá lagoon, inside the provincial reserve. You go out by boat among caimans, capybaras and marsh deer, and there are over 350 bird species.'
   todo:
     es:
-      - 'Salir en lancha por la laguna, de día y otra vez al atardecer'
-      - 'Hacer la caminata nocturna en el portal Laguna Iberá'
-      - 'Caminar los senderos del monte buscando monos carayá'
+      - 'Salir en lancha por la laguna'
+      - 'Hacer la caminata nocturna del portal Laguna Iberá'
+      - 'Caminar los senderos del monte'
       - 'Remar en kayak o salir a caballo'
     en:
-      - 'Take a boat out on the lagoon, by day and again at sunset'
+      - 'Take a boat out on the lagoon'
       - 'Join the night walk at the Laguna Iberá gateway'
-      - 'Walk the woodland trails looking for howler monkeys'
+      - 'Walk the woodland trails'
       - 'Paddle a kayak or go riding'
   tip:
-    es: 'Cargá nafta y sacá efectivo en Mercedes: en el camino no hay estaciones y en el pueblo hay un solo cajero. Después de lluvias fuertes, preguntá en tu alojamiento antes de salir.'
-    en: 'Fill up and get cash in Mercedes: there are no fuel stations on the way and the village has a single ATM. After heavy rain, ask your lodge before setting off.'
+    es: 'Cargá combustible en Mercedes: no hay estaciones entre Mercedes y el pueblo. Después de lluvias fuertes preguntá en tu alojamiento por el camino antes de salir.'
+    en: 'Fill up in Mercedes: there are no fuel stations between Mercedes and the village. After heavy rain, ask your lodging about the road before setting off.'
   notes:
-    - es: 'Desde Mercedes son 120 km por la RP 40: 40 de asfalto y 80 de ripio y tierra. Parques Nacionales recomienda vehículo alto o 4x4 según las lluvias. Las caminatas nocturnas del portal son solo viernes, sábados, domingos y feriados.'
-      en: 'From Mercedes it is 120 km on RP 40: 40 paved and 80 of gravel and dirt. The national parks service recommends a high-clearance car or 4x4 depending on the rains. Night walks at the gateway run only on Fridays, weekends and holidays.'
+    - es: 'Desde Mercedes son 120 km por la RP 40: 40 de asfalto y 80 de ripio y tierra. Parques Nacionales recomienda vehículo alto o 4x4 según las lluvias. También se llega desde la RN 12 (145 km de ripio y tierra por la RP 41 y la RP 40) o desde la RN 14 (122 km). Las caminatas nocturnas son solo viernes, sábados, domingos y feriados turísticos; las salidas en lancha y kayak son con guía.'
+      en: 'From Mercedes it is 120 km on RP 40: 40 paved and 80 of gravel and dirt. The national parks service recommends a high-clearance car or 4x4 depending on the rains. You can also come from RN 12 (145 km of gravel and dirt via RP 41 and RP 40) or from RN 14 (122 km). Night walks run only on Fridays, Saturdays, Sundays and tourist holidays; boat and kayak trips go with a guide.'
       checked: '2026-12-24'
       url: https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-ibera/horarios-como-llegar
   photos:
@@ -316,7 +315,6 @@
         title: 'Actividades en el Iberá (Parques Nacionales)',
         url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-ibera/actividades',
       }
-  draft: true
 
 - id: yapeyu
   name:
@@ -331,27 +329,26 @@
   access: paved
   car: needed
   about:
-    es: 'El pueblo donde nació San Martín, levantado sobre una reducción jesuítica de 1627 a orillas del río Uruguay. Un templete de 1938 guarda los restos de la casa natal, y el Regimiento de Granaderos tiene una sede en el pueblo.'
-    en: 'The village where San Martín was born, built over a Jesuit mission from 1627 on the banks of the Uruguay river. A 1938 shrine shelters the remains of his birthplace, and the Grenadiers regiment keeps a post in the village.'
+    es: 'Pueblo a orillas del río Uruguay donde nació San Martín, sobre una reducción jesuítica fundada en 1627. Un templete de 1938 protege las ruinas de su casa natal, y el pueblo es sede del Regimiento de Granaderos a Caballo.'
+    en: 'A village on the Uruguay river where San Martín was born, on a Jesuit mission founded in 1627. A 1938 shrine protects the ruins of his birthplace, and the village is home to the Horse Grenadiers regiment.'
   todo:
     es:
       - 'Entrar al templete de la casa natal'
-      - 'Ver el museo jesuítico y los restos de la reducción'
-      - 'Bajar a la costa del río Uruguay'
+      - 'Visitar los museos sanmartiniano y jesuítico'
+      - 'Bajar al anfiteatro frente al río Uruguay'
     en:
       - 'Step into the shrine over the birthplace'
-      - 'See the Jesuit museum and the remains of the mission'
-      - 'Walk down to the Uruguay riverbank'
+      - 'Visit the San Martín and Jesuit museums'
+      - 'Walk down to the amphitheatre facing the Uruguay river'
   tip:
-    es: 'Está a pocos kilómetros de la RN 14: es el corte ideal entre Paso de los Libres y Santo Tomé.'
-    en: 'It is a few kilometres off RN 14: the ideal break between Paso de los Libres and Santo Tomé.'
+    es: 'Queda sobre el recorrido de la RN 14 entre Paso de los Libres y Santo Tomé: sirve como parada de un par de horas.'
+    en: 'It sits along RN 14 between Paso de los Libres and Santo Tomé: it works as a stop of a couple of hours.'
   photos:
     - 'Casa natal de José de San Martín.jpg'
     - 'Plaza San Martín (Yapeyú).jpg'
   wikipedia: 'Yapeyú'
   sources:
     - { title: 'Wikipedia: Yapeyú', url: 'https://es.wikipedia.org/wiki/Yapey%C3%BA' }
-  draft: true
 
 - id: mercedes-corrientes
   name: { es: Mercedes, en: Mercedes }
@@ -362,7 +359,6 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
-  draft: true
 
 - id: paso-de-los-libres
   name: { es: Paso de los Libres, en: Paso de los Libres }
@@ -373,7 +369,6 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
-  draft: true
 
 - id: santo-tome-corrientes
   name: { es: Santo Tomé, en: Santo Tomé }
@@ -384,7 +379,6 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
-  draft: true
 
 - id: goya
   name: { es: Goya, en: Goya }
@@ -395,4 +389,3 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
-  draft: true
