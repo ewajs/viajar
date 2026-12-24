@@ -48,3 +48,17 @@ ours and always shown as an estimate.
 
 Shown as Argentine territory and labelled in Spanish, as Argentine cartography does. The online
 street detail comes from OpenStreetMap and may label them its own way.
+
+## 0008. A road network of our own, small enough to carry (2026-12-24)
+
+Travel times come from OSRM over OpenStreetMap, run on our machine, reduced to the legs that
+matter (a greedy spanner). Discarded: asking a routing server from the app (needs signal, and the
+public one isn't ours to lean on); storing all times between all places (no routes to draw, and
+gravel would need a second table). See [the roads guide](guides/roads.md).
+
+## 0009. A plan is places and nights; the rest is worked out (2026-12-24)
+
+A saved plan only has stops, nights, day trips and visits on the way. Days, drives, totals and
+problems are computed when shown, so nothing can contradict anything. Nights that only break a
+long drive are marked, and the planner works them out again after every change. A shared link
+carries the same plan and always becomes a new trip, never replaces one.
