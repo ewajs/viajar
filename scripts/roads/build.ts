@@ -42,8 +42,10 @@ interface RouteAnswer {
     duration: number;
     geometry: { coordinates: [number, number][] };
     legs: {
-      annotation: { distance: number[] };
-      steps: { intersections: { geometry_index?: number; classes?: string[] }[] }[];
+      steps: {
+        geometry: { coordinates: [number, number][] };
+        intersections: { location: [number, number]; classes?: string[] }[];
+      }[];
     }[];
   }[];
 }
@@ -56,6 +58,12 @@ const ask = async <T>(url: string): Promise<T> => {
   return answer;
 };
 const coordinate = ([lat, lng]: LatLng) => `${lng.toFixed(5)},${lat.toFixed(5)}`;
+
+/** Metres between two nearby points given as OSRM does, longitude first. */
+function metresBetween(a: [number, number], b: [number, number]): number {
+  const x = (b[0] - a[0]) * Math.cos((a[1] * Math.PI) / 180);
+  return Math.hypot(x, b[1] - a[1]) * 111_195;
+}
 
 /** Ramer-Douglas-Peucker: drops the points a straight line nearly passes through. */
 function simplify(points: LatLng[]): LatLng[] {
@@ -81,18 +89,23 @@ const coordinates = places.map((p) => coordinate(p.pos));
 /** The route between two places in one network, measured and simplified. */
 async function legBetween(url: string, a: number, b: number): Promise<RoadLeg> {
   const { routes } = await ask<RouteAnswer>(
-    `${url}/route/v1/driving/${coordinates[a]};${coordinates[b]}?overview=full&geometries=geojson&steps=true&annotations=distance`,
+    `${url}/route/v1/driving/${coordinates[a]};${coordinates[b]}?overview=full&geometries=geojson&steps=true`,
   );
   const route = routes[0]!;
-  // Each intersection says the class of the road after it; add up the metres until the next.
-  const metres = route.legs[0]!.annotation.distance;
-  const marks = route.legs[0]!.steps.flatMap((s) => s.intersections);
   let unpaved = 0;
-  marks.forEach((mark, i) => {
-    if (!mark.classes?.includes('unpaved')) return;
-    const until = marks[i + 1]?.geometry_index ?? metres.length;
-    for (let m = mark.geometry_index ?? 0; m < until; m++) unpaved += metres[m] ?? 0;
-  });
+  for (const { geometry, intersections } of route.legs[0]!.steps) {
+    // Each intersection says the class of the road after it, up to the next one.
+    let rough = false;
+    let next = 0;
+    geometry.coordinates.forEach((point, i) => {
+      const before = geometry.coordinates[i - 1];
+      if (before && rough) unpaved += metresBetween(before, point);
+      const mark = intersections[next];
+      if (!mark || metresBetween(mark.location, point) > 1) return;
+      rough = mark.classes?.includes('unpaved') ?? false;
+      next++;
+    });
+  }
   const points = route.geometry.coordinates.map(([lng, lat]): LatLng => [lat, lng]);
   return {
     a: places[a]!.id,

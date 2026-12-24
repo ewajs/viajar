@@ -52,11 +52,20 @@ interface Candidate {
 interface Choice {
   /** Indexes into the candidates, in driving order. */
   readonly route: readonly number[];
-  readonly score: number;
+  /** What the places are worth, and what getting to them costs. */
+  readonly gain: number;
+  readonly cost: number;
 }
 
 /**
- * Up to `count` different plans, best first.
+ * How much the driving counts in each proposal, so that they are answers to different
+ * questions: a balance, the places that fit best even if they're far, and the least driving.
+ */
+const DRIVING_WEIGHTS = [1, 0.45, 1.8];
+const scoreOf = (choice: Choice, weight = 1) => choice.gain - choice.cost * weight;
+
+/**
+ * Up to three different plans, the balanced one first.
  *
  * Each candidate is worth how well it fits plus the day trips it opens up. Each set of
  * them, in its best order, is worth the sum less what the driving costs. Up to four bases,
@@ -66,7 +75,6 @@ export function proposePlans(
   world: World,
   query: TripQuery,
   loved: readonly string[] = [],
-  count = 3,
 ): Proposal[] {
   const nights = nightsBetween(query.start, query.end);
   const candidates = pickCandidates(world, query, new Set(loved));
@@ -93,14 +101,14 @@ export function proposePlans(
       }
     }
 
-  const rate = (route: readonly number[]): number => {
+  const gainOf = (route: readonly number[]): number => {
     let score = 0;
     let sleeps = 0;
     let before = home;
     const seen = new Set(route.map((c) => ids[c]!));
     for (const c of route) {
       const { worth, trips } = candidates[c]!;
-      score += worth - cost[before * size + c]!;
+      score += worth;
       sleeps += beds[before * size + c]!;
       before = c;
       let taken = 0;
@@ -112,7 +120,6 @@ export function proposePlans(
         score += Math.max(0, trip.fit.score * 100 - trip.driveHours * 6) * 0.33;
       }
     }
-    score -= cost[before * size + home]!;
     sleeps += beds[before * size + home]!;
     // Two bases next to each other are really one.
     for (let i = 0; i < route.length; i++)
@@ -143,13 +150,14 @@ export function proposePlans(
         const c = drivingCost(route);
         if (c < least) [best, least] = [route, c];
       }
-      choices.push({ route: best, score: rate(best) });
+      choices.push({ route: best, gain: gainOf(best), cost: least });
       return;
     }
     for (let i = from; i < candidates.length; i++) choose(i + 1, [...set, i]);
   };
   choose(0, []);
-  const best = (list: Choice[]) => list.sort((x, y) => y.score - x.score);
+  const best = (list: Choice[], weight = 1) =>
+    list.sort((x, y) => scoreOf(y, weight) - scoreOf(x, weight));
   best(choices);
   for (let n = exact; n < bases; n++) {
     const next = new Map<string, Choice>();
@@ -165,19 +173,20 @@ export function proposePlans(
           const total = drivingCost(longer);
           if (total < least) [grown, least] = [longer, total];
         }
-        next.set(key, { route: grown, score: rate(grown) });
+        next.set(key, { route: grown, gain: gainOf(grown), cost: least });
       });
     choices = best([...next.values()]);
   }
 
   // Each plan has to differ from the ones before in at least two places (or its only one).
   const chosen: Choice[] = [];
-  for (const choice of choices) {
-    const different = chosen.every(
-      (c) => choice.route.filter((x) => !c.route.includes(x)).length >= Math.min(2, bases),
+  for (const weight of DRIVING_WEIGHTS) {
+    const next = best(choices, weight).find((choice) =>
+      chosen.every(
+        (c) => choice.route.filter((x) => !c.route.includes(x)).length >= Math.min(2, bases),
+      ),
     );
-    if (different) chosen.push(choice);
-    if (chosen.length === count) break;
+    if (next) chosen.push(next);
   }
   const plans = chosen.map(({ route }) => {
     const stops = route.map((c) => ({ id: ids[c]!, nights: 1, trips: [], via: [] }));
@@ -205,7 +214,7 @@ function pickCandidates(world: World, query: TripQuery, loved: ReadonlySet<strin
     const around = trips
       .slice(0, 3)
       .reduce((sum, t) => sum + (loved.has(t.id) ? 20 : 0) + t.fit.score * 12, 0);
-    const worth = fitOf(place, query).score * 130 + (loved.has(place.id) ? 60 : 0);
+    const worth = fitOf(place, query).score ** 2 * 160 + (loved.has(place.id) ? 60 : 0);
     found.push({ id: place.id, worth, trips, rank: worth + around - way.hours * 2.5 });
   }
   return found.sort((x, y) => y.rank - x.rank).slice(0, CANDIDATES);
@@ -240,8 +249,14 @@ function withHighlights(world: World, query: TripQuery, plans: Plan[]): Proposal
   const totals = plans.map((p) => totalsOf(world, query, p));
   const least = (of: (i: number) => number) =>
     plans.reduce((best, _, i) => (of(i) < of(best) - 1e-6 ? i : best), 0);
+  const fit = (plan: Plan) => {
+    const bases = plan.stops.filter((s) => !s.overnight);
+    const nights = bases.reduce((sum, s) => sum + s.nights, 0);
+    const fits = bases.map((s) => s.nights * fitOf(placeOf(world, s.id), query).score);
+    return fits.reduce((sum, f) => sum + f, 0) / nights;
+  };
   const marks: [Highlight, number][] = [
-    ['best-fit', 0],
+    ['best-fit', least((i) => -fit(plans[i]!))],
     ['least-driving', least((i) => totals[i]!.hours)],
     ['quietest', least((i) => totals[i]!.crowd)],
     ['most-to-see', least((i) => -plans[i]!.stops.flatMap((s) => s.trips).length)],
