@@ -25,6 +25,8 @@ const fromField = (text: string): number | null => {
   const [h, m] = text.split(':').map(Number);
   return h === undefined || m === undefined || Number.isNaN(h + m) ? null : h + m / 60;
 };
+/** Browsers call every digit, or turn of the wheel, a change: it's saved once they stop, in ms. */
+const SETTLED = 700;
 /** Our own times are estimates: to the nearest five minutes. */
 const about = (hour: number): string => clock((Math.round(hour * 12) / 12) % 24);
 
@@ -180,6 +182,18 @@ export class DayTimeline extends ViajarElement {
     this.ctx.edit(plan, done);
   }
 
+  #timer = 0;
+
+  /** Saves the hour in a field a moment after the last change to it, and leaves the field alone. */
+  #settled = (change: (plan: Plan, at: number) => Plan, done: string) => (event: Event) => {
+    const field = event.target as HTMLInputElement;
+    clearTimeout(this.#timer);
+    this.#timer = window.setTimeout(() => {
+      const at = fromField(field.value);
+      if (at !== null) this.ctx.edit(change(this.ctx.trip!.plan, at), done);
+    }, SETTLED);
+  };
+
   override render() {
     const { ctx, day } = this;
     const trip = ctx.trip!;
@@ -212,6 +226,7 @@ export class DayTimeline extends ViajarElement {
     const { plan, query } = ctx.trip!;
     const key = dayKey(plan, day);
     const better = chosen ? null : betterStart(ctx.world, query, plan, day, ctx.habits);
+    const shown = asField(Math.round(start * 12) / 12);
     const saved = t({ es: 'Hora de salida cambiada', en: 'Leaving time changed' });
     return html`<div class="leaves">
         <label
@@ -219,11 +234,8 @@ export class DayTimeline extends ViajarElement {
           <input
             type="time"
             step="300"
-            .value=${asField(Math.round(start * 12) / 12)}
-            @change=${(e: Event) => {
-              const at = fromField((e.target as HTMLInputElement).value);
-              if (at !== null) this.#edit(setStart(plan, key, at), saved);
-            }}
+            .value=${shown}
+            @change=${this.#settled((now, at) => setStart(now, key, at), saved)}
         /></label>
         ${
           chosen
@@ -398,6 +410,7 @@ export class DayTimeline extends ViajarElement {
     const mark: IconName = KIND_TEXT[kindOf(place)].icon;
     const open = this.setting === id;
     const hour = slot.fixed && !slot.late ? clock(slot.start % 24) : about(slot.start);
+    const shown = asField(Math.round(slot.start * 12) / 12);
     const saved = t({ es: 'Horario cambiado', en: 'Time changed' });
     return html`<div class="slot visit" data-place=${id}>
         ${
@@ -447,11 +460,8 @@ export class DayTimeline extends ViajarElement {
                 <input
                   type="time"
                   step="300"
-                  .value=${asField(Math.round(slot.start * 12) / 12)}
-                  @change=${(e: Event) => {
-                    const at = fromField((e.target as HTMLInputElement).value);
-                    if (at !== null) this.#edit(setHour(plan, id, at), saved);
-                  }}
+                  .value=${shown}
+                  @change=${this.#settled((now, at) => setHour(now, id, at), saved)}
               /></label>
               ${
                 slot.fixed

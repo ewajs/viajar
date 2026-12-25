@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { QUERY } from './planner/testing.ts';
-import { keepKnown, packTrip, unpackTrip, type SharedTrip } from './share.ts';
-import { currentTrip, INITIAL, readState, reduce } from './state.ts';
+import { keepKnown, packTrip, readPlan, unpackTrip, type SharedTrip } from './share.ts';
+import { currentTrip, INITIAL, readState, reduce, type State } from './state.ts';
 
 const trip: SharedTrip = {
   name: 'Sierras',
@@ -92,12 +92,35 @@ describe('reduce', () => {
     expect(reduce(INITIAL, heart).wishlist).toEqual(['peaks']);
     expect(reduce(reduce(INITIAL, heart), heart).wishlist).toEqual([]);
   });
+  it('keeps what one surely wants apart from what one might', () => {
+    const wish = (state: State, wish: 'yes' | 'maybe' | null) =>
+      reduce(state, { type: 'set-wish', place: 'dome', wish });
+    const maybe = wish(add(), 'maybe');
+    expect(currentTrip(maybe)).toMatchObject({ loved: ['pond'], maybe: ['dome'] });
+    const yes = wish(maybe, 'yes');
+    expect(currentTrip(yes)).toMatchObject({ loved: ['pond', 'dome'], maybe: [] });
+    expect(currentTrip(wish(yes, null))).toMatchObject({ loved: ['pond'], maybe: [] });
+  });
   it('closes a trip that’s deleted', () => {
     expect(reduce(add(), { type: 'delete-trip', id: 'a' })).toEqual(INITIAL);
   });
 });
 
 describe('readState', () => {
+  it('keeps a day’s hours, and what the traveller wrote in it', () => {
+    const plan = {
+      stops: [{ id: 'peaks', nights: 2, trips: [['dome']], arrival: ['pond'], via: [] }],
+      homeVia: [],
+      hours: { dome: 10.5 },
+      starts: { 'peaks:0': 8 },
+      own: [{ day: 'peaks:1', at: 21, hours: 2, text: 'Asado' }],
+    };
+    expect(readPlan(JSON.parse(JSON.stringify(plan)))).toEqual(plan);
+    // What's not an hour, or not a day, is left out.
+    const odd = { ...plan, hours: { dome: 'late' }, starts: { x: 99 }, own: [{ at: 3 }] };
+    const { stops, homeVia } = plan;
+    expect(readPlan(odd)).toEqual({ stops, homeVia });
+  });
   it('reads what was saved', () => {
     const state = reduce({ ...add(), wishlist: ['dome'] }, { type: 'set-draft', query: QUERY });
     expect(readState(JSON.parse(JSON.stringify(state)))).toEqual(state);

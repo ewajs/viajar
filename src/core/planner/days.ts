@@ -270,6 +270,7 @@ export function squeezeDays(stop: Stop): Stop {
  * Fills free days with the best there is around, joining places that are near each other.
  * Days that have something are left alone.
  * @param most How many days out there may be in all.
+ * @param only The places to choose from; any, when it's not said.
  */
 export function fillDays(
   world: World,
@@ -279,6 +280,7 @@ export function fillDays(
   used: ReadonlySet<string>,
   loved: ReadonlySet<string> = new Set(),
   most = fullDays(stop),
+  only?: ReadonlySet<string>,
 ): Stop {
   const taken = new Set(used);
   const count = fullDays(stop);
@@ -295,7 +297,7 @@ export function fillDays(
     if (now.length || out >= most) return;
     const date = addDays(firstFullDay, i);
     const open = <T extends TripIdea>(ideas: readonly T[]) =>
-      ideas.filter((x) => opens(world, [x.id], date));
+      ideas.filter((x) => (!only || only.has(x.id)) && opens(world, [x.id], date));
     // After a big day, an easy one; both before and after what's planned already.
     const big = [days[i - 1], days[i + 1]].some(
       (other) =>

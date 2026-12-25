@@ -193,19 +193,20 @@ test('a trip by hand: a stop, then its days, with a search', async ({ page }) =>
   await page.getByRole('button', { name: 'Sumar Salta', exact: true }).click();
   // Straight to what to do from there.
   const days = page.locator('days-view .day');
-  await expect(days).toHaveCount(2);
+  // The day one arrives, and two whole ones.
+  await expect(days).toHaveCount(3);
   await page.getByLabel('Buscar cualquier lugar').fill('purmamarca');
   await page.getByRole('button', { name: 'Sumar Purmamarca' }).click();
-  await expect(days.first()).toContainText('Purmamarca');
+  await expect(days.nth(1)).toContainText('Purmamarca');
   // What goes well with it, in the same day.
   await page.getByRole('button', { name: 'Sumar Tilcara' }).click();
-  await expect(days.first()).toContainText('Tilcara');
+  await expect(days.nth(1)).toContainText('Tilcara');
   // Too far, and it says so; the day after gets filled for us.
   await page.getByLabel('Buscar cualquier lugar').fill('ushuaia');
   await expect(page.getByText('Más lejos de lo que elegiste')).toBeVisible();
   await page.getByLabel('Buscar cualquier lugar').fill('');
   await page.getByRole('button', { name: 'Llenar los días libres' }).click();
-  await expect(days.nth(1)).not.toContainText('Día libre');
+  await expect(days.nth(2)).not.toContainText('Día libre');
   await page.getByRole('button', { name: 'Listo' }).click();
   await openStop(page);
   await expect(page.locator('itinerary-view .days')).toContainText('Purmamarca y Tilcara');
@@ -293,11 +294,11 @@ test('a damaged link says so', async ({ page }) => {
 
 test('back closes a place, then leaves the trip', async ({ page }) => {
   await newTrip(page);
-  await page.getByRole('tab', { name: 'Lugares' }).click();
-  await page.locator('places-view li .open').first().click();
+  await page.getByRole('tab', { name: 'Qué hacer' }).click();
+  await page.locator('wishes-view li .what').first().click();
   await expect(page.locator('place-card')).toBeVisible();
   await page.goBack();
-  await expect(page.locator('places-view')).toBeVisible();
+  await expect(page.locator('wishes-view')).toBeVisible();
 });
 
 test('speaks English when asked', async ({ page }) => {

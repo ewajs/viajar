@@ -127,6 +127,7 @@ export const HIGHLIGHT_TEXT: Record<Highlight, Bilingual> = {
 };
 
 export const MEASURE_TEXT: Record<Measure, Bilingual> = {
+  wishes: { es: 'De lo que elegiste', en: 'Of what you chose' },
   hours: { es: 'Manejo entre paradas', en: 'Driving between stops' },
   longest: { es: 'El día más largo', en: 'The longest day' },
   stays: { es: 'Lugares para quedarse', en: 'Places to stay in' },

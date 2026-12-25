@@ -3,7 +3,7 @@ import type { Plan, TripQuery } from '../trip.ts';
 import { totalsOf } from './read.ts';
 import { usedIn, type World } from './world.ts';
 
-export type Measure = 'hours' | 'longest' | 'sights' | 'crowd' | 'gravel' | 'stays';
+export type Measure = 'wishes' | 'hours' | 'longest' | 'sights' | 'crowd' | 'gravel' | 'stays';
 
 export interface Row {
   readonly measure: Measure;
@@ -15,6 +15,7 @@ export interface Row {
 
 /** Less is better, except for what there is to see. How many places to stay in is a taste. */
 const BETTER: Record<Measure, 'less' | 'more' | null> = {
+  wishes: 'more',
   hours: 'less',
   longest: 'less',
   sights: 'more',
@@ -24,6 +25,7 @@ const BETTER: Record<Measure, 'less' | 'more' | null> = {
 };
 /** Differences smaller than this don't count: nobody chooses a trip for ten minutes. */
 const NOTICED: Record<Measure, number> = {
+  wishes: 1,
   hours: 0.5,
   longest: 0.25,
   sights: 1,
@@ -32,9 +34,19 @@ const NOTICED: Record<Measure, number> = {
   stays: 1,
 };
 
-export function comparePlans(world: World, query: TripQuery, plans: readonly Plan[]): Row[] {
+export function comparePlans(
+  world: World,
+  query: TripQuery,
+  plans: readonly Plan[],
+  /** What one asked for by name: how much of it each plan has comes first. */
+  loved: readonly string[] = [],
+): Row[] {
   const totals = plans.map((plan) => totalsOf(world, query, plan));
   const values: Record<Measure, number[]> = {
+    wishes: plans.map((plan) => {
+      const used = usedIn(plan);
+      return loved.filter((id) => used.has(id)).length;
+    }),
     hours: totals.map((x) => x.hours),
     longest: totals.map((x) => x.longestHours),
     stays: totals.map((x) => x.bases),
@@ -46,7 +58,8 @@ export function comparePlans(world: World, query: TripQuery, plans: readonly Pla
     crowd: totals.map((x) => x.crowd),
     gravel: totals.map((x) => x.unpavedKm),
   };
-  return (Object.keys(values) as Measure[]).map((measure) => {
+  const told = (Object.keys(values) as Measure[]).filter((m) => m !== 'wishes' || loved.length);
+  return told.map((measure) => {
     const list = values[measure];
     const better = BETTER[measure];
     const goal = better === 'more' ? Math.max(...list) : Math.min(...list);

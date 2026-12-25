@@ -169,6 +169,7 @@ export class ProposalsView extends ViajarElement {
       ctx.world,
       query,
       proposals.map((p) => p.plan),
+      ctx.loved,
     );
     return html`<table>
       <thead>
@@ -217,6 +218,11 @@ export class ProposalsView extends ViajarElement {
         return value < 1 ? t({ es: 'Nada', en: 'None' }) : km(value);
       case 'crowd':
         return t(CROWD_WORD[Math.round(value) as Level]);
+      case 'wishes':
+        return t({
+          es: `${value} de ${this.ctx.loved.length}`,
+          en: `${value} of ${this.ctx.loved.length}`,
+        });
       default:
         return String(value);
     }

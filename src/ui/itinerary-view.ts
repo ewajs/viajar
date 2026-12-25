@@ -19,6 +19,7 @@ import {
   type Issue,
   type Leg,
 } from '../core/planner/read.ts';
+import { nearestStop, pending } from '../core/planner/arrange.ts';
 import { ownOf, scheduleOf } from '../core/planner/schedule.ts';
 import { placesOf } from '../core/notebook.ts';
 import { outingOf } from '../core/planner/days.ts';
@@ -49,6 +50,7 @@ import { fuelBadge, fuelNotes, fuelStyles } from './fuel-notes.ts';
 import { googleMapsLeg, wazeTo } from './navigation.ts';
 import { skyBit, weatherStyles } from './weather-bits.ts';
 import './day-timeline.ts';
+import { pendingText } from './wishes-view.ts';
 import './reorder-list.ts';
 
 interface Idea {
@@ -473,7 +475,7 @@ export class ItineraryView extends ViajarElement {
     const origin = t(placeIn(ctx, query.origin).name);
     let position = 0;
     return html`
-      ${this.#stats(trip)} ${this.#issues(trip)}
+      ${this.#stats(trip)} ${this.#issues(trip)} ${this.#wishes(trip)}
       ${
         this.reordering
           ? this.#reorder(trip)
@@ -552,6 +554,25 @@ export class ItineraryView extends ViajarElement {
       >
       <span><b>${km(totals.km + totals.tripKm)}</b>${t({ es: 'en total', en: 'in all' })}</span>
     </div>`;
+  }
+
+  /** The way into choosing what to do, and what's been chosen that has no day. */
+  #wishes(trip: Trip) {
+    const { ctx } = this;
+    const left = pending(trip.plan, { yes: trip.loved, maybe: trip.maybe }).filter(
+      (id) => nearestStop(ctx.world, trip.query, trip.plan, id) >= 0,
+    );
+    return html`<button
+      class="button wide"
+      style="margin:12px 0 4px"
+      @click=${() => ctx.go({ name: 'trip', tab: 'places' })}
+    >
+      ${icon('heart', 18)}${
+        left.length
+          ? pendingText(left.length)
+          : t({ es: '¿Qué les gustaría hacer?', en: 'What would you like to do?' })
+      }
+    </button>`;
   }
 
   // ---- What's wrong

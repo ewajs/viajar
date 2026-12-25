@@ -78,6 +78,8 @@ export interface Trip {
   readonly plan: Plan;
   /** Places the traveller marked: the planner prefers them. */
   readonly loved: readonly string[];
+  /** The ones they'd do if there's time. */
+  readonly maybe: readonly string[];
   /** Bookings and notes, by place. */
   readonly notes: Notes;
   readonly budget: Budget;

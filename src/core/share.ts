@@ -21,10 +21,19 @@ const VERSION = 1;
 
 /** Notes and money only travel when whoever shares says so. */
 export type SharedTrip = Pick<Trip, 'name' | 'query' | 'plan' | 'loved'> &
-  Partial<Pick<Trip, 'notes' | 'budget'>>;
+  Partial<Pick<Trip, 'maybe' | 'notes' | 'budget'>>;
 
-export const packTrip = ({ name, query, plan, loved, notes, budget }: SharedTrip): string =>
-  JSON.stringify({ v: VERSION, name, query, plan, loved, notes, budget });
+export const packTrip = ({ name, query, plan, loved, maybe, notes, budget }: SharedTrip): string =>
+  JSON.stringify({
+    v: VERSION,
+    name,
+    query,
+    plan,
+    loved,
+    maybe: maybe?.length ? maybe : undefined,
+    notes,
+    budget,
+  });
 
 type Raw = Record<string, unknown>;
 const isObject = (x: unknown): x is Raw => typeof x === 'object' && x !== null && !Array.isArray(x);
@@ -156,6 +165,7 @@ export function unpackTrip(text: string): SharedTrip | null {
     query,
     plan,
     loved: raw.loved,
+    ...(isIds(raw.maybe) && { maybe: raw.maybe }),
     ...(raw.notes !== undefined && { notes: readNotes(raw.notes) }),
     ...(raw.budget !== undefined && { budget: readBudget(raw.budget) }),
   };
@@ -166,6 +176,7 @@ export function keepKnown<T extends SharedTrip>(trip: T, known: (id: string) => 
   return {
     ...trip,
     loved: trip.loved.filter(known),
+    ...(trip.maybe && { maybe: trip.maybe.filter(known) }),
     plan: {
       ...trip.plan,
       homeVia: trip.plan.homeVia.filter(known),
