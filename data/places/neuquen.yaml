@@ -15,15 +15,21 @@
     en: 'A mountain town at the eastern tip of Lake Lácar and the seat of Lanín National Park. Forest and lake beaches are minutes from the centre, Chapelco is the ski hill, and the Seven Lakes road starts here.'
   todo:
     es:
-      - 'Subir al mirador Bandurrias para ver el pueblo y el lago'
-      - 'Pasar el día en Quila Quina, del otro lado del Lácar'
-      - 'Manejar los Siete Lagos hasta Villa La Angostura'
-      - 'Esquiar o caminar en el cerro Chapelco'
+      - 'Subir al [mirador Bandurrias](mirador-bandurrias) para ver el pueblo y el lago'
+      - 'Pasar el día en [Quila Quina](quila-quina), del otro lado del Lácar'
+      - 'Bañarte en [Catritre](playa-catritre), la playa más cercana'
+      - 'Manejar los [Siete Lagos](siete-lagos) hasta Villa La Angostura'
+      - 'Esquiar o subir en telecabina al [cerro Chapelco](cerro-chapelco)'
+      - 'Pasar una tarde en el [lago Lolog](lago-lolog)'
+      - 'Ir por ripio a la [cascada Chachín](cascada-chachin), camino a Hua Hum'
     en:
-      - 'Walk up to the Bandurrias lookout over the town and the lake'
-      - 'Spend a day at Quila Quina, across Lake Lácar'
-      - 'Drive the Seven Lakes road to Villa La Angostura'
-      - 'Ski or hike on Cerro Chapelco'
+      - 'Walk up to the [Bandurrias lookout](mirador-bandurrias) over the town and the lake'
+      - 'Spend a day at [Quila Quina](quila-quina), across Lake Lácar'
+      - 'Swim at [Catritre](playa-catritre), the closest beach'
+      - 'Drive the [Seven Lakes road](siete-lagos) to Villa La Angostura'
+      - 'Ski or ride the gondola up [Cerro Chapelco](cerro-chapelco)'
+      - 'Spend an afternoon at [Lake Lolog](lago-lolog)'
+      - 'Drive the gravel to the [Chachín waterfall](cascada-chachin), on the way to Hua Hum'
   tip:
     es: 'En enero y en las vacaciones de invierno se llena: reservá con tiempo.'
     en: 'January and the winter school holidays fill up: book ahead.'
@@ -58,15 +64,21 @@
     en: 'A timber-and-stone village on the north shore of Lake Nahuel Huapi, inside the national park. The trail and the boats to the arrayán forest leave from La Villa, on Bahía Mansa, and Cerro Bayo is next door.'
   todo:
     es:
-      - 'Caminar o pedalear la península de Quetrihué hasta el bosque de arrayanes'
-      - 'Bajar a las bahías Mansa y Brava'
-      - 'Subir al cerro Bayo: esquí en invierno, miradores en verano'
-      - 'Salir por los Siete Lagos hacia San Martín de los Andes'
+      - 'Caminar o pedalear la península de Quetrihué hasta el [bosque de arrayanes](bosque-de-arrayanes)'
+      - 'Salir por los [Siete Lagos](siete-lagos) hacia San Martín de los Andes'
+      - 'Subir a la [cascada Inacayal](cascada-inacayal) o al [cerro Belvedere](cerro-belvedere)'
+      - 'Subir al cerro Bayo, con parada en la [cascada Río Bonito](cascada-rio-bonito)'
+      - 'Pasar la tarde en la playa del [lago Espejo](lago-espejo)'
+      - 'Bajar a las bahías Mansa y Brava por la [reserva Laguna Verde](laguna-verde-villa-la-angostura)'
+      - 'Navegar a la [isla Victoria](isla-victoria) desde Puerto Pañuelo'
     en:
-      - 'Walk or cycle the Quetrihué peninsula to the arrayán forest'
-      - 'Go down to the Mansa and Brava bays'
-      - 'Go up Cerro Bayo: skiing in winter, lookouts in summer'
-      - 'Take the Seven Lakes road towards San Martín de los Andes'
+      - 'Walk or cycle the Quetrihué peninsula to the [arrayán forest](bosque-de-arrayanes)'
+      - 'Take the [Seven Lakes road](siete-lagos) towards San Martín de los Andes'
+      - 'Climb to the [Inacayal waterfall](cascada-inacayal) or [Cerro Belvedere](cerro-belvedere)'
+      - 'Go up Cerro Bayo, stopping at the [Río Bonito waterfall](cascada-rio-bonito)'
+      - 'Spend the afternoon on the beach at [Lake Espejo](lago-espejo)'
+      - 'Walk down to Mansa and Brava bays through the [Laguna Verde reserve](laguna-verde-villa-la-angostura)'
+      - 'Sail to [Isla Victoria](isla-victoria) from Puerto Pañuelo'
   tip:
     es: 'El centro comercial (El Cruce) y la zona del puerto (La Villa) son dos núcleos separados: fijate en cuál queda tu alojamiento antes de reservar.'
     en: 'The shopping centre (El Cruce) and the port area (La Villa) are two separate clusters: check which one your lodging is in before you book.'
@@ -99,13 +111,13 @@
     en: 'A hamlet strung along the shore of Lake Traful, halfway down a gravel road that links Route 237 with the Seven Lakes road. People come for the quiet, the cliff-top lookout and a forest sunk in the lake.'
   todo:
     es:
-      - 'Asomarse al mirador del Viento, sobre el paredón del lago'
-      - 'Navegar hasta el bosque sumergido'
-      - 'Caminar a las cascadas del arroyo Coa Co'
+      - 'Asomarte al [mirador del Viento](mirador-del-viento), sobre el paredón del lago'
+      - 'Navegar hasta el [bosque sumergido](bosque-sumergido-traful)'
+      - 'Caminar a las [cascadas del arroyo Coa Co](cascada-coa-co)'
     en:
-      - 'Look out from the Mirador del Viento, on the cliff above the lake'
-      - 'Take a boat to the sunken forest'
-      - 'Walk to the waterfalls on the Coa Co stream'
+      - 'Look out from the [Mirador del Viento](mirador-del-viento), on the cliff above the lake'
+      - 'Take a boat to the [sunken forest](bosque-sumergido-traful)'
+      - 'Walk to the [waterfalls on the Coa Co stream](cascada-coa-co)'
   tip:
     es: 'Es un pueblo chico y de pocas camas: reservá antes de ir.'
     en: 'It is a small village with few beds: book before you go.'
@@ -141,11 +153,13 @@
     en: 'A quiet town on the Chimehuin river and Route 40, where the steppe starts turning into forest. It is the closest base for Lake Huechulafquen and the Lanín volcano, and a fly-fishing classic.'
   todo:
     es:
-      - 'Pasar el día en el lago Huechulafquen, al pie del Lanín'
+      - 'Pasar el día en el [lago Huechulafquen](lago-huechulafquen), al pie del Lanín'
+      - 'Caminar hasta la [cascada El Saltillo](cascada-el-saltillo), sobre el Paimún'
       - 'Pescar con mosca en el Chimehuin (con permiso y en temporada)'
       - 'Caminar la costanera del río al atardecer'
     en:
-      - 'Spend a day at Lake Huechulafquen, at the foot of Lanín'
+      - 'Spend a day at [Lake Huechulafquen](lago-huechulafquen), at the foot of Lanín'
+      - 'Walk to the [El Saltillo waterfall](cascada-el-saltillo), by Paimún'
       - 'Fly-fish the Chimehuin (with a licence, in season)'
       - 'Walk the riverside at sunset'
   photos:
@@ -169,7 +183,16 @@
   role: visit
   pos: [-39.7524, -71.5014]
   tags: [water, mountain, forest, trek]
-  hours: 6
+  kind: lake
+  worth: 3
+  plans:
+    - id: playas-y-catamaran
+      what:
+        es: 'Parar en las playas de arena volcánica y navegar en catamarán desde Puerto Canoa hasta la colada de lava'
+        en: 'Stop at the volcanic-sand beaches and sail by catamaran from Puerto Canoa to the lava flow'
+      hours: 6
+      effort: 1
+  good: [picnic, swim]
   appeal: { nature: 5, trek: 3, water: 3 }
   crowd: [4, 3, 2, 1, 1, 1, 1, 1, 1, 1, 2, 2]
   access: gravel
@@ -215,7 +238,16 @@
   role: visit
   pos: [-40.4434, -71.5396]
   tags: [water, forest, mountain]
-  hours: 5
+  kind: road
+  worth: 3
+  plans:
+    - id: ruta
+      what:
+        es: 'Manejar los 110 km entre bosques y lagos, parando en los miradores y en la playa del Falkner'
+        en: 'Drive the 110 km through forest and lakes, stopping at the lookouts and the beach on Lake Falkner'
+      hours: 5
+      effort: 1
+  good: [picnic, kids]
   appeal: { relax: 2, nature: 5, water: 4, beach: 1 }
   crowd: [5, 4, 3, 2, 1, 1, 3, 2, 2, 2, 2, 3]
   access: paved
@@ -252,7 +284,22 @@
   role: visit
   pos: [-40.7826, -71.6603]
   tags: [forest, water, trek]
-  hours: 6
+  kind: park
+  worth: 3
+  plans:
+    - id: a-pie
+      what:
+        es: 'Caminar los 12 km del sendero entre bosque y lago y volver en barco'
+        en: 'Walk the 12 km path between forest and lake and return by boat'
+      hours: 6
+      effort: 2
+    - id: en-bici
+      what:
+        es: 'Hacer el sendero en bici, ida y vuelta'
+        en: 'Do the path by bike, there and back'
+      hours: 3
+      effort: 2
+  good: [picnic]
   appeal: { relax: 2, nature: 5, trek: 4, water: 3 }
   crowd: [5, 4, 3, 2, 1, 1, 3, 2, 2, 2, 2, 3]
   access: paved
@@ -307,12 +354,16 @@
   todo:
     es:
       - 'Recorrer las penínsulas y bajar a las playas del lago Aluminé'
-      - 'Subir al volcán Batea Mahuida'
+      - 'Subir al [volcán Batea Mahuida](batea-mahuida)'
       - 'Seguir hasta Moquehue, sobre el lago vecino'
+      - 'Manejar el [Circuito Pehuenia](circuito-pehuenia) entre lagos y araucarias'
+      - 'Llegar al [lago Ñorquinco](lago-norquinco) y a las [cascadas Giman Mapu](cascada-giman-mapu)'
     en:
       - 'Tour the peninsulas and go down to the beaches on Lake Aluminé'
-      - 'Go up the Batea Mahuida volcano'
+      - 'Go up the [Batea Mahuida volcano](batea-mahuida)'
       - 'Carry on to Moquehue, on the neighbouring lake'
+      - 'Drive the [Pehuenia circuit](circuito-pehuenia) among lakes and monkey-puzzle trees'
+      - 'Get to [Lake Ñorquinco](lago-norquinco) and the [Giman Mapu waterfalls](cascada-giman-mapu)'
   tip:
     es: 'Las cabañas están repartidas por las penínsulas, lejos unas de otras: conviene tener auto.'
     en: 'Cabins are spread over the peninsulas, far from one another: a car is worth having.'
@@ -344,7 +395,15 @@
   role: visit
   pos: [-38.8192, -71.1922]
   tags: [mountain, water, trek, culture]
-  hours: 3
+  kind: peak
+  worth: 2
+  plans:
+    - id: crater
+      what:
+        es: 'Subir en auto en verano hasta el mirador de las Antenas, seguir a pie y mirar la laguna del cráter y los volcanes'
+        en: 'Drive up in summer to the Antenas lookout, go on by foot and look at the crater lagoon and the volcanoes'
+      hours: 3
+      effort: 2
   appeal: { nature: 4, trek: 3, water: 2, culture: 2 }
   crowd: [3, 3, 2, 1, 1, 2, 3, 3, 2, 1, 1, 2]
   access: gravel
@@ -401,14 +460,14 @@
     en: 'A small village on Lake Caviahue, inside a caldera dotted with monkey-puzzle trees, with the Copahue volcano behind it. In summer it is a base for waterfalls and hot springs; in winter, a ski resort.'
   todo:
     es:
-      - 'Caminar el circuito de las cascadas del río Agrio'
-      - 'Ir hasta el Salto del Agrio'
-      - 'Subir a las termas de Copahue en verano'
+      - 'Caminar el [circuito de las cascadas del río Agrio](circuito-cascadas-del-agrio)'
+      - 'Ir hasta el [Salto del Agrio](salto-del-agrio)'
+      - 'Subir a las [termas de Copahue](copahue) en verano'
       - 'Esquiar en el centro de esquí en invierno'
     en:
-      - 'Walk the circuit of waterfalls on the Agrio river'
-      - 'Drive out to the Salto del Agrio'
-      - 'Go up to the Copahue hot springs in summer'
+      - 'Walk the [circuit of waterfalls on the Agrio river](circuito-cascadas-del-agrio)'
+      - 'Drive out to the [Salto del Agrio](salto-del-agrio)'
+      - 'Go up to the [Copahue hot springs](copahue) in summer'
       - 'Ski at the resort in winter'
   notes:
     - es: 'Se está pavimentando la ruta 26 desde Caviahue hacia el Salto del Agrio y Copahue; el último tramo hasta las termas sigue siendo de ripio.'
@@ -434,7 +493,15 @@
   role: visit
   pos: [-37.8188, -71.0987]
   tags: [spa, mountain]
-  hours: 4
+  kind: spa
+  worth: 2
+  plans:
+    - id: termas
+      what:
+        es: 'Tomar un baño termal y caminar entre las fumarolas de Las Maquinitas'
+        en: 'Take a thermal bath and walk among the fumaroles at Las Maquinitas'
+      hours: 4
+      effort: 1
   appeal: { relax: 4, nature: 4, trek: 2 }
   crowd: [4, 4, 3, 2, 1, 1, 1, 1, 1, 1, 1, 3]
   access: gravel
@@ -481,7 +548,16 @@
   role: visit
   pos: [-37.8102, -70.9235]
   tags: [water, mountain]
-  hours: 1.5
+  kind: waterfall
+  worth: 3
+  plans:
+    - id: sendero
+      what:
+        es: 'Caminar hasta el salto de unos 60 metros pasando los saltos menores'
+        en: 'Walk to the drop of some 60 m past the smaller falls'
+      hours: 1.5
+      effort: 1
+  good: [picnic]
   appeal: { nature: 4, water: 2, trek: 1 }
   crowd: [3, 3, 2, 1, 1, 1, 2, 2, 1, 1, 1, 2]
   access: gravel
@@ -561,11 +637,11 @@
     en: 'A small village on Provincial Route 43, with lodging, a campsite and a general store. It is the base for the Domuyo volcano and its hot streams.'
   todo:
     es:
-      - 'Bañarte en el arroyo termal de Aguas Calientes'
+      - 'Bañarte en el arroyo termal de [Aguas Calientes](domuyo-aguas-calientes)'
       - 'Armar la excursión al Domuyo desde acá'
       - 'Cargar provisiones antes de seguir al norte'
     en:
-      - 'Bathe in the hot stream at Aguas Calientes'
+      - 'Bathe in the hot stream at [Aguas Calientes](domuyo-aguas-calientes)'
       - 'Plan the Domuyo trip from here'
       - 'Stock up before going on north'
   tip:
@@ -594,7 +670,15 @@
   role: visit
   pos: [-36.677, -70.6049]
   tags: [mountain, spa, trek]
-  hours: 5
+  kind: spa
+  worth: 3
+  plans:
+    - id: arroyo-termal
+      what:
+        es: 'Caminar un trecho hasta el arroyo termal y seguir por la huella hasta las fumarolas de Los Tachos'
+        en: 'Walk a short way to the hot stream and follow the track to the Los Tachos fumaroles'
+      hours: 5
+      effort: 2
   appeal: { relax: 3, nature: 5, trek: 3 }
   crowd: [3, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2]
   access: gravel
@@ -631,7 +715,16 @@
   role: visit
   pos: [-36.821, -71.0644]
   tags: [water, forest, mountain, trek]
-  hours: 4
+  kind: lake
+  worth: 2
+  plans:
+    - id: lagunas
+      what:
+        es: 'Caminar por el bosque de la laguna superior y hacer el sendero a las cascadas La Negra y Chaquiras'
+        en: 'Walk the forest by the upper lagoon and hike to the La Negra and Chaquiras waterfalls'
+      hours: 4
+      effort: 2
+  good: [picnic]
   appeal: { relax: 4, nature: 4, trek: 3, water: 3 }
   crowd: [3, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2]
   access: gravel
@@ -673,7 +766,16 @@
   role: visit
   pos: [-39.2606, -68.7838]
   tags: [culture, water, desert, town]
-  hours: 2.5
+  kind: museum
+  worth: 3
+  plans:
+    - id: museo-y-costa
+      what:
+        es: 'Ver el Giganotosaurus en el museo Bachmann y tomar mate frente al lago'
+        en: 'See Giganotosaurus at the Bachmann museum and have mate by the lake'
+      hours: 2.5
+      effort: 1
+  good: [kids, rain]
   appeal: { culture: 4, nature: 3, water: 2, beach: 1 }
   crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
   access: paved
@@ -685,11 +787,11 @@
     es:
       - 'Ver el Giganotosaurus en el museo Ernesto Bachmann'
       - 'Tomar unos mates frente al lago Ezequiel Ramos Mexía'
-      - 'Preguntar en el museo cómo llegar a las huellas de dinosaurio de la costa'
+      - 'Ir a las [huellas de dinosaurio](huellas-de-dinosaurios-el-chocon) de la costa'
     en:
       - 'See Giganotosaurus at the Ernesto Bachmann museum'
       - 'Take a break by Lake Ezequiel Ramos Mexía'
-      - 'Ask at the museum how to reach the dinosaur footprints on the shore'
+      - 'Go to the [dinosaur footprints](huellas-de-dinosaurios-el-chocon) on the shore'
   tip:
     es: 'Es una buena parada para cortar el viaje de Neuquén a Bariloche: el museo se ve en una hora.'
     en: 'It makes a good break on the drive from Neuquén to Bariloche: the museum takes an hour.'
@@ -713,7 +815,16 @@
   role: visit
   pos: [-39.0256, -70.3612]
   tags: [wildlife, water, desert]
-  hours: 2
+  kind: wildlife
+  worth: 2
+  plans:
+    - id: aves
+      what:
+        es: 'Pasar por el centro de visitantes y mirar los cisnes y otras aves acuáticas desde la costa'
+        en: 'Call at the visitor centre and watch the swans and other water birds from the shore'
+      hours: 2
+      effort: 1
+  good: [picnic]
   appeal: { nature: 3, wildlife: 4, relax: 2 }
   crowd: [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2]
   access: paved
@@ -751,6 +862,17 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
+  todo:
+    es:
+      - 'Caminar o pedalear el [Paseo de la Costa](paseo-de-la-costa-neuquen), junto al Limay'
+      - 'Recorrer el [Museo Nacional de Bellas Artes](museo-nacional-de-bellas-artes-neuquen)'
+      - 'Visitar la [bodega Schroeder](bodega-familia-schroeder), en San Patricio del Chañar'
+      - 'Ir a ver dinosaurios al [Proyecto Dino](proyecto-dino-los-barreales) o a [El Chocón](villa-el-chocon)'
+    en:
+      - 'Walk or cycle the [Paseo de la Costa](paseo-de-la-costa-neuquen), along the Limay'
+      - 'See the [National Museum of Fine Arts](museo-nacional-de-bellas-artes-neuquen)'
+      - 'Visit the [Schroeder winery](bodega-familia-schroeder), in San Patricio del Chañar'
+      - 'Go and see dinosaurs at [Proyecto Dino](proyecto-dino-los-barreales) or [El Chocón](villa-el-chocon)'
   wikipedia: 'Neuquén (ciudad)'
 
 - id: zapala
@@ -762,6 +884,13 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
+  todo:
+    es:
+      - 'Mirar aves en la [laguna Blanca](laguna-blanca-neuquen)'
+      - 'Parar en el [museo Carmen Funes](museo-carmen-funes), en Plaza Huincul'
+    en:
+      - 'Watch birds at [Laguna Blanca](laguna-blanca-neuquen)'
+      - 'Stop at the [Carmen Funes museum](museo-carmen-funes), in Plaza Huincul'
   wikipedia: 'Zapala'
 
 - id: piedra-del-aguila
@@ -836,4 +965,1099 @@
     - {
         title: 'Lago Tromen (Billiken)',
         url: 'https://billiken.lat/interesante/lago-tromen-el-sorprendente-espejo-de-agua-que-se-formo-a-los-pies-del-volcan-lanin/',
+      }
+
+- id: mirador-bandurrias
+  name: { es: 'Mirador Bandurrias', en: 'Bandurrias lookout' }
+  role: visit
+  kind: viewpoint
+  worth: 2
+  appeal: { nature: 4, trek: 2 }
+  pos: [-40.1653, -71.3741]
+  tags: [trek, mountain, water]
+  plans:
+    - id: sendero
+      what:
+        es: 'Subir por la senda de la ladera hasta el balcón sobre el lago Lácar y el pueblo'
+        en: 'Climb the hillside path to the balcony over Lake Lácar and the town'
+      hours: 2.5
+      effort: 2
+      from: san-martin-de-los-andes
+  crowd: [5, 4, 3, 2, 1, 2, 3, 2, 2, 2, 2, 3]
+  access: walk
+  car: no
+  about:
+    es: 'Una senda de montaña que sale de la costanera de San Martín y sube por la ladera oeste de la bahía. Termina en un balcón desde donde se ve todo el Lácar y el pueblo a los pies.'
+    en: 'A mountain path that leaves the San Martín waterfront and climbs the west side of the bay. It ends on a balcony with the whole of Lácar and the town below.'
+  todo:
+    es:
+      [
+        'Salir de la costanera por el final de la calle Juez del Valle',
+        'Sacar fotos del lago desde el balcón',
+        'Seguir hacia La Islita si te queda tiempo (se paga el acceso)',
+      ]
+    en:
+      [
+        'Set off from the waterfront at the end of Juez del Valle street',
+        'Take photos of the lake from the balcony',
+        'Go on to La Islita if you have time (access is paid)',
+      ]
+  tip:
+    es: 'La senda cruza tierras de la comunidad mapuche Curruhuinca y tiene tramos al borde de la ladera: andá sin apuro, con buen calzado y efectivo por si cobran. En el Lanín conviene registrarte antes de salir a caminar.'
+    en: 'The path crosses land of the Curruhuinca Mapuche community and has stretches along the edge of the slope: take it slowly, with good shoes and some cash in case they charge. In Lanín it is wise to register before walking.'
+  sources:
+    - {
+        title: 'Mirador Bandurrias (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/sanmartindelosandes/mirador-bandurrias.html',
+      }
+
+- id: playa-catritre
+  name: { es: 'Playa Catritre', en: 'Catritre beach' }
+  role: visit
+  kind: beach
+  worth: 2
+  appeal: { beach: 3, water: 3, relax: 3 }
+  pos: [-40.1739, -71.4038]
+  tags: [beach, water]
+  plans:
+    - id: playa
+      what:
+        es: 'Pasar el día en la playa del Lácar: nadar, tirarte al sol y tomar algo en la confitería'
+        en: 'Spend the day on the Lácar beach: swim, lie in the sun and have something at the café'
+      hours: 4
+      effort: 1
+  good: [kids, swim, picnic]
+  crowd: [5, 4, 3, 1, 1, 1, 1, 1, 1, 1, 2, 3]
+  access: gravel
+  car: helps
+  about:
+    es: 'Una playa del lago Lácar a unos 5 km del centro de San Martín, dentro del Parque Nacional Lanín. Tiene un sector bajo para chicos, sombra y camping.'
+    en: 'A beach on Lake Lácar some 5 km from the centre of San Martín, inside Lanín National Park. It has a shallow area for children, shade and camping.'
+  todo:
+    es:
+      [
+        'Bañarte en el sector de agua baja para chicos',
+        'Comer algo en la confitería frente al lago',
+      ]
+    en: ['Swim in the shallow area for children', 'Have a bite at the café by the lake']
+  tip:
+    es: 'La bajada final al lago es empinada y de ripio: manejá despacio. El estacionamiento se paga y el camping lo maneja la comunidad mapuche Curruhuinca.'
+    en: 'The final descent to the lake is steep gravel: drive slowly. Parking is charged and the campsite is run by the Curruhuinca Mapuche community.'
+  sources:
+    - {
+        title: 'Playas del Lácar: Catritre y Quila Quina (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/sanmartindelosandes/playas-catritre-quila-quina.html',
+      }
+
+- id: quila-quina
+  name: { es: 'Quila Quina', en: 'Quila Quina' }
+  role: visit
+  kind: beach
+  worth: 3
+  appeal: { beach: 3, water: 3, nature: 3 }
+  pos: [-40.1752, -71.4336]
+  tags: [beach, water, forest]
+  plans:
+    - id: playa
+      what:
+        es: 'Pasar el día en la playa, en el sector del muelle o en La Puntilla, que queda a reparo del viento'
+        en: 'Spend the day at the beach, by the pier or at La Puntilla, which is sheltered from the wind'
+      hours: 5
+      effort: 1
+  good: [kids, swim, picnic]
+  crowd: [5, 4, 3, 1, 1, 1, 1, 1, 1, 1, 2, 3]
+  access: gravel
+  car: helps
+  about:
+    es: 'Una villa con dos playas de arena sobre la costa sur del Lácar, del otro lado del lago respecto del pueblo. Se llega por un camino de montaña o en barco desde la costanera de San Martín.'
+    en: 'A small settlement with two sandy beaches on the south shore of Lácar, across the lake from the town. You get there by a mountain road or by boat from the San Martín waterfront.'
+  todo:
+    es:
+      [
+        'Ir en barco desde el muelle de la costanera',
+        'Probar La Puntilla si el viento sopla fuerte',
+        'Almorzar en la confitería junto al muelle',
+      ]
+    en:
+      [
+        'Go by boat from the waterfront pier',
+        'Try La Puntilla if the wind is strong',
+        'Have lunch at the café by the pier',
+      ]
+  tip:
+    es: 'El camino sale a unos 6 km del pueblo y son 12 km de montaña hasta la villa: despacio, y preguntá cómo está si llovió. El barco evita el camino y sale con buen clima.'
+    en: 'The road leaves about 6 km out of town and is 12 km of mountain road to the settlement: take it slowly and ask how it is after rain. The boat avoids the road and runs in good weather.'
+  sources:
+    - {
+        title: 'Playas del Lácar: Catritre y Quila Quina (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/sanmartindelosandes/playas-catritre-quila-quina.html',
+      }
+
+- id: cerro-chapelco
+  name: { es: 'Cerro Chapelco', en: 'Cerro Chapelco' }
+  role: visit
+  kind: peak
+  worth: 2
+  appeal: { nature: 4, trek: 2 }
+  pos: [-40.2195, -71.3636]
+  tags: [mountain, sky]
+  plans:
+    - id: telecabina
+      what:
+        es: 'Subir en telecabina hasta los 1.600 metros y mirar el Lanín y el lago Lácar'
+        en: 'Ride the gondola up to 1,600 m and look out over Lanín and Lake Lácar'
+      hours: 3
+      effort: 1
+  good: [kids]
+  crowd: [5, 4, 3, 2, 1, 2, 4, 3, 2, 2, 2, 3]
+  access: paved
+  car: needed
+  closedMonths: [3, 4, 5, 6, 7, 8, 9, 10, 11]
+  about:
+    es: 'El cerro de esquí de San Martín, a unos 20 km del pueblo. En verano la telecabina sigue el mismo trayecto que en invierno y deja ver el volcán Lanín y el lago.'
+    en: 'The San Martín ski hill, some 20 km from town. In summer the gondola runs the same route as in winter and gives views of Lanín volcano and the lake.'
+  todo:
+    es:
+      [
+        'Subir en telecabina y quedarte un rato arriba',
+        'Andar en bici de montaña en los días de actividades de verano',
+        'Esquiar en invierno',
+      ]
+    en:
+      [
+        'Ride the gondola up and stay a while at the top',
+        'Mountain-bike on the summer activity days',
+        'Ski in winter',
+      ]
+  tip:
+    es: 'La temporada de verano es corta (enero y febrero, con algo de diciembre): confirmá fechas y horarios de la telecabina antes de ir.'
+    en: 'The summer season is short (January and February, with a bit of December): confirm the gondola dates and hours before going.'
+  sources:
+    - {
+        title: 'Chapelco en verano (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/sanmartindelosandes/chapelco-verano.html',
+      }
+
+- id: lago-lolog
+  name: { es: 'Lago Lolog', en: 'Lake Lolog' }
+  role: visit
+  kind: lake
+  worth: 2
+  appeal: { water: 3, nature: 3, relax: 2 }
+  pos: [-40.0625, -71.3176]
+  tags: [water, forest]
+  plans:
+    - id: playa
+      what:
+        es: 'Pasar el día en Playa Bonita: aguas bajas, kayak en alquiler y pesca de truchas'
+        en: 'Spend the day at Playa Bonita: shallow water, rental kayaks and trout fishing'
+      hours: 4
+      effort: 1
+  good: [kids, swim, picnic]
+  crowd: [5, 4, 3, 1, 1, 1, 1, 1, 1, 1, 2, 3]
+  access: gravel
+  car: needed
+  about:
+    es: 'Un lago largo y tranquilo a unos 12 km al norte de San Martín, en parte dentro del Parque Nacional Lanín. Es el lugar de los sanmartinenses para el agua baja y la pesca.'
+    en: 'A long, calm lake about 12 km north of San Martín, partly inside Lanín National Park. It is where locals go for shallow water and fishing.'
+  todo:
+    es:
+      [
+        'Meterte al agua en Playa Bonita, que tiene guardavidas en temporada',
+        'Alquilar un kayak junto a la playa',
+        'Pescar con permiso vigente',
+      ]
+    en:
+      [
+        'Wade into the water at Playa Bonita, with lifeguards in season',
+        'Rent a kayak by the beach',
+        'Fish with a valid permit',
+      ]
+  tip:
+    es: 'La ruta provincial 62 tiene tramos de ripio y obras: preguntá cómo está. Con viento, el kayak se hace cerca de la orilla.'
+    en: 'Provincial Route 62 has gravel stretches and roadworks: ask how it is. In wind, keep the kayak close to the shore.'
+  sources:
+    - {
+        title: 'Lago Lolog y Villa Lolog (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/sanmartindelosandes/lago-lolog-y-villa-lolog-playas-kayak-y-pesca.html',
+      }
+
+- id: cascada-chachin
+  name: { es: 'Cascada Chachín', en: 'Chachín waterfall' }
+  role: visit
+  kind: waterfall
+  worth: 2
+  appeal: { nature: 4, trek: 1 }
+  pos: [-40.1408, -71.6712]
+  tags: [water, forest, trek]
+  plans:
+    - id: sendero
+      what:
+        es: 'Subir por el sendero corto entre el bosque hasta el balcón frente a la cascada de unos 30 metros'
+        en: 'Take the short forest path up to the balcony facing the waterfall of some 30 m'
+      hours: 1.5
+      effort: 1
+  good: [kids]
+  crowd: [4, 4, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Un salto de unos 30 metros del río Chachín, en la selva valdiviana del Parque Nacional Lanín, camino al paso Hua Hum. Se llega por un sendero corto en subida desde el estacionamiento.'
+    en: 'A drop of some 30 m on the Chachín river, in the Valdivian forest of Lanín National Park, on the way to the Hua Hum pass. A short uphill path from the car park leads to it.'
+  todo:
+    es: ['Hacer el sendero hasta el balcón', 'Parar en las playas de Yuco o de Hua Hum en verano']
+    en: ['Walk the path to the balcony', 'Stop at the Yuco or Hua Hum beaches in summer']
+  tip:
+    es: 'Son más de 40 km de ripio por la ruta provincial 48, bueno casi todo el año. En el Lanín, para caminar hay que registrarse antes en línea o con los guardaparques.'
+    en: 'It is over 40 km of gravel on Provincial Route 48, good most of the year. In Lanín you must register online or with the rangers before walking.'
+  sources:
+    - {
+        title: 'Cascada Chachín (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/sanmartindelosandes/cascada-chachin.html',
+      }
+    - {
+        title: 'Camino al paso Hua Hum (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/sanmartindelosandes/camino-hua-hum.html',
+      }
+
+- id: cascada-el-saltillo
+  name: { es: 'Cascada El Saltillo', en: 'El Saltillo waterfall' }
+  role: visit
+  kind: waterfall
+  worth: 2
+  appeal: { nature: 4, trek: 2 }
+  pos: [-39.7109, -71.5354]
+  tags: [water, forest, trek]
+  plans:
+    - id: sendero
+      what:
+        es: 'Caminar desde Piedra Mala hasta la cascada de unos 25 metros y pararte detrás de la cortina de agua'
+        en: 'Walk from Piedra Mala to the waterfall of some 25 m and stand behind the curtain of water'
+      hours: 2
+      effort: 1
+  good: [kids]
+  crowd: [4, 3, 2, 1, 1, 1, 1, 1, 1, 1, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Una cascada sobre el lago Paimún, en el Parque Nacional Lanín, a una hora de caminata de Piedra Mala. Se la ve de frente y, con cuidado, desde atrás del agua.'
+    en: 'A waterfall by Lake Paimún in Lanín National Park, an hour on foot from Piedra Mala. You see it from the front and, carefully, from behind the water.'
+  todo:
+    es:
+      [
+        'Sacar fotos desde el mirador al final del sendero',
+        'Seguir hasta las playas de arena volcánica del Paimún',
+      ]
+    en:
+      [
+        'Take photos from the lookout at the end of the path',
+        'Go on to the volcanic-sand beaches of Paimún',
+      ]
+  tip:
+    es: 'Se llega por la ruta provincial 61, de ripio, pasando Huechulafquen. Cerca del agua las piedras resbalan: usá calzado con agarre y registrate en el parque antes de caminar.'
+    en: 'You get there on Provincial Route 61, gravel, past Huechulafquen. Rocks are slippery near the water: wear shoes with grip and register with the park before walking.'
+  sources:
+    - {
+        title: 'Cascada El Saltillo (El Cronista)',
+        url: 'https://www.cronista.com/clase/break/la-increible-y-bella-cascada-que-no-te-podes-perder-en-tus-proximas-vacaciones-a-la-patagonia',
+      }
+    - {
+        title: 'Lago Paimún (Billiken)',
+        url: 'https://billiken.lat/interesante/paimun-el-increible-lago-de-la-patagonia-que-tiene-playas-con-arena-volcanica/',
+      }
+
+- id: cascada-inacayal
+  name: { es: 'Cascada Inacayal', en: 'Inacayal waterfall' }
+  role: visit
+  kind: waterfall
+  worth: 2
+  appeal: { nature: 3, trek: 2 }
+  pos: [-40.7324, -71.6378]
+  tags: [water, forest, trek]
+  plans:
+    - id: sendero
+      what:
+        es: 'Subir por el bosque de lengas y cañas hasta la cascada de unos 50 metros'
+        en: 'Climb through the lenga and cane forest to the waterfall of some 50 m'
+      hours: 2
+      effort: 2
+  crowd: [5, 4, 3, 2, 1, 1, 2, 2, 2, 2, 2, 3]
+  access: gravel
+  car: helps
+  closedMonths: [6, 7, 8]
+  about:
+    es: 'Una cascada de unos 50 metros en el cerro Belvedere, a pocos kilómetros del centro de Villa La Angostura. El sendero sube por el bosque desde el barrio Epulafquen.'
+    en: 'A waterfall of some 50 m on Cerro Belvedere, a few kilometres from the centre of Villa La Angostura. The path climbs through forest from the Epulafquen neighbourhood.'
+  todo:
+    es:
+      [
+        'Subir al mirador del Belvedere en el mismo camino',
+        'Llevar agua: al principio no hay arroyos',
+      ]
+    en:
+      [
+        'Go up to the Belvedere lookout on the same path',
+        'Bring water: there are no streams at the start',
+      ]
+  tip:
+    es: 'La subida es empinada y los carteles son pocos. No se puede hacer fuego ni acampar, el sendero cruza territorio mapuche y en algunas temporadas se cobra el acceso. Con nieve, mejor dejarlo.'
+    en: 'The climb is steep and signs are few. Fires and camping are not allowed, the path crosses Mapuche land and access is charged in some seasons. With snow, better skip it.'
+  sources:
+    - {
+        title: 'Mirador Belvedere y cascada Inacayal (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/villalaangostura/mirador-belvedere-cascada-inacayal.html',
+      }
+
+- id: cerro-belvedere
+  name: { es: 'Cerro Belvedere', en: 'Cerro Belvedere' }
+  role: visit
+  kind: peak
+  worth: 2
+  appeal: { nature: 4, trek: 4 }
+  pos: [-40.7344, -71.6501]
+  tags: [mountain, trek, forest]
+  plans:
+    - id: filo
+      what:
+        es: 'Subir en zigzag por el bosque de coihues y lengas hasta el filo, la falsa cumbre, con vista a los lagos Correntoso y Espejo'
+        en: 'Climb in zigzags through coihue and lenga forest to the ridge, the false summit, with views of lakes Correntoso and Espejo'
+      hours: 5
+      effort: 2
+      best: morning
+      climb: 700
+    - id: belvedere
+      what:
+        es: 'Seguir por terreno pedregoso hasta el Auténtico Belvedere, a 2.000 metros, con la frontera y el Tronador a la vista'
+        en: 'Go on over stony ground to the real Belvedere summit, at 2,000 m, with the border ranges and Tronador in view'
+      hours: 9
+      effort: 3
+      best: morning
+      km: 13
+  crowd: [5, 4, 3, 2, 1, 1, 2, 2, 2, 2, 2, 3]
+  access: gravel
+  car: helps
+  closedMonths: [6, 7, 8, 9]
+  about:
+    es: 'La montaña sobre Villa La Angostura, con un sendero que sube del pueblo al filo y sigue hasta una cumbre de 2.000 metros. Desde arriba se ven los lagos de la zona y la cordillera.'
+    en: 'The mountain above Villa La Angostura, with a path that climbs from the village to the ridge and goes on to a 2,000 m summit. From above you see the area lakes and the Andes.'
+  todo:
+    es:
+      [
+        'Hacer el filo si querés una caminata larga con vista',
+        'Registrarte en el parque para ir al Auténtico Belvedere',
+      ]
+    en:
+      [
+        'Walk to the ridge for a long hike with a view',
+        'Register with the park to go to the real Belvedere',
+      ]
+  tip:
+    es: 'El Auténtico Belvedere pide experiencia y el registro de trekking del Nahuel Huapi es obligatorio. El mismo nombre se usa para varios recorridos: preguntá en turismo cuál es el que te conviene.'
+    en: 'The real Belvedere asks for experience and the Nahuel Huapi trekking registration is compulsory. The same name is used for several routes: ask at the tourist office which one suits you.'
+  sources:
+    - {
+        title: 'Villa La Angostura: caminar hacia cuatro panorámicas (Diario Río Negro, 2022)',
+        url: 'https://www.rionegro.com.ar/?p=2145262',
+      }
+    - {
+        title: 'Mirador Belvedere y cascada Inacayal (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/villalaangostura/mirador-belvedere-cascada-inacayal.html',
+      }
+
+- id: cascada-rio-bonito
+  name: { es: 'Cascada Río Bonito', en: 'Río Bonito waterfall' }
+  role: visit
+  kind: waterfall
+  worth: 1
+  appeal: { nature: 2 }
+  pos: [-40.7642, -71.593]
+  tags: [water, forest]
+  plans:
+    - id: mirador
+      what:
+        es: 'Bajar 200 metros por el bosque de coihues hasta el mirador de madera frente a la cascada'
+        en: 'Go down 200 m through coihue forest to the wooden lookout facing the waterfall'
+      hours: 1
+      effort: 1
+      km: 0.4
+  good: [kids]
+  crowd: [5, 4, 3, 2, 1, 1, 2, 2, 2, 2, 2, 3]
+  access: gravel
+  car: needed
+  about:
+    es: 'Una cascada sobre el camino al cerro Bayo, a unos 3 km de la ruta 237. Un sendero corto baja entre coihues hasta un mirador de madera.'
+    en: 'A waterfall on the road to Cerro Bayo, about 3 km off Route 237. A short path goes down through coihues to a wooden lookout.'
+  todo:
+    es:
+      [
+        'Parar en los tres miradores de madera que hay en el camino al Bayo',
+        'Bajar al mirador de la cascada y subir despacio',
+      ]
+    en:
+      [
+        'Stop at the three wooden lookouts on the road to Bayo',
+        'Go down to the waterfall lookout and climb back slowly',
+      ]
+  tip:
+    es: 'Es corto, pero la vuelta es en subida. El cauce sigue por terrenos privados: no pases los límites.'
+    en: 'It is short, but the way back is uphill. The stream continues on private land: do not go past the limits.'
+  sources:
+    - {
+        title: 'Tres miradores y una cascada en el cerro Bayo (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/villalaangostura/miradores-cascada-cerro-bayo.html',
+      }
+
+- id: laguna-verde-villa-la-angostura
+  name: { es: 'Reserva Laguna Verde', en: 'Laguna Verde reserve' }
+  role: visit
+  kind: park
+  worth: 1
+  appeal: { nature: 2, relax: 2 }
+  pos: [-40.7737, -71.6596]
+  tags: [forest, water]
+  plans:
+    - id: circuito
+      what:
+        es: 'Dar la vuelta a la laguna por las pasarelas de madera, dentro del bosque húmedo'
+        en: 'Walk around the lagoon on wooden walkways inside the damp forest'
+      hours: 1.5
+      effort: 1
+  good: [kids]
+  crowd: [5, 4, 3, 2, 1, 1, 2, 2, 2, 2, 2, 3]
+  access: gravel
+  car: helps
+  about:
+    es: 'Una reserva natural urbana de unas 10 hectáreas, detrás de la capilla de la Asunción, cerca del puerto de La Villa. Un circuito a pie rodea una laguna pequeña en medio del bosque nativo.'
+    en: 'An urban nature reserve of about 10 hectares behind the Asunción chapel, near La Villa port. A walking loop rings a small lagoon in the middle of native forest.'
+  todo:
+    es: ['Hacer el circuito de pasarelas', 'Combinarlo con la bahía Mansa y el puerto']
+    en: ['Walk the boardwalk loop', 'Combine it with Bahía Mansa and the port']
+  tip:
+    es: 'Se encuentra con cartel y estacionamiento en la avenida Nahuel Huapi, de camino al puerto. Es un lugar húmedo y con sombra: llevá abrigo.'
+    en: 'It has a sign and parking on Nahuel Huapi avenue, on the way to the port. It is damp and shady: bring a layer.'
+  sources:
+    - {
+        title: 'Laguna Verde de Villa La Angostura (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/villalaangostura/laguna-verde.html',
+      }
+
+- id: lago-espejo
+  name: { es: 'Lago Espejo', en: 'Lake Espejo' }
+  role: visit
+  kind: lake
+  worth: 2
+  appeal: { water: 3, beach: 3, nature: 3 }
+  pos: [-40.6464, -71.7031]
+  tags: [water, beach, forest]
+  plans:
+    - id: playa
+      what:
+        es: 'Pasar la tarde en la playa grande, de agua más tibia que otros lagos de la zona, y remar hasta la isla'
+        en: 'Spend the afternoon at the big beach, with warmer water than other lakes nearby, and paddle out to the island'
+      hours: 4
+      effort: 1
+      best: afternoon
+  good: [kids, swim, picnic]
+  crowd: [5, 4, 3, 1, 1, 1, 1, 1, 1, 1, 1, 3]
+  access: paved
+  car: needed
+  about:
+    es: 'Un lago sobre la ruta de los Siete Lagos con una bahía amplia y el sol hasta tarde. Tiene playa de arena, muelle y sombra en el sector izquierdo.'
+    en: 'A lake on the Seven Lakes road with a wide bay and sun until late. It has a sandy beach, a pier and shade on the left side.'
+  todo:
+    es: ['Caminar el muelle', 'Remar hasta la isla, a unos 600 metros, en días de calma']
+    en: ['Walk out on the pier', 'Paddle to the island, about 600 m away, on calm days']
+  tip:
+    es: 'Hay un estacionamiento detrás del muelle y unos 200 metros a pie hasta la costa.'
+    en: 'There is parking behind the pier and about 200 m on foot to the shore.'
+  sources:
+    - {
+        title: 'Lago Espejo, el sitio donde el sol acompaña toda la tarde (Diario Río Negro, 2016)',
+        url: 'https://www.rionegro.com.ar/?p=729365',
+      }
+
+- id: cascada-coa-co
+  name: { es: 'Cascada Coa Có', en: 'Coa Có waterfall' }
+  role: visit
+  kind: waterfall
+  worth: 2
+  appeal: { nature: 3, trek: 2 }
+  pos: [-40.6629, -71.4022]
+  tags: [water, forest, trek]
+  plans:
+    - id: sendero
+      what:
+        es: 'Caminar por el sendero fácil entre el bosque hasta la cascada del arroyo Coa Có, y seguir hasta la del arroyo Blanco'
+        en: 'Walk the easy forest path to the Coa Có stream waterfall, and go on to the Arroyo Blanco one'
+      hours: 2
+      effort: 1
+  good: [kids]
+  crowd: [4, 3, 2, 1, 1, 1, 2, 1, 1, 1, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Una cascada escondida en el bosque, a poca distancia a pie de Villa Traful. Muy cerca queda la cascada del arroyo Blanco.'
+    en: 'A waterfall hidden in the forest, a short walk from Villa Traful. The Arroyo Blanco waterfall is very close by.'
+  todo:
+    es: ['Hacer el sendero hasta la cascada', 'Seguir hasta la del arroyo Blanco']
+    en: ['Walk the path to the waterfall', 'Go on to the Arroyo Blanco one']
+  tip:
+    es: 'Calculá entre 30 y 40 minutos a pie y salí temprano por las dudas. Preguntá en turismo dónde empieza el sendero.'
+    en: 'Allow 30 to 40 minutes on foot and leave early just in case. Ask at the tourist office where the path starts.'
+  sources:
+    - {
+        title: 'Villa Traful: un pueblo con un bosque sumergido (La Nación, 2026)',
+        url: 'https://www.lanacion.com.ar/sociedad/villa-traful-un-pueblo-patagonico-en-el-medio-de-la-ruta-de-los-siete-lagos-que-atesora-un-bosque-nid08012026/',
+      }
+    - {
+        title: 'Villa Traful, un plan para sumergirse en la belleza (Diario Río Negro)',
+        url: 'https://www.rionegro.com.ar/?p=2166778',
+      }
+
+- id: bosque-sumergido-traful
+  name: { es: 'Bosque sumergido del Traful', en: 'Traful sunken forest' }
+  role: visit
+  kind: lake
+  worth: 2
+  appeal: { nature: 3, water: 3 }
+  pos: [-40.6261, -71.3919]
+  tags: [water, forest]
+  plans:
+    - id: lancha
+      what:
+        es: 'Navegar en lancha hasta los troncos que quedaron de pie bajo el agua del lago Traful'
+        en: 'Take a motorboat to the trunks left standing under the water of Lake Traful'
+      hours: 2
+      effort: 1
+      from: villa-traful
+      guide: true
+  good: [kids]
+  crowd: [4, 3, 2, 1, 1, 1, 2, 1, 1, 1, 2, 2]
+  access: tour
+  tour: { from: villa-traful, hours: 2 }
+  car: helps
+  about:
+    es: 'Troncos de árboles que quedaron de pie bajo el lago Traful cuando una ladera se desplazó. Se ven desde una lancha, y algunos buzos bajan a nadar entre ellos.'
+    en: 'Tree trunks left standing under Lake Traful when a hillside shifted. You see them from a motorboat, and some divers go down to swim among them.'
+  todo:
+    es:
+      [
+        'Reservar la salida en lancha en el muelle',
+        'Mirar los troncos bajo el agua cuando el lago está calmo',
+      ]
+    en: ['Book the boat trip at the pier', 'Look at the trunks underwater when the lake is calm']
+  tip:
+    es: 'La visibilidad es mejor al mediodía y con el lago en calma. Pedí el precio y confirmá los horarios con el prestador.'
+    en: 'Visibility is best at midday and with a calm lake. Ask the operator for the price and confirm the times.'
+  notes:
+    - {
+        es: 'La excursión en lancha dura unas 2 horas y la ofrece Traful Extremo, en la ruta provincial 65 de Villa Traful.',
+        en: 'The boat trip takes about 2 hours and is offered by Traful Extremo, on Provincial Route 65 in Villa Traful.',
+        checked: '2026-12-25',
+        url: 'https://www.welcomeargentina.com/villatraful/bosque-sumergido.html',
+      }
+  sources:
+    - {
+        title: 'El bosque sumergido del Traful (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/villatraful/bosque-sumergido.html',
+      }
+    - {
+        title: 'Villa Traful, un plan para sumergirse en la belleza (Diario Río Negro)',
+        url: 'https://www.rionegro.com.ar/?p=2166778',
+      }
+
+- id: mirador-del-viento
+  name: { es: 'Mirador del Viento', en: 'Mirador del Viento' }
+  role: visit
+  kind: viewpoint
+  worth: 2
+  appeal: { nature: 4 }
+  pos: [-40.6653, -71.3451]
+  tags: [water, mountain]
+  plans:
+    - id: mirador
+      what:
+        es: 'Asomarte al peñasco que cae sobre el lago Traful y mirar el agua desde arriba'
+        en: 'Look out from the crag that drops to Lake Traful and see the water from above'
+      hours: 1
+      effort: 1
+  crowd: [4, 3, 2, 1, 1, 1, 2, 1, 1, 1, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Un peñasco a unos kilómetros de Villa Traful que cae a pique sobre el lago. Es el mirador clásico del pueblo, con el agua verde y azul abajo.'
+    en: 'A crag a few kilometres from Villa Traful that drops sheer to the lake. It is the village classic lookout, with the green and blue water below.'
+  todo:
+    es:
+      ['Mirar el lago desde el borde, con cuidado', 'Combinarlo con la lancha al bosque sumergido']
+    en:
+      ['Look at the lake from the edge, carefully', 'Combine it with the boat to the sunken forest']
+  tip:
+    es: 'Hay viento fuerte y el borde no tiene mucha protección: quedate lejos del filo. En 2022 estaba cerrado por riesgo de desprendimiento de rocas.'
+    en: 'There is strong wind and not much protection at the edge: keep away from it. In 2022 it was closed for risk of rockfall.'
+  notes:
+    - {
+        es: 'En febrero de 2022 estaba clausurado por riesgo de desprendimiento de rocas: preguntá en turismo de Villa Traful si volvió a abrir.',
+        en: 'In February 2022 it was closed for risk of rockfall: ask the Villa Traful tourist office whether it has reopened.',
+        checked: '2026-12-25',
+        url: 'https://www.rionegro.com.ar/?p=2166778',
+      }
+  sources:
+    - {
+        title: 'Villa Traful, un plan para sumergirse en la belleza (Diario Río Negro)',
+        url: 'https://www.rionegro.com.ar/?p=2166778',
+      }
+    - {
+        title: 'Paseos en Villa Traful (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/villatraful/paseos.html',
+      }
+
+- id: lago-norquinco
+  name: { es: 'Lago Ñorquinco', en: 'Lake Ñorquinco' }
+  role: visit
+  kind: lake
+  worth: 2
+  appeal: { nature: 4, relax: 3 }
+  pos: [-39.1365, -71.2869]
+  tags: [water, forest, mountain]
+  plans:
+    - id: lago
+      what:
+        es: 'Pasar el día junto al lago, rodeado de araucarias, con mate en la orilla o camping rústico'
+        en: 'Spend the day by the lake among monkey-puzzle trees, with mate on the shore or simple camping'
+      hours: 3
+      effort: 1
+  good: [picnic, kids]
+  crowd: [4, 3, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+  access: gravel
+  car: needed
+  closedMonths: [6, 7, 8]
+  about:
+    es: 'Un lago de montaña en el Parque Nacional Lanín, sobre el circuito de Pehuenia. Se llega por la ruta provincial 11, de ripio consolidado, desde Aluminé o Villa Pehuenia.'
+    en: 'A mountain lake in Lanín National Park, on the Pehuenia circuit. You get there on Provincial Route 11, packed gravel, from Aluminé or Villa Pehuenia.'
+  todo:
+    es: ['Tomar mate frente al agua', 'Caminar hasta las cascadas desde la seccional']
+    en: ['Have mate by the water', 'Walk to the waterfalls from the ranger station']
+  tip:
+    es: 'Hay poca infraestructura y no hay combustible cerca: cargá en Aluminé o Villa Pehuenia y llevá comida. En invierno el camino se cierra por nieve.'
+    en: 'There is little infrastructure and no fuel nearby: fill up at Aluminé or Villa Pehuenia and bring food. In winter the road closes with snow.'
+  sources:
+    - {
+        title: 'Cascadas de Ñorquinco desde Aluminé (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/noticias/2026/11/15/213-cascadas-de-norquinco-el-paseo-gratis-desde-alumine-que-pasa-por-el-lago-pulmari-y-la-piedra-pintada',
+      }
+    - {
+        title: 'Circuito Pehuenia (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/villapehuenia/circuito-pehuenia_p.html',
+      }
+
+- id: cascada-giman-mapu
+  name: { es: 'Cascada Giman Mapu', en: 'Giman Mapu waterfall' }
+  role: visit
+  kind: waterfall
+  worth: 1
+  appeal: { nature: 3, trek: 2 }
+  pos: [-39.1523, -71.2594]
+  tags: [water, forest, trek]
+  plans:
+    - id: cascadas-cortas
+      what:
+        es: 'Caminar unos minutos por el bosque hasta Giman Mapu y seguir a Newen Folil, unos 400 metros más allá'
+        en: 'Walk a few minutes through forest to Giman Mapu and go on to Newen Folil, about 400 m further'
+      hours: 1.5
+      effort: 1
+    - id: coloco
+      what:
+        es: 'Seguir por la costa del lago Ñorquinco hasta la cascada Coloco, de unos 30 metros'
+        en: 'Go on along the shore of Lake Ñorquinco to the Coloco waterfall, some 30 m high'
+      hours: 4
+      effort: 2
+      best: morning
+  good: [kids]
+  crowd: [4, 3, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+  access: gravel
+  car: needed
+  closedMonths: [6, 7, 8]
+  about:
+    es: 'Un grupo de cascadas en el Parque Nacional Lanín, junto al lago Ñorquinco: dos cerca del acceso y la Coloco, más lejos. El camino es de ripio consolidado desde Aluminé.'
+    en: 'A group of waterfalls in Lanín National Park, by Lake Ñorquinco: two near the access and Coloco, further on. The road from Aluminé is packed gravel.'
+  todo:
+    es:
+      [
+        'Hacer los senderos cortos a Giman Mapu y Newen Folil',
+        'Ir a Coloco si tenés la mañana libre',
+      ]
+    en:
+      [
+        'Walk the short paths to Giman Mapu and Newen Folil',
+        'Go to Coloco if you have the morning free',
+      ]
+  tip:
+    es: 'Hay que registrarse con los guardaparques antes de caminar y no se admiten mascotas. A Coloco la hora máxima de salida es las 14: salí temprano.'
+    en: 'You must sign in with the rangers before walking and pets are not allowed. The latest start for Coloco is 14:00: leave early.'
+  notes:
+    - {
+        es: 'En diciembre de 2024 el parque reabrió el sendero a Coloco tras repararlo; la salida máxima era a las 14.',
+        en: 'In December 2024 the park reopened the Coloco trail after repairs; the latest start was 14:00.',
+        checked: '2026-12-25',
+        url: 'https://www.rionegro.com.ar/?p=3942907',
+      }
+  sources:
+    - {
+        title: 'Cascadas de Ñorquinco desde Aluminé (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/noticias/2026/11/15/213-cascadas-de-norquinco-el-paseo-gratis-desde-alumine-que-pasa-por-el-lago-pulmari-y-la-piedra-pintada',
+      }
+    - {
+        title: 'Habilitaron dos senderos en el Parque Nacional Lanín (Diario Río Negro)',
+        url: 'https://www.rionegro.com.ar/?p=3942907',
+      }
+
+- id: circuito-pehuenia
+  name: { es: 'Circuito Pehuenia', en: 'Pehuenia circuit' }
+  role: visit
+  kind: road
+  worth: 3
+  appeal: { nature: 5, relax: 2 }
+  pos: [-38.9453, -71.3137]
+  tags: [forest, water, mountain]
+  plans:
+    - id: vuelta
+      what:
+        es: 'Manejar el circuito de ripio entre lagos y araucarias, con paradas en la laguna Los Giles, el lago Pulmarí, Piedra Pintada y el Ñorquinco'
+        en: 'Drive the gravel circuit among lakes and monkey-puzzle trees, stopping at Laguna Los Giles, Lake Pulmarí, Piedra Pintada and the Ñorquinco'
+      hours: 8
+      effort: 1
+      best: morning
+  good: [picnic]
+  crowd: [4, 3, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+  access: gravel
+  car: needed
+  closedMonths: [6, 7, 8]
+  about:
+    es: 'Unos 130 km de ripio consolidado entre Villa Pehuenia, Moquehue y el Ñorquinco, por la ruta provincial 11. Lleva todo el día y casi no hay servicios en el camino.'
+    en: 'Some 130 km of packed gravel between Villa Pehuenia, Moquehue and Ñorquinco, on Provincial Route 11. It takes all day and there are almost no services on the way.'
+  todo:
+    es:
+      ['Salir temprano y parar a almorzar junto a un lago', 'Mirar los grabados de Piedra Pintada']
+    en: ['Leave early and stop for lunch by a lake', 'Look at the Piedra Pintada engravings']
+  tip:
+    es: 'Combustible solo hay en Villa Pehuenia y Aluminé. En invierno el camino se cierra por nieve.'
+    en: 'Fuel is only at Villa Pehuenia and Aluminé. In winter the road closes with snow.'
+  notes:
+    - {
+        es: 'El circuito de ripio tiene 130 km y se recorre en verano, otoño y primavera.',
+        en: 'The gravel circuit is 130 km and is driven in summer, autumn and spring.',
+        checked: '2026-12-25',
+        url: 'https://www.interpatagonia.com/villapehuenia/circuito-pehuenia_p.html',
+      }
+  sources:
+    - {
+        title: 'Circuito Pehuenia (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/villapehuenia/circuito-pehuenia_p.html',
+      }
+
+- id: circuito-cascadas-del-agrio
+  name: { es: 'Circuito de las cascadas del Agrio', en: 'Agrio waterfalls circuit' }
+  role: visit
+  kind: trail
+  worth: 2
+  appeal: { nature: 4, trek: 2 }
+  pos: [-37.8817, -71.0648]
+  tags: [water, forest, trek]
+  plans:
+    - id: sendero
+      what:
+        es: 'Subir junto al río entre araucarias, de cascada en cascada, hasta la del Gigante, con el Copahue de fondo'
+        en: 'Walk up beside the river among monkey-puzzle trees, from waterfall to waterfall, to the Gigante one, with Copahue behind'
+      hours: 2
+      effort: 1
+      km: 3.5
+  good: [kids]
+  crowd: [3, 3, 2, 1, 1, 2, 3, 2, 1, 1, 1, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Un sendero de unos 3,5 km a 1 km de Caviahue, junto al puente sobre el río Agrio. Pasa por cuatro cascadas, entre ellas Cabellera de la Virgen y la del Gigante.'
+    en: 'A path of about 3.5 km, 1 km from Caviahue, beside the bridge over the Agrio river. It passes four waterfalls, among them Cabellera de la Virgen and the Gigante.'
+  todo:
+    es:
+      [
+        'Empezar junto al puente de la ruta 26',
+        'Terminar en la cascada del Gigante y mirar el volcán',
+      ]
+    en: ['Start by the Route 26 bridge', 'End at the Gigante waterfall and look at the volcano']
+  tip:
+    es: 'Es una caminata tranquila de unas 2 horas ida y vuelta, con tramos de ripio. Llevá abrigo: a 1.600 metros refresca incluso en verano.'
+    en: 'It is an easy walk of about 2 hours there and back, partly on gravel. Bring a layer: at 1,600 m it is cool even in summer.'
+  sources:
+    - {
+        title: 'Las siete cascadas del Agrio (ANBariloche, 2026)',
+        url: 'https://www.anbariloche.com.ar/noticias/2026/03/13/102983-las-siete-cascadas-del-agrio-donde-el-volcan-conversa-con-el-agua',
+      }
+
+- id: museo-carmen-funes
+  name: { es: 'Museo Carmen Funes', en: 'Carmen Funes museum' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-38.9312, -69.1938]
+  tags: [culture]
+  plans:
+    - id: museo
+      what:
+        es: 'Recorrer la sala de fósiles, con las vértebras del Argentinosaurus, la réplica del Caypullisaurus y la sección de arqueología'
+        en: 'Tour the fossil hall, with the Argentinosaurus vertebrae, the Caypullisaurus replica and the archaeology section'
+      hours: 1.5
+      effort: 1
+  good: [kids, rain]
+  crowd: [3, 3, 2, 2, 2, 3, 3, 2, 2, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'El museo de Plaza Huincul, junto a la ruta 22, con parte del esqueleto del Argentinosaurus. Sirve para cortar el viaje entre Neuquén y Zapala.'
+    en: 'The museum in Plaza Huincul, beside Route 22, with part of the skeleton of Argentinosaurus. A good break on the trip between Neuquén and Zapala.'
+  todo:
+    es:
+      [
+        'Mirar las vértebras de más de 1,5 metros',
+        'Pasar por la sección de arqueología y de historia local',
+      ]
+    en: ['See the vertebrae over 1.5 m tall', 'Visit the archaeology and local history section']
+  tip:
+    es: 'Los horarios varían según la época y los feriados: confirmalos antes de ir.'
+    en: 'Hours vary by season and holidays: confirm them before going.'
+  sources:
+    - {
+        title: 'Museo Municipal Carmen Funes (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/cutralco-huincul/museo-municipal-carmen-funes.html',
+      }
+
+- id: proyecto-dino-los-barreales
+  name: { es: 'Proyecto Dino', en: 'Proyecto Dino' }
+  role: visit
+  kind: park
+  worth: 2
+  appeal: { culture: 3, nature: 2 }
+  pos: [-38.4516, -68.7247]
+  tags: [culture, desert]
+  plans:
+    - id: visita-guiada
+      what:
+        es: 'Hacer la visita guiada por las excavaciones y el taller donde se preparan los fósiles'
+        en: 'Take the guided visit through the digs and the workshop where fossils are prepared'
+      hours: 2
+      effort: 1
+      guide: true
+  good: [kids]
+  crowd: [3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3]
+  access: gravel
+  car: needed
+  about:
+    es: 'Un parque paleontológico al aire libre de unas 133 hectáreas junto al lago Los Barreales, a unos 90 km de Neuquén. Se visita con guía y se ven las excavaciones y el laboratorio.'
+    en: 'An open-air palaeontology park of about 133 hectares by Lake Los Barreales, some 90 km from Neuquén. It is visited with a guide and you see the digs and the lab.'
+  todo:
+    es: ['Ver dónde se excavan los fósiles', 'Conocer cómo se preparan y se estudian']
+    en: ['See where fossils are dug up', 'Learn how they are prepared and studied']
+  tip:
+    es: 'Se visita solo con reserva y en horarios fijos. Preguntá por el estado del camino cuando reserves.'
+    en: 'It is visited only by booking and at fixed times. Ask about the state of the road when you book.'
+  notes:
+    - {
+        es: 'Las visitas guiadas duran unas 2 horas y salen a las 10 y a las 15 en otoño e invierno, y a las 9 y a las 16 en primavera y verano, con reserva previa.',
+        en: 'Guided visits last about 2 hours and leave at 10:00 and 15:00 in autumn and winter, and at 09:00 and 16:00 in spring and summer, by prior booking.',
+        checked: '2026-12-25',
+        url: 'https://www.anbariloche.com.ar/noticias/2026/09/07/116411-neuquen-y-su-ruta-hacia-el-cretacico',
+      }
+  sources:
+    - {
+        title: 'Neuquén y su ruta hacia el Cretácico (ANBariloche, 2026)',
+        url: 'https://www.anbariloche.com.ar/noticias/2026/09/07/116411-neuquen-y-su-ruta-hacia-el-cretacico',
+      }
+
+- id: huellas-de-dinosaurios-el-chocon
+  name: { es: 'Huellas de dinosaurios de El Chocón', en: 'El Chocón dinosaur footprints' }
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { culture: 3, nature: 2 }
+  pos: [-39.2721, -68.8248]
+  tags: [culture, water, desert]
+  plans:
+    - id: pasarelas
+      what:
+        es: 'Caminar por las pasarelas de hierro entre las huellas de la costa del lago'
+        en: 'Walk the iron walkways among the footprints on the lake shore'
+      hours: 1
+      effort: 1
+  good: [kids]
+  crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Huellas de dinosaurios en la costa del lago Ramos Mexía, en el barrio Llequén, a unos 3 km de la villa. Dos sectores con pasarelas dejan ver cada pisada.'
+    en: 'Dinosaur footprints on the shore of Lake Ramos Mexía, in the Llequén neighbourhood, some 3 km from the village. Two areas with walkways let you see each print.'
+  todo:
+    es:
+      [
+        'Ver las fotos en el museo antes, para saber qué buscar',
+        'Mantenerte siempre sobre las pasarelas',
+      ]
+    en:
+      [
+        'See the photos at the museum first, to know what to look for',
+        'Stay on the walkways at all times',
+      ]
+  tip:
+    es: 'Según el nivel del lago, algunas huellas pueden estar tapadas por barro. Las barandas son bajas: ojo con los chicos.'
+    en: 'Depending on the lake level, some prints may be covered by mud. The railings are low: watch the children.'
+  sources:
+    - {
+        title: 'Siguiendo las huellas de los dinosaurios (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/elchocon/huellas-dinosaurios.html',
+      }
+
+- id: paseo-de-la-costa-neuquen
+  name: { es: 'Paseo de la Costa', en: 'Paseo de la Costa' }
+  role: visit
+  kind: park
+  worth: 1
+  appeal: { relax: 2 }
+  pos: [-38.9775, -68.0502]
+  tags: [city, water]
+  plans:
+    - id: paseo
+      what:
+        es: 'Caminar o andar en bici por la costanera del Limay, con bicisendas y zonas de descanso'
+        en: 'Walk or cycle the Limay riverfront, with bike lanes and rest areas'
+      hours: 2
+      effort: 1
+      best: afternoon
+  good: [kids, dogs, picnic]
+  crowd: [3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3]
+  access: paved
+  car: no
+  about:
+    es: 'La costanera de Neuquén sobre el río Limay, con bicisendas, iluminación y mobiliario urbano. Sirve de defensa contra las crecidas y es el paseo de los neuquinos.'
+    en: 'The Neuquén riverfront on the Limay, with bike lanes, lighting and street furniture. It doubles as flood defence and is where locals go for a walk.'
+  todo:
+    es: ['Caminar o pedalear por la bicisenda', 'Tomar unos mates frente al río']
+    en: ['Walk or cycle the bike lane', 'Have mate in front of the river']
+  tip:
+    es: 'Hay tramos con poca luz de noche: mejor ir de día.'
+    en: 'Some stretches are poorly lit at night: better go in daylight.'
+  sources:
+    - {
+        title: 'El Paseo de la Costa y los humedales (Diario Río Negro, 2024)',
+        url: 'https://www.rionegro.com.ar/sociedad/el-paseo-de-la-costa-y-los-humedales-en-la-costa-del-rio-neuquen-3609075/?amp=1',
+      }
+
+- id: museo-nacional-de-bellas-artes-neuquen
+  name: { es: 'Museo Nacional de Bellas Artes Neuquén', en: 'Neuquén National Fine Arts Museum' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-38.9566, -68.0534]
+  tags: [culture, city]
+  plans:
+    - id: museo
+      what:
+        es: 'Recorrer la colección europea y argentina y la muestra temporaria'
+        en: 'Tour the European and Argentine collection and the temporary exhibition'
+      hours: 2
+      effort: 1
+  good: [rain]
+  crowd: [3, 3, 2, 2, 2, 3, 3, 2, 2, 2, 2, 3]
+  access: paved
+  car: no
+  about:
+    es: 'La única sede del Bellas Artes fuera de Buenos Aires, en el centro de Neuquén. Tiene arte europeo del Renacimiento al siglo XIX y arte argentino, de Berni a Quinquela Martín.'
+    en: 'The only seat of the Fine Arts Museum outside Buenos Aires, in central Neuquén. It has European art from the Renaissance to the 19th century and Argentine art, from Berni to Quinquela Martín.'
+  todo:
+    es: ['Ver las obras europeas', 'Entrar a la muestra temporaria']
+    en: ['See the European works', 'Go into the temporary exhibition']
+  tip:
+    es: 'Confirmá los horarios y las visitas guiadas antes de ir: cambian.'
+    en: 'Confirm hours and guided tours before going: they change.'
+  sources:
+    - {
+        title: 'Museo Nacional de Bellas Artes (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/neuquen/museo-nacional-bellas-artes.html',
+      }
+
+- id: bodega-familia-schroeder
+  name: { es: 'Bodega Familia Schroeder', en: 'Familia Schroeder winery' }
+  role: visit
+  kind: winery
+  worth: 2
+  appeal: { wine: 3 }
+  pos: [-38.5793, -68.3123]
+  tags: [wine, culture]
+  plans:
+    - id: visita
+      what:
+        es: 'Recorrer los viñedos y la bodega, con degustación, y almorzar en el restaurante'
+        en: 'Tour the vineyards and cellar, with a tasting, and lunch at the restaurant'
+      hours: 2.5
+      effort: 1
+  crowd: [3, 3, 3, 2, 2, 2, 2, 2, 2, 3, 3, 3]
+  access: paved
+  car: needed
+  about:
+    es: 'Una bodega de San Patricio del Chañar, a unos 50 km de Neuquén. Se construyó donde aparecieron fósiles de dinosaurio, y de ahí sale su línea Saurus.'
+    en: 'A winery in San Patricio del Chañar, some 50 km from Neuquén. It was built where dinosaur fossils turned up, and its Saurus line takes the name from that.'
+  todo:
+    es: ['Caminar por los viñedos', 'Probar los vinos en una degustación guiada']
+    en: ['Walk the vineyards', 'Taste the wines in a guided tasting']
+  tip:
+    es: 'Pedí turno antes y confirmá los horarios.'
+    en: 'Book ahead and confirm the hours.'
+  sources:
+    - {
+        title: 'Familia Schroeder (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/neuquen/bodega-familia-schroeder.html',
+      }
+
+- id: isla-victoria
+  name: { es: 'Isla Victoria', en: 'Isla Victoria' }
+  role: visit
+  kind: park
+  worth: 3
+  appeal: { nature: 4, water: 2, relax: 2 }
+  pos: [-41.0523, -71.531]
+  tags: [water, forest]
+  plans:
+    - id: excursion
+      what:
+        es: 'Cruzar en catamarán desde Puerto Pañuelo, caminar por la isla y sumar el bosque de arrayanes en la excursión de día completo'
+        en: 'Cross by catamaran from Puerto Pañuelo, walk on the island and add the arrayán forest on the full-day excursion'
+      hours: 7
+      effort: 1
+      guide: true
+  good: [kids]
+  crowd: [5, 4, 3, 2, 1, 1, 3, 2, 2, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Una isla grande del Nahuel Huapi, a la que se llega en catamarán desde Puerto Pañuelo, frente al hotel Llao Llao. La excursión incluye una caminata guiada por la isla y la visita al bosque de arrayanes.'
+    en: 'A large island on Nahuel Huapi, reached by catamaran from Puerto Pañuelo, across from the Llao Llao hotel. The excursion includes a guided walk on the island and a visit to the arrayán forest.'
+  todo:
+    es:
+      [
+        'Hacer la caminata guiada, de poca dificultad',
+        'Bajar a la playa si el día de excursión lo permite',
+      ]
+    en:
+      [
+        'Take the guided walk, of low difficulty',
+        'Go down to the beach if your excursion day allows',
+      ]
+  tip:
+    es: 'Los horarios cambian según la época y el operador: reservá y confirmalos antes de ir.'
+    en: 'Times change with the season and the operator: book and confirm them before going.'
+  sources:
+    - {
+        title: 'Isla Victoria y Bosque de Arrayanes, clásicos de Bariloche (Cadena 3)',
+        url: 'https://www.cadena3.com/noticia/argentina/isla-victoria-y-bosque-de-arrayanes-clasicos-de-bariloche_284424',
       }
