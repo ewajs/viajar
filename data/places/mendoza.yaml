@@ -274,7 +274,8 @@
       what:
         es: 'Caminar por la orilla con el volcán Maipo de fondo, mejor temprano antes de que se levante el viento'
         en: 'Walk along the shore with Maipo volcano behind, best early before the wind picks up'
-      hours: 3
+      hours: 10
+      from: valle-de-uco
       effort: 1
       best: morning
       guide: true
@@ -1221,7 +1222,8 @@
       what:
         es: 'Mirar el valle desde el mirador, remar en la laguna o pescar con mosca en los ríos'
         en: 'Take in the valley from the viewpoint, paddle the lake or fly-fish the rivers'
-      hours: 4
+      hours: 8
+      from: las-lenas
       effort: 1
   appeal: { nature: 4, trek: 2, water: 3 }
   crowd: [2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
@@ -1279,7 +1281,8 @@
       what:
         es: 'Cruzar las Pampas Negras, subir al borde de un cráter y ver el Escorial de la Media Luna con un guía'
         en: 'Cross the Pampas Negras, walk up to a crater rim and see the Escorial de la Media Luna with a guide'
-      hours: 7
+      hours: 11
+      from: malargue
       effort: 2
       guide: true
   appeal: { nature: 5, sky: 3, wildlife: 3 }
