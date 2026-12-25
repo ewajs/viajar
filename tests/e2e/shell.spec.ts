@@ -6,8 +6,8 @@ test.use({ locale: 'es-AR' });
 /** Any uncaught error fails the test that caused it. */
 test.beforeEach(({ page }) => {
   page.on('pageerror', (error) => {
-    // WebKit's way of saying that leaving the page cut a map tile's download short.
-    if (/\.webp due to access control checks/.test(error.message)) return;
+    // WebKit's way of saying that leaving the page cut the map's loading short: a tile, or a worker.
+    if (/(\.webp|^Cannot load blob: .*) due to access control checks/.test(error.message)) return;
     throw error;
   });
 });
@@ -192,21 +192,23 @@ test('a trip by hand: a stop, then its days, with a search', async ({ page }) =>
   await page.getByLabel('Buscar dónde quedarte').fill('salta');
   await page.getByRole('button', { name: 'Sumar Salta', exact: true }).click();
   // Straight to what to do from there.
-  const days = page.locator('days-view .day');
+  const days = page.locator('day-strip').getByRole('tab');
+  const plan = page.locator('days-view .plan');
   // The day one arrives, and two whole ones.
   await expect(days).toHaveCount(3);
   await page.getByLabel('Buscar cualquier lugar').fill('purmamarca');
   await page.getByRole('button', { name: 'Sumar Purmamarca' }).click();
-  await expect(days.nth(1)).toContainText('Purmamarca');
+  await expect(plan).toContainText('Purmamarca');
   // What goes well with it, in the same day.
   await page.getByRole('button', { name: 'Sumar Tilcara' }).click();
-  await expect(days.nth(1)).toContainText('Tilcara');
-  // Too far, and it says so; the day after gets filled for us.
+  await expect(plan).toContainText('Tilcara');
+  // Too far, and it says so; the day after gets suggested.
   await page.getByLabel('Buscar cualquier lugar').fill('ushuaia');
   await expect(page.getByText('Más lejos de lo que elegiste')).toBeVisible();
-  await page.getByLabel('Buscar cualquier lugar').fill('');
-  await page.getByRole('button', { name: 'Llenar los días libres' }).click();
-  await expect(days.nth(2)).not.toContainText('Día libre');
+  await days.nth(2).click();
+  await expect(plan).toContainText('Día libre');
+  await page.getByRole('button', { name: 'Sugerime este día' }).click();
+  await expect(plan).not.toContainText('Día libre');
   await page.getByRole('button', { name: 'Listo' }).click();
   await openStop(page);
   await expect(page.locator('itinerary-view .days')).toContainText('Purmamarca y Tilcara');

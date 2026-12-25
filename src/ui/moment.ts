@@ -90,8 +90,13 @@ function momentOfScreen(where: Where): Moment {
   const stop = focus && 'stop' in focus ? plan.stops[focus.stop] : undefined;
   if (stop && focus && 'stop' in focus) {
     const ideas = tripIdeas(world, query, stop.id).map((i) => i.id);
-    const mine = stop.trips.flat();
-    const others = ideas.slice(0, AROUND);
+    // While a day is planned, its own places and the ones on the list; the other days fade.
+    const planned = screen.name === 'days' ? screen.day : null;
+    const mine =
+      planned === null
+        ? [...stop.trips.flat(), ...(stop.arrival ?? [])]
+        : ((planned < 0 ? stop.arrival : stop.trips[planned]) ?? []);
+    const others = (planned !== null && listed ? listed : ideas).slice(0, AROUND);
     return {
       scene: {
         ...sceneOf({
@@ -101,11 +106,14 @@ function momentOfScreen(where: Where): Moment {
           plan,
           others,
           lit: new Set([stop.id, ...mine, ...others]),
-          litLine: (id) => id.startsWith(`trip-${stop.id}-`),
+          litLine: (id) =>
+            planned === null
+              ? id.startsWith(`trip-${stop.id}-`)
+              : id === `trip-${stop.id}-${planned}`,
         }),
-        frame: [stop.id, ...mine, ...others.slice(0, FRAMED)].map(at),
+        frame: [stop.id, ...mine, ...others.slice(0, planned === null ? FRAMED : 4)].map(at),
       },
-      framing: `stop ${stop.id} ${mine.join()}`,
+      framing: `stop ${stop.id} ${planned ?? ''} ${mine.join()}`,
     };
   }
 

@@ -31,6 +31,7 @@ import { count, list, monthName, range } from './format.ts';
 import { icon } from './icons.ts';
 import { BASE } from './parts.ts';
 import { googleMapsLink } from './navigation.ts';
+import { addToDay } from './planning.ts';
 import { momentOf } from './moment.ts';
 import { FUEL_ID, type Scene } from './scene.ts';
 import type { SettingsDialog } from './settings-dialog.ts';
@@ -44,6 +45,7 @@ import './bottom-sheet.ts';
 import './budget-view.ts';
 import './itinerary-view.ts';
 import './link-dialog.ts';
+import './day-strip.ts';
 import './days-view.ts';
 import './near-view.ts';
 import './place-card.ts';
@@ -559,6 +561,8 @@ export class ViajarApp extends LitElement {
       go: (screen) => this.#go(screen),
       back: () => history.back(),
       showPlace: (id) => this.#show(id),
+      planning:
+        this.screen.name === 'days' ? { stop: this.screen.stop, day: this.screen.day } : null,
       focus: this.looking,
       look: (focus) => (this.looking = focus),
       propose: (query, edit) => void this.#propose(query, edit),
@@ -788,6 +792,10 @@ export class ViajarApp extends LitElement {
             .ctx=${ctx}
             .bottom=${this.#covered()}
             @open-place=${(e: CustomEvent<string>) => this.#show(e.detail)}
+            @add-place=${(e: CustomEvent<string>) => {
+              this.peek.hide();
+              addToDay(ctx, e.detail);
+            }}
           ></place-peek>
           <div class="zoom">
             ${[1, -1].map(
@@ -1029,7 +1037,7 @@ export class ViajarApp extends LitElement {
                 ${icon('back')}${t({ es: 'Volver', en: 'Back' })}
               </button>
               <place-card .ctx=${ctx} .place=${place}></place-card>`
-          : this.#tabs()
+          : this.#tabs(ctx)
       }
       <div class="under" ?hidden=${place !== null}>${this.#screen(ctx)}</div>
       ${place ? nothing : this.#foot(ctx)}`;
@@ -1100,7 +1108,12 @@ export class ViajarApp extends LitElement {
           @places-shown=${(e: CustomEvent<string[]>) => (this.listed = e.detail)}
         ></places-view>`;
       case 'days':
-        return html`<days-view .ctx=${ctx} .stop=${screen.stop} .day=${screen.day}></days-view>`;
+        return html`<days-view
+          .ctx=${ctx}
+          .stop=${screen.stop}
+          .day=${screen.day}
+          @places-shown=${(e: CustomEvent<string[]>) => (this.listed = e.detail)}
+        ></days-view>`;
       case 'near':
         return html`<near-view .ctx=${ctx} .at=${this.at}></near-view>`;
       case 'trip':
@@ -1138,8 +1151,15 @@ export class ViajarApp extends LitElement {
     setTimeout(() => URL.revokeObjectURL(link.href), 10_000);
   }
 
-  #tabs() {
+  #tabs(ctx: Context) {
     const { screen } = this;
+    if (screen.name === 'days')
+      return html`<day-strip
+        slot="head"
+        .ctx=${ctx}
+        .stop=${screen.stop}
+        .day=${screen.day}
+      ></day-strip>`;
     if (screen.name !== 'trip') return nothing;
     const tabs = [
       ['today', t({ es: 'Hoy', en: 'Today' })],

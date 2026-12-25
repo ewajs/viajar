@@ -93,6 +93,8 @@ export interface Context {
   go(screen: Screen): void;
   back(): void;
   showPlace(id: string | null): void;
+  /** The day that's being planned, on the days screen: a place seen anywhere can go into it. */
+  readonly planning: { readonly stop: number; readonly day: number } | null;
   /** What's open in the trip, and opening something else (`null` closes it). */
   readonly focus: Focus | null;
   look(focus: Focus | null): void;

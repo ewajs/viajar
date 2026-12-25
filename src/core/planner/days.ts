@@ -3,7 +3,7 @@
  * them. A day is the list of places it visits, in order, there and back; an empty one is free.
  */
 import { addDays, weekdayOf } from '../dates.ts';
-import type { Place } from '../places.ts';
+import { kindOf, type Place } from '../places.ts';
 import type { Route } from '../providers.ts';
 import type { DayTrip, Stop, TripQuery } from '../trip.ts';
 import {
@@ -117,17 +117,36 @@ export function whyNot(
 export interface TripIdea extends Outing {
   readonly id: string;
   readonly fit: Fit;
-  readonly bonus: number;
+  /** Whether it's worth going, the way there aside: what one gets, and our own say of it. */
+  readonly pull: number;
+  /** What puts them in order: the pull less the way there. */
+  readonly rank: number;
   /** 3: only for who's used to it. */
   readonly effort: 1 | 2 | 3;
 }
 
-/** Hours at the wheel against fit: an hour is worth a twentieth of a perfect place. */
-const worth = (idea: { fit: Fit; bonus: number }, driveHours: number) =>
-  idea.fit.score + idea.bonus - driveHours * 0.05;
-/** What our own say of how worth it a place is adds to its fit, up or down. */
-const BONUS = 0.12;
-const bonusOf = (place: Place): number => ((place.worth ?? 2) - 2) * BONUS;
+/** What our own say of how worth it a place is adds, up or down. */
+const BONUS = 0.18;
+/**
+ * A town one could also sleep in isn't what one goes out for the day to see: it goes after the
+ * sights, unless there's little else.
+ */
+const TOWN = 0.15;
+/** Two rivers in a day are one too many, when there's something else. */
+const SAME = 0.2;
+/** What an hour of road there takes from a place, and each one past the first, which tires more. */
+const HOUR = 0.3;
+const FAR_HOUR = 0.5;
+
+const pullOf = (place: Place, fit: Fit): number =>
+  fit.score + ((place.worth ?? 2) - 2) * BONUS - (place.role === 'stay' ? TOWN : 0);
+
+/** @param hours The way there; or what a detour adds, going to somewhere else. */
+const rankOf = (place: Place, pull: number, hours: number): number => {
+  const far = Math.max(0, hours - 1) * FAR_HOUR;
+  // One goes far for what one would regret missing.
+  return pull - hours * HOUR - (place.worth === 3 ? far / 2 : far);
+};
 
 /** Day trips from a base, best first. */
 export function tripIdeas(
@@ -142,15 +161,18 @@ export function tripIdeas(
     if (place.id === query.origin || whyNot(world, query, base, place.id)) continue;
     const outing = outingOf(world, query, base, [place.id])!;
     const { effort } = visitOf(world, query, place.id, base);
+    const fit = fitOf(place, query);
+    const pull = pullOf(place, fit);
     ideas.push({
       id: place.id,
-      fit: fitOf(place, query),
-      bonus: bonusOf(place),
+      fit,
+      pull,
+      rank: rankOf(place, pull, outing.driveHours / 2),
       effort,
       ...outing,
     });
   }
-  return ideas.sort((x, y) => worth(y, y.driveHours) - worth(x, x.driveHours));
+  return ideas.sort((x, y) => y.rank - x.rank);
 }
 
 function permutations<T>(list: readonly T[]): T[][] {
@@ -193,15 +215,19 @@ export function joinIdeas(
   if (!day.length || day.length >= MOST_PLACES || day.some(whole)) return [];
   const now = outingOf(world, query, base, day);
   if (!now) return [];
+  const kinds = new Set(day.map((id) => kindOf(placeOf(world, id))));
   return tripIdeas(world, query, base, new Set([...used, ...day]))
     .filter((idea) => !whole(idea.id))
     .flatMap((idea) => {
       const ids = shortestDay(world, query, base, [...day, idea.id]);
       const outing = outingOf(world, query, base, ids);
       if (!outing || !holds(outing, query)) return [];
-      return [{ ...idea, ...outing, extraHours: Math.max(0, outing.driveHours - now.driveHours) }];
+      const extraHours = Math.max(0, outing.driveHours - now.driveHours);
+      const place = placeOf(world, idea.id);
+      const rank = rankOf(place, idea.pull, extraHours) - (kinds.has(kindOf(place)) ? SAME : 0);
+      return [{ ...idea, ...outing, extraHours, rank }];
     })
-    .sort((x, y) => worth(y, y.extraHours * 3) - worth(x, x.extraHours * 3));
+    .sort((x, y) => y.rank - x.rank);
 }
 
 /** How much fits in the day one arrives: something light, close by. */
@@ -269,32 +295,35 @@ export function squeezeDays(stop: Stop): Stop {
 /**
  * Fills free days with the best there is around, joining places that are near each other.
  * Days that have something are left alone.
- * @param most How many days out there may be in all.
- * @param only The places to choose from; any, when it's not said.
  */
 export function fillDays(
   world: World,
   query: TripQuery,
   stop: Stop,
   firstFullDay: string,
-  used: ReadonlySet<string>,
-  loved: ReadonlySet<string> = new Set(),
-  most = fullDays(stop),
-  only?: ReadonlySet<string>,
+  options: {
+    /** Places that are taken already. */
+    readonly used: ReadonlySet<string>;
+    readonly loved?: ReadonlySet<string>;
+    /** How many days out there may be in all. */
+    readonly most?: number;
+    /** The places to choose from; any, when it's not said. */
+    readonly only?: ReadonlySet<string>;
+    /** Only this day, going on from what it has. */
+    readonly day?: number;
+  },
 ): Stop {
+  const { used, loved = new Set(), most = fullDays(stop), only, day: chosen } = options;
   const taken = new Set(used);
   const count = fullDays(stop);
   const days = Array.from({ length: count }, (_, i): DayTrip => stop.trips[i] ?? []);
   const best = <T extends TripIdea>(ideas: readonly T[]) =>
     ideas.find((i) => loved.has(i.id)) ??
     // Nobody is sent up a hard climb without having said they like to walk.
-    ideas.find(
-      (i) =>
-        i.fit.score + i.bonus >= WORTH_GOING && (i.effort < 3 || (query.interests.trek ?? 0) >= 2),
-    );
+    ideas.find((i) => i.pull >= WORTH_GOING && (i.effort < 3 || (query.interests.trek ?? 0) >= 2));
   let out = days.filter((day) => day.length).length;
   days.forEach((now, i) => {
-    if (now.length || out >= most) return;
+    if (chosen === undefined ? now.length || out >= most : i !== chosen) return;
     const date = addDays(firstFullDay, i);
     const open = <T extends TripIdea>(ideas: readonly T[]) =>
       ideas.filter((x) => (!only || only.has(x.id)) && opens(world, [x.id], date));
@@ -304,10 +333,13 @@ export function fillDays(
         other?.length && (outingOf(world, query, stop.id, other)?.totalHours ?? 0) > BIG_DAY,
     );
     const cap = big && query.pace !== 'full' ? EASY_DAY : Infinity;
-    const ideas = open(tripIdeas(world, query, stop.id, taken));
-    const first = best(ideas.filter((x) => x.totalHours <= cap)) ?? best(ideas);
-    if (!first) return;
-    let day: DayTrip = [first.id];
+    let day = now;
+    if (!day.length) {
+      const ideas = open(tripIdeas(world, query, stop.id, taken));
+      const first = best(ideas.filter((x) => x.totalHours <= cap)) ?? best(ideas);
+      if (!first) return;
+      day = [first.id];
+    }
     while (day.length < FILL_PLACES[query.pace]) {
       const next = best(
         open(joinIdeas(world, query, stop.id, day, taken)).filter(

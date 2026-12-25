@@ -1,32 +1,36 @@
 import { css, html, nothing } from 'lit';
 import { customElement, property, state } from 'lit/decorators.js';
+import { weekdayOf } from '../core/dates.ts';
+import { suggestDay } from '../core/planner/arrange.ts';
 import {
   arrivalIdeas,
   fillDays,
-  fullDays,
   joinIdeas,
   tripIdeas,
   whyNot,
+  type JoinIdea,
   type NotOffered,
   type TripIdea,
 } from '../core/planner/days.ts';
-import { addArrival, addTrip, setNights } from '../core/planner/edit.ts';
-import { daysOf, type Day } from '../core/planner/read.ts';
-import { ownOf, scheduleOf } from '../core/planner/schedule.ts';
-import { weekdayOf } from '../core/dates.ts';
-import { fitOf, hoursBetween, usedIn, visitOf } from '../core/planner/world.ts';
-import type { Bilingual } from '../core/places.ts';
+import { ANY, filterIdeas, isFiltering, type IdeaFilter } from '../core/planner/filter.ts';
+import type { Day } from '../core/planner/read.ts';
+import { scheduleOf } from '../core/planner/schedule.ts';
+import { hoursBetween, usedIn, visitOf } from '../core/planner/world.ts';
+import { kindOf, type Bilingual } from '../core/places.ts';
 import type { Stop } from '../core/trip.ts';
 import { t } from '../i18n/i18n.ts';
 import { placeIn, shared, ViajarElement } from './base.ts';
-import { dayNumber, hours, list, nights, rounded, weekday } from './format.ts';
-import { icon } from './icons.ts';
-import { thumb, unmissable, why } from './parts.ts';
-import { matches } from './search.ts';
 import './day-timeline.ts';
+import { hours, list, rounded } from './format.ts';
+import './idea-filters.ts';
+import { icon } from './icons.ts';
+import { thumb, unmissable } from './parts.ts';
+import { addToDay, dayName, planningDay } from './planning.ts';
+import { matches } from './search.ts';
+import { BEST_TEXT, KIND_TEXT } from './texts.ts';
 
 /** Shown at first, and more each time it's asked. */
-const PAGE = 6;
+const PAGE = 8;
 
 const NOT_OFFERED: Record<NotOffered, Bilingual> = {
   days: { es: 'Lleva varios días', en: 'Takes several days' },
@@ -41,6 +45,7 @@ const NOT_OFFERED: Record<NotOffered, Bilingual> = {
 
 interface Row {
   readonly id: string;
+  /** How far, and how long there. */
   readonly cost: string;
   readonly problem?: string;
   readonly used?: boolean;
@@ -48,82 +53,44 @@ interface Row {
 }
 
 /**
- * @component The days at one stop: what each is for, and what there is around to fill them. A day
- * is chosen above and places are added to it below; a day that has one offers what goes with it.
+ * @component Planning one day at a stop: what it has, in hours, and what there is around to put in
+ * it, the nearest and best first. The days to choose from are in `day-strip`, always in sight.
  * Searching finds any place, and says why it isn't offered.
  *
- * Properties: `stop`, which of the plan's stops; `day`, which day to start on, 0 being the first
- * whole one and -1 the afternoon one arrives.
+ * Properties: `stop`, which of the plan's stops; `day`, which of its days, 0 being the first whole
+ * one and -1 the one one arrives.
+ * Fires `places-shown` (detail: the ids offered) for the map to follow.
  */
 @customElement('days-view')
 export class DaysView extends ViajarElement {
   @property({ type: Number }) stop = 0;
   @property({ type: Number }) day = 0;
-  @state() private chosen = 0;
   @state() private text = '';
+  @state() private filter: IdeaFilter = ANY;
   @state() private shown = PAGE;
+  /** What's been suggested for the day already, so that asking again brings something else. */
+  #seen: string[] = [];
+  #told: string | null = null;
 
   static override styles = [
     shared,
     css`
       :host {
-        padding: 0 16px 28px;
+        padding: 4px 16px 28px;
       }
-      .nights {
-        display: flex;
-        align-items: center;
-        gap: 2px;
+      .plan {
+        padding: 12px 14px;
       }
-      .nights .icon-button {
-        border: 0;
-        background: none;
+      .plan h2 {
+        margin: 0;
       }
-      .nights b {
-        min-width: 5.2em;
-        text-align: center;
-      }
-      .day {
-        display: flex;
+      .plan .row {
         align-items: flex-start;
-        gap: 12px;
-        min-height: 60px;
-        margin-top: 8px;
-        border: 1px solid var(--color-line);
-        border-radius: var(--radius);
-        padding: 4px 6px 4px 12px;
-        background: var(--color-surface);
       }
-      .day.on {
-        border-color: var(--color-accent-strong);
-        box-shadow: inset 0 0 0 1px var(--color-accent-strong);
-      }
-      .date {
+      .plan .button {
         flex: none;
-        padding-top: 10px;
-        width: 36px;
-        color: var(--color-muted);
-        font-size: 0.75rem;
-        line-height: 1.15;
-        text-align: center;
-      }
-      .date b {
-        display: block;
-        color: var(--color-text);
-        font: 700 1.1rem var(--font-display);
-      }
-      .what {
-        flex: 1;
-        min-width: 0;
-        min-height: 48px;
-        border: 0;
-        padding: 4px 0;
-        background: none;
-        text-align: left;
-      }
-      .day .icon-button,
-      li .icon-button {
-        border: 0;
-        background: none;
+        min-height: 40px;
+        padding: 0 14px;
       }
       .search {
         position: relative;
@@ -146,99 +113,79 @@ export class DaysView extends ViajarElement {
         color: var(--color-muted);
       }
       h2 {
-        margin-top: 20px;
-        font-size: 1.05rem;
+        margin-top: 22px;
+        font-size: 1.1rem;
+      }
+      h3 {
+        margin: 20px 0 0;
+        color: var(--color-muted);
+        font: 600 0.78rem var(--font-ui);
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
       }
       li {
-        display: flex;
+        display: grid;
+        grid-template-columns: 64px 1fr auto;
         align-items: center;
         gap: 12px;
         border-bottom: 1px solid var(--color-line);
-        padding: 8px 0;
+        padding: 10px 0;
+      }
+      .what {
+        min-width: 0;
+        border: 0;
+        padding: 0;
+        background: none;
+        line-height: 1.35;
+        text-align: left;
+      }
+      .cost {
+        color: var(--color-accent-strong);
+        font-size: 0.85rem;
+        font-weight: 600;
+      }
+      .add {
+        border-color: var(--color-accent-strong);
+        color: var(--color-accent-strong);
       }
       .fill {
-        margin-top: 10px;
+        margin-top: 14px;
       }
     `,
   ];
 
   override willUpdate(changed: Map<string, unknown>) {
-    if (changed.has('day') || changed.has('stop')) this.chosen = this.day;
+    if (!changed.has('day') && !changed.has('stop')) return;
+    this.text = '';
+    this.shown = PAGE;
+    this.#seen = [];
+    // The root forgot what was listed when the day changed.
+    this.#told = null;
+  }
+
+  #tell(ids: readonly string[]) {
+    if (this.#told === ids.join()) return;
+    this.#told = ids.join();
+    queueMicrotask(() =>
+      this.dispatchEvent(new CustomEvent<readonly string[]>('places-shown', { detail: ids })),
+    );
   }
 
   override render() {
     const { ctx } = this;
-    const trip = ctx.trip;
-    const stop = trip?.plan.stops[this.stop];
-    if (!trip || !stop) return nothing;
-    const { plan, query } = trip;
-    const place = placeIn(ctx, stop.id);
-    const count = fullDays(stop);
-    const mine = daysOf(query, plan).filter((d) => d.stop === this.stop);
-    const [first, ...whole] = mine;
-    const dates = whole.map((d) => d.date);
-    const chosen = count ? Math.min(this.chosen, count - 1) : -1;
-    const free = Array.from({ length: count }, (_, i) => i).some((i) => !stop.trips[i]?.length);
-    const nightsTo = (n: number) =>
-      ctx.edit(setNights(plan, this.stop, n), `${t(place.name)}: ${nights(n)}`);
-    return html`
-      <div class="nights">
-        <span class="grow muted">${t({ es: 'Me quedo', en: 'Staying' })}</span>
-        <button
-          class="icon-button"
-          ?disabled=${stop.nights <= 1}
-          aria-label=${t({ es: 'Una noche menos', en: 'One night less' })}
-          @click=${() => nightsTo(stop.nights - 1)}
-        >
-          ${icon('minus')}
-        </button>
-        <b>${nights(stop.nights)}</b>
-        <button
-          class="icon-button"
-          aria-label=${t({ es: 'Una noche más', en: 'One night more' })}
-          @click=${() => nightsTo(stop.nights + 1)}
-        >
-          ${icon('plus')}
-        </button>
-      </div>
-      ${mine.map((d, i) => this.#day(d, i - 1, i - 1 === chosen))}
-      ${
-        count && free
-          ? html`<button
-              class="button wide fill"
-              @click=${() => {
-                const filled = fillDays(
-                  ctx.world,
-                  query,
-                  stop,
-                  dates[0]!,
-                  usedIn(plan),
-                  new Set(trip.loved),
-                );
-                ctx.edit(
-                  { ...plan, stops: plan.stops.with(this.stop, filled) },
-                  t({ es: 'Días completados', en: 'Days filled' }),
-                );
-              }}
-            >
-              ${icon('spark', 18)}${t({ es: 'Llenar los días libres', en: 'Fill the free days' })}
-            </button>`
-          : nothing
-      }
-      ${this.#ideas(stop, chosen, dates[chosen] ?? first!.date)}
-    `;
+    const stop = ctx.trip?.plan.stops[this.stop];
+    const day = planningDay(ctx);
+    if (!stop || !day) return nothing;
+    return html`${this.#plan(stop, day)} ${this.#ideas(stop, day)}`;
   }
 
-  /** A day: told in hours when it's the one being arranged, in a line when it isn't. */
-  #day(day: Day, index: number, on: boolean) {
+  // ---- The day
+
+  #plan(stop: Stop, day: Day) {
     const { ctx } = this;
-    const { plan, query } = ctx.trip!;
-    const { date } = day;
+    const { plan, query, loved, maybe } = ctx.trip!;
     const { slots, start, end, arrival } = scheduleOf(ctx.world, query, plan, day, ctx.habits);
-    const what = [
-      ...(day.trip ?? []).map((id) => t(placeIn(ctx, id).name)),
-      ...ownOf(plan, day).map((o) => o.text),
-    ];
+    const ids = day.trip ?? [];
     const when =
       arrival !== null
         ? t({ es: `Llegan a las ${rounded(arrival)}`, en: `You arrive at ${rounded(arrival)}` })
@@ -247,57 +194,121 @@ export class DaysView extends ViajarElement {
               es: `De ${rounded(start)} a ${rounded(end)}`,
               en: `From ${rounded(start)} to ${rounded(end)}`,
             })
-          : '';
-    const choose = () => {
-      this.chosen = index;
-      this.text = '';
-      this.shown = PAGE;
+          : t({ es: 'Día libre', en: 'A free day' });
+    const suggest = () => {
+      const wishes = { yes: loved, maybe };
+      const ask = (seen: readonly string[]) =>
+        suggestDay(ctx.world, query, plan, this.stop, this.day, day.date, wishes, seen);
+      // Once everything has been suggested, it starts over.
+      let next = ask(this.#seen);
+      if (!next && this.#seen.length) {
+        this.#seen = [];
+        next = ask([]);
+      }
+      if (!next)
+        return ctx.toast(
+          t({
+            es: 'No tenemos otra idea para este día. Buscá abajo, o cambiá los filtros.',
+            en: 'We have no other idea for this day. Look below, or change the filters.',
+          }),
+        );
+      const stays = next.stops[this.stop]!;
+      const got = (this.day < 0 ? stays.arrival : stays.trips[this.day]) ?? [];
+      this.#seen = [...this.#seen, ...got];
+      ctx.edit(next, list(got.map((id) => t(placeIn(ctx, id).name))));
     };
-    return html`<div class="day ${on ? 'on' : ''}">
-      <span class="date">${weekday(date)}<b>${dayNumber(date)}</b></span>
-      <div class="grow">
-        <button class="what" aria-pressed=${on} @click=${choose}>
-          ${
-            what.length
-              ? html`<b>${list(what)}</b><br /><span class="small muted">${when}</span>`
-              : html`<span class="muted"
-                  >${
-                    when ||
-                    (on
-                      ? t({
-                          es: 'Libre: elegí abajo qué hacer',
-                          en: 'Free: choose below what to do',
-                        })
-                      : t({ es: 'Día libre', en: 'Free day' }))
-                  }</span
-                >`
+    const free = stop.nights - 1 - stop.trips.filter((d) => d.length).length;
+    return html`<section class="card plan">
+      <div class="row">
+        <div class="grow">
+          <h2>${dayName(day)}</h2>
+          <p class="small muted">${when}</p>
+        </div>
+        <button class="button" @click=${suggest}>
+          ${icon('spark', 18)}${
+            ids.length
+              ? t({ es: 'Otra idea', en: 'Another idea' })
+              : t({ es: 'Sugerime este día', en: 'Suggest this day' })
           }
         </button>
-        ${on ? html`<day-timeline .ctx=${ctx} .day=${day}></day-timeline>` : nothing}
       </div>
-    </div>`;
+      <day-timeline .ctx=${ctx} .day=${day}></day-timeline>
+      ${
+        free > 1
+          ? html`<button
+              class="button quiet"
+              style="margin-left:-10px"
+              @click=${() =>
+                ctx.edit(
+                  {
+                    ...plan,
+                    stops: plan.stops.with(
+                      this.stop,
+                      fillDays(ctx.world, query, stop, this.#firstFull(day), {
+                        used: usedIn(plan),
+                        loved: new Set([...loved, ...maybe]),
+                      }),
+                    ),
+                  },
+                  t({ es: 'Días completados', en: 'Days filled' }),
+                )}
+            >
+              ${t({ es: `Llenar los ${free} días libres`, en: `Fill the ${free} free days` })}
+            </button>`
+          : nothing
+      }
+    </section>`;
+  }
+
+  /** The date of the stop's first whole day. */
+  #firstFull(day: Day): string {
+    const first = new Date(`${day.date}T00:00:00Z`);
+    first.setUTCDate(first.getUTCDate() - day.index + 1);
+    return first.toISOString().slice(0, 10);
   }
 
   // ---- What there is around
 
-  #ideas(stop: Stop, index: number, date: string) {
+  #ideas(stop: Stop, day: Day) {
     const { ctx } = this;
-    const day = (index < 0 ? stop.arrival : stop.trips[index]) ?? [];
-    const rows = this.text.trim()
-      ? this.#found(stop)
-      : index < 0
-        ? this.#afterArriving(stop, day, date)
-        : this.#offered(stop, day, date);
-    const names = list(day.map((id) => t(placeIn(ctx, id).name)));
+    const { plan, query, loved, maybe } = ctx.trip!;
+    const { world } = ctx;
+    const ids = day.trip ?? [];
+    const used = usedIn(plan);
+    const all: readonly (TripIdea | JoinIdea)[] = ids.length
+      ? day.index === 0
+        ? []
+        : joinIdeas(world, query, stop.id, ids, used)
+      : day.index === 0
+        ? arrivalIdeas(world, query, stop.id, used)
+        : tripIdeas(world, query, stop.id, used);
+    const searching = this.text.trim() !== '';
+    const found = filterIdeas(world, query, stop.id, all, this.filter);
+    const wish = (id: string) => loved.includes(id) || maybe.includes(id);
+    const town = (id: string) => placeIn(ctx, id).role === 'stay';
+    const groups: [string, readonly TripIdea[]][] = [
+      [t({ es: 'Lo que marcaron', en: 'What you marked' }), found.filter((i) => wish(i.id))],
+      [
+        t({ es: 'Para hacer', en: 'To do' }),
+        found.filter((i) => !wish(i.id) && !town(i.id)).slice(0, this.shown),
+      ],
+      [
+        t({ es: 'Pueblos para pasear', en: 'Towns to stroll' }),
+        found.filter((i) => !wish(i.id) && town(i.id)).slice(0, Math.ceil(this.shown / 2)),
+      ],
+    ];
+    const results = searching ? this.#found(stop) : [];
+    this.#tell(searching ? results.slice(0, PAGE).map((r) => r.id) : found.map((i) => i.id));
+    const shown = groups.reduce((sum, [, ideas]) => sum + ideas.length, 0);
+    const names = list(ids.map((id) => t(placeIn(ctx, id).name)));
     return html`
       <h2>
         ${
-          day.length && !this.text.trim()
-            ? t({ es: `Para sumar al día de ${names}`, en: `To add to the day in ${names}` })
-            : t({
-                es: `Para el ${weekday(date)} ${dayNumber(date)}`,
-                en: `For ${weekday(date)} ${dayNumber(date)}`,
-              })
+          ids.length
+            ? t({ es: `Va bien con ${names}`, en: `Goes well with ${names}` })
+            : day.index === 0
+              ? t({ es: 'Para lo que queda del día', en: 'For what’s left of the day' })
+              : t({ es: `Para el ${dayName(day)}`, en: `For ${dayName(day)}` })
         }
       </h2>
       <div class="search">
@@ -307,96 +318,92 @@ export class DaysView extends ViajarElement {
           placeholder=${t({ es: 'Buscar cualquier lugar', en: 'Search for any place' })}
           aria-label=${t({ es: 'Buscar cualquier lugar', en: 'Search for any place' })}
           .value=${this.text}
-          @input=${(e: Event) => {
-            this.text = (e.target as HTMLInputElement).value;
-            this.shown = PAGE;
-          }}
+          @input=${(e: Event) => (this.text = (e.target as HTMLInputElement).value)}
         />
       </div>
       ${
-        rows.length
-          ? html`<ul>
-              ${rows.slice(0, this.shown).map((row) => this.#row(row, index))}
-            </ul>`
-          : html`<p class="muted" style="padding:14px 0">
+        searching
+          ? results.length
+            ? html`<ul>
+                ${results.slice(0, PAGE * 2).map((row) => this.#row(row))}
+              </ul>`
+            : this.#nothing(t({ es: 'No tenemos ese lugar.', en: 'We don’t have that place.' }))
+          : html`<idea-filters
+                .value=${this.filter}
+                .kinds=${[...new Set(all.map((i) => kindOf(placeIn(ctx, i.id))))]}
+                @filter=${(e: CustomEvent<IdeaFilter>) => {
+                  this.filter = e.detail;
+                  this.shown = PAGE;
+                }}
+              ></idea-filters>
+              ${groups.map(([title, ideas]) =>
+                ideas.length
+                  ? html`<h3>${title}</h3>
+                      <ul>
+                        ${ideas.map((i) => this.#row(this.#offer(stop, day, i)))}
+                      </ul>`
+                  : nothing,
+              )}
+              ${shown ? nothing : this.#nothing(this.#why(ids.length > 0, day))}
               ${
-                this.text.trim()
-                  ? t({ es: 'No tenemos ese lugar.', en: 'We don’t have that place.' })
-                  : day.length
-                    ? t({
-                        es: 'Nada más entra cómodo en este día. Buscá un lugar si querés sumarlo igual.',
-                        en: 'Nothing else fits well in this day. Search for a place to add it anyway.',
-                      })
-                    : t({
-                        es: `No hay más lugares a ${hours(ctx.query.tripHours)} o menos. Buscá uno, o cambiá esa distancia en el pedido.`,
-                        en: `No more places within ${hours(ctx.query.tripHours)}. Search for one, or change that distance in the request.`,
-                      })
-              }
-            </p>`
-      }
-      ${
-        rows.length > this.shown
-          ? html`<button class="button wide fill" @click=${() => (this.shown += PAGE * 2)}>
-              ${t({ es: `Ver más (${rows.length - this.shown})`, en: `Show more (${rows.length - this.shown})` })}
-            </button>`
-          : nothing
+                found.length > shown
+                  ? html`<button class="button wide fill" @click=${() => (this.shown += PAGE * 2)}>
+                      ${t({ es: `Ver más (${found.length - shown})`, en: `Show more (${found.length - shown})` })}
+                    </button>`
+                  : nothing
+              }`
       }
     `;
   }
 
-  /** What fits: whole days out for a free day, or what goes with what the day has. */
-  #offered(stop: Stop, day: readonly string[], date: string): Row[] {
-    const { ctx } = this;
-    const { plan, query } = ctx.trip!;
-    const used = usedIn(plan);
-    if (day.length)
-      return joinIdeas(ctx.world, query, stop.id, day, used).map((i) => ({
-        id: i.id,
-        cost:
-          i.extraHours < 0.1
-            ? t({ es: 'queda de paso', en: 'it’s on the way' })
-            : t({
-                es: `${hours(i.extraHours)} más de manejo`,
-                en: `${hours(i.extraHours)} more driving`,
-              }),
-        ...this.#shut(i.id, date),
-      }));
-    return tripIdeas(ctx.world, query, stop.id, used).map((i) => ({
-      id: i.id,
-      cost: this.#cost(stop.id, i),
-      ...this.#shut(i.id, date),
-    }));
-  }
+  #nothing = (text: string) => html`<p class="muted" style="padding:14px 0">${text}</p>`;
 
-  #shut(id: string, date: string): Partial<Row> {
-    const { openDays } = placeIn(this.ctx, id);
-    return openDays && !openDays.includes(weekdayOf(date))
-      ? { problem: t({ es: 'No abre ese día', en: 'Closed that day' }) }
-      : {};
-  }
-
-  /** What's near and light enough for what's left of the day one arrives. */
-  #afterArriving(stop: Stop, day: readonly string[], date: string): Row[] {
-    const { ctx } = this;
-    const { plan, query } = ctx.trip!;
-    if (day.length) return [];
-    return arrivalIdeas(ctx.world, query, stop.id, usedIn(plan)).map((i) => ({
-      id: i.id,
-      cost: this.#cost(stop.id, i),
-      ...this.#shut(i.id, date),
-    }));
-  }
-
-  /** How long it takes to get there and to do it. */
-  #cost(base: string, { id, driveHours }: TripIdea): string {
-    const { ctx } = this;
-    const there = visitOf(ctx.world, ctx.trip!.query, id, base).hours;
-    if (driveHours < 0.05)
-      return t({ es: `${hours(there)}, sale de acá`, en: `${hours(there)}, from here` });
+  #why(busy: boolean, day: Day): string {
+    if (isFiltering(this.filter))
+      return t({
+        es: 'Nada con esos filtros. Sacá alguno.',
+        en: 'Nothing with those filters. Drop one.',
+      });
+    if (busy)
+      return t({
+        es: 'Nada más entra cómodo en este día. Buscá un lugar si querés sumarlo igual.',
+        en: 'Nothing else fits well in this day. Search for a place to add it anyway.',
+      });
+    if (day.index === 0)
+      return t({
+        es: 'No hay nada liviano tan cerca. Es una buena tarde para no hacer nada.',
+        en: 'There’s nothing light that near. A good afternoon to do nothing.',
+      });
+    const far = hours(this.ctx.query.tripHours);
     return t({
-      es: `${hours(driveHours / 2)} de ida, ${hours(there)} ahí`,
-      en: `${hours(driveHours / 2)} each way, ${hours(there)} there`,
+      es: `No hay más lugares a ${far} o menos. Buscá uno, o cambiá esa distancia en el pedido.`,
+      en: `No more places within ${far}. Search for one, or change that distance in the request.`,
     });
+  }
+
+  #offer(stop: Stop, day: Day, idea: TripIdea | JoinIdea): Row {
+    const { ctx } = this;
+    const { hours: there } = visitOf(ctx.world, ctx.trip!.query, idea.id, stop.id);
+    const { openDays } = placeIn(ctx, idea.id);
+    const far =
+      'extraHours' in idea
+        ? idea.extraHours < 0.1
+          ? t({ es: 'Queda de paso', en: 'On the way' })
+          : t({
+              es: `Suma ${hours(idea.extraHours)} de ruta`,
+              en: `${hours(idea.extraHours)} more road`,
+            })
+        : idea.driveHours < 0.05
+          ? t({ es: 'Sale de acá', en: 'From here' })
+          : t({ es: `A ${hours(idea.driveHours / 2)}`, en: `${hours(idea.driveHours / 2)} away` });
+    return {
+      id: idea.id,
+      cost: `${far} · ${t({ es: `${hours(there)} ahí`, en: `${hours(there)} there` })}`,
+      ...(openDays &&
+        !openDays.includes(weekdayOf(day.date)) && {
+          problem: t({ es: 'No abre ese día', en: 'Closed that day' }),
+        }),
+    };
   }
 
   /** Any place by name, closest first, with why it isn't offered. */
@@ -415,9 +422,7 @@ export class DaysView extends ViajarElement {
         const reason = whyNot(ctx.world, query, stop.id, p.id);
         return {
           id: p.id,
-          cost: Number.isFinite(far)
-            ? t({ es: `${hours(far)} de ida`, en: `${hours(far)} each way` })
-            : '',
+          cost: Number.isFinite(far) ? t({ es: `A ${hours(far)}`, en: `${hours(far)} away` }) : '',
           used: used.has(p.id),
           blocked: reason === 'no-road',
           ...(reason && { problem: t(NOT_OFFERED[reason]) }),
@@ -425,33 +430,34 @@ export class DaysView extends ViajarElement {
       });
   }
 
-  #row({ id, cost, problem, used, blocked }: Row, index: number) {
+  #row({ id, cost, problem, used, blocked }: Row) {
     const { ctx } = this;
-    const { plan, query } = ctx.trip!;
-    const name = t(placeIn(ctx, id).name);
+    const place = placeIn(ctx, id);
+    const name = t(place.name);
+    const { activity, effort } = visitOf(ctx.world, ctx.trip!.query, id, this.#base());
+    const what = activity ? t(activity.what) : t(KIND_TEXT[kindOf(place)]);
     return html`<li data-place=${id}>
       ${thumb(ctx, id)}
       <button class="what" @click=${() => ctx.showPlace(id)}>
-        <b>${name}</b> ${placeIn(ctx, id).worth === 3 ? unmissable() : nothing}<br />
-        <span class="small muted"
-          >${[cost, why(fitOf(placeIn(ctx, id), query))].filter(Boolean).join(' · ')}</span
-        >
+        <b>${name}</b> ${place.worth === 3 ? unmissable() : nothing}<br />
+        <span class="cost">${cost}</span
+        ><span class="small muted"
+          >${effort === 3 ? t({ es: ' · exigente', en: ' · hard' }) : ''}${
+            activity?.best ? ` · ${t(BEST_TEXT[activity.best])}` : ''
+          }</span
+        ><br />
+        <span class="small muted">${what}</span>
         ${problem ? html`<br /><span class="badge warn">${problem}</span>` : nothing}
       </button>
       ${
         used
           ? html`<span class="badge">${t({ es: 'En tu viaje', en: 'In your trip' })}</span>`
           : html`<button
-              class="icon-button"
+              class="icon-button add"
               ?disabled=${blocked}
               aria-label=${t({ es: `Sumar ${name}`, en: `Add ${name}` })}
               @click=${() => {
-                ctx.edit(
-                  index < 0
-                    ? addArrival(ctx.world, query, plan, this.stop, id)
-                    : addTrip(ctx.world, query, plan, this.stop, id, index),
-                  t({ es: `Sumaste ${name}`, en: `Added ${name}` }),
-                );
+                addToDay(ctx, id);
                 this.text = '';
                 this.shown = PAGE;
               }}
@@ -461,6 +467,8 @@ export class DaysView extends ViajarElement {
       }
     </li>`;
   }
+
+  #base = () => this.ctx.trip!.plan.stops[this.stop]!.id;
 }
 
 declare global {

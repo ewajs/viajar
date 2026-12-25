@@ -4,15 +4,16 @@ import { arrangeDays, nearestStop, pending } from '../core/planner/arrange.ts';
 import { tripIdeas, type TripIdea } from '../core/planner/days.ts';
 import { daysOf } from '../core/planner/read.ts';
 import { visitOf } from '../core/planner/world.ts';
-import { kindOf, type Kind } from '../core/places.ts';
+import { ANY, filterIdeas, isFiltering, type IdeaFilter } from '../core/planner/filter.ts';
+import { kindOf } from '../core/places.ts';
 import type { Trip } from '../core/trip.ts';
 import { t } from '../i18n/i18n.ts';
 import { placeIn, shared, ViajarElement } from './base.ts';
 import { count, dayNumber, hours, list, nights, weekday } from './format.ts';
+import './idea-filters.ts';
 import { icon } from './icons.ts';
 import { thumb, unmissable } from './parts.ts';
 import './places-view.ts';
-import { KIND_TEXT } from './texts.ts';
 
 /** How many things to do each stop shows at first. */
 const PAGE = 6;
@@ -26,7 +27,7 @@ const PAGE = 6;
 @customElement('wishes-view')
 export class WishesView extends ViajarElement {
   @state() private all = false;
-  @state() private kind: Kind | null = null;
+  @state() private filter: IdeaFilter = ANY;
   /** How many each stop shows, by its place in the plan. */
   @state() private shown: Readonly<Record<number, number>> = {};
   #told = '';
@@ -45,14 +46,6 @@ export class WishesView extends ViajarElement {
       }
       h3 span {
         margin-left: 4px;
-      }
-      .scroll {
-        display: flex;
-        gap: 8px;
-        margin: 12px -16px 0;
-        padding: 0 16px 2px;
-        overflow-x: auto;
-        scrollbar-width: none;
       }
       .arrange {
         margin-top: 14px;
@@ -146,7 +139,7 @@ export class WishesView extends ViajarElement {
     ];
     const lists = stops.map((s) => ({
       ...s,
-      ideas: s.ideas.filter((i) => !this.kind || kindOf(placeIn(ctx, i.id)) === this.kind),
+      ideas: filterIdeas(ctx.world, query, s.stop.id, s.ideas, this.filter),
     }));
     this.#tell(lists.flatMap((s) => s.ideas.map((i) => i.id)));
     const here = new Set(stops.flatMap((s) => s.ideas.map((i) => i.id)));
@@ -188,18 +181,11 @@ export class WishesView extends ViajarElement {
             </p>`
           : nothing
       }
-      <div class="scroll">
-        ${kinds.map((kind) => {
-          const { icon: name, ...text } = KIND_TEXT[kind];
-          return html`<button
-            class="chip"
-            aria-pressed=${this.kind === kind}
-            @click=${() => (this.kind = this.kind === kind ? null : kind)}
-          >
-            ${icon(name, 17)}${t(text)}
-          </button>`;
-        })}
-      </div>
+      <idea-filters
+        .value=${this.filter}
+        .kinds=${kinds}
+        @filter=${(e: CustomEvent<IdeaFilter>) => (this.filter = e.detail)}
+      ></idea-filters>
       ${lists.map(({ stop, index, ideas }) => {
         const many = this.shown[index] ?? PAGE;
         return html`<h3>
@@ -213,7 +199,7 @@ export class WishesView extends ViajarElement {
                 </ul>`
               : html`<p class="small muted">
                   ${
-                    this.kind
+                    isFiltering(this.filter)
                       ? t({ es: 'Nada de eso por acá.', en: 'None of that around here.' })
                       : t({
                           es: 'Todavía no tenemos cosas para hacer cerca.',

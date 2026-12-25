@@ -15,6 +15,7 @@ import { count, day, hours, km, monthName, nights } from './format.ts';
 import { icon } from './icons.ts';
 import { wazeTo } from './navigation.ts';
 import './note-form.ts';
+import { addToDay, canAdd, dayName, planningDay } from './planning.ts';
 import { SKY_ICON } from './weather-bits.ts';
 import { BASE, draftBadge, facts, linked, unmissable, why } from './parts.ts';
 import { ACCESS_TEXT, CAR_TEXT, CROWD_TEXT, GOOD_TEXT, KIND_TEXT } from './texts.ts';
@@ -691,6 +692,22 @@ export class PlaceCard extends ViajarElement {
           ${icon('close', 18)}${t({ es: 'Sacar del viaje', en: 'Remove from the trip' })}
         </button>
         ${heart}
+      </div>`;
+
+    // While a day is being planned, that's the question.
+    const planned = planningDay(ctx);
+    if (planned && canAdd(ctx, place.id))
+      return html`<div class="actions">
+        <button
+          class="button primary"
+          @click=${() => {
+            addToDay(ctx, place.id);
+            ctx.back();
+          }}
+        >
+          ${icon('plus')}${t({ es: `Sumar al ${dayName(planned)}`, en: `Add to ${dayName(planned)}` })}
+        </button>
+        <div class="chips">${heart}</div>
       </div>`;
 
     // From the closest bases, on a free day or along with what goes well with it.

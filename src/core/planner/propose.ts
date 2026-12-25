@@ -37,7 +37,7 @@ const LOVED_TRIP = 250;
  * What a day trip counts for the place it's from, of its own worth. Little: a province whose rivers
  * and walks are all in the catalogue would win over one we know less about (`npm run data:balance`).
  */
-const AROUND = 0.18;
+const AROUND = 0.12;
 /** What each night short of two per base costs: enough to give up a favourite that doesn't fit. */
 const NIGHT_SHORT = 100;
 
@@ -241,7 +241,7 @@ function pickCandidates(world: World, query: TripQuery, loved: ReadonlySet<strin
     const trips = lovedFirst(tripIdeas(world, query, place.id), loved).slice(0, 6);
     const around = trips
       .slice(0, 3)
-      .reduce((sum, t) => sum + (loved.has(t.id) ? LOVED_TRIP : 0) + t.fit.score * 7, 0);
+      .reduce((sum, t) => sum + (loved.has(t.id) ? LOVED_TRIP : 0) + t.fit.score * 4, 0);
     const worth = fitOf(place, query).score ** 2 * 160 + (loved.has(place.id) ? LOVED_BASE : 0);
     found.push({ id: place.id, worth, trips, rank: worth + around - way.hours * 2.5 });
   }
@@ -266,7 +266,11 @@ export function fillTrips(
     date = addDays(date, stop.nights);
     if (stop.overnight) return stop;
     const days = fullDays(stop);
-    const filled = fillDays(world, query, stop, first, used, loved, days - Math.floor(days / free));
+    const filled = fillDays(world, query, stop, first, {
+      used,
+      loved,
+      most: days - Math.floor(days / free),
+    });
     filled.trips.flat().forEach((id) => used.add(id));
     return seatDays(world, filled, first);
   });
@@ -288,9 +292,7 @@ function fillArrivals(world: World, query: TripQuery, plan: Plan): Plan {
     const { arrival } = scheduleOf(world, query, plan, day, NEW_HABITS);
     if (arrival! > EARLY) return stop;
     const idea = arrivalIdeas(world, query, stop.id, used).find(
-      (x) =>
-        x.fit.score >= 0.3 &&
-        (placeOf(world, x.id).openDays?.includes(weekdayOf(day.date)) ?? true),
+      (x) => placeOf(world, x.id).openDays?.includes(weekdayOf(day.date)) ?? true,
     );
     if (!idea) return stop;
     used.add(idea.id);

@@ -59,13 +59,9 @@ describe('what there is to do at a place', () => {
   it('sends up a hard climb only who likes to walk', () => {
     const stop = { id: 'west', nights: 2, trips: [], via: [] };
     const filled = (trek: 1 | 3) =>
-      fillDays(
-        world,
-        { ...QUERY, interests: { nature: 3, trek } },
-        stop,
-        '2026-01-06',
-        new Set(),
-      ).trips.flat();
+      fillDays(world, { ...QUERY, interests: { nature: 3, trek } }, stop, '2026-01-06', {
+        used: new Set(),
+      }).trips.flat();
     expect(filled(1)).toEqual([]);
     expect(filled(3)).toEqual(['summit']);
   });
