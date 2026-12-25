@@ -1,4 +1,6 @@
 /** The traveller's car and habits: the same for every trip, so they're settings, not answers. */
+import { BRANDS } from './stations.ts';
+
 export interface CarModel {
   readonly id: string;
   readonly brand: string;
@@ -31,6 +33,8 @@ export interface Car {
   readonly range: number;
   /** What's left in the tank when one wants to have filled up already, in km. */
   readonly reserve: number;
+  /** The brands one fills up at; none is any of them. */
+  readonly brands: readonly string[];
 }
 
 /**
@@ -56,6 +60,7 @@ export const NEW_CAR: Car = {
   fuel: 'liquid',
   range: 750,
   reserve: 80,
+  brands: [],
 };
 /** What a usual set of cylinders gives. */
 export const CNG_RANGE = 200;
@@ -67,12 +72,13 @@ const within = (x: unknown, min: number, max: number, otherwise: number): number
 
 export function readCar(raw: unknown): Car {
   if (typeof raw !== 'object' || raw === null) return NEW_CAR;
-  const { model, fuel, range, reserve } = raw as Raw;
+  const { model, fuel, range, reserve, brands } = raw as Raw;
   return {
     model: typeof model === 'string' ? model.slice(0, 80) : null,
     fuel: fuel === 'cng' ? 'cng' : 'liquid',
     range: within(range, 80, 1500, NEW_CAR.range),
     reserve: within(reserve, 0, 300, NEW_CAR.reserve),
+    brands: BRANDS.filter((b) => Array.isArray(brands) && brands.includes(b)),
   };
 }
 export function readHabits(raw: unknown): Habits {

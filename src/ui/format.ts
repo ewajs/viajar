@@ -51,3 +51,6 @@ export const nights = (n: number): string =>
 /** "a, b y c" */
 export const list = (items: readonly string[]): string =>
   new Intl.ListFormat(locale(), { type: 'conjunction' }).format(items);
+/** "a, b o c" */
+export const or = (items: readonly string[]): string =>
+  new Intl.ListFormat(locale(), { type: 'disjunction' }).format(items);

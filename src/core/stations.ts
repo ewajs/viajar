@@ -20,8 +20,19 @@ export interface Station {
   readonly cng: boolean;
 }
 
-export const readStations = ({ brands, points }: StationsFile): Station[] =>
-  Array.from({ length: Math.floor(points.length / 3) }, (_, i) => {
+/** The brands one can choose to fill up at: the ones with stations all over a part of the country. */
+export const BRANDS = ['YPF', 'Shell', 'Axion', 'Puma', 'Gulf', 'Dapsa', 'Refinor'] as const;
+
+/** As mapped by many hands: "PUMA ENERGY", "Axion Energy" and "dapsa" are the ones we know. */
+const known = (brand: string): string => {
+  const plain = brand.toLowerCase();
+  return BRANDS.find((b) => plain.split(' ')[0] === b.toLowerCase()) ?? brand;
+};
+
+export const readStations = ({ brands, points }: StationsFile): Station[] => {
+  const names = brands.map(known);
+  return Array.from({ length: Math.floor(points.length / 3) }, (_, i) => {
     const [lat, lng, kind] = [points[i * 3]!, points[i * 3 + 1]!, points[i * 3 + 2]!];
-    return { pos: [lat / 1e4, lng / 1e4], brand: brands[kind >> 1] ?? '', cng: kind % 2 === 1 };
+    return { pos: [lat / 1e4, lng / 1e4], brand: names[kind >> 1] ?? '', cng: kind % 2 === 1 };
   });
+};

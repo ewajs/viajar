@@ -56,3 +56,21 @@ test('a place on the map says what it is before opening', async ({ page, isMobil
   await expect(page.locator('place-card')).toContainText(name);
   await expect(peek).toHaveCount(0);
 });
+
+test('fills up at the brands one chooses', async ({ page }) => {
+  await newTrip(page);
+  await page.getByRole('button', { name: 'Cambiar', exact: true }).click();
+  await page.getByRole('tab', { name: 'Manejo' }).click();
+  await page.getByLabel('Autonomía con el tanque lleno').fill('400');
+  const brand = page.locator('car-form').getByRole('button', { name: 'Shell' });
+  await brand.click();
+  await expect(brand).toHaveAttribute('aria-pressed', 'true');
+  await page.getByRole('button', { name: 'Guardar', exact: true }).click();
+  // Each fill-up is a Shell, or the note says there's none within reach.
+  const fills = page.locator('itinerary-view .facts', { hasText: 'cargar' });
+  await expect(fills.first()).toBeVisible();
+  await fills.first().click();
+  await expect(page.locator('itinerary-view .road')).toContainText(
+    /Cargá en\s+Shell|No llegás a otra Shell/,
+  );
+});

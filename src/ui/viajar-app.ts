@@ -1207,14 +1207,23 @@ export class ViajarApp extends LitElement {
     this.dispatchEvent(new CustomEvent<MapState>('map-state', { detail: this.#mapState() }));
   }
 
-  #cng: readonly Station[] | null = null;
+  #shown: { of: readonly unknown[]; list: readonly Station[] } | null = null;
 
-  /** The stations that sell what the car takes; the same list each time, for the map. */
+  /** The stations one would use; the same list each time, for the map. */
   #visibleStations(): readonly Station[] {
     const { car, layers } = this.state.settings;
     if (!layers.stations || !this.stations) return NO_STATIONS;
-    if (car.fuel === 'liquid') return this.stations;
-    return (this.#cng ??= this.stations.filter((s) => s.cng));
+    const of = [this.stations, car.fuel, car.brands];
+    if (!this.#shown || of.some((x, i) => x !== this.#shown!.of[i]))
+      this.#shown = {
+        of,
+        list: this.stations.filter(
+          (s) =>
+            (car.fuel === 'liquid' || s.cng) &&
+            (!car.brands.length || car.brands.includes(s.brand)),
+        ),
+      };
+    return this.#shown.list;
   }
 
   /** Every place to fill up on the open trip, in order. */

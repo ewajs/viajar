@@ -24,6 +24,8 @@ export interface FuelStop {
   readonly station: Station;
   /** A town we know close to it. */
   readonly near: string | null;
+  /** Not one of the traveller's brands: none of theirs is within reach. */
+  readonly other?: boolean;
 }
 export interface FuelGap {
   readonly fromKm: number;
@@ -96,6 +98,7 @@ export function fuelPlan(
     return best;
   };
   const usable = stations.filter((s) => car.fuel === 'liquid' || s.cng);
+  const mine = car.brands.length ? usable.filter((s) => car.brands.includes(s.brand)) : usable;
 
   // One long road, each drive starting where the one before ended.
   let start = 0;
@@ -107,21 +110,29 @@ export function fuelPlan(
       .flatMap((id, i) => (id === nodes[i] ? [] : world.table.line(nodes[i]!, id, query.gravel)));
     const from = start;
     start += km;
-    return { date, from, km, marks: km ? stationsOn(line, km, usable) : [] };
+    const on = (list: readonly Station[]) => (km ? stationsOn(line, km, list) : []);
+    const marks = on(usable);
+    return { date, from, km, marks, chosen: mine === usable ? marks : on(mine) };
   });
-  const marks = drives.flatMap((d) => d.marks.map((m) => ({ ...m, at: d.from + m.km })));
+  const all = (which: 'marks' | 'chosen') =>
+    drives.flatMap((d) => d[which].map((m) => ({ ...m, at: d.from + m.km })));
+  const marks = all('marks');
+  const chosen = all('chosen');
   const end = start;
 
   const full = Math.max(20, car.range - car.reserve);
-  const fills = new Set<number>();
+  const fills: { at: number; station: Station; other: boolean }[] = [];
   const short: { at: number; km: number }[] = [];
   let at = 0;
   while (at + full < end) {
     const reach = at + full;
-    const next = marks.findLastIndex((m) => m.at <= reach && m.at > at + 1);
-    if (next >= 0) {
-      fills.add(next);
-      at = marks[next]!.at;
+    const last = (list: typeof marks) => list.findLast((m) => m.at <= reach && m.at > at + 1);
+    // One's own brands first; any other rather than running dry.
+    const own = last(chosen);
+    const next = own ?? last(marks);
+    if (next) {
+      fills.push({ at: next.at, station: next.station, other: !own });
+      at = next.at;
       continue;
     }
     // Nothing within reach: say so, and carry on from the next one there is.
@@ -133,7 +144,7 @@ export function fuelPlan(
 
   return new Map(
     drives.map((d): [string, DriveFuel] => {
-      const mine = <T extends { at: number }>(list: readonly T[]) =>
+      const inside = <T extends { at: number }>(list: readonly T[]) =>
         list.filter((x) => x.at >= d.from && x.at < d.from + d.km);
       const near = (at: number) => {
         const mark = marks.findLast((m) => m.at <= at + 0.5);
@@ -150,15 +161,16 @@ export function fuelPlan(
         const from = edges[i]!;
         return to - from >= LONG_GAP_KM ? [{ at: from, km: to - from }] : [];
       });
-      const cant = mine(short);
+      const cant = inside(short);
       return [
         d.date,
         {
-          stops: marks.flatMap((m, i) =>
-            fills.has(i) && m.at >= d.from && m.at < d.from + d.km
-              ? [{ km: m.at - d.from, station: m.station, near: nearTo(m.station.pos) }]
-              : [],
-          ),
+          stops: inside(fills).map(({ at, station, other }) => ({
+            km: at - d.from,
+            station,
+            near: nearTo(station.pos),
+            ...(other && { other }),
+          })),
           short: cant.map(gapAt),
           gaps: long.filter((x) => !cant.some((s) => Math.abs(s.at - x.at) < 1)).map(gapAt),
         },
