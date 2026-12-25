@@ -277,6 +277,17 @@ const applyUpdate = registerSW({
   },
 });
 
+// ---- A new day, or signal again: the app may have been open since yesterday
+
+/** The day here, whatever the time zone. */
+const todayHere = () =>
+  new Date(Date.now() - new Date().getTimezoneOffset() * 60_000).toISOString().slice(0, 10);
+const refresh = () => {
+  if (app.isConnected && document.visibilityState === 'visible') app.refresh(todayHere());
+};
+addEventListener('visibilitychange', refresh);
+addEventListener('online', refresh);
+
 // ---- Start
 
 async function start() {
@@ -296,10 +307,7 @@ async function start() {
   app.weather = createOpenMeteo(climate);
   app.credits = [roads.credit, app.weather.credit];
   app.version = __APP_VERSION__;
-  // The day here, whatever the time zone.
-  app.today = new Date(Date.now() - new Date().getTimezoneOffset() * 60_000)
-    .toISOString()
-    .slice(0, 10);
+  app.today = todayHere();
   app.saveOffline = saveOffline;
   // Trips saved with places that are gone since.
   const known = (id: string) => app.world.places.has(id);

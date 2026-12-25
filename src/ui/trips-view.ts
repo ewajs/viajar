@@ -188,7 +188,13 @@ export class TripsView extends ViajarElement {
         class="open"
         @click=${() => {
           ctx.dispatch({ type: 'open-trip', id: trip.id });
-          ctx.go({ name: 'trip', tab: 'plan' });
+          ctx.go({
+            name: 'trip',
+            tab:
+              trip.plan.stops.length && trip.query.start <= ctx.today && ctx.today <= trip.query.end
+                ? 'today'
+                : 'plan',
+          });
         }}
       >
         ${main ? thumb(ctx, main.id) : html`<div class="thumb">${icon('route', 24)}</div>`}

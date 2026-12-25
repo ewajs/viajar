@@ -8,11 +8,12 @@ import { NEW_BUDGET } from '../core/notebook.ts';
 import { tripIdeas } from '../core/planner/days.ts';
 import { fuelPlan, type DriveFuel, type FuelStop } from '../core/planner/refuel.ts';
 import type { Station } from '../core/stations.ts';
+import { placesToWatch } from '../core/weather-advice.ts';
 import { planName, proposePlans, type Proposal } from '../core/planner/propose.ts';
 import { daysOf } from '../core/planner/read.ts';
 import type { World } from '../core/planner/world.ts';
 import { APPEALS, PROVINCES, REGIONS, type Region } from '../core/places.ts';
-import type { Credit, MapPadding, WeatherProvider } from '../core/providers.ts';
+import type { Credit, Forecast, MapPadding, WeatherProvider } from '../core/providers.ts';
 import type { SharedTrip } from '../core/share.ts';
 import { currentTrip, type Action, type State } from '../core/state.ts';
 import type { Plan, Trip, TripQuery } from '../core/trip.ts';
@@ -44,6 +45,7 @@ import './setup-view.ts';
 import './share-dialog.ts';
 import './shared-dialog.ts';
 import './station-dialog.ts';
+import './today-view.ts';
 import './trips-view.ts';
 
 /** How long a notice stays, in ms; longer when it can be undone. */
@@ -111,6 +113,9 @@ export class ViajarApp extends LitElement {
   /** What the places tab's filters let through; `null` is everything. */
   @state() private listed: readonly string[] | null = null;
   #toastTimer = 0;
+  /** The coming days at the open trip's places, as they arrive. */
+  @state() private forecasts: ReadonlyMap<string, Forecast> = new Map();
+  #watched = '';
   /** Where the list was, and how tall the sheet, before a place opened over them. */
   #before = { scrolled: 0, size: 'half' as SheetSize };
   /** What was drawn last, to notice when it's something else. */
@@ -342,7 +347,9 @@ export class ViajarApp extends LitElement {
     super.connectedCallback();
     onLanguageChange(() => this.requestUpdate());
     addEventListener('popstate', this.#popped);
-    if (currentTrip(this.state)) this.screen = { name: 'trip', tab: 'plan' };
+    const trip = currentTrip(this.state);
+    // On the road, what one opens it for is today.
+    if (trip) this.screen = { name: 'trip', tab: this.#underway(trip) ? 'today' : 'plan' };
     history.replaceState(this.#entry(), '');
   }
 
@@ -350,6 +357,9 @@ export class ViajarApp extends LitElement {
     super.disconnectedCallback();
     removeEventListener('popstate', this.#popped);
   }
+
+  #underway = ({ query, plan }: Trip): boolean =>
+    plan.stops.length > 0 && query.start <= this.today && this.today <= query.end;
 
   /** Offers to keep a trip that came in a link. */
   async offer(trip: SharedTrip) {
@@ -440,6 +450,8 @@ export class ViajarApp extends LitElement {
       query: trip?.query ?? this.#newQuery(),
       loved: trip?.loved ?? this.state.wishlist,
       today: this.today,
+      forecast: (place, date) => this.forecasts.get(place)?.days.find((d) => d.date === date),
+      forecastAsked: (place) => this.forecasts.get(place)?.asked,
       car: this.state.settings.car,
       cars: this.cars,
       habits: this.state.settings.habits,
@@ -480,6 +492,34 @@ export class ViajarApp extends LitElement {
   /** One of the stations on the map was tapped. */
   station(station: Station) {
     void this.stationDialog.open(station);
+  }
+
+  /** Asks for the weather where the trip goes, once it's close enough to be known. */
+  async #watchWeather() {
+    const trip = currentTrip(this.state);
+    if (!trip) return;
+    const ids = placesToWatch(trip.query, trip.plan, this.today);
+    const key = `${this.today} ${ids.join()}`;
+    if (key === this.#watched) return;
+    this.#watched = key;
+    // A few at a time: it's a free service, and a phone's signal.
+    const queue = ids.values();
+    const worker = async () => {
+      for (const id of queue) {
+        const forecast = await this.weather
+          .forecast(this.world.places.get(id)!.pos)
+          .catch(() => null);
+        if (forecast) this.forecasts = new Map(this.forecasts).set(id, forecast);
+      }
+    };
+    await Promise.all([worker(), worker(), worker()]);
+  }
+
+  /** Back on screen, or with signal again: the weather may have changed. */
+  refresh(today: string) {
+    this.today = today;
+    this.#watched = '';
+    this.requestUpdate();
   }
 
   #share(trip: Trip, all: boolean) {
@@ -928,6 +968,7 @@ export class ViajarApp extends LitElement {
     const { screen } = this;
     if (screen.name !== 'trip') return nothing;
     const tabs = [
+      ['today', t({ es: 'Hoy', en: 'Today' })],
       ['plan', t({ es: 'Itinerario', en: 'Itinerary' })],
       ['places', t({ es: 'Lugares', en: 'Places' })],
       ['costs', t({ es: 'Gastos', en: 'Costs' })],
@@ -968,18 +1009,21 @@ export class ViajarApp extends LitElement {
                 window.open(googleMapsLink(this.world, query, trip.plan), '_blank', 'noopener')}
               @calendar=${() => this.#calendar(trip)}
             ></itinerary-view>`
-        : tab === 'costs'
-          ? html`<budget-view .ctx=${ctx}></budget-view>`
-          : html`<places-view
-              .ctx=${ctx}
-              @places-shown=${(e: CustomEvent<string[]>) => (this.listed = e.detail)}
-            ></places-view>`
+        : tab === 'today'
+          ? html`<today-view .ctx=${ctx}></today-view>`
+          : tab === 'costs'
+            ? html`<budget-view .ctx=${ctx}></budget-view>`
+            : html`<places-view
+                .ctx=${ctx}
+                @places-shown=${(e: CustomEvent<string[]>) => (this.listed = e.detail)}
+              ></places-view>`
     }`;
   }
 
   // ---- The map
 
   override updated() {
+    void this.#watchWeather();
     const { screen, place } = this;
     const drawn = `${screen.name} ${screen.name === 'trip' ? screen.tab : ''} ${place ?? ''}`;
     if (this.#drawn && drawn !== this.#drawn) this.sheet?.appear();

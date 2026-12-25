@@ -47,6 +47,7 @@ import { thumb, why } from './parts.ts';
 import { matches } from './search.ts';
 import { fuelBadge, fuelNotes, fuelStyles } from './fuel-notes.ts';
 import { googleMapsLeg, wazeTo } from './navigation.ts';
+import { skyBit, weatherStyles } from './weather-bits.ts';
 import './reorder-list.ts';
 
 interface Idea {
@@ -74,6 +75,7 @@ export class ItineraryView extends ViajarElement {
   static override styles = [
     shared,
     fuelStyles,
+    weatherStyles,
     css`
       :host {
         padding: 12px 16px 32px;
@@ -427,14 +429,6 @@ export class ItineraryView extends ViajarElement {
         margin-top: 2px;
         color: var(--color-accent-strong);
       }
-      .today {
-        margin-bottom: 16px;
-        border-color: var(--color-sun);
-        padding: 14px;
-      }
-      .today .ideas {
-        margin-bottom: 0;
-      }
       .empty {
         padding: 8px 0;
       }
@@ -480,7 +474,7 @@ export class ItineraryView extends ViajarElement {
     const origin = t(placeIn(ctx, query.origin).name);
     let position = 0;
     return html`
-      ${this.#today(legs, days)} ${this.#stats(trip)} ${this.#issues(trip)}
+      ${this.#stats(trip)} ${this.#issues(trip)}
       ${
         this.reordering
           ? this.#reorder(trip)
@@ -724,7 +718,7 @@ export class ItineraryView extends ViajarElement {
                 >`
               : nothing
           }
-          ${fuelBadge(ctx, fuel)}
+          ${fuelBadge(ctx, fuel)} ${skyBit(ctx.forecast(leg.to, date))}
           <span class="turn">${icon('open', 18)}</span>
         </button>
         ${leg.via.map(
@@ -820,40 +814,6 @@ export class ItineraryView extends ViajarElement {
         >
       </li>
     </ul>`;
-  }
-
-  /** During the trip: today, first thing. */
-  #today(legs: readonly Leg[], days: readonly Day[]) {
-    const { ctx } = this;
-    const today = days.find((d) => d.date === ctx.today);
-    if (!today) return nothing;
-    const name = (id: string) => t(placeIn(ctx, id).name);
-    const leg = today.leg === undefined ? undefined : legs[today.leg]!;
-    return html`<section class="card today">
-      <p class="small muted">${t({ es: 'Hoy', en: 'Today' })}, ${day(today.date)}</p>
-      <h2>
-        ${
-          leg
-            ? `${name(leg.from)} → ${name(leg.to)}`
-            : today.trip
-              ? list(today.trip.map(name))
-              : t({
-                  es: `Día libre en ${name(today.sleep!)}`,
-                  en: `Free day in ${name(today.sleep!)}`,
-                })
-        }
-      </h2>
-      ${
-        leg
-          ? html`<p><b>${hours(leg.hours)}</b> <span class="muted">· ${km(leg.km)}</span></p>
-              ${this.#road(leg, today.date, roadDay(ctx.world, leg, today.date, ctx.habits))}`
-          : today.trip
-            ? html`<button class="text-button" @click=${() => ctx.showPlace(today.trip![0]!)}>
-                ${t({ es: 'Ver el lugar', en: 'See the place' })}
-              </button>`
-            : nothing
-      }
-    </section>`;
   }
 
   #overnight(trip: Trip, stop: Stop, index: number) {
@@ -1061,7 +1021,8 @@ export class ItineraryView extends ViajarElement {
                         : ''
                   }</span
                 >
-                ${fuelBadge(ctx, fuel)}</span
+                ${fuelBadge(ctx, fuel)}
+                ${skyBit(d.trip?.[0] ? ctx.forecast(d.trip[0], d.date) : undefined)}</span
               >`
             : html`<span class="grow muted">${t({ es: 'Día libre', en: 'Free day' })}</span
                 ><span class="small link"

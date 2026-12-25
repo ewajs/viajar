@@ -102,8 +102,8 @@ export function fuelNotes(
         ${icon('info', 18)}<span
           >${from(gap)}
           ${t({
-            es: `hay ${km(gap.km)} sin ${ctx.car.fuel === 'cng' ? 'GNC' : 'estaciones'}. Te alcanza, cargando donde te decimos.`,
-            en: `there are ${km(gap.km)} without ${ctx.car.fuel === 'cng' ? 'CNG' : 'stations'}. You’ll make it, filling up where we say.`,
+            es: `hay ${km(gap.km)} sin ${ctx.car.fuel === 'cng' ? 'GNC' : 'estaciones'}. ${fuel.stops.length ? 'Te alcanza, cargando donde te decimos.' : 'Te alcanza con lo que llevás en el tanque.'}`,
+            en: `there are ${km(gap.km)} without ${ctx.car.fuel === 'cng' ? 'CNG' : 'stations'}. ${fuel.stops.length ? 'You’ll make it, filling up where we say.' : 'What’s in the tank is enough.'}`,
           })}</span
         >
       </li>`,
