@@ -7,6 +7,7 @@ import { placeIn, shared, ViajarElement } from './base.ts';
 import { hours } from './format.ts';
 import { icon } from './icons.ts';
 import { thumb } from './parts.ts';
+import { canAdd, dayName, planningDay } from './planning.ts';
 import { KIND_TEXT } from './texts.ts';
 
 /** How wide the card is, and how far from the marker, in px. */
@@ -18,7 +19,8 @@ const GAP = 26;
  * at the bottom of the map after a tap, where another tap opens it.
  *
  * Methods: `show(place, at)`, with the marker's position to be beside it; `hide()`.
- * Property: `bottom`, what covers the map from below, in px. Fires `open-place` (detail: the id).
+ * Property: `bottom`, what covers the map from below, in px. Fires `open-place` and, while a day is
+ * being planned, `add-place` (detail: the id).
  */
 @customElement('place-peek')
 export class PlacePeek extends ViajarElement {
@@ -51,6 +53,21 @@ export class PlacePeek extends ViajarElement {
         left: 0;
         width: min(420px, calc(100% - 24px));
         margin: 0 auto;
+        pointer-events: auto;
+      }
+      .adds {
+        padding-right: 72px;
+      }
+      .plus {
+        right: max(24px, calc(50% - 198px));
+        justify-content: center;
+        width: 48px;
+        height: 48px;
+        border: 0;
+        border-radius: 50%;
+        padding: 0;
+        background: var(--color-accent);
+        color: var(--color-on-accent);
         pointer-events: auto;
       }
       .thumb {
@@ -94,16 +111,19 @@ export class PlacePeek extends ViajarElement {
     const place = placeIn(ctx, shown.place);
     const kind = KIND_TEXT[kindOf(place)];
     const { at } = shown;
+    // The mouse has the list beside it; a finger adds from here.
+    const adds = !at && canAdd(ctx, shown.place) && planningDay(ctx) !== undefined;
     // On the side where it fits, and never past the edges.
     const right = at && at.x + GAP + WIDTH < this.clientWidth;
     const left = at && (right ? at.x + GAP : Math.max(8, at.x - GAP - WIDTH));
     const top = at && Math.min(Math.max(8, at.y - 46), this.clientHeight - 110);
-    return html`<button
-      class="card ${at ? '' : 'tapped'}"
+    const fire = (name: string) =>
+      this.dispatchEvent(new CustomEvent<string>(name, { detail: shown.place }));
+    const card = html`<button
+      class="card ${at ? '' : 'tapped'} ${adds ? 'adds' : ''}"
       style=${at ? `left:${left}px;top:${top}px` : `bottom:${this.bottom + 12}px`}
       tabindex=${at ? -1 : 0}
-      @click=${() =>
-        this.dispatchEvent(new CustomEvent<string>('open-place', { detail: shown.place }))}
+      @click=${() => fire('open-place')}
     >
       ${thumb(ctx, shown.place)}
       <span class="grow">
@@ -113,8 +133,18 @@ export class PlacePeek extends ViajarElement {
           >${place.plans?.[0] ? t(place.plans[0].what) : place.about ? t(place.about) : ''}</span
         >
       </span>
-      ${at ? nothing : icon('next')}
+      ${at || adds ? nothing : icon('next')}
     </button>`;
+    if (!adds) return card;
+    const day = dayName(planningDay(ctx)!);
+    return html`${card}<button
+        class="plus"
+        style="bottom:${this.bottom + 34}px"
+        aria-label=${t({ es: `Sumar ${t(place.name)} al ${day}`, en: `Add ${t(place.name)} to ${day}` })}
+        @click=${() => fire('add-place')}
+      >
+        ${icon('plus')}
+      </button>`;
   }
 
   /** How far it is from the open stop, or the nearest one. */
@@ -129,6 +159,7 @@ export class PlacePeek extends ViajarElement {
       .sort((x, y) => x.hours - y.hours);
     if (!near || near.hours > 4) return '';
     const base = t(placeIn(ctx, near.s.id).name);
+    if (near.hours < 0.05) return t({ es: ` · sale de ${base}`, en: ` · from ${base}` });
     return t({
       es: ` · a ${hours(near.hours)} de ${base}`,
       en: ` · ${hours(near.hours)} from ${base}`,

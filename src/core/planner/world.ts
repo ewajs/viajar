@@ -139,7 +139,8 @@ export interface Fit {
 /**
  * How well a place suits the traveller. Half of it is the average over everything they care
  * about; the other half, its three strongest points, because nowhere is good at everything
- * and nobody expects it.
+ * and nobody expects it. A place one only visits needs a single good reason to go, so its
+ * strongest point counts more than all the rest.
  */
 export function fitOf(place: Place, query: TripQuery): Fit {
   const month = tripMonth(query);
@@ -151,20 +152,26 @@ export function fitOf(place: Place, query: TripQuery): Fit {
     // Nothing in particular: whatever a place does best counts, three things of it.
     const best = Object.values(place.appeal).sort((x, y) => y - x);
     const top = best.slice(0, 3).reduce((sum, value) => sum + value, 0);
-    return { score: top / 15, reasons: [] };
+    return { score: forVisit(place, top / 15, (best[0] ?? 0) / 5), reasons: [] };
   }
   const average = (list: typeof parts) =>
     list.reduce((sum, p) => sum + p.weight * p.value, 0) /
     list.reduce((sum, p) => sum + p.weight * 5, 0);
   const strongest = [...parts].sort((x, y) => y.weight * y.value - x.weight * x.value);
+  const overall = (average(parts) + average(strongest.slice(0, 3))) / 2;
+  const most = Math.max(...parts.map((p) => p.weight));
+  const point = strongest[0]!;
   return {
-    score: (average(parts) + average(strongest.slice(0, 3))) / 2,
+    score: forVisit(place, overall, ((point.weight / most) * point.value) / 5),
     reasons: strongest
       .filter((p) => p.value >= 4)
       .map((p) => p.interest)
       .slice(0, 3),
   };
 }
+
+const forVisit = (place: Place, overall: number, strongest: number): number =>
+  place.role === 'visit' ? strongest * 0.6 + overall * 0.4 : overall;
 
 /** The fit in words' worth of precision. */
 export type FitLevel = 'great' | 'good' | 'fair';

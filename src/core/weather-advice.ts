@@ -41,7 +41,7 @@ export interface RainPlan {
 }
 
 /** Museums, towns, hot springs: rain doesn't take the day away. */
-const mindsRain = (world: World, id: string): boolean => {
+export const mindsRain = (world: World, id: string): boolean => {
   const { appeal, good, plans, tags } = placeOf(world, id);
   if (plans) return !good?.includes('rain');
   return !((appeal.culture ?? 0) >= 3 || tags.includes('spa') || tags.includes('city'));

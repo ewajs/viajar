@@ -56,7 +56,7 @@ test('a dinner has its hour, and the day goes around it', async ({ page }) => {
   await hills(page);
   await page.locator('itinerary-view .title').first().click();
   await page.locator('itinerary-view .days button').nth(1).click();
-  const day = page.locator('days-view .day.on');
+  const day = page.locator('days-view .plan');
   await day.getByRole('button', { name: 'Sumar algo nuestro' }).click();
   await day.getByLabel('Qué', { exact: true }).fill('Asado');
   await day.getByRole('button', { name: 'Sumar', exact: true }).click();
@@ -71,4 +71,40 @@ test('a dinner has its hour, and the day goes around it', async ({ page }) => {
   }
   await day.getByRole('button', { name: 'Sacar Asado' }).click();
   await expect(day.locator('.own')).toHaveCount(0);
+});
+
+test('a day is filled from the list, narrowed down, or from the map', async ({
+  page,
+  isMobile,
+}) => {
+  await hills(page);
+  await page.locator('itinerary-view .title').first().click();
+  await page.locator('itinerary-view .days button').nth(1).click();
+  const plan = page.locator('days-view .plan');
+  const rows = page.locator('days-view li');
+  // Starting from an empty day.
+  while (await plan.locator('.visit .icon-button').count())
+    await plan.locator('.visit .icon-button').first().click();
+  await expect(plan).toContainText('Día libre');
+  const all = await rows.count();
+  await page.getByLabel('Cercanía').selectOption({ label: 'Hasta 30 min' });
+  for (const cost of await rows.locator('.cost').allTextContents())
+    expect(cost.trim()).toMatch(/^(A ([1-9]|[12]\d|30) min|Sale de acá)/);
+  await page.getByLabel('Ordenar').selectOption({ label: 'Más cerca' });
+  await page.getByRole('button', { name: 'Sacar filtros' }).click();
+  await expect(rows).toHaveCount(all);
+
+  // The card of a place, wherever it's opened from, offers the day.
+  const name = (await rows.first().locator('b').textContent())!.trim();
+  await rows.first().locator('.what').click();
+  await page
+    .locator('place-card')
+    .getByRole('button', { name: /^Sumar al/ })
+    .click();
+  await expect(plan).toContainText(name);
+  await page.getByRole('button', { name: 'Otra idea' }).click();
+  await expect(plan).not.toContainText(name);
+  if (!isMobile) return;
+  await page.getByRole('button', { name: 'Listo' }).click();
+  await expect(page.locator('itinerary-view')).toBeVisible();
 });

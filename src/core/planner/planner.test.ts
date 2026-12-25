@@ -189,7 +189,9 @@ describe('days out', () => {
     expect(outingOf(world, query, 'inn', ['lake', 'falls'])?.totalHours).toBeCloseTo(7.5);
   });
   it('fills the days, joining, and leaves alone what’s there', () => {
-    const filled = fillDays(world, query, { ...inn, trips: [[], ['mine']] }, first, new Set());
+    const filled = fillDays(world, query, { ...inn, trips: [[], ['mine']] }, first, {
+      used: new Set(),
+    });
     expect(filled.trips[1]).toEqual(['mine']);
     const together = filled.trips.find((day) => day.includes('lake'));
     expect([...together!].sort()).toEqual(['falls', 'lake']);

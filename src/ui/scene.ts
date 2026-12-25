@@ -146,7 +146,8 @@ function linesOf(world: World, query: TripQuery, plan: Plan, tone?: Tone): MapLi
       });
   });
   for (const stop of plan.stops)
-    for (const [d, day] of stop.trips.entries()) {
+    // The day one arrives is -1.
+    for (const [d, day] of [[-1, stop.arrival ?? []] as const, ...stop.trips.entries()]) {
       if (!day.length) continue;
       // Round, when there's more than one place; there and back is one line.
       const points = path([stop.id, ...day, ...(day.length > 1 ? [stop.id] : [])]);

@@ -312,3 +312,22 @@ ones first, close ones together, and an easy day after a big one. What finds no 
 
 The same wishes choose where to stay: marked before there's a trip, they weigh more than any drive, and each
 proposal says how many it has.
+
+## 0041. Near and good first, and a sight needs only one reason (2026-12-25)
+
+What there is to do from a stop was ordered by how well it suits, and the way there hardly counted: from
+Mina Clavero, a town two hours away came before the river three minutes away. Now the way there takes a good
+part, more past the first hour, and half of that for what one would regret missing (`rankOf` in
+`src/core/planner/days.ts`).
+
+A place one visits is judged by its strongest point more than by all of them: a museum that's only good for
+its history is a good museum. Towns one could also sleep in go after the sights, in a list of their own.
+
+## 0042. One screen to plan a day (2026-12-25)
+
+The days of a stop are a strip that's always in sight; under it, the chosen day in hours, and then what to put in
+it, with filters. The map shows the same: that day and what's on the list. A place opened from anywhere offers
+to go into the day. "Sugerime este día" fills it, what one marked first, and asked again brings something else.
+"Qué hacer" stays for saying what one likes of the whole trip; this is for arranging it.
+
+What nobody noted (whether it suits children, say) doesn't pass a filter: better to miss a place than to promise it.

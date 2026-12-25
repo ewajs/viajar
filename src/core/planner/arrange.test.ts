@@ -1,7 +1,7 @@
 import { expect, it } from 'vitest';
 import { createRoadTable } from '../roads.ts';
 import type { Plan } from '../trip.ts';
-import { arrangeDays, nearestStop, pending } from './arrange.ts';
+import { arrangeDays, nearestStop, pending, suggestDay } from './arrange.ts';
 import { place, QUERY, road } from './testing.ts';
 
 const visit = { role: 'visit' as const, hours: 3 };
@@ -60,4 +60,22 @@ it('leaves what has an hour of its own where it is', () => {
 it('knows when there’s nowhere to go from', () => {
   expect(nearestStop(world, QUERY, plan, 'cave')).toBe(1);
   expect(nearestStop(world, { ...QUERY, tripHours: 0.3 }, plan, 'cave')).toBe(-1);
+});
+
+it('suggests one day at a time, wishes first, and something else each time', () => {
+  const wishes = { yes: ['lake'], maybe: [] };
+  const ask = (seen: string[]) =>
+    suggestDay(world, { ...QUERY, pace: 'calm' }, plan, 0, 1, '2026-01-07', wishes, seen)?.stops[0]!
+      .trips;
+  expect(ask([])).toEqual([['falls'], ['lake']]);
+  expect(ask(['lake'])).toEqual([['falls'], ['museum']]);
+  // The rest is taken, or too far.
+  expect(ask(['lake', 'museum', 'cave', 'hill'])).toBeUndefined();
+});
+
+it('suggests something light for the day one arrives', () => {
+  const free = { ...plan, stops: plan.stops.map((s) => ({ ...s, trips: [] })) };
+  const next = suggestDay(world, QUERY, free, 0, -1, '2026-01-05', { yes: ['lake'], maybe: [] });
+  // The lake is too far for an afternoon, and the museum is closed on Mondays.
+  expect(next?.stops[0]!.arrival).toEqual(['falls']);
 });
