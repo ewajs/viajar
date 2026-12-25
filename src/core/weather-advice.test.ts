@@ -1,17 +1,17 @@
 import { describe, expect, it } from 'vitest';
-import { place, QUERY, road } from './planner/testing.ts';
+import { place, QUERY, road, visiting } from './planner/testing.ts';
 import type { DayForecast } from './providers.ts';
 import { createRoadTable } from './roads.ts';
 import { placesToWatch, rainPlan, swapDays, warningsOf } from './weather-advice.ts';
 
-const visit = { role: 'visit' as const, hours: 2 };
+const visit = visiting(2);
 const world = {
   places: new Map(
     [
       place('home'),
       place('inn'),
       place('lake', visit),
-      place('museum', { ...visit, appeal: { culture: 4 } }),
+      place('museum', { ...visit, good: ['rain'], appeal: { culture: 4 } }),
       place('falls', visit),
     ].map((p) => [p.id, p]),
   ),

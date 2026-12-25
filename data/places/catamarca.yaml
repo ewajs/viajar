@@ -245,7 +245,6 @@
   appeal: { nature: 5, trek: 2, sky: 2 }
   crowd: [2, 1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
   access: tour
-  tour: { from: antofagasta-de-la-sierra, hours: 8 }
   car: no
   about:
     es: 'Una franja de unos 25 km de roca volcánica color tiza, partida en bloques de 4 a 8 m de alto. Solo se entra con guía y 4x4, en una excursión de día entero que suma la laguna y el volcán Carachi Pampa.'
@@ -898,7 +897,6 @@
       guide: true
   crowd: [1, 1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
   access: tour
-  tour: { from: belen, hours: 8 }
   car: no
   about:
     es: 'Formaciones de roca erosionadas por el viento y el agua, alargadas y de varios colores, a unos 15 km de Villa Vil. El recorrido a pie ronda los 5 km, de dificultad media.'
@@ -1255,7 +1253,6 @@
       guide: true
   crowd: [1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
   access: tour
-  tour: { from: fiambala, hours: 10 }
   car: no
   about:
     es: 'Mirador a más de 4.700 m en la ruta de los Seismiles, con vista a tres lagunas, a picos de más de 6.000 m y al Pissis. Queda a unos 125 a 150 km de Fiambalá.'
@@ -1297,7 +1294,6 @@
       guide: true
   crowd: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
   access: tour
-  tour: { from: antofagasta-de-la-sierra, hours: 10 }
   car: no
   about:
     es: 'Una de las calderas más grandes del planeta, de unos 42 km de diámetro, con lagunas con flamencos, fumarolas y vicuñas. Es una excursión larga, de 4x4, entre los 3.500 y los 5.000 m.'

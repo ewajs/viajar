@@ -498,7 +498,6 @@
   appeal: { wildlife: 5, nature: 4, water: 1 }
   crowd: [2, 2, 2, 1, 1, 1, 1, 1, 1, 2, 2, 2]
   access: tour
-  tour: { from: puerto-deseado, hours: 6 }
   car: 'no'
   about:
     es: 'Isla con un faro viejo de la Armada entre las ruinas de una fábrica de grasa de lobos marinos, donde vive una colonia de pingüinos de penacho amarillo. Según Parques Nacionales es la única de esa especie en el continente que se puede visitar.'
@@ -1067,7 +1066,6 @@
   good: [kids]
   crowd: [5, 5, 4, 3, 2, 1, 2, 2, 2, 3, 4, 4]
   access: tour
-  tour: { from: el-calafate, hours: 8 }
   car: 'no'
   about:
     es: 'Estancia ovejera dentro del Parque Nacional Los Glaciares a la que solo se llega en barco, desde Puerto Punta Bandera, a 47 km de El Calafate. La navegación pasa por el brazo Upsala y se puede ir por el día o quedarse a dormir.'
@@ -1124,7 +1122,6 @@
       guide: true
   crowd: [5, 5, 4, 3, 2, 1, 2, 2, 2, 3, 4, 4]
   access: tour
-  tour: { from: el-calafate, hours: 8 }
   car: 'no'
   about:
     es: 'Uno de los glaciares más largos del hemisferio sur, de unos 60 km, que termina en el brazo norte del lago Argentino. Se ve desde un barco, no se pisa: la excursión de día completo sale de Puerto Punta Bandera.'
@@ -1179,7 +1176,6 @@
       guide: true
   crowd: [5, 5, 4, 3, 2, 1, 2, 2, 2, 3, 4, 4]
   access: tour
-  tour: { from: el-calafate, hours: 8 }
   car: 'no'
   about:
     es: 'Glaciar de unos 25 km con un frente de 80 a 125 metros de espesor sobre el brazo Spegazzini del lago Argentino. El parque lo cuenta entre los más altos y espectaculares de la zona, y la excursión permite desembarcar en el refugio.'
@@ -1596,7 +1592,6 @@
   crowd: [3, 3, 2, 1, 1, 1, 1, 1, 1, 2, 2, 3]
   closedMonths: [5, 6, 7, 8, 9]
   access: tour
-  tour: { from: puerto-deseado, hours: 4 }
   car: 'no'
   about:
     es: 'Estuario de unos 40 a 50 km donde desemboca el río Deseado, reserva natural intangible desde 1977, con paredones rocosos y colonias de aves y lobos. Se recorre en excursión desde el puerto de Puerto Deseado.'

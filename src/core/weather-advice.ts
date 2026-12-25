@@ -1,6 +1,7 @@
 /** What a forecast means for someone on the road. */
 import { addDays, weekdayOf } from './dates.ts';
 import { tripIdeas } from './planner/days.ts';
+import { isTour } from './places.ts';
 import { daysOf } from './planner/read.ts';
 import { placeOf, usedIn, type World } from './planner/world.ts';
 import type { DayForecast } from './providers.ts';
@@ -80,7 +81,7 @@ export function rainPlan(
       opens(other.trip ?? [], date),
   );
   const indoors = tripIdeas(world, query, sleep, usedIn(plan))
-    .filter(({ id }) => opens([id], date) && !placeOf(world, id).tour && !mindsRain(world, id))
+    .filter(({ id }) => opens([id], date) && !isTour(placeOf(world, id)) && !mindsRain(world, id))
     .slice(0, 3)
     .map((i) => i.id);
   return {

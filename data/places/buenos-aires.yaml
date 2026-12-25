@@ -2076,7 +2076,6 @@
   good: [kids]
   crowd: [4, 4, 2, 2, 1, 1, 2, 1, 1, 1, 2, 3]
   access: tour
-  tour: { from: mar-de-las-pampas, hours: 4 }
   car: no
   about:
     es: 'Reserva municipal de unas 5.500 hectáreas de dunas entre Mar Azul y el límite sur del partido, con un faro de 54 m de 1922 rodeado de pinos. Al faro se llega por la playa y los médanos, y el viaje es la mitad del paseo.'

@@ -42,10 +42,10 @@ export function visitsOf(place: Place): readonly Visit[] {
     : [
         {
           id: 'visit',
-          // What it says, the tour's, or a walk round a town.
-          hours: place.tour?.hours ?? place.hours ?? 2.5,
+          // A walk round a town.
+          hours: 2.5,
           effort: 1,
-          node: place.tour?.from ?? place.id,
+          node: place.id,
         },
       ];
   known.set(place, visits);

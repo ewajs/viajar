@@ -754,7 +754,6 @@
   good: [kids]
   crowd: [5, 5, 4, 2, 1, 2, 4, 3, 2, 2, 3, 4]
   access: tour
-  tour: { from: ushuaia, hours: 2.5 }
   car: 'no'
   about:
     es: 'Faro rojo y blanco de ladrillo en un islote del canal Beagle, frente a la bahía de Ushuaia, el hito de la navegación clásica de la ciudad. En las islas cercanas hay colonias de lobos marinos y de aves.'
@@ -813,7 +812,6 @@
   good: [kids]
   crowd: [4, 4, 3, 1, 1, 1, 2, 2, 1, 2, 3, 4]
   access: tour
-  tour: { from: ushuaia, hours: 5 }
   car: 'no'
   about:
     es: 'Isla pequeña en el canal Beagle, frente a Estancia Harberton, con una colonia de pingüinos de Magallanes y algunos papúa. La visita con desembarco es solo con operadores autorizados y siempre con guía.'

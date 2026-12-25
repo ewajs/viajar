@@ -3,7 +3,7 @@ import { NEW_CAR, type Car } from '../car.ts';
 import { createRoadTable, encodeLine } from '../roads.ts';
 import type { Station } from '../stations.ts';
 import { fuelPlan } from './refuel.ts';
-import { place, QUERY, road } from './testing.ts';
+import { place, QUERY, road, visiting } from './testing.ts';
 
 // Due west along 33° S, where a degree is 93.3 km: 1120 km from home to the inn.
 const DEGREE = 93.3;
@@ -18,7 +18,7 @@ const world = {
       place('home', { pos: [-33, -56] }),
       place('town', { role: 'stopover', pos: [-33, -61] }),
       place('inn', { pos: [-33, -68] }),
-      place('lake', { role: 'visit', hours: 2, pos: [-33, -70] }),
+      place('lake', { ...visiting(2), pos: [-33, -70] }),
     ].map((p) => [p.id, p]),
   ),
   table: createRoadTable([

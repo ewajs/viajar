@@ -5,7 +5,7 @@ import { daysOf, legsOf } from '../core/planner/read.ts';
 import { fullDays, joinIdeas, tripIdeas, whyNot } from '../core/planner/days.ts';
 import { wayIdeas } from '../core/planner/suggest.ts';
 import { hoursBetween, drive, fitOf, tripMonth, usedIn } from '../core/planner/world.ts';
-import { kindOf, PROVINCES, type Place } from '../core/places.ts';
+import { isTour, kindOf, PROVINCES, type Place } from '../core/places.ts';
 import type { DayForecast } from '../core/providers.ts';
 import type { Stop } from '../core/trip.ts';
 import { STRONG_GUSTS } from '../core/weather-advice.ts';
@@ -452,19 +452,8 @@ export class PlaceCard extends ViajarElement {
             </li>`
           : nothing
       }
-      <li>
-        ${icon('route')}<span
-          >${t(ACCESS_TEXT[place.access])}${
-            place.tour
-              ? t({
-                  es: `, ${hours(place.tour.hours)} desde ${t(placeIn(ctx, place.tour.from).name)}`,
-                  en: `, ${hours(place.tour.hours)} from ${t(placeIn(ctx, place.tour.from).name)}`,
-                })
-              : ''
-          }</span
-        >
-      </li>
-      ${place.tour ? nothing : html`<li>${icon('car')}<span>${t(CAR_TEXT[place.car])}</span></li>`}
+      <li>${icon('route')}<span>${t(ACCESS_TEXT[place.access])}</span></li>
+      ${isTour(place) ? nothing : html`<li>${icon('car')}<span>${t(CAR_TEXT[place.car])}</span></li>`}
       ${
         way && way.km
           ? html`<li>

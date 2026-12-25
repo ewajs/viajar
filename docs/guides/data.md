@@ -7,7 +7,7 @@ all and names every problem. The reference for each field is `Place` in
 ## Three roles
 
 - **`stay`**: worth sleeping in. Has `nights` (what we'd suggest). It's a base for day trips.
-- **`visit`**: seen for some `hours` on a day trip or on the way: a park, a canyon, a road.
+- **`visit`**: seen on a day trip or on the way: a park, a canyon, a road. Its `plans` say what one does.
 - **`stopover`**: a town that only breaks a long drive. Needs no texts or sources; a `todo` if there's
   something around it.
 
@@ -63,8 +63,8 @@ the proposals with its share of the catalogue.
 
 `paved` (all the way), `gravel` (a last stretch a low car can take with care), `rough` (it asks for
 a high vehicle; those who avoid gravel aren't offered it) or `tour` (you
-can't or shouldn't drive there: a boat, a guide or a 4x4 is needed). For `tour`, `tour.from` is the
-place it leaves from, and its hours count the whole outing. If it closes for the winter, `closedMonths` lists
+can't or shouldn't drive there: a boat, a guide or a 4x4 is needed). With `tour` every activity says
+in `from` which town it leaves from, and its `hours` count the whole outing. If it closes for the winter, `closedMonths` lists
 every month it can't be counted on. `car` says whether you need your own.
 
 ## Photos

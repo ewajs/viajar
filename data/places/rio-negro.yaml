@@ -525,7 +525,6 @@
   appeal: { nature: 5, sky: 4, wildlife: 3, trek: 2 }
   crowd: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
   access: tour
-  tour: { from: valcheta, hours: 10 }
   car: no
   about:
     es: 'Una meseta de basalto a más de mil metros, casi sin gente: conos volcánicos, lagunas temporarias y guanacos. En los manantiales tibios donde nace el arroyo Valcheta vive la mojarra desnuda, un pez que no existe en ningún otro lugar.'
@@ -1669,7 +1668,6 @@
   good: [picnic]
   crowd: [4, 4, 3, 2, 1, 1, 1, 1, 1, 1, 2, 3]
   access: tour
-  tour: { from: las-grutas, hours: 4 }
   car: no
   about:
     es: 'Cuevas cavadas por el mar en los acantilados, a unos 20 km del centro de Las Grutas, que dan sombra y fresco. Los pescadores de la zona las usaban para guardar su pesca.'
@@ -1715,7 +1713,6 @@
       guide: true
   crowd: [4, 4, 3, 2, 1, 1, 1, 1, 1, 1, 2, 3]
   access: tour
-  tour: { from: las-grutas, hours: 5 }
   car: no
   about:
     es: 'Una meseta de unos cien metros sobre el mar, a 40 o 50 km al sur de Las Grutas. A su pie hay una laguna salada de agua tranquila donde se nada y se hace snorkel, y las leyendas la ligan a los templarios.'
@@ -1762,7 +1759,6 @@
       guide: true
   crowd: [4, 4, 3, 2, 1, 1, 1, 1, 1, 1, 2, 3]
   access: tour
-  tour: { from: las-grutas, hours: 5 }
   car: no
   about:
     es: 'Una de las salinas más grandes de Sudamérica, a unos 50 o 60 km de Las Grutas. Se visita al atardecer, cuando la sal refleja tonos rosados, con un museo de la sal en el lugar.'

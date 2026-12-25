@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { kmBetween, measureLine, nearby } from './nearby.ts';
-import { place, QUERY, road } from './planner/testing.ts';
+import { place, QUERY, road, visiting } from './planner/testing.ts';
 import { createRoadTable, encodeLine } from './roads.ts';
 import type { LatLng } from './providers.ts';
 import { readStations } from './stations.ts';
@@ -12,7 +12,7 @@ const line = encodeLine([
   [-33, -62],
   [-33, -64],
 ]);
-const visit = { role: 'visit' as const, hours: 2 };
+const visit = visiting(2);
 const world = {
   places: new Map(
     [
