@@ -55,7 +55,7 @@ licences we can't use: see [the pipelines guide](pipelines.md).
 
 ## Cars
 
-[`data/cars.yaml`](../../data/cars.yaml) is the library in the settings: tank and measured consumption
+[`data/cars.yaml`](../../data/cars.yaml) is the library in the setup's last step: tank and measured consumption
 of cars common in Argentina. Take both from one test of one version, by someone who measured it, and
 link that page. The figures at 100 and 130 km/h matter most: the app uses the fastest. If a car's
 figures can't be found, leave it out: "Otro auto" lets anyone set their own range.

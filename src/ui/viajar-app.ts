@@ -3,7 +3,7 @@ import { customElement, property, query, state } from 'lit/decorators.js';
 import { calendarFile, type CalendarEntry } from '../core/calendar.ts';
 import { addDays, monthOf, nightsBetween, weekdayOf } from '../core/dates.ts';
 import { addStop, EMPTY_PLAN, fixPlan, makeRoom } from '../core/planner/edit.ts';
-import type { CarModel } from '../core/car.ts';
+import { consumptionOf, type CarModel } from '../core/car.ts';
 import { NEW_BUDGET } from '../core/notebook.ts';
 import { tripIdeas } from '../core/planner/days.ts';
 import { fuelPlan, type DriveFuel, type FuelStop } from '../core/planner/refuel.ts';
@@ -471,6 +471,10 @@ export class ViajarApp extends LitElement {
       toast: (text) => this.notify(text),
       showStation: (station) => void this.stationDialog.open(station),
       openSettings: () => this.settings.open(),
+      openCar: () => {
+        const trip = currentTrip(this.state);
+        if (trip) this.#go({ name: 'setup', edit: true, query: trip.query, step: 3 });
+      },
     };
   }
 
@@ -558,10 +562,14 @@ export class ViajarApp extends LitElement {
   }
 
   #add(trip: SharedTrip) {
-    const model = this.cars.find((c) => c.id === this.state.settings.car.model);
+    const { car } = this.state.settings;
+    const consumption = consumptionOf(
+      car,
+      this.cars.find((c) => c.id === car.model),
+    );
     const budget = trip.budget ?? {
       ...NEW_BUDGET,
-      ...(model && { consumption: model.consumption }),
+      ...(consumption && { consumption }),
     };
     this.#dispatch({
       type: 'add-trip',
@@ -910,6 +918,7 @@ export class ViajarApp extends LitElement {
           .ctx=${ctx}
           .query=${screen.query}
           .edit=${screen.edit}
+          .step=${screen.step ?? 0}
           @query-change=${(e: CustomEvent<TripQuery>) => this.#answer(e.detail)}
           @keep-plan=${() => this.#keepPlan(screen.query)}
           @start-over=${() => {
