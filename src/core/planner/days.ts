@@ -29,7 +29,12 @@ const WHOLE_DAY = 6;
 /** Places in one day, at most. */
 const MOST_PLACES = 4;
 /** When we fill the days: how long they may get, and how much driving one more place may add. */
-const FILL_HOURS = { calm: 9, balanced: 10.5, full: DAY_OUT_HOURS };
+const FILL_HOURS = { calm: 7, balanced: 9, full: 11 };
+/** Places in one day that we'd fill in: a full day isn't a holiday. */
+const FILL_PLACES = { calm: 1, balanced: 2, full: 3 };
+/** After a day this long, the next is an easy one, in hours. */
+const BIG_DAY = 8;
+const EASY_DAY = 6;
 const FILL_EXTRA = 0.75;
 /** Below this fit, a free day is better. */
 const WORTH_GOING = 0.4;
@@ -199,6 +204,23 @@ export function joinIdeas(
     .sort((x, y) => worth(y, y.extraHours * 3) - worth(x, x.extraHours * 3));
 }
 
+/** How much fits in the day one arrives: something light, close by. */
+const ARRIVAL = { hours: 4, driveHours: 1.05, effort: 2 };
+
+/** What one can still do on the day one arrives at a base, best first. */
+export const arrivalIdeas = (
+  world: World,
+  query: TripQuery,
+  base: string,
+  used: ReadonlySet<string> = new Set(),
+): TripIdea[] =>
+  tripIdeas(world, query, base, used).filter(
+    (i) =>
+      i.totalHours - i.driveHours <= ARRIVAL.hours &&
+      i.driveHours <= ARRIVAL.driveHours &&
+      i.effort <= ARRIVAL.effort,
+  );
+
 /** Days at a stop without a drive to it. */
 export const fullDays = (stop: Stop): number => Math.max(0, stop.nights - 1);
 
@@ -274,13 +296,21 @@ export function fillDays(
     const date = addDays(firstFullDay, i);
     const open = <T extends TripIdea>(ideas: readonly T[]) =>
       ideas.filter((x) => opens(world, [x.id], date));
-    const first = best(open(tripIdeas(world, query, stop.id, taken)));
+    // After a big day, an easy one; both before and after what's planned already.
+    const big = [days[i - 1], days[i + 1]].some(
+      (other) =>
+        other?.length && (outingOf(world, query, stop.id, other)?.totalHours ?? 0) > BIG_DAY,
+    );
+    const cap = big && query.pace !== 'full' ? EASY_DAY : Infinity;
+    const ideas = open(tripIdeas(world, query, stop.id, taken));
+    const first = best(ideas.filter((x) => x.totalHours <= cap)) ?? best(ideas);
     if (!first) return;
     let day: DayTrip = [first.id];
-    for (;;) {
+    while (day.length < FILL_PLACES[query.pace]) {
       const next = best(
         open(joinIdeas(world, query, stop.id, day, taken)).filter(
-          (x) => x.extraHours <= FILL_EXTRA && x.totalHours <= FILL_HOURS[query.pace],
+          (x) =>
+            x.extraHours <= FILL_EXTRA && x.totalHours <= Math.min(cap, FILL_HOURS[query.pace]),
         ),
       );
       if (!next) break;

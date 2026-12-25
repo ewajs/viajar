@@ -1,10 +1,12 @@
 /** Whole plans from a query: which places to stay in, in what order, for how long. */
-import { addDays, nightsBetween } from '../dates.ts';
+import { NEW_HABITS } from '../car.ts';
+import { addDays, nightsBetween, weekdayOf } from '../dates.ts';
 import { PROVINCES } from '../places.ts';
-import type { Plan, TripQuery } from '../trip.ts';
-import { fillDays, fullDays, seatDays, tripIdeas, type TripIdea } from './days.ts';
+import type { Plan, Stop, TripQuery } from '../trip.ts';
+import { arrivalIdeas, fillDays, fullDays, seatDays, tripIdeas, type TripIdea } from './days.ts';
 import { EMPTY_PLAN, fixPlan, resplit, shareNights } from './edit.ts';
-import { totalsOf } from './read.ts';
+import { daysOf, legsOf, totalsOf } from './read.ts';
+import { scheduleOf } from './schedule.ts';
 import { splitDrive } from './split.ts';
 import {
   drivable,
@@ -14,6 +16,7 @@ import {
   placeOf,
   tooRough,
   tripMonth,
+  usedIn,
   type World,
 } from './world.ts';
 
@@ -266,6 +269,32 @@ export function fillTrips(
     const filled = fillDays(world, query, stop, first, used, loved, days - Math.floor(days / free));
     filled.trips.flat().forEach((id) => used.add(id));
     return seatDays(world, filled, first);
+  });
+  return fillArrivals(world, query, { ...plan, stops });
+}
+
+/** The latest one can get somewhere and still make something of the day. */
+const EARLY = 16;
+
+/** What's left of the days one arrives early: something light nearby, unless one asked for calm. */
+function fillArrivals(world: World, query: TripQuery, plan: Plan): Plan {
+  if (query.pace === 'calm') return plan;
+  const used = usedIn(plan);
+  const legs = legsOf(world, query, plan);
+  const stops = plan.stops.map((stop, i): Stop => {
+    const leg = legs[i]!;
+    const day = daysOf(query, plan).find((d) => d.leg === i)!;
+    if (stop.overnight || stop.arrival?.length || leg.noRoad) return stop;
+    const { arrival } = scheduleOf(world, query, plan, day, NEW_HABITS);
+    if (arrival! > EARLY) return stop;
+    const idea = arrivalIdeas(world, query, stop.id, used).find(
+      (x) =>
+        x.fit.score >= 0.3 &&
+        (placeOf(world, x.id).openDays?.includes(weekdayOf(day.date)) ?? true),
+    );
+    if (!idea) return stop;
+    used.add(idea.id);
+    return { ...stop, arrival: [idea.id] };
   });
   return { ...plan, stops };
 }

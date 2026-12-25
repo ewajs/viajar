@@ -4,15 +4,15 @@ import { addDays, monthOf, nightsBetween } from '../core/dates.ts';
 import { addTrip } from '../core/planner/edit.ts';
 import { outingOf } from '../core/planner/days.ts';
 import { daysOf, legsOf, type Day } from '../core/planner/read.ts';
-import { roadDay } from '../core/planner/road-day.ts';
 import { placesOf } from '../core/notebook.ts';
 import { FORECAST_DAYS, rainPlan, swapDays, warningsOf } from '../core/weather-advice.ts';
 import type { Trip } from '../core/trip.ts';
 import { t } from '../i18n/i18n.ts';
 import { placeIn, shared, ViajarElement } from './base.ts';
-import { clock, count, day as dayText, hours, km, list, monthName } from './format.ts';
+import { count, day as dayText, hours, km, list, monthName } from './format.ts';
 import { fuelNotes, fuelStyles } from './fuel-notes.ts';
 import { icon } from './icons.ts';
+import './day-timeline.ts';
 import { googleMapsLeg, wazeTo } from './navigation.ts';
 import { contactLink } from './note-form.ts';
 import { thumb } from './parts.ts';
@@ -239,147 +239,65 @@ export class TodayView extends ViajarElement {
     </section>`;
   }
 
+  /** The day in hours, and the way to its first place in a navigator. */
   #main(trip: Trip, day: Day) {
     const { ctx } = this;
-    if (day.leg !== undefined) {
-      const leg = legsOf(ctx.world, trip.query, trip.plan)[day.leg]!;
-      const { leaveBy, arrival, sunset } = roadDay(
-        ctx.world,
-        ctx.trip!.query,
-        leg,
-        day.date,
-        ctx.habits,
-      );
-      const late = sunset !== null && arrival > sunset;
-      return html`<section class="card main">
-        <h2>${this.#name(leg.from)} → ${this.#name(leg.to)}</h2>
-        ${
-          leg.via.length
-            ? html`<p class="muted">
-                ${t({ es: 'Pasando por', en: 'By way of' })} ${list(leg.via.map(this.#name))}
-              </p>`
-            : nothing
-        }
-        <p><b>${hours(leg.hours)}</b> <span class="muted">· ${km(leg.km)}</span></p>
-        <ul>
-          <li>
-            ${icon('car', 18)}<span
-              >${t({
-                es: `Saliendo a las ${clock(ctx.habits.departure)} llegás a eso de las ${clock((Math.round(arrival * 4) / 4) % 24)}, con descansos.`,
-                en: `Leaving at ${clock(ctx.habits.departure)} you arrive around ${clock((Math.round(arrival * 4) / 4) % 24)}, rests included.`,
-              })}</span
-            >
-          </li>
-          ${
-            leaveBy !== null && sunset !== null
-              ? html`<li>
-                  ${icon(late ? 'warn' : 'clear', 18)}<span
-                    >${
-                      leaveBy < 5
-                        ? t({
-                            es: `No llegás con luz: el sol se pone a las ${clock(sunset)}.`,
-                            en: `You won’t arrive in daylight: the sun sets at ${clock(sunset)}.`,
-                          })
-                        : t({
-                            es: `Para llegar con luz, salí antes de las ${clock(Math.floor(leaveBy * 4) / 4)}: el sol se pone a las ${clock(sunset)}.`,
-                            en: `To arrive in daylight, leave before ${clock(Math.floor(leaveBy * 4) / 4)}: the sun sets at ${clock(sunset)}.`,
-                          })
-                    }</span
-                  >
-                </li>`
-              : nothing
-          }
-          ${
-            leg.unpavedKm >= 1
-              ? html`<li>
-                  ${icon('warn', 18)}<span
-                    >${t({ es: `${km(leg.unpavedKm)} de ripio.`, en: `${km(leg.unpavedKm)} of gravel.` })}</span
-                  >
-                </li>`
-              : nothing
-          }
-        </ul>
-        <div class="actions">
-          <a
-            class="button"
-            href=${googleMapsLeg(ctx.world, [leg.from, ...leg.via, leg.to])}
-            target="_blank"
-            rel="noopener"
-            >Google Maps</a
-          >
-          <a
-            class="button"
-            href=${wazeTo(ctx.world, leg.via[0] ?? leg.to)}
-            target="_blank"
-            rel="noopener"
-            >Waze</a
-          >
-        </div>
-      </section>`;
-    }
-    const outing = day.trip && outingOf(ctx.world, trip.query, day.sleep!, day.trip);
+    const leg =
+      day.leg === undefined ? undefined : legsOf(ctx.world, trip.query, trip.plan)[day.leg]!;
+    const outing =
+      !leg && day.trip ? outingOf(ctx.world, trip.query, day.sleep!, day.trip) : undefined;
+    const way = leg
+      ? [leg.from, ...leg.via, leg.to]
+      : outing && outing.km >= 1
+        ? [day.sleep!, ...day.trip!]
+        : null;
     return html`<section class="card main">
       <h2>
         ${
-          day.trip
-            ? list(day.trip.map(this.#name))
-            : t({
-                es: `Día libre en ${this.#name(day.sleep!)}`,
-                en: `Free day in ${this.#name(day.sleep!)}`,
-              })
+          leg
+            ? `${this.#name(leg.from)} → ${this.#name(leg.to)}`
+            : day.trip
+              ? list(day.trip.map(this.#name))
+              : t({
+                  es: `Día libre en ${this.#name(day.sleep!)}`,
+                  en: `Free day in ${this.#name(day.sleep!)}`,
+                })
         }
       </h2>
       ${
-        outing
-          ? html`<p class="muted">
-              ${t({
-                es: `Unas ${hours(outing.totalHours)} en total, ${hours(outing.driveHours)} al volante`,
-                en: `About ${hours(outing.totalHours)} in all, ${hours(outing.driveHours)} at the wheel`,
-              })}
+        leg
+          ? html`<p>
+              <b>${hours(leg.hours)}</b> <span class="muted">· ${km(leg.km)}</span>${
+                leg.unpavedKm >= 1
+                  ? html` <span class="badge warn"
+                      >${t({ es: `${km(leg.unpavedKm)} de ripio`, en: `${km(leg.unpavedKm)} of gravel` })}</span
+                    >`
+                  : nothing
+              }
             </p>`
           : nothing
       }
-      ${(day.trip ?? []).map(
-        (id) =>
-          html`<button class="place" data-place=${id} @click=${() => ctx.showPlace(id)}>
-            ${thumb(ctx, id)}<b class="grow"
-              >${
-                day.trip!.length > 1
-                  ? this.#name(id)
-                  : t({ es: 'Fotos, acceso y consejos', en: 'Photos, access and tips' })
-              }</b
-            >${icon('next', 18)}
-          </button>`,
-      )}
+      <day-timeline .ctx=${ctx} .day=${day}></day-timeline>
       <div class="actions">
         ${
-          day.trip && outing && outing.km >= 1
+          way
             ? html`<a
                   class="button"
-                  href=${googleMapsLeg(ctx.world, [day.sleep!, ...day.trip])}
+                  href=${googleMapsLeg(ctx.world, way)}
                   target="_blank"
                   rel="noopener"
                   >Google Maps</a
-                ><a
-                  class="button"
-                  href=${wazeTo(ctx.world, day.trip[0]!)}
-                  target="_blank"
-                  rel="noopener"
+                ><a class="button" href=${wazeTo(ctx.world, way[1]!)} target="_blank" rel="noopener"
                   >Waze</a
                 >`
             : nothing
         }
         ${
-          day.trip
+          leg || day.trip
             ? nothing
             : html`<button
                 class="button"
-                @click=${() =>
-                  ctx.go({
-                    name: 'days',
-                    stop: day.stop!,
-                    day: this.#index(trip, day),
-                  })}
+                @click=${() => ctx.go({ name: 'days', stop: day.stop!, day: day.index - 1 })}
               >
                 ${icon('compass', 18)}${t({ es: 'Elegir qué hacer', en: 'Choose what to do' })}
               </button>`
@@ -387,12 +305,6 @@ export class TodayView extends ViajarElement {
       </div>
     </section>`;
   }
-
-  /** Which of its stop's full days it is. */
-  #index = (trip: Trip, day: Day) =>
-    daysOf(trip.query, trip.plan)
-      .filter((d) => d.stop === day.stop && d.kind !== 'drive')
-      .findIndex((d) => d.date === day.date);
 
   /** What the weather asks one to mind that day, before anything else. */
   #warnings(trip: Trip, day: Day) {
@@ -542,7 +454,7 @@ export class TodayView extends ViajarElement {
                     <button
                       class="button"
                       @click=${() => {
-                        const index = this.#index(trip, day);
+                        const index = day.index - 1;
                         const stop = plan.stops[day.stop!]!;
                         const cleared = { ...stop, trips: stop.trips.with(index, []) };
                         const without = { ...plan, stops: plan.stops.with(day.stop!, cleared) };

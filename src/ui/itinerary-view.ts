@@ -19,8 +19,8 @@ import {
   type Issue,
   type Leg,
 } from '../core/planner/read.ts';
+import { ownOf, scheduleOf } from '../core/planner/schedule.ts';
 import { placesOf } from '../core/notebook.ts';
-import { roadDay, type RoadDay } from '../core/planner/road-day.ts';
 import { outingOf } from '../core/planner/days.ts';
 import { bestPosition, stopIdeas, swapIdeas, wayIdeas } from '../core/planner/suggest.ts';
 import { fitOf, sleepable, tripMonth, type Fit } from '../core/planner/world.ts';
@@ -29,7 +29,6 @@ import type { Plan, Stop, Trip } from '../core/trip.ts';
 import { t } from '../i18n/i18n.ts';
 import { placeIn, shared, ViajarElement } from './base.ts';
 import {
-  clock,
   count,
   day,
   dayNumber,
@@ -40,6 +39,7 @@ import {
   nights,
   range,
   weekday,
+  rounded,
 } from './format.ts';
 import { icon, type IconName } from './icons.ts';
 import { contactLink } from './note-form.ts';
@@ -48,6 +48,7 @@ import { matches } from './search.ts';
 import { fuelBadge, fuelNotes, fuelStyles } from './fuel-notes.ts';
 import { googleMapsLeg, wazeTo } from './navigation.ts';
 import { skyBit, weatherStyles } from './weather-bits.ts';
+import './day-timeline.ts';
 import './reorder-list.ts';
 
 interface Idea {
@@ -700,7 +701,6 @@ export class ItineraryView extends ViajarElement {
     const { ctx } = this;
     const open = this.#open() === `leg-${index}`;
     const { date } = daysOf(trip.query, trip.plan).find((d) => d.leg === index)!;
-    const road = roadDay(ctx.world, ctx.trip!.query, leg, date, ctx.habits);
     const fuel = ctx.fuel.get(date);
     return html`<li class="step leg ${leg.over || leg.noRoad ? 'over' : ''}">
       <span class="mark">${icon('car', 16)}</span>
@@ -740,7 +740,11 @@ export class ItineraryView extends ViajarElement {
           open
             ? html`<div class="fold">
                 <div>
-                  ${this.#road(leg, date, road)}
+                  <day-timeline
+                    .ctx=${ctx}
+                    .day=${daysOf(trip.query, trip.plan).find((d) => d.leg === index)!}
+                  ></day-timeline>
+                  ${this.#road(leg, date)}
                   <p class="small muted">
                     ${t({ es: 'Para parar en el camino', en: 'To see on the way' })}
                   </p>
@@ -767,28 +771,9 @@ export class ItineraryView extends ViajarElement {
   }
 
   /** What to know before setting off. */
-  #road(leg: Leg, date: string, { leaveBy, sunset }: RoadDay) {
+  #road(leg: Leg, date: string) {
     const { ctx } = this;
     return html`<ul class="ideas road">
-      ${
-        leaveBy !== null && sunset !== null
-          ? html`<li>
-              ${icon('clear', 18)}<span
-                >${
-                  leaveBy < 6
-                    ? t({
-                        es: `No llegás con luz: el sol se pone a las ${clock(sunset)}. Partí el tramo o sacá una parada.`,
-                        en: `You won’t arrive in daylight: the sun sets at ${clock(sunset)}. Split the drive or drop a stop.`,
-                      })
-                    : t({
-                        es: `Salí antes de las ${clock(leaveBy)} para llegar con luz, con descansos: el sol se pone a las ${clock(sunset)}.`,
-                        en: `Leave before ${clock(leaveBy)} to arrive in daylight, rests included: the sun sets at ${clock(sunset)}.`,
-                      })
-                }</span
-              >
-            </li>`
-          : nothing
-      }
       ${fuelNotes(ctx, ctx.fuel.get(date))}
       ${
         leg.unpavedKm >= 1
@@ -928,9 +913,9 @@ export class ItineraryView extends ViajarElement {
         </button>
       </div>
       ${
-        mine.length > 1
+        mine.length
           ? html`<ul class="days">
-              ${mine.slice(1).map((d, i) => this.#day(trip, stop, d, i))}
+              ${mine.map((d, i) => this.#day(trip, stop, d, i - 1))}
             </ul>`
           : nothing
       }
@@ -1002,11 +987,29 @@ export class ItineraryView extends ViajarElement {
     </div>`;
   }
 
-  /** One full day; all of it goes to where its plans are made. */
+  /**
+   * One day; all of it goes to where its plans are made. The first is the one one arrives, with
+   * what's left of it (`index` -1).
+   */
   #day(trip: Trip, stop: Stop, d: Day, index: number) {
     const { ctx } = this;
-    const outing = d.trip && outingOf(ctx.world, trip.query, stop.id, d.trip);
-    const fuel = d.trip && ctx.fuel.get(d.date);
+    const { plan, query } = trip;
+    const outing = d.trip && outingOf(ctx.world, query, stop.id, d.trip);
+    const fuel = index >= 0 ? d.trip && ctx.fuel.get(d.date) : undefined;
+    const own = ownOf(plan, d).map((o) => o.text);
+    const { slots, start, end, arrival } = scheduleOf(ctx.world, query, plan, d, ctx.habits);
+    const visits = slots.filter((s) => s.kind === 'visit' || s.kind === 'own');
+    const afternoon = arrival !== null && arrival < 17;
+    const when =
+      arrival !== null
+        ? t({ es: `Llegan a las ${rounded(arrival)}`, en: `You arrive at ${rounded(arrival)}` })
+        : visits.length
+          ? t({
+              es: `De ${rounded(start)} a ${rounded(end)}`,
+              en: `From ${rounded(start)} to ${rounded(end)}`,
+            })
+          : '';
+    const what = [...(d.trip ?? []).map((id) => t(placeIn(ctx, id).name)), ...own];
     return html`<li>
       <button
         class="visit row"
@@ -1015,15 +1018,15 @@ export class ItineraryView extends ViajarElement {
       >
         <span class="date">${weekday(d.date)}<b>${dayNumber(d.date)}</b></span>
         ${
-          d.trip
+          what.length || !(arrival === null || afternoon)
             ? html`<span class="grow"
-                ><b>${list(d.trip.map((id) => t(placeIn(ctx, id).name)))}</b><br /><span
+                >${what.length ? html`<b>${list(what)}</b><br />` : nothing}<span
                   class="small muted"
-                  >${
-                    outing
+                  >${when}${
+                    outing && outing.driveHours > 0.1
                       ? t({
-                          es: `Unas ${hours(outing.totalHours)}, ${hours(outing.driveHours)} al volante`,
-                          en: `About ${hours(outing.totalHours)}, ${hours(outing.driveHours)} at the wheel`,
+                          es: `, ${hours(outing.driveHours)} al volante`,
+                          en: `, ${hours(outing.driveHours)} at the wheel`,
                         })
                       : ''
                   }</span
@@ -1031,9 +1034,13 @@ export class ItineraryView extends ViajarElement {
                 ${fuelBadge(ctx, fuel)}
                 ${skyBit(d.trip?.[0] ? ctx.forecast(d.trip[0], d.date) : undefined)}</span
               >`
-            : html`<span class="grow muted">${t({ es: 'Día libre', en: 'Free day' })}</span
+            : html`<span class="grow muted">${when || t({ es: 'Día libre', en: 'Free day' })}</span
                 ><span class="small link"
-                  >${t({ es: 'Elegir qué hacer', en: 'Choose what to do' })}</span
+                  >${
+                    afternoon
+                      ? t({ es: 'Usar la tarde', en: 'Use the afternoon' })
+                      : t({ es: 'Elegir qué hacer', en: 'Choose what to do' })
+                  }</span
                 >`
         }
         ${icon('next', 18)}
