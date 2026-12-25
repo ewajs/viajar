@@ -17,9 +17,17 @@
     es:
       - 'Caminar el centro buscando esculturas, desde la plaza 25 de Mayo'
       - 'Recorrer el Paseo de los Artesanos'
+      - 'Pasar por el Fogón de los Arrieros y el Museo del Hombre Chaqueño'
+      - 'Salir a la [Isla del Cerrito](isla-del-cerrito), a unos 52 km'
+      - 'Visitar la [reserva Colonia Benítez](reserva-colonia-benitez), con aviso previo al guardaparque'
+      - 'Ir al [Parque Nacional Chaco](parque-nacional-chaco), a 110 km'
     en:
       - 'Walk the centre hunting for sculptures, starting at Plaza 25 de Mayo'
       - 'Browse the Paseo de los Artesanos'
+      - 'Stop by the Fogón de los Arrieros and the Museo del Hombre Chaqueño'
+      - 'Go out to [Isla del Cerrito](isla-del-cerrito), about 52 km away'
+      - 'Visit the [Colonia Benítez reserve](reserva-colonia-benitez), with notice to the ranger'
+      - 'Go to [Chaco National Park](parque-nacional-chaco), 110 km away'
   tip:
     es: 'Es el cruce de las rutas nacionales 11 y 16: la 16 sigue hacia el oeste, rumbo a Sáenz Peña y Salta.'
     en: 'It is where national routes 11 and 16 meet: route 16 carries on west, towards Sáenz Peña and Salta.'
@@ -39,7 +47,17 @@
   role: visit
   pos: [-26.8084, -59.6067]
   tags: [forest, wildlife, trek]
-  hours: 4
+  kind: park
+  worth: 2
+  plans:
+    - id: recorrido
+      what:
+        es: 'Caminar los senderos del río Negro y manejar hasta las lagunas y los miradores'
+        en: 'Walk the Río Negro trails and drive to the lagoons and lookouts'
+      hours: 4
+      effort: 1
+      best: morning
+  good: [kids, picnic]
   appeal: { nature: 3, wildlife: 3, trek: 2, relax: 3 }
   crowd: [1, 1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
   access: gravel
@@ -101,11 +119,13 @@
     en: 'Chaco’s second city, where national routes 16 and 95 cross, known as “La Termal” for its hot-spring complex. It is the logical night before Campo del Cielo or El Impenetrable.'
   todo:
     es:
-      - 'Aflojar el cuerpo en el complejo termal después de la ruta'
-      - 'Recorrer el Complejo Ecológico Municipal, que protege fauna y flora del lugar'
+      - 'Aflojar el cuerpo en las [termas](termas-de-saenz-pena) después de la ruta'
+      - 'Recorrer el [Complejo Ecológico Municipal](complejo-ecologico-saenz-pena), que protege fauna y flora del lugar'
+      - 'Salir a [Campo del Cielo](campo-del-cielo) a ver los meteoritos'
     en:
-      - 'Loosen up at the thermal baths after the drive'
-      - 'Walk the Complejo Ecológico Municipal, which protects local wildlife and plants'
+      - 'Loosen up at the [thermal baths](termas-de-saenz-pena) after the drive'
+      - 'Walk the [Complejo Ecológico Municipal](complejo-ecologico-saenz-pena), which protects local wildlife and plants'
+      - 'Head out to [Campo del Cielo](campo-del-cielo) to see the meteorites'
   photos:
     - "Path in Saenz Peña's Zoo.jpg"
   wikipedia: 'Presidencia Roque Sáenz Peña'
@@ -130,7 +150,16 @@
   role: visit
   pos: [-27.6087, -61.6848]
   tags: [culture, sky]
-  hours: 2.5
+  kind: heritage
+  worth: 2
+  plans:
+    - id: meteoritos
+      what:
+        es: 'Ver de cerca los meteoritos y caminar el circuito de cráteres'
+        en: 'See the meteorites up close and walk the crater circuit'
+      hours: 2.5
+      effort: 1
+  good: [kids]
   appeal: { culture: 4, nature: 2, sky: 3 }
   crowd: [1, 1, 1, 1, 1, 2, 2, 1, 1, 1, 1, 1]
   access: gravel
@@ -177,10 +206,10 @@
   todo:
     es:
       - 'Cargar nafta, agua y comida para el día en el monte'
-      - 'Salir al amanecer hacia Miraflores y La Armonía'
+      - 'Salir al amanecer hacia Miraflores y La Armonía, y al [Parque Nacional El Impenetrable](parque-nacional-el-impenetrable)'
     en:
       - 'Stock up on fuel, water and food for the day in the bush'
-      - 'Leave at dawn for Miraflores and La Armonía'
+      - 'Leave at dawn for Miraflores and La Armonía, and [El Impenetrable National Park](parque-nacional-el-impenetrable)'
   tip:
     es: 'Está a 112 km de Sáenz Peña por la RN 95. La RP 9 está asfaltada hasta Miraflores, el último centro de servicios con asfalto.'
     en: 'It is 112 km from Sáenz Peña on RN 95. RP 9 is paved as far as Miraflores, the last service town with tarmac.'
@@ -204,7 +233,23 @@
   role: visit
   pos: [-25.1806, -61.0962]
   tags: [forest, wildlife, water, trek]
-  hours: 6
+  kind: park
+  worth: 3
+  plans:
+    - id: senderos
+      what:
+        es: 'Caminar los senderos del monte y manejar los caminos internos'
+        en: 'Walk the bush trails and drive the inner roads'
+      hours: 4
+      effort: 2
+      best: morning
+    - id: kayak
+      what:
+        es: 'Remar en kayak por el Bermejito con los vecinos de La Armonía'
+        en: 'Kayak the Bermejito with the neighbours of La Armonía'
+      hours: 3
+      effort: 1
+      guide: true
   appeal: { nature: 5, wildlife: 4, trek: 2, sky: 3 }
   crowd: [1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
   access: rough
@@ -255,3 +300,162 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
+
+- id: isla-del-cerrito
+  name: { es: 'Isla del Cerrito', en: 'Isla del Cerrito' }
+  role: visit
+  kind: river
+  worth: 2
+  appeal: { nature: 3, water: 2, relax: 2 }
+  pos: [-27.2951, -58.623]
+  tags: [water, forest, town]
+  plans:
+    - id: isla
+      what:
+        {
+          es: 'Caminar por la isla entre árboles, subir al cerrito de la capilla y salir en lancha a la confluencia',
+          en: 'Walk the island among trees, climb to the chapel hill and take a boat to the confluence',
+        }
+      hours: 4
+      effort: 1
+  good: [kids, picnic]
+  crowd: [4, 3, 3, 2, 1, 1, 2, 1, 1, 2, 2, 3]
+  access: gravel
+  car: needed
+  about:
+    es: 'Isla en la confluencia de los ríos Paraná y Paraguay, a unos 52 km de Resistencia, con playas, senderos y pesca de dorados. Un puente es el único acceso por tierra.'
+    en: 'An island at the meeting of the Paraná and Paraguay rivers, about 52 km from Resistencia, with beaches, trails and dorado fishing. A bridge is the only way in by land.'
+  todo:
+    es:
+      [
+        'Subir al cerrito y ver la capilla de la Virgen del Pilar',
+        'Visitar el museo histórico de la isla',
+      ]
+    en: ['Climb the hill to the Virgen del Pilar chapel', 'Visit the island’s history museum']
+  tip:
+    es: 'Parte del camino es de ripio y se complica con lluvia; con el río alto parte de la isla se inunda. Hace mucho calor y mosquitos en verano.'
+    en: 'Part of the road is gravel and gets hard after rain; with the river high, part of the island floods. It is very hot and buggy in summer.'
+  wikipedia: 'Isla del Cerrito'
+  sources:
+    - {
+        title: 'Isla del Cerrito (Argentina.travel)',
+        url: 'https://www.argentina.travel/actividades/isla-del-cerrito',
+      }
+    - {
+        title: 'Wikipedia: Isla del Cerrito',
+        url: 'https://es.wikipedia.org/wiki/Isla_del_Cerrito',
+      }
+
+- id: termas-de-saenz-pena
+  name: { es: 'Termas de Sáenz Peña', en: 'Sáenz Peña hot springs' }
+  role: visit
+  kind: spa
+  worth: 1
+  appeal: { relax: 3 }
+  pos: [-26.7815, -60.4383]
+  tags: [spa]
+  plans:
+    - id: termas
+      what:
+        {
+          es: 'Usar las piscinas termales, el sauna y los baños turcos',
+          en: 'Use the thermal pools, sauna and Turkish baths',
+        }
+      hours: 2.5
+      effort: 1
+  good: [rain]
+  crowd: [1, 1, 2, 2, 3, 3, 4, 3, 2, 2, 2, 1]
+  access: paved
+  car: 'no'
+  about:
+    es: 'Complejo termal en Presidencia Roque Sáenz Peña, la ciudad que llaman La Termal. Tiene piscinas, sauna, baños turcos y sesiones de flotario.'
+    en: 'A hot-spring complex in Presidencia Roque Sáenz Peña, the town nicknamed La Termal. It has pools, sauna, Turkish baths and floatation sessions.'
+  todo:
+    es: ['Meterte en las piscinas termales', 'Reservar un masaje o un flotario']
+    en: ['Soak in the thermal pools', 'Book a massage or a floatation session']
+  tip:
+    es: 'En verano el calor del Chaco hace poco apetecible el agua caliente: es mejor de abril a septiembre. Confirmá horarios antes de ir.'
+    en: 'In summer the Chaco heat makes hot water unappealing: it is best from April to September. Check hours before going.'
+  sources:
+    - {
+        title: 'Termas de Sáenz Peña (Argentina.travel)',
+        url: 'https://www.argentina.travel/actividades/termas-de-saenz-pena',
+      }
+
+- id: complejo-ecologico-saenz-pena
+  name: { es: 'Complejo Ecológico de Sáenz Peña', en: 'Sáenz Peña Ecological Complex' }
+  role: visit
+  kind: wildlife
+  worth: 1
+  appeal: { wildlife: 2 }
+  pos: [-26.8192, -60.4181]
+  tags: [wildlife, forest]
+  plans:
+    - id: complejo
+      what:
+        {
+          es: 'Recorrer los senderos del complejo mirando fauna y flora del Chaco',
+          en: 'Walk the complex’s trails watching Chaco wildlife and plants',
+        }
+      hours: 2
+      effort: 1
+      best: morning
+  good: [kids, picnic]
+  crowd: [1, 1, 2, 2, 2, 2, 3, 2, 2, 2, 2, 1]
+  access: paved
+  car: helps
+  about:
+    es: 'Reserva municipal con zoológico en Presidencia Roque Sáenz Peña que protege flora y fauna autóctonas. Se puede combinar con las termas, a pocos minutos.'
+    en: 'A municipal reserve with a zoo in Presidencia Roque Sáenz Peña that protects native plants and animals. It pairs with the hot springs, a few minutes away.'
+  todo:
+    es: ['Ver los animales del monte chaqueño', 'Caminar por los senderos del complejo']
+    en: ['See the animals of the Chaco bush', 'Walk the complex’s trails']
+  tip:
+    es: 'Andá temprano: de mediodía el calor en verano es fuerte. Confirmá horarios antes de ir.'
+    en: 'Go early: midday heat in summer is strong. Check hours before going.'
+  sources:
+    - {
+        title: 'Roque Sáenz Peña (Argentina.travel)',
+        url: 'https://www.argentina.travel/actividades/roque-saenz-pena',
+      }
+
+- id: reserva-colonia-benitez
+  name:
+    {
+      es: 'Reserva Natural Educativa Colonia Benítez',
+      en: 'Colonia Benítez Educational Nature Reserve',
+    }
+  role: visit
+  kind: wildlife
+  worth: 1
+  appeal: { wildlife: 2, nature: 2 }
+  pos: [-27.3176, -58.9481]
+  tags: [wildlife, forest]
+  plans:
+    - id: aves
+      what:
+        {
+          es: 'Recorrer con el guardaparque el monte chaqueño, con su quebrachal y pastizales húmedos',
+          en: 'Tour the Chaco woodland with the ranger, with its quebracho stand and wet grasslands',
+        }
+      hours: 2
+      effort: 1
+      guide: true
+  good: [kids]
+  crowd: [1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Reserva de unas 10 hectáreas dentro de un predio del INTA, cerca de Resistencia, que conserva una muestra del Chaco húmedo con selva en galería, quebrachal y pastizal. Se visita con coordinación previa con el guardaparque.'
+    en: 'A reserve of about 10 hectares inside an INTA estate near Resistencia, keeping a sample of the humid Chaco with riverside forest, quebracho stand and grassland. Visits are arranged beforehand with the ranger.'
+  todo:
+    es: ['Ver el quebrachal y la selva en galería', 'Recorrer los senderos con el guardaparque']
+    en: ['See the quebracho stand and riverside forest', 'Walk the trails with the ranger']
+  tip:
+    es: 'Hay que coordinar antes con el guardaparque el día y la hora de la visita. En verano el calor y los mosquitos pesan.'
+    en: 'You must arrange the day and time with the ranger beforehand. In summer heat and mosquitoes weigh.'
+  sources:
+    - {
+        title: 'Reserva Natural Educativa Colonia Benítez (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/resistencia/reserva-natural-colonia-benitez.html',
+      }

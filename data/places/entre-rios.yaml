@@ -15,15 +15,15 @@
     en: 'City about 230 km from Buenos Aires, known for its Carnaval del País: on Saturdays in January and February the troupes parade in the corsódromo, which takes tens of thousands of people a night. Out of season it has a beach on the Uruguay river and two thermal complexes.'
   todo:
     es:
-      - Ver una noche de carnaval en el corsódromo
-      - Pasar el día en Ñandubaysal, la playa sobre el río Uruguay
-      - Cruzar el puente al Parque Unzué y caminar la costanera
-      - Meterse en alguna de las termas
+      - 'Ver una noche de carnaval en el [corsódromo](corsodromo-de-gualeguaychu)'
+      - 'Pasar el día en [Ñandubaysal](playa-nandubaysal), la playa sobre el río Uruguay'
+      - 'Cruzar el puente al Parque Unzué y caminar la costanera'
+      - 'Meterse en alguna de las termas'
     en:
-      - See a carnival night at the corsódromo
-      - Spend the day at Ñandubaysal, the beach on the Uruguay river
-      - Cross the bridge to Parque Unzué and walk the riverfront
-      - Soak in one of the hot springs
+      - 'See a carnival night at the [corsódromo](corsodromo-de-gualeguaychu)'
+      - 'Spend the day at [Ñandubaysal](playa-nandubaysal), the beach on the Uruguay river'
+      - 'Cross the bridge to Parque Unzué and walk the riverfront'
+      - 'Soak in one of the hot springs'
   wikipedia: Gualeguaychú
   sources:
     - title: 'Wikipedia: Gualeguaychú'
@@ -47,15 +47,19 @@
     en: A town on the Uruguay river with five sandy beaches adding up to about 14 km, a thermal complex and a port. It is 12 km from Pueblo Liebig, about 50 km from El Palmar and about 60 km from the San José Palace.
   todo:
     es:
-      - Bajar a las playas del río
-      - 'Ir a las termas: más de diez piletas de 32 a 40 °C'
-      - Subir al Parque Quirós a mirar la costa
-      - Ver el Molino Forclaz, un molino de viento de estilo holandés
+      - 'Ir a las [termas](termas-de-colon): más de diez piletas de 32 a 40 °C'
+      - 'Bajar a las playas del río'
+      - 'Pasar el día en el [Parque Nacional El Palmar](parque-nacional-el-palmar)'
+      - 'Ver el [Molino Forclaz](molino-forclaz), un molino de viento de estilo holandés'
+      - 'Visitar el [Palacio San José](palacio-san-jose) y el [Pueblo Liebig](pueblo-liebig)'
+      - 'Subir al Parque Quirós a mirar la costa'
     en:
-      - Go down to the river beaches
-      - 'Visit the hot springs: more than ten pools at 32 to 40 °C'
-      - Climb Parque Quirós for the view of the coast
-      - See Molino Forclaz, a Dutch-style windmill
+      - 'Visit the [hot springs](termas-de-colon): more than ten pools at 32 to 40 °C'
+      - 'Go down to the river beaches'
+      - 'Spend the day in [El Palmar National Park](parque-nacional-el-palmar)'
+      - 'See [Molino Forclaz](molino-forclaz), a Dutch-style windmill'
+      - 'Visit [San José Palace](palacio-san-jose) and [Pueblo Liebig](pueblo-liebig)'
+      - 'Climb Parque Quirós for the view of the coast'
   photos:
     - Puerto viejo, Colón - 2.jpg
     - Parque Quirós, Colón - 1.jpg
@@ -72,7 +76,17 @@
   role: visit
   pos: [-31.8674, -58.2086]
   tags: [forest, wildlife, water, trek]
-  hours: 5
+  kind: park
+  worth: 3
+  plans:
+    - id: senderos
+      what:
+        es: 'Recorrer en auto los senderos y miradores, caminar el Pastizal o la Selva y parar en el arroyo'
+        en: 'Drive between the trails and lookouts, walk the Pastizal or Selva trail and stop at the stream'
+      hours: 5
+      effort: 1
+      best: morning
+  good: [kids, swim, picnic]
   appeal: { nature: 4, wildlife: 4, trek: 1, relax: 3, water: 2 }
   crowd: [3, 3, 2, 3, 2, 2, 4, 2, 2, 3, 2, 2]
   access: gravel
@@ -117,7 +131,16 @@
   role: visit
   pos: [-32.155, -58.1929]
   tags: [town, culture, water]
-  hours: 2
+  kind: town
+  worth: 1
+  plans:
+    - id: pueblo
+      what:
+        es: 'Caminar el pueblo obrero, La Manga y el museo del frigorífico'
+        en: 'Walk the company town, La Manga and the meat plant museum'
+      hours: 2
+      effort: 1
+  good: [kids]
   appeal: { culture: 4, relax: 3, water: 1 }
   crowd: [2, 2, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
   access: paved
@@ -151,7 +174,16 @@
   role: visit
   pos: [-32.4266, -58.5239]
   tags: [culture]
-  hours: 2
+  kind: museum
+  worth: 3
+  plans:
+    - id: palacio
+      what:
+        es: 'Recorrer los patios, las salas del museo y la capilla, y caminar los jardines hasta el lago'
+        en: 'Walk the courtyards, museum rooms and chapel, and stroll the gardens down to the lake'
+      hours: 2
+      effort: 1
+  good: [rain, kids]
   appeal: { culture: 5, relax: 2 }
   crowd: [2, 2, 1, 2, 1, 1, 3, 1, 1, 2, 1, 1]
   access: paved
@@ -195,13 +227,13 @@
     en: The present town opened in 1979, when the Salto Grande reservoir covered old Federación. It has a thermal park with water that comes out at 42 °C from 1,268 m down.
   todo:
     es:
-      - Pasar el día en el parque termal
-      - Visitar el Museo de los Asentamientos, en una réplica de la capilla vieja
-      - Pescar en el lago o hacer kayak en el complejo termal
+      - 'Pasar el día en las [termas](termas-de-federacion)'
+      - 'Visitar el Museo de los Asentamientos, en una réplica de la capilla vieja'
+      - 'Pescar en el lago o hacer kayak en el complejo termal'
     en:
-      - Spend the day at the thermal park
-      - Visit the Museo de los Asentamientos, in a replica of the old chapel
-      - Fish on the lake or kayak at the thermal complex
+      - 'Spend the day at the [hot springs](termas-de-federacion)'
+      - 'Visit the Museo de los Asentamientos, in a replica of the old chapel'
+      - 'Fish on the lake or kayak at the thermal complex'
   photos:
     - VistaFederacion-jul2022-0024.jpg
     - Federación desde el aire IV.jpg
@@ -228,11 +260,13 @@
     en: Capital of Entre Ríos, on landscaped bluffs above the Paraná river. Santa Fe, 31 km away, is reached under the river through the tunnel opened in 1969.
   todo:
     es:
-      - Caminar por el Parque Urquiza, entre la barranca y la costa del río
-      - Ver el teatro municipal 3 de Febrero y la catedral
+      - 'Caminar por el [Parque Urquiza](parque-urquiza-parana), entre la barranca y la costa del río'
+      - 'Ver el teatro municipal 3 de Febrero y la catedral'
+      - 'Ir al [Parque Nacional Pre-Delta](parque-nacional-pre-delta), a unos 50 km'
     en:
-      - Walk Parque Urquiza, between the bluff and the river bank
-      - See the 3 de Febrero municipal theatre and the cathedral
+      - 'Walk [Parque Urquiza](parque-urquiza-parana), between the bluff and the river bank'
+      - 'See the 3 de Febrero municipal theatre and the cathedral'
+      - 'Head to [Pre-Delta National Park](parque-nacional-pre-delta), about 50 km away'
   photos:
     - Perfil de Paraná.JPG
     - Vista del Rio Parana.jpg
@@ -247,7 +281,17 @@
   role: visit
   pos: [-32.1215, -60.6337]
   tags: [water, wildlife, forest]
-  hours: 2.5
+  kind: park
+  worth: 2
+  plans:
+    - id: senderos
+      what:
+        es: 'Caminar los senderos cortos hasta los miradores de las lagunas y mirar aves'
+        en: 'Walk the short trails to the lagoon lookouts and watch birds'
+      hours: 2.5
+      effort: 1
+      best: morning
+  good: [kids, picnic]
   appeal: { nature: 3, wildlife: 3, relax: 3, trek: 1 }
   crowd: [2, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
   access: paved
@@ -295,13 +339,13 @@
     en: A town known for the wrought-iron grilles of its historic centre, about 75 km from Rosario over the bridge across the Paraná. It has the Niño Dios Abbey, founded in 1899 by Benedictine monks, and a municipal beach resort with calm beaches.
   todo:
     es:
-      - Ir a la Abadía del Niño Dios, donde los monjes hacen quesos, dulces y licores
-      - Caminar el centro mirando las rejas
-      - Pasear por la costanera y el balneario
+      - 'Ir a la [Abadía del Niño Dios](abadia-del-nino-dios), donde los monjes hacen quesos, dulces y licores'
+      - 'Caminar el centro mirando las rejas'
+      - 'Pasear por la costanera y el balneario'
     en:
-      - Go to the Niño Dios Abbey, where the monks make cheeses, preserves and liqueurs
-      - Walk the centre looking at the grilles
-      - Stroll the waterfront and the beach resort
+      - 'Go to the [Niño Dios Abbey](abadia-del-nino-dios), where the monks make cheeses, preserves and liqueurs'
+      - 'Walk the centre looking at the grilles'
+      - 'Stroll the waterfront and the beach resort'
   photos:
     - Victoria Abadia.jpg
     - Balneario Victoria.jpg
@@ -321,6 +365,15 @@
   access: paved
   car: 'no'
   draft: true
+  todo:
+    es:
+      - 'Caminar entre las ruinas del [castillo San Carlos](castillo-de-san-carlos)'
+      - 'Mirar el lago desde la [represa de Salto Grande](represa-salto-grande)'
+      - 'Descansar en las [termas de Concordia](termas-de-concordia)'
+    en:
+      - 'Walk among the ruins of [San Carlos castle](castillo-de-san-carlos)'
+      - 'Look at the lake from the [Salto Grande dam](represa-salto-grande)'
+      - 'Rest at the [Concordia hot springs](termas-de-concordia)'
 - id: la-paz-entre-rios
   name:
     es: La Paz
@@ -333,3 +386,455 @@
   access: paved
   car: 'no'
   draft: true
+
+- id: molino-forclaz
+  name: { es: 'Molino Forclaz', en: 'Molino Forclaz' }
+  role: visit
+  kind: heritage
+  worth: 1
+  appeal: { culture: 3 }
+  pos: [-32.2172, -58.1867]
+  tags: [culture]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Recorrer el molino de viento y la casa de la familia Forclaz, en el predio de la vieja colonia',
+          en: 'Walk around the windmill and the Forclaz family house in the old colony grounds',
+        }
+      hours: 1
+      effort: 1
+  good: [kids, picnic]
+  crowd: [4, 4, 3, 3, 2, 2, 3, 2, 2, 3, 3, 3]
+  access: gravel
+  car: needed
+  about:
+    es: 'Molino de viento de estilo holandés levantado a fines del siglo XIX por un colono suizo, a mitad de camino entre Colón y San José. Es museo provincial y una buena parada para entender cómo se pobló la zona.'
+    en: 'A Dutch-style windmill raised in the late 19th century by a Swiss settler, halfway between Colón and San José. It is a provincial museum and a good stop to understand how the area was settled.'
+  todo:
+    es:
+      [
+        'Subir a mirar el molino por dentro y por fuera',
+        'Visitar la casa de la familia y los galpones',
+      ]
+    en: ['Look at the windmill inside and out', 'Visit the family house and the sheds']
+  tip:
+    es: 'Se llega por el camino de ripio viejo entre Colón y San José, y el último tramo hasta el molino es corto. Confirmá días y horarios antes de ir.'
+    en: 'It is on the old gravel road between Colón and San José, and the last stretch to the windmill is short. Check days and hours before going.'
+  wikipedia: 'Molino Forclaz'
+  sources:
+    - { title: 'Wikipedia: Molino Forclaz', url: 'https://es.wikipedia.org/wiki/Molino_Forclaz' }
+
+- id: termas-de-colon
+  name: { es: 'Termas de Colón', en: 'Colón hot springs' }
+  role: visit
+  kind: spa
+  worth: 2
+  appeal: { relax: 4 }
+  pos: [-32.2089, -58.147]
+  tags: [spa, water]
+  plans:
+    - id: piletas
+      what:
+        {
+          es: 'Pasar la tarde en las piletas termales y, en verano, en el sector de toboganes',
+          en: 'Spend the afternoon in the thermal pools and, in summer, the water-slide area',
+        }
+      hours: 3
+      effort: 1
+  good: [kids, swim]
+  crowd: [4, 4, 3, 3, 3, 3, 4, 3, 3, 3, 3, 3]
+  access: paved
+  car: 'no'
+  about:
+    es: 'Complejo termal dentro de la ciudad de Colón, con varias piletas de agua caliente y un sector de toboganes. Sirve para un día de lluvia leve, para el frío o para bajar el ritmo después de la playa.'
+    en: 'A hot-spring complex inside the town of Colón, with several hot pools and a water-slide area. It suits a mild rainy day, the cold, or slowing down after the beach.'
+  todo:
+    es:
+      [
+        'Alternar las piletas calientes con las más frescas',
+        'Dejar a los chicos en los toboganes, en temporada',
+      ]
+    en:
+      [
+        'Alternate the hot pools with the cooler ones',
+        'Let the kids loose on the slides, in season',
+      ]
+  tip:
+    es: 'Los toboganes funcionan solo en temporada y con horario más corto que las piletas. Confirmá horarios y precios antes de ir.'
+    en: 'The slides run in season only and with shorter hours than the pools. Check hours and prices before going.'
+  sources:
+    - {
+        title: 'Las Termas de Colón (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/colon/termas-colon.html',
+      }
+
+- id: termas-de-concordia
+  name: { es: 'Termas de Concordia', en: 'Concordia hot springs' }
+  role: visit
+  kind: spa
+  worth: 1
+  appeal: { relax: 3, water: 1 }
+  pos: [-31.296, -58.003]
+  tags: [spa, water]
+  plans:
+    - id: piletas
+      what:
+        {
+          es: 'Pasar el día en las piletas termales, rodeadas de monte',
+          en: 'Spend the day in the thermal pools, surrounded by woods',
+        }
+      hours: 3
+      effort: 1
+  good: [kids, swim]
+  crowd: [4, 4, 3, 3, 3, 3, 4, 3, 3, 3, 3, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Complejo termal de Concordia, sobre la zona del lago de Salto Grande, con piletas de agua caliente. Es el plan de descanso de la zona, y se combina bien con el castillo San Carlos y la represa.'
+    en: 'Concordia’s hot-spring complex, on the Salto Grande lake side, with hot pools. It is the area’s rest plan, and combines well with San Carlos castle and the dam.'
+  todo:
+    es: ['Meterse en las piletas termales', 'Combinarlo con el lago de Salto Grande']
+    en: ['Soak in the thermal pools', 'Combine it with Lake Salto Grande']
+  tip:
+    es: 'Concordia tiene varios complejos termales con tarifas y horarios distintos: confirmalos antes de ir.'
+    en: 'Concordia has several thermal complexes with different prices and hours: check before going.'
+  sources:
+    - {
+        title: 'Las Termas de Concordia (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/concordia/termas-concordia.html',
+      }
+
+- id: termas-de-federacion
+  name: { es: 'Termas de Federación', en: 'Federación hot springs' }
+  role: visit
+  kind: spa
+  worth: 3
+  appeal: { relax: 5 }
+  pos: [-30.9763, -57.9312]
+  tags: [spa, water]
+  plans:
+    - id: parque-termal
+      what:
+        {
+          es: 'Pasar el día en las piletas termales del parque, de temperaturas distintas',
+          en: 'Spend the day in the park’s thermal pools, each at a different temperature',
+        }
+      hours: 4
+      effort: 1
+  good: [kids, swim]
+  crowd: [3, 3, 3, 4, 3, 3, 5, 4, 3, 3, 3, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Parque termal a pocos minutos del centro de Federación, con piletas de agua caliente y un sector acuático para chicos. Es el motivo principal para venir a esta ciudad.'
+    en: 'A thermal park a few minutes from Federación’s centre, with hot pools and a water area for children. It is the main reason to come to this town.'
+  todo:
+    es: ['Probar las piletas de distinta temperatura', 'Ir al sector de toboganes si hay chicos']
+    en: ['Try the pools at different temperatures', 'Head to the slide area if you have kids']
+  tip:
+    es: 'En vacaciones de invierno es el destino más lleno de la provincia: reservá alojamiento con tiempo y confirmá horarios y precios.'
+    en: 'During winter holidays it is the busiest destination in the province: book lodging early and check hours and prices.'
+  sources:
+    - {
+        title: 'Las Termas de Federación (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/federacion/termas-federacion.html',
+      }
+
+- id: castillo-de-san-carlos
+  name: { es: 'Castillo San Carlos', en: 'San Carlos Castle' }
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { culture: 3, nature: 2 }
+  pos: [-31.3678, -57.9981]
+  tags: [culture, forest]
+  plans:
+    - id: parque
+      what:
+        {
+          es: 'Recorrer las ruinas del castillo y caminar el parque sobre el río Uruguay',
+          en: 'Walk through the castle ruins and the park above the Uruguay river',
+        }
+      hours: 1.5
+      effort: 1
+  good: [kids, picnic, dogs]
+  crowd: [3, 3, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Castillo de 1888 en un parque municipal sobre el río Uruguay, en las afueras de Concordia. Quedó en ruinas tras un incendio y se lo asocia con la visita de Saint-Exupéry en 1929.'
+    en: 'An 1888 castle in a municipal park on the Uruguay river, on the edge of Concordia. It is in ruins after a fire and is linked to Saint-Exupéry’s visit in 1929.'
+  todo:
+    es: ['Caminar entre las ruinas del castillo', 'Mirar el río desde las barrancas del parque']
+    en: ['Walk among the castle ruins', 'Look out at the river from the park bluffs']
+  tip:
+    es: 'En verano hay poca sombra cerca del castillo: andá a la mañana o al final de la tarde.'
+    en: 'In summer there is little shade near the castle: go in the morning or late afternoon.'
+  sources:
+    - {
+        title: 'Castillo San Carlos: una mansión de 135 años que sobrevivió en Entre Ríos (Billiken)',
+        url: 'https://billiken.lat/interesante/castillo-san-carlos-una-mansion-de-135-anos-que-sobrevivio-en-entre-rios/',
+      }
+    - {
+        title: 'San Carlos Castle (Wikipedia)',
+        url: 'https://en.wikipedia.org/wiki/San_Carlos_Castle',
+      }
+
+- id: represa-salto-grande
+  name: { es: 'Represa de Salto Grande', en: 'Salto Grande dam' }
+  role: visit
+  kind: lake
+  worth: 1
+  appeal: { water: 2, nature: 2 }
+  pos: [-31.2598, -57.9679]
+  tags: [water, culture]
+  plans:
+    - id: represa
+      what:
+        {
+          es: 'Conocer la represa binacional y mirar el lago desde sus miradores y playas',
+          en: 'See the binational dam and look at the lake from its lookouts and beaches',
+        }
+      hours: 2
+      effort: 1
+  good: [kids, picnic]
+  crowd: [3, 3, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Central hidroeléctrica compartida con Uruguay, unos 15 km al norte de Concordia, sobre el río Uruguay. El lago que forma tiene playas y es la razón de las termas y el parque de la zona.'
+    en: 'A hydroelectric plant shared with Uruguay, about 15 km north of Concordia on the Uruguay river. The lake it creates has beaches and is why the area has hot springs and parks.'
+  todo:
+    es:
+      ['Mirar el lago desde los miradores', 'Cruzar la represa hacia Uruguay si llevás documentos']
+    en:
+      ['Look at the lake from the lookouts', 'Cross the dam to Uruguay if you carry your documents']
+  tip:
+    es: 'El coronamiento es un paso internacional: llevá DNI o pasaporte, y averiguá en el museo de la represa si hay visitas guiadas ese día.'
+    en: 'The crest is an international crossing: carry ID or a passport, and ask at the dam museum whether guided visits run that day.'
+  wikipedia: 'Represa de Salto Grande'
+  sources:
+    - {
+        title: 'Wikipedia: Represa de Salto Grande',
+        url: 'https://es.wikipedia.org/wiki/Represa_de_Salto_Grande',
+      }
+
+- id: playa-nandubaysal
+  name: { es: 'Playa Ñandubaysal', en: 'Ñandubaysal beach' }
+  role: visit
+  kind: beach
+  worth: 2
+  appeal: { beach: 4, water: 3, relax: 2 }
+  pos: [-33.0672, -58.3889]
+  tags: [beach, water]
+  plans:
+    - id: playa
+      what:
+        {
+          es: 'Pasar el día en la playa de arena sobre el río Uruguay, de agua poco profunda',
+          en: 'Spend the day on the sandy beach on the Uruguay river, in shallow water',
+        }
+      hours: 5
+      effort: 1
+  good: [kids, swim, picnic]
+  crowd: [5, 5, 3, 2, 1, 1, 1, 1, 1, 2, 2, 4]
+  access: paved
+  car: needed
+  about:
+    es: 'Balneario-camping con más de un kilómetro de arena blanca sobre el río Uruguay, a unos 15 km de Gualeguaychú. El agua es baja cerca de la orilla y hay servicios y paseos en la reserva.'
+    en: 'A beach resort and campsite with over a kilometre of white sand on the Uruguay river, about 15 km from Gualeguaychú. The water is shallow near the shore and there are services and rides in the reserve.'
+  todo:
+    es: ['Bañarte en el río en temporada', 'Hacer un paseo náutico o a caballo']
+    en: ['Swim in the river in season', 'Take a boat or horse ride']
+  tip:
+    es: 'En enero y febrero se llena: llegá temprano. Fuera de la temporada de verano los servicios cierran, así que confirmá antes de ir.'
+    en: 'In January and February it fills up: arrive early. Outside the summer season services close, so check before going.'
+  sources:
+    - {
+        title: 'Balneario-camping Ñandubaysal (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/pueblo-belgrano/balneario-nandubaysal.html',
+      }
+
+- id: corsodromo-de-gualeguaychu
+  name: { es: 'Corsódromo de Gualeguaychú', en: 'Gualeguaychú Corsódromo' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 4 }
+  pos: [-33.0184, -58.5197]
+  tags: [culture]
+  plans:
+    - id: museo
+      what:
+        {
+          es: 'Recorrer el corsódromo y el Museo del Carnaval, en la vieja estación',
+          en: 'Walk the corsódromo and the Carnival Museum, in the old railway station',
+        }
+      hours: 1.5
+      effort: 1
+  good: [rain, kids]
+  crowd: [5, 5, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+  access: paved
+  car: 'no'
+  about:
+    es: 'Pista de 500 metros donde desfila el Carnaval del País, en el predio de la antigua estación de trenes. Desde 2019 funciona ahí un museo del carnaval, y tiene capacidad para unas 35.000 personas.'
+    en: 'A 500-metre runway where the Carnaval del País parades, on the grounds of the old railway station. A carnival museum has run there since 2019, and it holds about 35,000 people.'
+  todo:
+    es:
+      ['Ver los trajes y las carrozas en el museo', 'Ir a una noche de desfile en enero o febrero']
+    en: ['See the costumes and floats in the museum', 'Go to a parade night in January or February']
+  tip:
+    es: 'Las noches de desfile son los sábados de verano y las entradas se agotan: comprala con anticipación. Fuera de temporada, confirmá los horarios del museo.'
+    en: 'Parade nights are summer Saturdays and tickets sell out: buy ahead. Out of season, check the museum’s hours.'
+  wikipedia: 'Corsódromo de Gualeguaychú'
+  sources:
+    - {
+        title: 'Wikipedia: Corsódromo de Gualeguaychú',
+        url: 'https://es.wikipedia.org/wiki/Cors%C3%B3dromo_de_Gualeguaych%C3%BA',
+      }
+
+- id: banco-pelay
+  name: { es: 'Banco Pelay', en: 'Banco Pelay' }
+  role: visit
+  kind: beach
+  worth: 2
+  appeal: { beach: 3, water: 3, relax: 2 }
+  pos: [-32.4498, -58.2091]
+  tags: [beach, water]
+  plans:
+    - id: playa
+      what:
+        {
+          es: 'Caminar y bañarte en una de las playas de río más largas del país',
+          en: 'Walk and swim on one of the longest river beaches in the country',
+        }
+      hours: 4
+      effort: 1
+  good: [kids, swim, picnic]
+  crowd: [5, 5, 3, 2, 1, 1, 1, 1, 1, 2, 2, 4]
+  access: paved
+  car: needed
+  about:
+    es: 'Playa de arena sobre el río Uruguay, a unos 5 km del centro de Concepción del Uruguay. Es el balneario más largo de la ciudad y se usa de noviembre a marzo.'
+    en: 'A sandy beach on the Uruguay river, about 5 km from the centre of Concepción del Uruguay. It is the city’s longest beach and is used from November to March.'
+  todo:
+    es: ['Bañarte y caminar por la orilla', 'Armar el mate a la sombra de los árboles']
+    en: ['Swim and walk along the shore', 'Set up your mate in the trees’ shade']
+  tip:
+    es: 'Cuando el río crece la municipalidad cierra la playa, a veces por meses. Preguntá en Concepción del Uruguay si está habilitada antes de ir.'
+    en: 'When the river rises the municipality closes the beach, sometimes for months. Ask in Concepción del Uruguay whether it is open before going.'
+  sources:
+    - {
+        title: 'La playa de río más extensa de América Latina (Billiken)',
+        url: 'https://billiken.lat/interesante/sabias-que-argentina-tiene-la-playa-de-rio-mas-extensa-de-america-latina/',
+      }
+
+- id: colegio-del-uruguay
+  name: { es: 'Colegio del Uruguay', en: 'Colegio del Uruguay' }
+  role: visit
+  kind: heritage
+  worth: 1
+  appeal: { culture: 3 }
+  pos: [-32.4844, -58.233]
+  tags: [culture, town]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Recorrer el colegio fundado por Urquiza y su museo, en el centro de Concepción del Uruguay',
+          en: 'Tour the school founded by Urquiza and its museum, in the centre of Concepción del Uruguay',
+        }
+      hours: 1
+      effort: 1
+  good: [rain]
+  crowd: [3, 3, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: 'no'
+  about:
+    es: 'Colegio fundado en 1849 por Justo José de Urquiza, el primero laico y gratuito del país. Sigue funcionando como escuela, en el casco histórico de Concepción del Uruguay.'
+    en: 'A school founded in 1849 by Justo José de Urquiza, the country’s first secular and free one. It still works as a school, in the historic centre of Concepción del Uruguay.'
+  todo:
+    es: ['Ver el patio y las aulas históricas', 'Seguir con el resto del casco histórico']
+    en: ['See the courtyard and historic classrooms', 'Go on to the rest of the historic centre']
+  tip:
+    es: 'Como funciona un colegio, se visita en días de clase y en horarios acotados; en las vacaciones de verano suele estar cerrado. Confirmá en la oficina de turismo.'
+    en: 'It is a working school, so visits are on school days and in limited hours; it is often closed during summer holidays. Check at the tourist office.'
+  wikipedia: 'Colegio del Uruguay'
+  sources:
+    - {
+        title: 'Wikipedia: Colegio del Uruguay',
+        url: 'https://es.wikipedia.org/wiki/Colegio_del_Uruguay',
+      }
+
+- id: parque-urquiza-parana
+  name: { es: 'Parque Urquiza', en: 'Parque Urquiza' }
+  role: visit
+  kind: park
+  worth: 2
+  appeal: { relax: 3, nature: 2 }
+  pos: [-31.7192, -60.5323]
+  tags: [city, water]
+  plans:
+    - id: paseo
+      what:
+        {
+          es: 'Caminar las escaleras y senderos del parque entre la barranca y la costanera del río Paraná',
+          en: 'Walk the park’s stairs and paths between the bluff and the Paraná riverside',
+        }
+      hours: 1.5
+      effort: 1
+      best: afternoon
+  good: [kids, picnic, dogs]
+  crowd: [3, 2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: 'no'
+  about:
+    es: 'Parque de 44 hectáreas diseñado por Thays sobre la barranca de Paraná, con tres niveles unidos por escaleras y senderos. Es el paseo de la ciudad, con vista al río.'
+    en: 'A 44-hectare park designed by Thays on the Paraná bluff, with three levels joined by stairs and paths. It is the town’s promenade, with a view of the river.'
+  todo:
+    es: ['Bajar a la costanera baja por las escaleras', 'Sentarte a mirar el río al atardecer']
+    en: ['Take the stairs down to the lower riverside', 'Sit and watch the river at sunset']
+  wikipedia: 'Parque Urquiza (Paraná)'
+  sources:
+    - {
+        title: 'Wikipedia: Parque Urquiza (Paraná)',
+        url: 'https://es.wikipedia.org/wiki/Parque_Urquiza_(Paran%C3%A1)',
+      }
+
+- id: abadia-del-nino-dios
+  name: { es: 'Abadía del Niño Dios', en: 'Niño Dios Abbey' }
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { culture: 3, relax: 2 }
+  pos: [-32.5992, -60.1746]
+  tags: [culture]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Conocer la iglesia, los jardines y la tienda de los monjes, y escuchar el canto gregoriano',
+          en: 'See the church, gardens and the monks’ shop, and hear the Gregorian chant',
+        }
+      hours: 1.5
+      effort: 1
+  good: [picnic]
+  crowd: [3, 3, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Monasterio benedictino fundado en 1899 sobre una colina de Victoria, con bosques y jardines. Los monjes hacen quesos, dulces, licores y cerveza, y los visitantes pueden asistir a la oración.'
+    en: 'A Benedictine monastery founded in 1899 on one of Victoria’s hills, with woods and gardens. The monks make cheese, preserves, liqueurs and beer, and visitors may attend prayers.'
+  todo:
+    es: ['Comprar quesos y dulces de los monjes', 'Escuchar el canto gregoriano en la iglesia']
+    en: ['Buy the monks’ cheeses and preserves', 'Listen to Gregorian chant in the church']
+  tip:
+    es: 'Es un lugar de oración: vestite con respeto y confirmá horarios de la tienda y de las oraciones antes de ir.'
+    en: 'It is a place of prayer: dress respectfully and check the shop and prayer times before going.'
+  wikipedia: 'Abadía Benedictina del Niño Dios'
+  sources:
+    - {
+        title: 'Wikipedia: Abadía Benedictina del Niño Dios',
+        url: 'https://es.wikipedia.org/wiki/Abad%C3%ADa_Benedictina_del_Ni%C3%B1o_Dios',
+      }
