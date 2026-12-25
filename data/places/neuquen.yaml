@@ -164,8 +164,8 @@
 
 - id: lago-huechulafquen
   name:
-    es: 'Lago Huechulafquen y volcán Lanín'
-    en: 'Lake Huechulafquen & Lanín volcano'
+    es: 'Lago Huechulafquen'
+    en: 'Lake Huechulafquen'
   role: visit
   pos: [-39.7524, -71.5014]
   tags: [water, mountain, forest, trek]
@@ -181,11 +181,11 @@
     es:
       - Parar en las playas de arena volcánica, como la de El Contra
       - Navegar en catamarán desde Puerto Canoa hasta la colada de lava
-      - Registrarte en Puerto Canoa si querés subir al Lanín por la cara sur
+      - Registrarte en Puerto Canoa si querés subir al [Lanín](volcan-lanin) por la cara sur; la ruta normal sale de Tromen
     en:
       - Stop at the volcanic-sand beaches, such as El Contra
       - Take the catamaran from Puerto Canoa to the lava flow
-      - Register at Puerto Canoa if you want to climb Lanín by the south face
+      - Register at Puerto Canoa if you want to climb [Lanín](volcan-lanin) by the south face; the normal route starts at Tromen
   tip:
     es: 'Los campings de la costa los atienden comunidades mapuches que comanejan el área con el parque: llevá efectivo.'
     en: 'The lakeside campsites are run by Mapuche communities that co-manage the area with the park: bring cash.'
@@ -576,6 +576,8 @@
       en: 'Provincial Route 43 is under works: paving between Las Ovejas and Varvarco was 25% done in April 2026. Until then it is gravel.'
       checked: '2026-12-24'
       url: https://www.noticiasnqn.com.ar/noticias/2026/05/16/335370-la-pavimentacion-de-la-ruta-43-entre-las-ovejas-y-varvarco-ya-supera-el-25por_ciento-de-avance
+  photos:
+    - 'Rios Neuquen e Varvaco - panoramio.jpg'
   wikipedia: 'Varvarco'
   sources:
     - title: 'Norte neuquino: cascadas, lagunas y volcanes (Diario Río Negro, 2022)'
@@ -691,6 +693,8 @@
   tip:
     es: 'Es una buena parada para cortar el viaje de Neuquén a Bariloche: el museo se ve en una hora.'
     en: 'It makes a good break on the drive from Neuquén to Bariloche: the museum takes an hour.'
+  photos:
+    - 'Villa El Chocón Sep-2007.jpg'
   wikipedia: 'Villa El Chocón'
   sources:
     - {
@@ -770,3 +774,66 @@
   access: paved
   car: no
   wikipedia: 'Piedra del Águila'
+
+- id: volcan-lanin
+  name: { es: 'Volcán Lanín', en: 'Lanín volcano' }
+  role: visit
+  kind: peak
+  worth: 3
+  appeal: { nature: 5, trek: 4 }
+  pos: [-39.5893, -71.4296]
+  tags: [mountain, trek]
+  plans:
+    - id: lago-tromen
+      what:
+        es: 'Caminar por la orilla del lago Tromen y subir al mirador, con el Lanín al fondo'
+        en: 'Walk the shore of Lago Tromen and up to the viewpoint, with Lanín behind'
+      hours: 2
+      effort: 1
+    - id: ascenso-cara-norte
+      what:
+        es: 'Subir a la cumbre por la cara norte, la ruta normal, con noche en refugio o carpa'
+        en: 'Climb to the summit by the north face, the normal route, with a night in a refuge or tent'
+      hours: 7
+      days: 2
+      effort: 3
+  crowd: [4, 3, 2, 1, 1, 1, 1, 1, 1, 1, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Volcán de 3.776 metros que se ve de cerca desde el lago Tromen, junto al paso Mamuil Malal, a unos 64 km de Junín de los Andes por la ruta provincial 60. Desde ahí sale también la ruta normal de ascenso, por la cara norte.'
+    en: 'A 3,776 m volcano seen up close from Lago Tromen, next to the Mamuil Malal pass, about 64 km from Junín de los Andes on provincial route 60. The normal climbing route, by the north face, also starts here.'
+  todo:
+    es:
+      - 'Caminar hasta el mirador del lago Tromen'
+      - 'Acampar o parar en la seccional de guardaparques de Río Turbio, al pie del volcán'
+      - 'Subir en dos días, con reserva previa y equipo completo'
+    en:
+      - 'Walk to the Lago Tromen viewpoint'
+      - 'Camp or stop at the Río Turbio ranger station, at the foot of the volcano'
+      - 'Climb it in two days, with a prior booking and full gear'
+  tip:
+    es: 'Para subir hay que reservar y registrarse antes, y quien no tiene experiencia tiene que ir con un guía habilitado por Parques Nacionales. Hay una hora límite de salida: consultala en la seccional.'
+    en: 'To climb you must book and register beforehand, and anyone without experience must go with a guide licensed by the national parks. There is a latest departure time: ask at the ranger station.'
+  notes:
+    - es: 'El ascenso al Lanín exige reserva previa y registro obligatorio (se puede hacer en línea), y equipo obligatorio. Antes de salir hay que mirar el clima en el centro de informes o en la seccional.'
+      en: 'Climbing Lanín requires a prior booking, mandatory registration (it can be done online) and mandatory gear. Check the weather at the information centre or ranger station before setting out.'
+      checked: '2026-12-25'
+      url: 'https://www.argentina.gob.ar/node/153906'
+  photos:
+    - 'Volcán Lanin desde el estacionamiento - panoramio.jpg'
+    - 'Lanin volcano in autumn.jpg'
+  wikipedia: 'Volcán Lanín'
+  sources:
+    - {
+        title: 'Parque Nacional Lanín: ascenso al Lanín (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/node/153906',
+      }
+    - {
+        title: 'Wikipedia: Volcán Lanín',
+        url: 'https://es.wikipedia.org/wiki/Volc%C3%A1n_Lan%C3%ADn',
+      }
+    - {
+        title: 'Lago Tromen (Billiken)',
+        url: 'https://billiken.lat/interesante/lago-tromen-el-sorprendente-espejo-de-agua-que-se-formo-a-los-pies-del-volcan-lanin/',
+      }

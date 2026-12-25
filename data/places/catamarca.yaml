@@ -28,6 +28,8 @@
       en: 'The Virgen del Valle celebrations run from 29 November to 8 December, and the Poncho Festival is held in July; the city fills up on those dates.'
       checked: '2026-12-24'
       url: https://es.wikipedia.org/wiki/San_Fernando_del_Valle_de_Catamarca
+  photos:
+    - 'Catamarca - San Fernando del Valle de Catamarca - Catedral de Catamarca 01.jpg'
   wikipedia: 'San Fernando del Valle de Catamarca'
   sources:
     - {
@@ -329,6 +331,9 @@
       en: 'The road had closures for works and accidents between 2025 and 2026, including a full closure for one morning in February 2026. Check its state before going.'
       checked: '2026-12-24'
       url: https://www.elancasti.com.ar/cuesta-del-portezuelo-a16240
+  photos:
+    - 'Cuesta del Portezuelo.jpg'
+    - 'Cuesta del portezuelo 3.jpg'
   sources:
     - {
         title: 'Wikipedia: Cuesta del Portezuelo',

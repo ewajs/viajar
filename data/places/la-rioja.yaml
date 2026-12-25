@@ -505,6 +505,8 @@
       en: 'Dinosaur Park: 10:00 to 18:00, last tour at 17:00. General ticket ARS 8,000, children ARS 5,000.'
       checked: '2026-12-24'
       url: https://turismo.larioja.gob.ar/actividades/parque-de-dinosaurios/
+  photos:
+    - 'Salida del sol en Villa Sanagasta.jpg'
   wikipedia: 'Villa Sanagasta'
   sources:
     - {
@@ -523,8 +525,8 @@
 
 - id: anillaco
   name:
-    es: 'Anillaco y la Costa Riojana'
-    en: 'Anillaco & the Costa Riojana'
+    es: 'Anillaco'
+    en: 'Anillaco'
   role: stay
   pos: [-28.806, -66.9453]
   tags: [town, wine, culture, mountain]
@@ -534,17 +536,15 @@
   access: paved
   car: needed
   about:
-    es: 'Pueblo de viñas, olivos y frutales en la falda este de la sierra de Velasco, a 92 km de La Rioja por la ruta 75. Tiene hostería y queda en el medio de la Costa Riojana, una fila de pueblos chicos pegados al cerro.'
-    en: 'A village of vines, olive groves and orchards on the eastern slope of the Velasco range, 92 km from La Rioja on route 75. It has an inn and sits in the middle of the Costa Riojana, a string of small villages hugging the hills.'
+    es: 'Pueblo de viñas, olivos y frutales en la falda este de la sierra de Velasco, a 92 km de La Rioja por la ruta 75. Tiene hostería y queda en el medio de la [Costa Riojana](costa-riojana), una fila de pueblos chicos pegados al cerro.'
+    en: 'A village of vines, olive groves and orchards on the eastern slope of the Velasco range, 92 km from La Rioja on route 75. It has an inn and sits in the middle of the [Costa Riojana](costa-riojana), a string of small villages hugging the hills.'
   todo:
     es:
-      - 'Visitar la Bodega de Aminga, con degustación'
-      - 'Subir hasta Santa Vera Cruz, el último pueblo, a ver el Castillo de Dionisio'
+      - 'Recorrer la [Costa Riojana](costa-riojana): bodega, museo y castillo'
       - 'Parar en Chuquis, en la casa museo de Castro Barros'
       - 'Seguir al norte hasta el Olivo Cuatricentenario, antes de Aimogasta'
     en:
-      - 'Visit the Aminga winery, with a tasting'
-      - 'Drive up to Santa Vera Cruz, the last village, to see the Castillo de Dionisio'
+      - 'Drive the [Costa Riojana](costa-riojana): winery, museum and castle'
       - 'Stop in Chuquis, at the Castro Barros house museum'
       - 'Carry on north to the four-hundred-year-old olive tree, before Aimogasta'
   notes:
@@ -848,3 +848,59 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
+
+- id: costa-riojana
+  name: { es: 'Ruta de la Costa Riojana', en: 'Costa Riojana road' }
+  role: visit
+  kind: road
+  worth: 2
+  appeal: { culture: 3, wine: 2, nature: 2 }
+  pos: [-28.8477, -66.9304]
+  tags: [culture, wine, mountain]
+  plans:
+    - id: ruta-75
+      what:
+        es: 'Manejar la ruta 75 de pueblo en pueblo al pie de la sierra de Velasco, con paradas en Aminga, Chuquis y Santa Vera Cruz'
+        en: 'Drive route 75 from village to village at the foot of the Velasco range, stopping at Aminga, Chuquis and Santa Vera Cruz'
+      hours: 6
+      effort: 1
+  crowd: [2, 2, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Fila de pueblos chicos pegados a la sierra de Velasco por la ruta provincial 75, desde Las Peñas hasta Santa Vera Cruz. Hay iglesias, casas de adobe, ferias de artesanías y bodegas, y con las paradas se va un día entero.'
+    en: 'A string of small villages hugging the Velasco range along provincial route 75, from Las Peñas to Santa Vera Cruz. It has churches, adobe houses, craft markets and wineries, and with the stops it fills a whole day.'
+  todo:
+    es:
+      - 'Visitar la Bodega de Aminga, con recorrido y degustación'
+      - 'Parar en Chuquis, en el museo de la casa de Castro Barros'
+      - 'Subir a Santa Vera Cruz, el último pueblo, al Castillo de Dionisio'
+    en:
+      - 'Visit the Aminga winery, with a tour and tasting'
+      - 'Stop in Chuquis, at the Castro Barros house museum'
+      - 'Drive up to Santa Vera Cruz, the last village, to the Castillo de Dionisio'
+  tip:
+    es: 'La bodega recibe con reserva: llamá o escribí antes. Los pueblos del medio, como Pinchas y Agua Blanca, son buenos para comprar tejidos y dulces caseros.'
+    en: 'The winery takes visits by booking: call or write beforehand. The villages in between, such as Pinchas and Agua Blanca, are good for buying weavings and homemade sweets.'
+  notes:
+    - es: 'El Castillo de Dionisio abre todos los días de 10 a 19.'
+      en: 'The Castillo de Dionisio is open every day from 10:00 to 19:00.'
+      checked: '2026-12-25'
+      url: 'https://turismo.larioja.gob.ar/actividades/castillo-de-dionisio/'
+    - es: 'La Bodega de Aminga se visita con reserva; la página oficial no publica horarios ni precios.'
+      en: 'The Aminga winery is visited by booking; the official page lists no hours or prices.'
+      checked: '2026-12-25'
+      url: 'https://turismo.larioja.gob.ar/actividades/bodega-de-aminga/'
+  sources:
+    - {
+        title: 'La costa riojana (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/larioja/costa-riojana.html',
+      }
+    - {
+        title: 'Castillo de Dionisio (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/castillo-de-dionisio/',
+      }
+    - {
+        title: 'Bodega de Aminga (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/bodega-de-aminga/',
+      }

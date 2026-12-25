@@ -267,8 +267,8 @@
 
 - id: cuesta-del-obispo
   name:
-    es: 'Cuesta del Obispo y Los Cardones'
-    en: 'Cuesta del Obispo & Los Cardones'
+    es: 'Cuesta del Obispo'
+    en: 'Cuesta del Obispo'
   role: visit
   pos: [-25.1779, -65.8526]
   tags: [mountain, desert]
@@ -278,17 +278,15 @@
   access: gravel
   car: helps
   about:
-    es: 'La ruta provincial 33, de Salta a Cachi, trepa en zigzag unos 20 km desde Chicoana hasta la Piedra del Molino, a 3.348 m. Del otro lado entra al Parque Nacional Los Cardones, que cruza por 38 km de asfalto, con la recta del Tin Tin, de 19 km, entre cardones.'
-    en: 'Provincial Route 33, from Salta to Cachi, zigzags up for about 20 km from Chicoana to the Piedra del Molino, at 3,348 m. On the far side it enters Los Cardones National Park, which it crosses on 38 km of tarmac, with the 19 km Tin Tin straight among giant cacti.'
+    es: 'La ruta provincial 33, de Salta a Cachi, trepa en zigzag unos 20 km desde Chicoana hasta la Piedra del Molino, a 3.348 m. Del otro lado sigue hacia el [Parque Nacional Los Cardones](los-cardones).'
+    en: 'Provincial Route 33, from Salta to Cachi, zigzags up for about 20 km from Chicoana to the Piedra del Molino, at 3,348 m. On the far side it carries on to [Los Cardones National Park](los-cardones).'
   todo:
     es:
       - 'Parar en la Piedra del Molino, el punto más alto'
-      - 'Caminar uno de los senderos cortos del parque entre los cardones'
-      - 'Manejar la recta del Tin Tin'
+      - 'Seguir hasta [Los Cardones](los-cardones)'
     en:
       - 'Stop at the Piedra del Molino, the highest point'
-      - 'Walk one of the park’s short trails among the cacti'
-      - 'Drive the Tin Tin straight'
+      - 'Carry on to [Los Cardones](los-cardones)'
   tip:
     es: 'La cuesta es de ripio ancho y mantenido, pero con muchísimas curvas. Calculá más tiempo del que marca el mapa, salí temprano y hacela de día.'
     en: 'The climb is wide, maintained gravel, but with a great many bends. Allow more time than the map says, set off early and drive it in daylight.'
@@ -297,9 +295,6 @@
       en: 'Entry to Los Cardones National Park is free.'
       checked: '2026-12-24'
       url: https://www.argentina.gob.ar/parquesnacionales/loscardones
-  photos:
-    - 'Los Cardones national park.jpg'
-    - 'Los cardones 356.JPG'
   wikipedia: 'Cuesta del Obispo'
   sources:
     - {
@@ -444,3 +439,55 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
+
+- id: los-cardones
+  name: { es: 'Parque Nacional Los Cardones', en: 'Los Cardones National Park' }
+  role: visit
+  kind: park
+  worth: 3
+  appeal: { nature: 4 }
+  pos: [-25.1754, -65.9832]
+  tags: [desert, mountain]
+  plans:
+    - id: ruta-33
+      what:
+        es: 'Manejar la ruta 33 por el parque y parar a caminar entre los cardones'
+        en: 'Drive route 33 through the park and stop to walk among the cacti'
+      hours: 2
+      effort: 1
+  crowd: [3, 2, 2, 3, 2, 2, 4, 2, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Parque nacional de más de 64.000 hectáreas de cerros áridos y cardones gigantes, a unos 100 km de la ciudad de Salta. La ruta provincial 33 lo cruza por 38 km de asfalto, con la recta del Tin Tin.'
+    en: 'A national park of over 64,000 hectares of dry hills and giant cacti, about 100 km from the city of Salta. Provincial route 33 crosses it on 38 km of tarmac, with the Tin Tin straight.'
+  todo:
+    es:
+      - 'Parar entre los cardones a caminar y sacar fotos'
+      - 'Manejar la recta del Tin Tin'
+      - 'Preguntar en la intendencia por las huellas de dinosaurio, de unos 70 millones de años'
+    en:
+      - 'Stop among the cacti to walk and take photos'
+      - 'Drive the Tin Tin straight'
+      - 'Ask at the park office about the dinosaur footprints, some 70 million years old'
+  tip:
+    es: 'El parque casi no tiene infraestructura para turistas: llevá agua y comida. La intendencia está en Payogasta, sobre la ruta 40.'
+    en: 'The park has almost no tourist infrastructure: bring water and food. The park office is in Payogasta, on Route 40.'
+  notes:
+    - es: 'La entrada al Parque Nacional Los Cardones es gratis.'
+      en: 'Entry to Los Cardones National Park is free.'
+      checked: '2026-12-25'
+      url: 'https://www.argentina.gob.ar/parquesnacionales/loscardones'
+  wikipedia: 'Parque nacional Los Cardones'
+  photos:
+    - 'Los Cardones national park.jpg'
+    - 'Los cardones 356.JPG'
+  sources:
+    - {
+        title: 'Wikipedia: Parque nacional Los Cardones',
+        url: 'https://es.wikipedia.org/wiki/Parque_nacional_Los_Cardones',
+      }
+    - {
+        title: 'Parque Nacional Los Cardones (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/loscardones',
+      }
