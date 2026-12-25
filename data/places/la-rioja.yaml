@@ -146,7 +146,6 @@
   appeal: { nature: 4, trek: 2 }
   crowd: [1, 1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
   access: tour
-  tour: { from: villa-union, hours: 3 }
   car: no
   about:
     es: 'Cañón de paredes rojizas en la reserva municipal Colorados de Banda Florida, al lado de Villa Unión. Se entra solo en 4x4 y con guía, por cauces secos y desfiladeros angostos.'
@@ -246,7 +245,6 @@
   appeal: { nature: 5, wildlife: 4, water: 2 }
   crowd: [3, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2]
   access: tour
-  tour: { from: villa-union, hours: 8.5 }
   car: no
   about:
     es: 'Laguna de altura a unos 4.200 metros, en una reserva de 405.000 hectáreas que es sitio Ramsar desde 2003. Hay flamencos, vicuñas y guanacos, y en el camino siguen en pie refugios de piedra levantados entre 1863 y 1874 para los arrieros.'
@@ -460,7 +458,6 @@
   appeal: { nature: 4, trek: 2 }
   crowd: [2, 2, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
   access: tour
-  tour: { from: chilecito, hours: 6.5 }
   car: no
   about:
     es: 'Una grieta de unos 600 metros de largo y paredes de 70, a casi 3.000 metros en el cordón de Famatina, por donde baja el río Amarillo. El color se lo da una veta de limonita, el ocre.'
@@ -924,7 +921,6 @@
   appeal: { nature: 3, trek: 2, wildlife: 5 }
   crowd: [1, 1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
   access: tour
-  tour: { from: la-rioja, hours: 13 }
   car: no
   about:
     es: 'Balcones naturales de granito en la sierra de los Quinteros, por encima de donde anidan los cóndores: pasan planeando a pocos metros. Queda 30 km sierra arriba de Tama, por ripio.'
@@ -1390,7 +1386,6 @@
       guide: true
   crowd: [2, 2, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
   access: tour
-  tour: { from: famatina, hours: 8 }
   car: no
   closedMonths: [5, 6, 7, 8, 9]
   about:

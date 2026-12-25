@@ -8,7 +8,7 @@ import { t } from '../i18n/i18n.ts';
 /** Where a navigator can take one: what's reached on foot or in a 4x4, from where that starts. */
 function parked(world: World, id: string): Place {
   const place = placeOf(world, id);
-  const from = place.tour?.from ?? (hasRoad(place) ? undefined : place.plans?.[0]?.from);
+  const from = hasRoad(place) ? undefined : place.plans?.[0]?.from;
   return from ? placeOf(world, from) : place;
 }
 const at = (world: World, id: string) => parked(world, id).pos.join(',');

@@ -1534,7 +1534,6 @@
   good: [kids]
   crowd: [4, 3, 2, 1, 1, 1, 2, 1, 1, 1, 2, 2]
   access: tour
-  tour: { from: villa-traful, hours: 2 }
   car: helps
   about:
     es: 'Troncos de árboles que quedaron de pie bajo el lago Traful cuando una ladera se desplazó. Se ven desde una lancha, y algunos buzos bajan a nadar entre ellos.'

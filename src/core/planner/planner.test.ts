@@ -18,7 +18,7 @@ import { daysOf, issuesOf, legsOf, totalsOf } from './read.ts';
 import { splitDrive } from './split.ts';
 import { fillDays, joinIdeas, outingOf, seatDays, tripIdeas, whyNot } from './days.ts';
 import { wayIdeas } from './suggest.ts';
-import { place, QUERY, road, WORLD } from './testing.ts';
+import { place, QUERY, road, WORLD, visiting } from './testing.ts';
 import { fitOf } from './world.ts';
 
 const stop = (id: string, nights: number, more: Partial<Stop> = {}): Stop => ({
@@ -145,19 +145,17 @@ describe('editing', () => {
 describe('days out', () => {
   // Two lakes and a village around an inn: the lakes are next to each other.
   const near = (id: string, more: Partial<Place> = {}) =>
-    place(id, { role: 'visit', hours: 2, appeal: { nature: 5 }, ...more });
+    place(id, { ...visiting(2), appeal: { nature: 5 }, ...more });
   const base = place('inn');
   const places = [
     base,
     near('lake'),
     near('falls'),
-    near('mine', { hours: 9 }),
+    near('mine', visiting(9)),
     near('museum', { openDays: [3] }),
     near('far'),
-    near('whales', {
-      plans: [{ id: 'watch', what: { es: 'x', en: 'x' }, hours: 2, effort: 1, months: [6, 7] }],
-    }),
-    near('tour', { access: 'tour', tour: { from: 'inn', hours: 6 } }),
+    near('whales', visiting(2, { months: [6, 7] })),
+    near('tour', { ...visiting(5, { from: 'inn' }), access: 'tour' }),
   ];
   const world = {
     places: new Map(places.map((p) => [p.id, p])),

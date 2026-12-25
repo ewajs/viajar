@@ -1,5 +1,5 @@
 /** What could be added or changed, each with what it costs and why it's worth it. */
-import { PROVINCES } from '../places.ts';
+import { isTour, PROVINCES } from '../places.ts';
 import type { Plan, TripQuery } from '../trip.ts';
 import { legsOf, type Leg } from './read.ts';
 import {
@@ -29,7 +29,7 @@ export function wayIdeas(world: World, query: TripQuery, plan: Plan, leg: Leg): 
   const month = tripMonth(query);
   const ideas: WayIdea[] = [];
   for (const place of world.places.values()) {
-    if (used.has(place.id) || place.tour || place.role === 'stopover') continue;
+    if (used.has(place.id) || isTour(place) || place.role === 'stopover') continue;
     if (place.id === query.origin || !worthInMonth(place, month) || !drivable(place, query))
       continue;
     const route = drive(world, query, [leg.from, ...leg.via, place.id, leg.to]);

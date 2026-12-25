@@ -41,13 +41,18 @@ describe('parsePlaces', () => {
       ...good,
       id: 'laguna',
       role: 'visit',
-      hours: 8,
+      kind: 'lake',
+      worth: 2,
       access: 'tour',
-      tour: { from: 'nowhere', hours: 8 },
     };
     delete tour.nights;
-    expect(problems(good, tour)).toEqual(['laguna: tour leaves from unknown "nowhere"']);
-    expect(problems(good, { ...tour, tour: { from: 'barreal', hours: 8 } })).toEqual([]);
+    const plan = { id: 'salida', what: { es: 'Ir', en: 'Go' }, hours: 8, effort: 1 };
+    const lake = { ...tour, id: 'lago', access: 'gravel', plans: [plan] };
+    const from = (id: string) => problems(good, lake, { ...tour, plans: [{ ...plan, from: id }] });
+    expect(from('barreal')).toEqual([]);
+    expect(from('nowhere')[0]).toMatch(/leaves from "nowhere"/);
+    expect(from('lago')).toEqual(['laguna: an excursion must leave from a town']);
+    expect(problems(good, tour)).toContain('laguna: a visit says what one does there, in plans');
   });
   it('knows what to do at a place, and from where', () => {
     const rest: Record<string, unknown> = { ...good };

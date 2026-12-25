@@ -1,5 +1,5 @@
 /** A small made-up country for the planner's tests. Not part of the app. */
-import type { Place } from '../places.ts';
+import type { Activity, Place } from '../places.ts';
 import { createRoadTable, type RoadLeg } from '../roads.ts';
 import type { TripQuery } from '../trip.ts';
 import type { World } from './world.ts';
@@ -21,6 +21,12 @@ export function place(id: string, more: Partial<Place> = {}): Place {
   };
 }
 
+/** A place one visits, and how long what one does there takes. */
+export const visiting = (hours: number, more: Partial<Activity> = {}) => ({
+  role: 'visit' as const,
+  plans: [{ id: 'visit', what: { es: 'Verlo', en: 'See it' }, hours, effort: 1 as const, ...more }],
+});
+
 export const road = (a: string, b: string, hours: number, unpavedKm = 0): RoadLeg => ({
   a,
   b,
@@ -39,7 +45,7 @@ export const road = (a: string, b: string, hours: number, unpavedKm = 0): RoadLe
  *                                       └1─ dome (opens at weekends)
  */
 export const WORLD: World = (() => {
-  const visit = { role: 'visit' as const, hours: 3 };
+  const visit = visiting(3);
   const places = [
     place('home', { appeal: {} }),
     place('t1', { role: 'stopover', appeal: {} }),

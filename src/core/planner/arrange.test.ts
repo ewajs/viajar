@@ -2,9 +2,9 @@ import { expect, it } from 'vitest';
 import { createRoadTable } from '../roads.ts';
 import type { Plan } from '../trip.ts';
 import { arrangeDays, nearestStop, pending, suggestDay } from './arrange.ts';
-import { place, QUERY, road } from './testing.ts';
+import { place, QUERY, road, visiting } from './testing.ts';
 
-const visit = { role: 'visit' as const, hours: 3 };
+const visit = visiting(3);
 const world = {
   places: new Map(
     [

@@ -168,24 +168,21 @@ export interface Place {
   readonly kind?: Kind;
   /** 3: not to be missed; 2: worth it; 1: if one is near. What the map shows first. */
   readonly worth?: 1 | 2 | 3;
-  /** What to do there, the usual one first. */
+  /** What to do there, the usual one first. Every `visit` has at least one. */
   readonly plans?: readonly Activity[];
   readonly good?: readonly GoodFor[];
   /** Nights we'd suggest; only for `stay`. */
   readonly nights?: number;
-  /** Hours a visit takes, driving aside; only for a `visit` without `plans`, which say it better. */
-  readonly hours?: number;
   /** How good it is at each thing, 0 to 5. What isn't listed counts as 0. */
   readonly appeal: Partial<Record<Appeal, number>>;
   /** How busy it gets each month, January first. */
   readonly crowd: readonly Level[];
   /**
    * The last stretch: all paved; gravel an ordinary car can take with care; so rough that it
-   * asks for a high vehicle; no way in on your own; or only on foot, from another place.
+   * asks for a high vehicle; no way in on your own (`tour`); or only on foot (`walk`). With these two
+   * every activity says where it leaves from.
    */
   readonly access: 'paved' | 'gravel' | 'rough' | 'tour' | 'walk';
-  /** For `tour`: the place it leaves from, and how long it takes, in hours. */
-  readonly tour?: { readonly from: string; readonly hours: number };
   /** Whether you need your own car once there or to get there. */
   readonly car: 'no' | 'helps' | 'needed';
   /** Months it's closed or out of reach, 1 to 12. */
@@ -225,11 +222,9 @@ const KEYS: Record<keyof Place, 'required' | 'optional'> = {
   plans: 'optional',
   good: 'optional',
   nights: 'optional',
-  hours: 'optional',
   appeal: 'required',
   crowd: 'required',
   access: 'required',
-  tour: 'optional',
   car: 'required',
   closedMonths: 'optional',
   openDays: 'optional',
@@ -271,7 +266,10 @@ export const PLACE_LINK = /\[[^\]]+\]\(([a-z0-9-]+)\)/g;
 
 /** Whether one can drive to it: if not, it's reached from another place. */
 export const hasRoad = (place: Place): boolean =>
-  !place.tour && !(place.plans?.length && place.plans.every((p) => p.from));
+  !(place.plans?.length && place.plans.every((p) => p.from));
+
+/** Whether one goes with an excursion: a boat, a guide's 4x4. */
+export const isTour = (place: Place): boolean => place.access === 'tour';
 
 type Raw = Record<string, unknown>;
 const isObject = (x: unknown): x is Raw => typeof x === 'object' && x !== null && !Array.isArray(x);
@@ -361,23 +359,14 @@ function problemsOf(raw: unknown): string[] {
   );
   need(['no', 'helps', 'needed'].includes(raw.car as string), 'car: no, helps or needed');
   // Either way in without one's own car starts somewhere else.
-  const elsewhere =
-    has('tour') || (isList(raw.plans, isObject) && raw.plans.every((p) => (p as Raw).from));
+  const elsewhere = isList(raw.plans, isObject) && raw.plans.every((p) => (p as Raw).from);
   need(
     ['tour', 'walk'].includes(raw.access as string) === elsewhere,
-    'access tour or walk goes with a tour, or with every plan leaving from elsewhere',
+    'access tour or walk goes with every plan leaving from elsewhere, and only then',
   );
-  if (has('tour'))
-    need(
-      isObject(raw.tour) && isText(raw.tour.from) && isNumber(raw.tour.hours, 0.5, 24),
-      'tour needs from (a place id) and hours',
-    );
   need((raw.role === 'stay') === has('nights'), 'nights goes with role: stay, and only with it');
   if (has('nights')) need(isInt(raw.nights, 1, 7), 'nights: 1 to 7');
-  need(
-    (raw.role === 'visit' && !has('plans')) === has('hours'),
-    'hours goes with role: visit when it has no plans, and only then',
-  );
+  need(raw.role !== 'visit' || has('plans'), 'a visit says what one does there, in plans');
   if (has('kind')) need(KINDS.includes(raw.kind as Kind), `kind: one of ${KINDS.join(', ')}`);
   if (has('worth')) need(isInt(raw.worth, 1, 3), 'worth: 1 to 3');
   if (has('good'))
@@ -396,7 +385,6 @@ function problemsOf(raw: unknown): string[] {
     const ids = (raw.plans as Raw[]).map((p) => p?.id);
     need(new Set(ids).size === ids.length, 'plans: an id is used twice');
   }
-  if (has('hours')) need(isNumber(raw.hours, 0.25, 14), 'hours: 0.25 to 14');
   if (has('closedMonths'))
     need(
       isList(raw.closedMonths, (m) => isInt(m, 1, 12)),
@@ -477,13 +465,6 @@ export function parsePlaces(
     ids.set(place.id, place);
   }
   for (const place of places) {
-    if (!isObject(place) || !isObject(place.tour)) continue;
-    const from = ids.get(place.tour.from);
-    if (!from) problems.push(`${place.id}: tour leaves from unknown "${place.tour.from}"`);
-    else if (from.role === 'visit')
-      problems.push(`${place.id}: tour must leave from a place to sleep in`);
-  }
-  for (const place of places) {
     if (!isObject(place)) continue;
     for (const plan of Array.isArray(place.plans) ? place.plans : []) {
       if (!plan?.from) continue;
@@ -492,6 +473,8 @@ export function parsePlaces(
         problems.push(
           `${place.id}: plan "${plan.id}" leaves from "${plan.from}", which isn't a place with a road`,
         );
+      else if (isTour(place) && from.role === 'visit')
+        problems.push(`${place.id}: an excursion must leave from a town`);
     }
     const { about, tip, todo } = place;
     const texts = [about, tip].flatMap((x) => [x?.es, x?.en]).filter(isText);

@@ -1881,7 +1881,6 @@
       guide: true
   crowd: [1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
   access: tour
-  tour: { from: tolar-grande, hours: 8 }
   car: no
   about:
     es: 'Un cono casi perfecto de unos 200 m, de roca volcánica oscura, solo en medio del salar de Arizaro, uno de los más grandes del mundo, a unos 3.460 m. Su origen todavía se discute.'

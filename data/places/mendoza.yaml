@@ -282,7 +282,6 @@
   appeal: { nature: 5, water: 3, sky: 3, wildlife: 2 }
   crowd: [3, 3, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1]
   access: tour
-  tour: { from: valle-de-uco, hours: 10 }
   car: no
   closedMonths: [4, 5, 6, 7, 8, 9, 10, 11, 12]
   about:
@@ -1228,7 +1227,6 @@
   appeal: { nature: 4, trek: 2, water: 3 }
   crowd: [2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
   access: tour
-  tour: { from: malargue, hours: 8 }
   car: no
   about:
     es: 'Valle de altura al oeste de Las Leñas, a unos 90 km de Malargüe, con una laguna en el medio donde nace el río Tordillo. Se llega por unos 20 km de tierra con caracoles, pasando un mirador a casi 2.700 metros.'
@@ -1288,7 +1286,6 @@
   appeal: { nature: 5, sky: 3, wildlife: 3 }
   crowd: [3, 2, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
   access: tour
-  tour: { from: malargue, hours: 11 }
   car: no
   about:
     es: 'Reserva con más de 800 conos volcánicos, una de las mayores concentraciones del planeta, a unos 150 km de Malargüe. Campos de lava, arenas negras sembradas de bombas volcánicas y guanacos, con el Payún Liso (3.715 m) y el Payún Matrú de fondo.'

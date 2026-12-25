@@ -3,7 +3,7 @@
  * them. A day is the list of places it visits, in order, there and back; an empty one is free.
  */
 import { addDays, weekdayOf } from '../dates.ts';
-import { kindOf, type Place } from '../places.ts';
+import { isTour, kindOf, type Place } from '../places.ts';
 import type { Route } from '../providers.ts';
 import type { DayTrip, Stop, TripQuery } from '../trip.ts';
 import {
@@ -109,8 +109,8 @@ export function whyNot(
   if (!drivable(place, query)) return 'rough';
   const there = drive(world, query, [base, id]);
   if (!there) return 'no-road';
-  if (place.tour && there.hours > TOUR_HOURS) return 'tour-far';
-  if (!place.tour && there.hours > query.tripHours + 0.01) return 'far';
+  if (isTour(place) && there.hours > TOUR_HOURS) return 'tour-far';
+  if (!isTour(place) && there.hours > query.tripHours + 0.01) return 'far';
   if (tooRough(there, query)) return 'gravel';
   const outing = outingOf(world, query, base, [id]);
   return outing && holds(outing, query) ? null : 'long';
@@ -213,7 +213,7 @@ export function joinIdeas(
   used: ReadonlySet<string> = new Set(),
 ): JoinIdea[] {
   const whole = (id: string) =>
-    Boolean(placeOf(world, id).tour) || visitOf(world, query, id, base).hours >= WHOLE_DAY;
+    isTour(placeOf(world, id)) || visitOf(world, query, id, base).hours >= WHOLE_DAY;
   if (!day.length || day.length >= MOST_PLACES || day.some(whole)) return [];
   const now = outingOf(world, query, base, day);
   if (!now) return [];

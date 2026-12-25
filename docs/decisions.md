@@ -267,8 +267,8 @@ offer them. A place now has a `kind`, a `worth` and `plans`: what one does, how 
 is and from where it starts (`Activity` in `src/core/places.ts`). There's still one flat list: a peak
 doesn't belong to a town, it's near several, and the roads say which.
 
-`plans` is optional while the catalogue is moved over, province by province: a place without them has
-`hours`, as before.
+`plans` was optional while the catalogue was moved over, province by province. Now every place one visits has
+them, so a place has no `hours` nor `tour` of its own: its activities say how long and from where.
 
 ## 0037. Where an activity starts depends on where one sleeps (2026-12-25)
 
