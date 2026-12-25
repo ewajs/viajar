@@ -8,23 +8,25 @@ import {
   tripIdeas,
   whyNot,
   type NotOffered,
+  type TripIdea,
 } from '../core/planner/days.ts';
 import { addTrip, removeVisit, setNights } from '../core/planner/edit.ts';
 import { daysOf } from '../core/planner/read.ts';
-import { fitOf, hoursBetween, usedIn, visitHours } from '../core/planner/world.ts';
+import { fitOf, hoursBetween, usedIn, visitOf } from '../core/planner/world.ts';
 import type { Bilingual } from '../core/places.ts';
 import type { Stop } from '../core/trip.ts';
 import { t } from '../i18n/i18n.ts';
 import { placeIn, shared, ViajarElement } from './base.ts';
 import { dayNumber, hours, list, nights, weekday } from './format.ts';
 import { icon } from './icons.ts';
-import { thumb, why } from './parts.ts';
+import { thumb, unmissable, why } from './parts.ts';
 import { matches } from './search.ts';
 
 /** Shown at first, and more each time it's asked. */
 const PAGE = 6;
 
 const NOT_OFFERED: Record<NotOffered, Bilingual> = {
+  days: { es: 'Lleva varios días', en: 'Takes several days' },
   'no-road': { es: 'No conocemos un camino', en: 'We know of no road' },
   far: { es: 'Más lejos de lo que elegiste', en: 'Farther than you chose' },
   'tour-far': { es: 'La excursión sale de lejos', en: 'The tour leaves from far away' },
@@ -381,14 +383,21 @@ export class DaysView extends ViajarElement {
       }));
     return tripIdeas(ctx.world, query, stop.id, used).map((i) => ({
       id: i.id,
-      cost: placeIn(ctx, i.id).tour
-        ? t({ es: `excursión de ${hours(i.totalHours)}`, en: `${hours(i.totalHours)} tour` })
-        : t({
-            es: `${hours(i.driveHours / 2)} de ida, ${hours(visitHours(placeIn(ctx, i.id)))} ahí`,
-            en: `${hours(i.driveHours / 2)} each way, ${hours(visitHours(placeIn(ctx, i.id)))} there`,
-          }),
+      cost: this.#cost(stop.id, i),
       ...shut(i.id),
     }));
+  }
+
+  /** How long it takes to get there and to do it. */
+  #cost(base: string, { id, driveHours }: TripIdea): string {
+    const { ctx } = this;
+    const there = visitOf(ctx.world, ctx.trip!.query, id, base).hours;
+    if (driveHours < 0.05)
+      return t({ es: `${hours(there)}, sale de acá`, en: `${hours(there)}, from here` });
+    return t({
+      es: `${hours(driveHours / 2)} de ida, ${hours(there)} ahí`,
+      en: `${hours(driveHours / 2)} each way, ${hours(there)} there`,
+    });
   }
 
   /** Any place by name, closest first, with why it isn't offered. */
@@ -424,7 +433,7 @@ export class DaysView extends ViajarElement {
     return html`<li data-place=${id}>
       ${thumb(ctx, id)}
       <button class="what" @click=${() => ctx.showPlace(id)}>
-        <b>${name}</b><br />
+        <b>${name}</b> ${placeIn(ctx, id).worth === 3 ? unmissable() : nothing}<br />
         <span class="small muted"
           >${[cost, why(fitOf(placeIn(ctx, id), query))].filter(Boolean).join(' · ')}</span
         >

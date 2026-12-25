@@ -3,7 +3,7 @@ import type { FitLevel } from '../core/planner/world.ts';
 import type { Measure } from '../core/planner/compare.ts';
 import type { Highlight } from '../core/planner/propose.ts';
 import type { MapMarker } from '../core/providers.ts';
-import type { Bilingual, Kind, Level, Tag } from '../core/places.ts';
+import type { Activity, Bilingual, GoodFor, Kind, Level, PartOfDay, Tag } from '../core/places.ts';
 import type { Interest } from '../core/trip.ts';
 import type { IconName } from './icons.ts';
 
@@ -74,6 +74,26 @@ export const KIND_TEXT: Record<
   spa: { es: 'Termas', en: 'Hot springs', icon: 'spa', look: 'water' },
   road: { es: 'Camino panorámico', en: 'Scenic road', icon: 'route', look: 'land' },
   desert: { es: 'Desierto o salar', en: 'Desert or salt flat', icon: 'clear', look: 'land' },
+};
+
+export const EFFORT_TEXT: Record<Activity['effort'], Bilingual> = {
+  1: { es: 'tranquilo', en: 'easy' },
+  2: { es: 'algo exigente', en: 'some effort' },
+  3: { es: 'exigente', en: 'hard' },
+};
+
+export const BEST_TEXT: Record<PartOfDay, Bilingual> = {
+  morning: { es: 'mejor a la mañana', en: 'best in the morning' },
+  afternoon: { es: 'mejor a la tarde', en: 'best in the afternoon' },
+  evening: { es: 'mejor al atardecer', en: 'best at sunset' },
+};
+
+export const GOOD_TEXT: Record<GoodFor, Bilingual> = {
+  kids: { es: 'Bueno con chicos', en: 'Good with children' },
+  rain: { es: 'Sirve con lluvia', en: 'Fine in the rain' },
+  swim: { es: 'Para bañarse', en: 'Good for a swim' },
+  picnic: { es: 'Para un picnic', en: 'Good for a picnic' },
+  dogs: { es: 'Con perros', en: 'Dogs welcome' },
 };
 
 export const CROWD_TEXT: Record<Level, Bilingual> = {

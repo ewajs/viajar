@@ -2,7 +2,9 @@
 import { withRests, type Habits } from '../car.ts';
 import { sunOn } from '../sky.ts';
 import type { Leg } from './read.ts';
-import { placeOf, visitHours, type World } from './world.ts';
+import type { TripQuery } from '../trip.ts';
+import { visitsHours } from './days.ts';
+import { placeOf, type World } from './world.ts';
 
 export interface RoadDay {
   /**
@@ -15,9 +17,15 @@ export interface RoadDay {
   readonly sunset: number | null;
 }
 
-export function roadDay(world: World, leg: Leg, date: string, habits: Habits): RoadDay {
+export function roadDay(
+  world: World,
+  query: TripQuery,
+  leg: Leg,
+  date: string,
+  habits: Habits,
+): RoadDay {
   const sunset = sunOn(date, placeOf(world, leg.to).pos)?.set ?? null;
-  const visits = leg.via.reduce((sum, id) => sum + visitHours(placeOf(world, id)), 0);
+  const visits = visitsHours(world, query, leg.from, leg.via);
   const all = withRests(leg.hours, habits) + visits;
   return {
     leaveBy: sunset === null ? null : sunset - all,

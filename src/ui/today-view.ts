@@ -243,7 +243,13 @@ export class TodayView extends ViajarElement {
     const { ctx } = this;
     if (day.leg !== undefined) {
       const leg = legsOf(ctx.world, trip.query, trip.plan)[day.leg]!;
-      const { leaveBy, arrival, sunset } = roadDay(ctx.world, leg, day.date, ctx.habits);
+      const { leaveBy, arrival, sunset } = roadDay(
+        ctx.world,
+        ctx.trip!.query,
+        leg,
+        day.date,
+        ctx.habits,
+      );
       const late = sunset !== null && arrival > sunset;
       return html`<section class="card main">
         <h2>${this.#name(leg.from)} → ${this.#name(leg.to)}</h2>
@@ -347,7 +353,7 @@ export class TodayView extends ViajarElement {
       )}
       <div class="actions">
         ${
-          day.trip && !placeIn(ctx, day.trip[0]!).tour
+          day.trip && outing && outing.km >= 1
             ? html`<a
                   class="button"
                   href=${googleMapsLeg(ctx.world, [day.sleep!, ...day.trip])}

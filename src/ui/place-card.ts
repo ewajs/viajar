@@ -2,10 +2,10 @@ import { css, html, nothing } from 'lit';
 import { customElement, property, state } from 'lit/decorators.js';
 import { addTrip, addVia, removeStop, removeVisit } from '../core/planner/edit.ts';
 import { daysOf, legsOf } from '../core/planner/read.ts';
-import { fullDays, joinIdeas, whyNot } from '../core/planner/days.ts';
+import { fullDays, joinIdeas, tripIdeas, whyNot } from '../core/planner/days.ts';
 import { wayIdeas } from '../core/planner/suggest.ts';
 import { hoursBetween, drive, fitOf, tripMonth, usedIn } from '../core/planner/world.ts';
-import { PROVINCES, type Place } from '../core/places.ts';
+import { kindOf, PROVINCES, type Place } from '../core/places.ts';
 import type { DayForecast } from '../core/providers.ts';
 import type { Stop } from '../core/trip.ts';
 import { STRONG_GUSTS } from '../core/weather-advice.ts';
@@ -16,8 +16,8 @@ import { icon } from './icons.ts';
 import { wazeTo } from './navigation.ts';
 import './note-form.ts';
 import { SKY_ICON } from './weather-bits.ts';
-import { BASE, draftBadge, why } from './parts.ts';
-import { ACCESS_TEXT, CAR_TEXT, CROWD_TEXT } from './texts.ts';
+import { BASE, draftBadge, facts, linked, unmissable, why } from './parts.ts';
+import { ACCESS_TEXT, CAR_TEXT, CROWD_TEXT, GOOD_TEXT, KIND_TEXT } from './texts.ts';
 
 /**
  * @component All about one place: pictures, why it fits, what to do, how it is that month, how
@@ -28,6 +28,8 @@ import { ACCESS_TEXT, CAR_TEXT, CROWD_TEXT } from './texts.ts';
 @customElement('place-card')
 export class PlaceCard extends ViajarElement {
   @property() place = '';
+  /** How many things to do from here are listed. */
+  @state() private around = 6;
   @state() private forecast: readonly DayForecast[] | 'loading' | 'failed' = 'loading';
 
   static override styles = [
@@ -110,6 +112,35 @@ export class PlaceCard extends ViajarElement {
         height: 7px;
         border-radius: 50%;
         background: var(--color-sun);
+      }
+      .plans {
+        display: grid;
+        gap: 8px;
+      }
+      .plans li {
+        border-left: 3px solid var(--color-sun);
+        padding: 2px 0 2px 12px;
+      }
+      .plans p:first-child {
+        font-weight: 600;
+      }
+      .good {
+        margin-top: 10px;
+      }
+      .around button:not(.quiet) {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        width: 100%;
+        min-height: 44px;
+        border: 0;
+        border-bottom: 1px solid var(--color-line);
+        padding: 4px 0;
+        background: none;
+        text-align: left;
+      }
+      .around .icon {
+        color: var(--color-accent-strong);
       }
       h3 {
         margin-bottom: 6px;
@@ -197,7 +228,9 @@ export class PlaceCard extends ViajarElement {
   ];
 
   override updated(changed: Map<string, unknown>) {
-    if (changed.has('place')) void this.#loadForecast(this.place);
+    if (!changed.has('place')) return;
+    void this.#loadForecast(this.place);
+    this.around = 6;
   }
 
   async #loadForecast(id: string) {
@@ -237,26 +270,37 @@ export class PlaceCard extends ViajarElement {
       <div class="body">
         <div>
           <h1>${t(place.name)}</h1>
-          <p class="muted">${PROVINCES[place.province].name} ${draftBadge(place.draft)}</p>
+          <p class="muted">
+            ${place.role === 'stopover' ? '' : `${t(KIND_TEXT[kindOf(place)])} · `}${PROVINCES[place.province].name}
+            ${draftBadge(place.draft)}
+          </p>
         </div>
         ${
           place.role !== 'stopover'
-            ? html`<p class="why">${why(fitOf(place, ctx.query))}</p>`
+            ? html`<p class="why">
+                ${place.worth === 3 ? unmissable() : nothing} ${why(fitOf(place, ctx.query))}
+              </p>`
             : nothing
         }
-        ${place.about ? html`<p>${t(place.about)}</p>` : nothing}
+        ${place.about ? html`<p>${linked(ctx, t(place.about))}</p>` : nothing} ${this.#plans(place)}
         ${ctx.trip ? this.#actions(place) : this.#explore(place)} ${this.#notes(place)}
         ${
           place.todo
             ? html`<div>
-                <h3>${t({ es: 'Para hacer', en: 'What to do' })}</h3>
+                <h3>
+                  ${
+                    place.plans
+                      ? t({ es: 'Para tener en cuenta', en: 'To do there' })
+                      : t({ es: 'Para hacer', en: 'What to do' })
+                  }
+                </h3>
                 <ul class="todo">
-                  ${place.todo[language()].map((x) => html`<li>${x}</li>`)}
+                  ${place.todo[language()].map((x) => html`<li>${linked(ctx, x)}</li>`)}
                 </ul>
               </div>`
             : nothing
         }
-        ${this.#warnings(place)} ${this.#facts(place)} ${this.#crowds(place)}
+        ${this.#around(place)} ${this.#warnings(place)} ${this.#facts(place)} ${this.#crowds(place)}
         ${this.#forecastRow(place)}
         ${
           place.sources?.length
@@ -275,6 +319,84 @@ export class PlaceCard extends ViajarElement {
     `;
   }
 
+  /** What one does there: each a line, and what it asks for. */
+  #plans(place: Place) {
+    const { ctx } = this;
+    if (!place.plans) return nothing;
+    return html`<div>
+      <h3>${t({ es: 'Qué hacer', en: 'What to do' })}</h3>
+      <ul class="plans">
+        ${place.plans.map(
+          (plan) =>
+            html`<li>
+              <p>${t(plan.what)}</p>
+              <p class="small muted">
+                ${facts(plan)}${plan.guide ? t({ es: ' · con guía', en: ' · with a guide' }) : ''}
+              </p>
+              ${
+                plan.from
+                  ? html`<p class="small">
+                      ${t({ es: 'Sale de', en: 'Starts at' })}
+                      <button
+                        class="inline"
+                        data-place=${plan.from}
+                        @click=${() => ctx.showPlace(plan.from!)}
+                      >
+                        ${t(placeIn(ctx, plan.from).name)}
+                      </button>
+                    </p>`
+                  : nothing
+              }
+            </li>`,
+        )}
+      </ul>
+      ${
+        place.good?.length
+          ? html`<p class="chips good">
+              ${place.good.map((g) => html`<span class="badge">${t(GOOD_TEXT[g])}</span>`)}
+            </p>`
+          : nothing
+      }
+    </div>`;
+  }
+
+  /** For a place to stay in: what there is to do from it, best first. */
+  #around(place: Place) {
+    const { ctx } = this;
+    if (place.role !== 'stay') return nothing;
+    const ideas = tripIdeas(ctx.world, ctx.query, place.id);
+    if (!ideas.length) return nothing;
+    return html`<div>
+      <h3>${t({ es: 'Para hacer desde acá', en: 'What to do from here' })}</h3>
+      <ul class="around">
+        ${ideas.slice(0, this.around).map(
+          (i) =>
+            html`<li data-place=${i.id}>
+              <button @click=${() => ctx.showPlace(i.id)}>
+                ${icon(KIND_TEXT[kindOf(placeIn(ctx, i.id))].icon, 20)}
+                <span class="grow">${t(placeIn(ctx, i.id).name)}</span>
+                <span class="small muted"
+                  >${
+                    i.driveHours < 0.05
+                      ? t({ es: 'acá mismo', en: 'right here' })
+                      : hours(i.driveHours / 2)
+                  }</span
+                >
+                ${icon('next', 16)}
+              </button>
+            </li>`,
+        )}
+      </ul>
+      ${
+        ideas.length > this.around
+          ? html`<button class="button quiet" @click=${() => (this.around += 12)}>
+              ${t({ es: `Ver más (${ideas.length - this.around})`, en: `Show more (${ideas.length - this.around})` })}
+            </button>`
+          : nothing
+      }
+    </div>`;
+  }
+
   /** The traveller's own notes, for places that are in the trip. */
   #notes(place: Place) {
     const { ctx } = this;
@@ -291,7 +413,7 @@ export class PlaceCard extends ViajarElement {
   #warnings(place: Place) {
     if (!place.tip && !place.notes?.length) return nothing;
     return html`<div>
-      ${place.tip ? html`<p class="tip">${t(place.tip)}</p>` : nothing}
+      ${place.tip ? html`<p class="tip">${linked(this.ctx, t(place.tip))}</p>` : nothing}
       ${place.notes?.map(
         (n) =>
           html`<p class="tip">
@@ -492,7 +614,9 @@ export class PlaceCard extends ViajarElement {
       free || !near
         ? html`<button class="button" @click=${() => add()}>
             ${icon('plus')}${t({ es: `Un día desde ${base}`, en: `A day from ${base}` })}
-            <span class="muted small">${hours(far)}</span>
+            <span class="muted small"
+              >${far < 0.05 ? t({ es: 'sale de ahí', en: 'from there' }) : hours(far)}</span
+            >
           </button>`
         : nothing
     }`;

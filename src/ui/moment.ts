@@ -6,10 +6,10 @@
 import { tripIdeas } from '../core/planner/days.ts';
 import type { FuelStop } from '../core/planner/refuel.ts';
 import { daysOf, legsOf } from '../core/planner/read.ts';
-import { hoursBetween, placeOf, type World } from '../core/planner/world.ts';
+import { hoursBetween, placeOf, visitOf, type World } from '../core/planner/world.ts';
 import { PROVINCES } from '../core/places.ts';
 import type { LatLng, MapLine } from '../core/providers.ts';
-import type { Trip } from '../core/trip.ts';
+import type { Trip, TripQuery } from '../core/trip.ts';
 import type { Focus, Photo, Screen } from './base.ts';
 import { compareScene, FUEL_ID, sceneOf, type FuelMark, type Scene } from './scene.ts';
 
@@ -181,10 +181,7 @@ function withPlace(where: Where, { scene }: Moment, id: string): Moment {
   const shown = scene.markers.some((m) => m.id === id);
   const own = shown ? [] : sceneOf({ world, photos: where.photos, others: [id] }).markers;
   const lit = new Set([id, base]);
-  const points =
-    base && trip
-      ? world.table.line(base, place.tour?.from ?? id, trip.query.gravel)
-      : ([] as readonly LatLng[]);
+  const points = base && trip ? wayTo(world, trip.query, base, id) : ([] as readonly LatLng[]);
   const way: MapLine[] = points.length
     ? [{ id: `way-${base}-${id}`, points, kind: 'trip', over: false }]
     : [];
@@ -198,6 +195,15 @@ function withPlace(where: Where, { scene }: Moment, id: string): Moment {
     },
     framing: `place ${id}`,
   };
+}
+
+/** The road from a stop, and what's left on foot or in a 4x4 when the car doesn't get there. */
+function wayTo(world: World, query: TripQuery, base: string, id: string): readonly LatLng[] {
+  const { node } = visitOf(world, query, id, base);
+  return [
+    ...(node === base ? [placeOf(world, base).pos] : world.table.line(base, node, query.gravel)),
+    ...(node === id ? [] : [placeOf(world, id).pos]),
+  ];
 }
 
 /** The stop a place is seen from: the open one, the one that visits it, or the nearest. */

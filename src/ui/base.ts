@@ -296,9 +296,25 @@ export const shared = css`
     font-weight: 600;
     white-space: nowrap;
   }
+  .badge.sun {
+    background: var(--color-sun);
+    color: var(--color-on-sun);
+  }
   .badge.warn {
     background: var(--color-warn-soft);
     color: var(--color-warn);
+  }
+  /* A place's name inside a sentence. */
+  .inline {
+    display: inline;
+    border: 0;
+    padding: 0;
+    background: none;
+    color: var(--color-accent-strong);
+    font-weight: 600;
+    text-align: left;
+    text-decoration: underline;
+    text-underline-offset: 3px;
   }
   .thumb {
     flex: none;

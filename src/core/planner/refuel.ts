@@ -9,7 +9,7 @@ import type { LatLng } from '../providers.ts';
 import type { Station } from '../stations.ts';
 import type { Plan, TripQuery } from '../trip.ts';
 import { daysOf, legsOf } from './read.ts';
-import { drive, placeOf, type World } from './world.ts';
+import { drive, nodesOf, type World } from './world.ts';
 
 /** A station this close to the road counts, in km: a town the road goes round is worth it. */
 const ASIDE = 5;
@@ -44,8 +44,6 @@ interface Stretch {
   readonly date: string;
   readonly ids: readonly string[];
 }
-
-const nodeOf = (world: World, id: string) => placeOf(world, id).tour?.from ?? id;
 
 function stretchesOf(world: World, query: TripQuery, plan: Plan): Stretch[] {
   const legs = legsOf(world, query, plan);
@@ -102,7 +100,7 @@ export function fuelPlan(
   // One long road, each drive starting where the one before ended.
   let start = 0;
   const drives = stretchesOf(world, query, plan).map(({ date, ids }) => {
-    const nodes = ids.map((id) => nodeOf(world, id));
+    const nodes = nodesOf(world, query, ids);
     const km = drive(world, query, nodes)?.km ?? 0;
     const line = nodes
       .slice(1)
