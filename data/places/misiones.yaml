@@ -15,13 +15,17 @@
     en: 'The town you sleep in to see the Falls, 18 km from the park gate. It sits at the tip of the country: from the Three Borders landmark you look at Brazil and Paraguay, each across a river.'
   todo:
     es:
-      - 'Ver el atardecer en el Hito Tres Fronteras'
-      - 'Visitar Güirá Oga, el centro que rehabilita aves y otros animales silvestres'
+      - 'Ver el atardecer en el [Hito Tres Fronteras](hito-tres-fronteras)'
+      - 'Ir a las [Cataratas del Iguazú](cataratas-del-iguazu), a 18 km del pueblo'
+      - 'Visitar [Güirá Oga](guira-oga), el centro que rehabilita aves y otros animales silvestres'
+      - 'Hacer una salida a las [Minas de Wanda](minas-de-wanda), a unos 50 km por la RN 12'
       - 'Recorrer La Aripuca, una estructura de madera que imita una trampa guaraní'
       - 'Cruzar un día al lado brasileño por el puente Tancredo Neves'
     en:
-      - 'Watch the sunset at the Three Borders landmark'
-      - 'Visit Güirá Oga, the centre that rehabilitates birds and other wild animals'
+      - 'Watch the sunset at the [Three Borders landmark](hito-tres-fronteras)'
+      - 'Go to [Iguazú Falls](cataratas-del-iguazu), 18 km from the town'
+      - 'Visit [Güirá Oga](guira-oga), the centre that rehabilitates birds and other wild animals'
+      - 'Make a trip to the [Wanda mines](minas-de-wanda), about 50 km along RN 12'
       - 'Walk around La Aripuca, a wooden structure shaped like a Guaraní trap'
       - 'Cross to the Brazilian side for a day over the Tancredo Neves bridge'
   tip:
@@ -55,7 +59,25 @@
   role: visit
   pos: [-25.6831, -54.4551]
   tags: [water, forest, wildlife, trek]
-  hours: 8
+  kind: waterfall
+  worth: 3
+  plans:
+    - id: circuitos
+      what:
+        es: 'Ir primero en tren a la Garganta del Diablo y después caminar el Paseo Superior y el Inferior, entre los saltos'
+        en: 'Take the train to the Devil’s Throat first, then walk the Upper and Lower circuits among the falls'
+      hours: 7
+      effort: 1
+      best: morning
+    - id: macuco
+      what:
+        es: 'Hacer el sendero Macuco por la selva, 7 km ida y vuelta, mirando aves'
+        en: 'Hike the Macuco trail through the forest, 7 km return, watching birds'
+      hours: 3
+      effort: 2
+      best: morning
+      km: 7
+  good: [kids]
   appeal: { nature: 5, water: 5, wildlife: 4 }
   crowd: [5, 4, 4, 4, 3, 3, 5, 4, 4, 4, 3, 4]
   access: paved
@@ -125,13 +147,17 @@
     en: 'A town on RN 12 with the ruins of the Jesuit mission of San Ignacio Miní, very well preserved and a World Heritage site. From here you go to writer Horacio Quiroga’s house and to Teyú Cuaré Provincial Park, 8 km away, on the Paraná.'
   todo:
     es:
-      - 'Recorrer las ruinas de San Ignacio Miní'
-      - 'Visitar la casa museo de Horacio Quiroga, con sus muebles, fotos y manuscritos'
-      - 'Subir al peñón del Teyú Cuaré y a sus miradores sobre el río'
+      - 'Recorrer las ruinas de [San Ignacio Miní](san-ignacio-mini)'
+      - 'Visitar la [casa museo de Horacio Quiroga](casa-de-horacio-quiroga), con sus muebles, fotos y manuscritos'
+      - 'Subir al peñón del [Teyú Cuaré](parque-provincial-teyu-cuare) y a sus miradores sobre el río'
+      - 'Seguir a las misiones de [Santa Ana](santa-ana-y-loreto) y [Loreto](mision-loreto), entre árboles y raíces'
+      - 'Subir a la cruz del [Parque Temático de la Cruz](parque-tematico-de-la-cruz), a unos 20 km'
     en:
-      - 'Walk the ruins of San Ignacio Miní'
-      - 'Visit Horacio Quiroga’s house museum, with his furniture, photos and manuscripts'
-      - 'Climb the Teyú Cuaré crag and its lookouts over the river'
+      - 'Walk the ruins of [San Ignacio Miní](san-ignacio-mini)'
+      - 'Visit [Horacio Quiroga’s house museum](casa-de-horacio-quiroga), with his furniture, photos and manuscripts'
+      - 'Climb the crag of [Teyú Cuaré](parque-provincial-teyu-cuare) and its lookouts over the river'
+      - 'Carry on to the missions of [Santa Ana](santa-ana-y-loreto) and [Loreto](mision-loreto), among trees and roots'
+      - 'Go up the cross at the [Cruz theme park](parque-tematico-de-la-cruz), about 20 km away'
   tip:
     es: 'En verano el calor aprieta: andá a las ruinas a primera hora o al final de la tarde.'
     en: 'Summer heat is heavy: go to the ruins first thing or late in the afternoon.'
@@ -160,7 +186,15 @@
   role: visit
   pos: [-27.3884, -55.5806]
   tags: [culture, forest]
-  hours: 1.5
+  kind: heritage
+  worth: 2
+  plans:
+    - id: ruinas
+      what:
+        es: 'Caminar la plaza, la iglesia y las viviendas de la misión entre árboles y raíces'
+        en: 'Walk the mission’s plaza, church and dwellings among trees and roots'
+      hours: 1.5
+      effort: 1
   appeal: { culture: 4, nature: 2, relax: 2 }
   crowd: [2, 1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
   access: paved
@@ -197,7 +231,15 @@
   role: visit
   pos: [-27.8917, -55.3452]
   tags: [culture]
-  hours: 1.5
+  kind: heritage
+  worth: 2
+  plans:
+    - id: ruinas
+      what:
+        es: 'Recorrer las ruinas restauradas de la misión y el centro de visitantes'
+        en: 'Tour the mission’s restored ruins and the visitor centre'
+      hours: 1.5
+      effort: 1
   appeal: { culture: 4, relax: 2, nature: 1 }
   crowd: [1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
   access: paved
@@ -241,10 +283,14 @@
       - 'Caminar la costanera al atardecer'
       - 'Recorrer la Bajada Vieja, el barrio del antiguo puerto'
       - 'Ir a la playa El Brete si hace calor: es la única donde se permite entrar al agua'
+      - 'Pasear por el [Jardín Botánico Alberto Roth](jardin-botanico-alberto-roth), en el sur de la ciudad'
+      - 'Salir a mirar aves al [Parque Cañadón de Profundidad](parque-provincial-canadon-de-profundidad) o al [Parque Federal Campo San Juan](parque-federal-campo-san-juan)'
     en:
       - 'Walk the riverfront at sunset'
       - 'Stroll the Bajada Vieja, the old port quarter'
       - 'Head to El Brete beach if it is hot: it is the only one where you may enter the water'
+      - 'Stroll the [Alberto Roth Botanical Garden](jardin-botanico-alberto-roth), in the south of the city'
+      - 'Go birdwatching at [Cañadón de Profundidad Park](parque-provincial-canadon-de-profundidad) or [Campo San Juan Federal Park](parque-federal-campo-san-juan)'
   photos:
     - 'Posadasaerea2.jpg'
   wikipedia: 'Posadas'
@@ -269,7 +315,15 @@
   role: visit
   pos: [-27.0585, -54.8281]
   tags: [water, forest, trek, wildlife]
-  hours: 3
+  kind: waterfall
+  worth: 3
+  plans:
+    - id: saltos
+      what:
+        es: 'Ver el salto de 64 m desde los miradores y bajar por senderos a los saltos La Olla y Picaflor'
+        en: 'See the 64 m fall from the lookouts and go down by trails to La Olla and Picaflor falls'
+      hours: 3
+      effort: 2
   appeal: { nature: 4, water: 4, trek: 3, wildlife: 1, relax: 2 }
   crowd: [2, 2, 1, 2, 1, 1, 3, 1, 1, 1, 1, 1]
   access: paved
@@ -323,11 +377,11 @@
     en: 'An agricultural town on the Uruguay river, facing Porto Soberbo (Brazil), and the base for the Moconá Falls, about 70 km away on RP 2. It has a riverfront with lookouts and the agencies that run the excursions.'
   todo:
     es:
-      - 'Salir temprano a los Saltos del Moconá por la RP 2'
+      - 'Salir temprano a los [Saltos del Moconá](saltos-del-mocona) por la RP 2'
       - 'Caminar la costanera y mirar Porto Soberbo enfrente'
       - 'Subir a los miradores sobre el río'
     en:
-      - 'Leave early for the Moconá Falls along RP 2'
+      - 'Leave early for the [Moconá Falls](saltos-del-mocona) along RP 2'
       - 'Walk the riverfront and look across to Porto Soberbo'
       - 'Go up to the lookouts over the river'
   tip:
@@ -354,7 +408,16 @@
   role: visit
   pos: [-27.1394, -53.8825]
   tags: [water, forest, wildlife]
-  hours: 3
+  kind: waterfall
+  worth: 3
+  plans:
+    - id: lancha
+      what:
+        es: 'Hacer el paseo en lancha al pie de los saltos y caminar los senderos de selva del parque'
+        en: 'Take the boat ride along the foot of the falls and walk the park’s forest trails'
+      hours: 3
+      effort: 1
+      guide: true
   appeal: { nature: 5, water: 4, wildlife: 2, trek: 1 }
   crowd: [3, 3, 2, 2, 1, 1, 3, 2, 2, 2, 2, 2]
   access: paved
@@ -436,3 +499,733 @@
         title: 'Misiones jesuíticas: Santa Ana, Loreto y Santa María (Página/12)',
         url: 'https://www.pagina12.com.ar/diario/suplementos/turismo/9-587-2005-04-17.html',
       }
+
+- id: hito-tres-fronteras
+  name: { es: 'Hito Tres Fronteras', en: 'Three Borders landmark' }
+  role: visit
+  kind: viewpoint
+  worth: 2
+  appeal: { nature: 3, culture: 1 }
+  pos: [-25.5945, -54.5909]
+  tags: [water, town]
+  plans:
+    - id: atardecer
+      what:
+        {
+          es: 'Ver el atardecer desde la barranca, donde el Iguazú se junta con el Paraná y se ven Brasil y Paraguay',
+          en: 'Watch the sunset from the bluff where the Iguazú meets the Paraná, with Brazil and Paraguay in view',
+        }
+      hours: 1
+      effort: 1
+      best: evening
+  good: [kids]
+  crowd: [4, 4, 3, 4, 2, 2, 5, 3, 3, 3, 3, 3]
+  access: paved
+  car: no
+  about:
+    es: 'Mirador sobre la confluencia de los ríos Iguazú y Paraná, con un obelisco en los colores de la bandera argentina. Del otro lado del agua quedan Foz do Iguaçu y Paraguay.'
+    en: 'A lookout over the meeting of the Iguazú and Paraná rivers, with an obelisk in the Argentine flag colours. Across the water lie Foz do Iguaçu and Paraguay.'
+  todo:
+    es:
+      [
+        'Esperar la puesta de sol y ver cómo se tiñen los dos ríos',
+        'Mirar los obeliscos de Brasil y Paraguay, uno en cada orilla',
+      ]
+    en:
+      [
+        'Wait for the sunset and watch both rivers change colour',
+        'Spot the Brazilian and Paraguayan obelisks, one on each bank',
+      ]
+  tip:
+    es: 'Al atardecer hay mosquitos: llevá repelente. En verano el calor es fuerte hasta tarde, así que mejor ir cerca de la puesta de sol.'
+    en: 'There are mosquitoes at dusk: bring repellent. Summer heat lingers late, so go close to sunset.'
+  wikipedia: 'Triple Frontera'
+  sources:
+    - { title: 'Triple Frontera (Wikipedia)', url: 'https://es.wikipedia.org/wiki/Triple_Frontera' }
+
+- id: guira-oga
+  name: { es: 'Güirá Oga', en: 'Güirá Oga' }
+  role: visit
+  kind: wildlife
+  worth: 2
+  appeal: { wildlife: 4 }
+  pos: [-25.63, -54.5541]
+  tags: [wildlife, forest]
+  plans:
+    - id: recorrido
+      what:
+        {
+          es: 'Recorrer el refugio donde se recuperan aves y otros animales rescatados de la selva',
+          en: 'Walk around the refuge where birds and other animals rescued from the forest are rehabilitated',
+        }
+      hours: 2
+      effort: 1
+      best: morning
+  good: [kids]
+  crowd: [4, 4, 3, 4, 2, 2, 5, 3, 3, 3, 3, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Centro de rescate de fauna silvestre de unas 20 hectáreas de selva, en el km 1637 de la RN 12, a unos 5 km de Puerto Iguazú. Sirve para ver de cerca animales que casi nunca se dejan ver en el parque.'
+    en: 'A wildlife rescue centre of about 20 hectares of forest, at km 1637 of RN 12, some 5 km from Puerto Iguazú. A way to see up close animals that rarely show themselves in the park.'
+  todo:
+    es:
+      [
+        'Seguir los senderos entre los recintos de aves y mamíferos',
+        'Preguntar por el trabajo de rehabilitación y de recría',
+      ]
+    en:
+      [
+        'Follow the trails between the bird and mammal enclosures',
+        'Ask about the rehabilitation and breeding work',
+      ]
+  tip:
+    es: 'Se lo mira mejor a la mañana, cuando los animales están más activos. Confirmá horarios y entrada antes de ir.'
+    en: 'It is best in the morning, when the animals are most active. Confirm hours and entry fee before you go.'
+  wikipedia: 'Paisaje protegido Andrés Giai'
+  sources:
+    - {
+        title: 'Paisaje protegido Andrés Giai, Güirá Oga (Wikipedia)',
+        url: 'https://es.wikipedia.org/wiki/Paisaje_protegido_Andr%C3%A9s_Giai',
+      }
+
+- id: minas-de-wanda
+  name: { es: 'Minas de Wanda', en: 'Wanda mines' }
+  role: visit
+  kind: cave
+  worth: 2
+  appeal: { nature: 3, culture: 2 }
+  pos: [-25.9573, -54.5987]
+  tags: [culture, mountain]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Entrar a las galerías de la mina y ver cómo se sacan ágatas, amatistas y topacios',
+          en: 'Go into the mine galleries and see how agates, amethysts and topaz are taken out',
+        }
+      hours: 1.5
+      effort: 1
+  good: [kids, rain]
+  crowd: [3, 3, 2, 3, 2, 1, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Minas abiertas al público sobre la RN 12, a unos 50 km de Puerto Iguazú, donde se extraen piedras semipreciosas como ágatas, amatistas, topacios, cuarzos y jaspes. Se recorren túneles y galerías.'
+    en: 'Mines open to visitors on RN 12, about 50 km from Puerto Iguazú, where semi-precious stones such as agates, amethysts, topaz, quartz and jasper are extracted. You walk through tunnels and galleries.'
+  todo:
+    es:
+      [
+        'Recorrer los túneles y galerías',
+        'Mirar cómo se trabajan las piedras y llevarte alguna de recuerdo',
+      ]
+    en: ['Walk the tunnels and galleries', 'See how the stones are worked and take one home']
+  tip:
+    es: 'Las galerías son frescas y húmedas aun en verano: llevá calzado cerrado. Confirmá horarios y precio antes de salir.'
+    en: 'The galleries are cool and damp even in summer: wear closed shoes. Confirm hours and price before setting off.'
+  sources:
+    - {
+        title: 'Rincones turísticos de Misiones (Ministerio de Turismo)',
+        url: 'https://misiones.tur.ar/rincones-turisticos/',
+      }
+    - { title: 'Wanda (Wikipedia)', url: 'https://es.wikipedia.org/wiki/Wanda_(Misiones)' }
+
+- id: salto-kuppers
+  name: { es: 'Salto Küppers', en: 'Küppers Falls' }
+  role: visit
+  kind: waterfall
+  worth: 1
+  appeal: { nature: 2, water: 1 }
+  pos: [-26.3876, -54.6879]
+  tags: [water, forest]
+  plans:
+    - id: parque
+      what:
+        {
+          es: 'Caminar el parque de selva sobre el Paraná hasta el salto y los saltitos Eva y Juan',
+          en: 'Walk the forest park on the Paraná to the falls and the smaller Eva and Juan drops',
+        }
+      hours: 2
+      effort: 1
+  good: [kids, picnic]
+  crowd: [3, 3, 2, 3, 2, 1, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Parque municipal de 64 hectáreas a unos 2 km del centro de Eldorado, con un salto de unos 15 m de ancho y 4 de alto sobre un arroyo que desemboca en el Paraná. Conserva un resto de selva casi intacta.'
+    en: 'A 64-hectare municipal park some 2 km from central Eldorado, with a fall about 15 m wide and 4 m high on a stream that flows into the Paraná. It keeps a stretch of almost untouched forest.'
+  todo:
+    es: ['Ver el salto y bajar a los saltos Eva y Juan', 'Caminar por la selva y buscar aves']
+    en:
+      [
+        'See the fall and go down to the Eva and Juan drops',
+        'Walk through the forest and look for birds',
+      ]
+  tip:
+    es: 'Con lluvias fuertes el arroyo se pone marrón y el salto cambia: conviene ir con buen tiempo. En verano llevá repelente.'
+    en: 'After heavy rain the stream turns brown and the fall changes: better to go in fine weather. Bring repellent in summer.'
+  notes:
+    - {
+        es: 'El parque abre todos los días de 9 a 18.',
+        en: 'The park is open daily from 9 to 18.',
+        checked: '2026-12-25',
+        url: 'https://misiones.tur.ar/rincones-turisticos/',
+      }
+  wikipedia: 'Parque Salto Küppers'
+  sources:
+    - {
+        title: 'Parque Salto Küppers (Wikipedia)',
+        url: 'https://es.wikipedia.org/wiki/Parque_Salto_K%C3%BCppers',
+      }
+    - {
+        title: 'Rincones turísticos de Misiones (Ministerio de Turismo)',
+        url: 'https://misiones.tur.ar/rincones-turisticos/',
+      }
+
+- id: gruta-india
+  name: { es: 'Gruta India', en: 'Gruta India' }
+  role: visit
+  kind: cave
+  worth: 1
+  appeal: { nature: 3, water: 2 }
+  pos: [-26.759, -54.9242]
+  tags: [water, forest]
+  plans:
+    - id: gruta
+      what:
+        {
+          es: 'Bajar a la gruta formada por el agua y refrescarse en la pileta del salto',
+          en: 'Go down to the water-carved grotto and cool off in the fall’s pool',
+        }
+      hours: 2
+      effort: 1
+  good: [kids, picnic]
+  crowd: [4, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 3]
+  access: gravel
+  car: needed
+  about:
+    es: 'Parque natural municipal en Garuhapé, a 6 km de la RN 12, con una gruta labrada por el agua y un salto que forma una pileta natural. Tiene cabañas para quedarse.'
+    en: 'A municipal nature park in Garuhapé, 6 km off RN 12, with a grotto carved by water and a fall that makes a natural pool. It has cabins to stay in.'
+  todo:
+    es: ['Meterse en la gruta', 'Quedarte un rato en la pileta']
+    en: ['Step into the grotto', 'Spend a while at the pool']
+  tip:
+    es: 'Los 6 km desde la ruta pueden ponerse barrosos con lluvia: averiguá el estado del camino antes de ir. Llevá repelente.'
+    en: 'The 6 km from the highway can turn muddy in rain: ask about the road before going. Bring repellent.'
+  sources:
+    - {
+        title: 'Rincones turísticos de Misiones (Ministerio de Turismo)',
+        url: 'https://misiones.tur.ar/rincones-turisticos/',
+      }
+
+- id: salto-capiovi
+  name: { es: 'Salto Capioví', en: 'Capioví Falls' }
+  role: visit
+  kind: waterfall
+  worth: 2
+  appeal: { water: 3, nature: 2 }
+  pos: [-26.9247, -55.0619]
+  tags: [water, forest]
+  plans:
+    - id: salto
+      what:
+        {
+          es: 'Bañarse en la pileta bajo el salto y comer o hacer un asado en el parque',
+          en: 'Swim in the pool under the fall and have lunch or a barbecue in the park',
+        }
+      hours: 2
+      effort: 1
+  good: [kids, swim, picnic]
+  crowd: [4, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Cascada de 7 m de alto y 20 de ancho dentro del pueblo de Capioví, a solo 150 m de la RN 12. Abajo se forma una pileta de hasta 4 m de profundidad y el arroyo sigue después poco profundo.'
+    en: 'A 7 m high, 20 m wide cascade inside the town of Capioví, only 150 m from RN 12. A pool up to 4 m deep forms below and the stream then runs shallow.'
+  todo:
+    es: ['Nadar en la pileta natural', 'Ver la Rueda del Recuerdo, de los colonos alemanes']
+    en: ['Swim in the natural pool', 'See the Rueda del Recuerdo, from the German settlers']
+  tip:
+    es: 'En enero y feriados se llena de gente: si querés tranquilidad, andá en semana o fuera del verano.'
+    en: 'It fills up in January and on holidays: for calm, go midweek or outside summer.'
+  wikipedia: 'Salto Capioví'
+  sources:
+    - {
+        title: 'Salto Capioví (Wikipedia)',
+        url: 'https://es.wikipedia.org/wiki/Salto_Capiov%C3%AD',
+      }
+
+- id: san-ignacio-mini
+  name: { es: 'San Ignacio Miní', en: 'San Ignacio Miní' }
+  role: visit
+  kind: heritage
+  worth: 3
+  appeal: { culture: 5 }
+  pos: [-27.2526, -55.5309]
+  tags: [culture]
+  plans:
+    - id: ruinas
+      what:
+        {
+          es: 'Recorrer la plaza, la iglesia y las viviendas de la misión jesuítica guaraní',
+          en: 'Walk the plaza, the church and the dwellings of the Jesuit-Guaraní mission',
+        }
+      hours: 2
+      effort: 1
+      best: morning
+  good: [kids]
+  crowd: [3, 2, 2, 3, 2, 2, 4, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  about:
+    es: 'Las ruinas más visitadas de las misiones jesuíticas, en el mismo pueblo de San Ignacio y Patrimonio Mundial. La iglesia de piedra rojiza, con relieves tallados, es lo que mejor se conserva.'
+    en: 'The most visited of the Jesuit mission ruins, in the town of San Ignacio itself and a World Heritage site. The reddish stone church, with carved reliefs, is the best preserved part.'
+  todo:
+    es:
+      [
+        'Entrar a la iglesia y mirar los relieves de las paredes',
+        'Caminar la plaza y los talleres',
+        'Ir al museo y al centro de interpretación',
+      ]
+    en:
+      [
+        'Step into the church and look at the carved walls',
+        'Walk the plaza and the workshops',
+        'Visit the museum and interpretation centre',
+      ]
+  tip:
+    es: 'No hay sombra en las ruinas: en verano andá apenas abre o al final de la tarde, con gorra y agua. Confirmá horarios y precio antes de ir.'
+    en: 'There is no shade at the ruins: in summer go as soon as it opens or late in the afternoon, with a hat and water. Confirm hours and price before going.'
+  wikipedia: 'Misión jesuítica de San Ignacio Miní'
+  sources:
+    - {
+        title: 'Misión jesuítica de San Ignacio Miní (Wikipedia)',
+        url: 'https://es.wikipedia.org/wiki/Misi%C3%B3n_jesu%C3%ADtica_de_San_Ignacio_Min%C3%AD',
+      }
+    - {
+        title: 'Jesuit Missions of the Guaranis (UNESCO)',
+        url: 'https://whc.unesco.org/en/list/275',
+      }
+
+- id: casa-de-horacio-quiroga
+  name: { es: 'Casa de Horacio Quiroga', en: 'Horacio Quiroga’s house' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 4 }
+  pos: [-27.265, -55.5521]
+  tags: [culture, forest]
+  plans:
+    - id: casa
+      what:
+        {
+          es: 'Recorrer la casa donde vivió el escritor, con sus muebles, fotos y manuscritos, sobre el Paraná',
+          en: 'Tour the house where the writer lived, with his furniture, photos and manuscripts, on the Paraná',
+        }
+      hours: 1
+      effort: 1
+  good: [rain]
+  crowd: [3, 2, 2, 3, 2, 2, 4, 2, 2, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Casa museo del escritor uruguayo Horacio Quiroga, a las afueras de San Ignacio, donde escribió parte de sus Cuentos de la selva. Conserva muebles, herramientas, vajilla y papeles.'
+    en: 'The house museum of Uruguayan writer Horacio Quiroga, on the edge of San Ignacio, where he wrote part of his Jungle Tales. It keeps furniture, tools, tableware and papers.'
+  todo:
+    es:
+      ['Ver sus herramientas y manuscritos', 'Mirar el paisaje de selva que le inspiró los cuentos']
+    en: ['See his tools and manuscripts', 'Look at the forest scenery that inspired the stories']
+  notes:
+    - {
+        es: 'Abre todos los días de 8:30 a 17; la entrada costaba $ 500 por persona en diciembre de 2026.',
+        en: 'Open daily 8:30 to 17; entry was ARS 500 per person in December 2026.',
+        checked: '2026-12-25',
+        url: 'https://misiones.tur.ar/museos/',
+      }
+  wikipedia: 'Museo Provincial Horacio Quiroga'
+  sources:
+    - {
+        title: 'Museos de Misiones (Ministerio de Turismo)',
+        url: 'https://misiones.tur.ar/museos/',
+      }
+    - {
+        title: 'Museo Provincial Horacio Quiroga (Wikipedia)',
+        url: 'https://es.wikipedia.org/wiki/Museo_Provincial_Horacio_Quiroga',
+      }
+
+- id: parque-provincial-teyu-cuare
+  name: { es: 'Parque Provincial Teyú Cuaré', en: 'Teyú Cuaré Provincial Park' }
+  role: visit
+  kind: park
+  worth: 2
+  appeal: { nature: 4, trek: 2 }
+  pos: [-27.2831, -55.5915]
+  tags: [forest, trek, water]
+  plans:
+    - id: penon
+      what:
+        {
+          es: 'Subir por los escalones al peñón de 120 m y mirar el Paraná desde los miradores',
+          en: 'Climb the steps to the 120 m crag and look out over the Paraná from the lookouts',
+        }
+      hours: 3
+      effort: 2
+      best: morning
+  good: [picnic]
+  crowd: [3, 2, 2, 3, 2, 2, 4, 2, 2, 2, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Parque provincial costero sobre el Paraná, con un peñón rocoso con cuevas que alojan murciélagos y vegetación de selva. Desde arriba se ve Paraguay y la isla del Barco Hundido.'
+    en: 'A riverside provincial park on the Paraná, with a rocky crag whose caves shelter bats and forest vegetation. From the top you see Paraguay and the Sunken Boat island.'
+  todo:
+    es:
+      [
+        'Subir al peñón y caminar por la selva de la cima',
+        'Mirar el Paraná y Paraguay desde los miradores',
+      ]
+    en:
+      [
+        'Climb the crag and walk through the forest on top',
+        'Look out over the Paraná and Paraguay from the viewpoints',
+      ]
+  tip:
+    es: 'El camino pasa por terrenos de Gendarmería: llevá el DNI. Casi no hay sombra en el tramo previo y en verano el calor es fuerte; llevá agua y repelente. Con lluvias fuertes el camino de tierra se pone feo.'
+    en: 'The road crosses border-police grounds: carry ID. There is hardly any shade on the approach and summer heat is strong; bring water and repellent. After heavy rain the dirt road gets bad.'
+  wikipedia: 'Parque provincial Teyú Cuaré'
+  sources:
+    - {
+        title: 'Parque provincial Teyú Cuaré (Wikipedia)',
+        url: 'https://es.wikipedia.org/wiki/Parque_provincial_Tey%C3%BA_Cuar%C3%A9',
+      }
+    - {
+        title: 'Peñón del Teyú Cuaré (Wikipedia)',
+        url: 'https://es.wikipedia.org/wiki/Pe%C3%B1%C3%B3n_del_Teyucuar%C3%A9',
+      }
+
+- id: parque-tematico-de-la-cruz
+  name: { es: 'Parque Temático de la Cruz', en: 'Cruz de Santa Ana theme park' }
+  role: visit
+  kind: viewpoint
+  worth: 2
+  appeal: { nature: 3, culture: 2 }
+  pos: [-27.4482, -55.5751]
+  tags: [forest, culture]
+  plans:
+    - id: parque
+      what:
+        {
+          es: 'Subir en ascensor a los brazos de la cruz de 82 m y recorrer los senderos, el mariposario y el vivero',
+          en: 'Take the lift up to the arms of the 82 m cross and walk the trails, the butterfly house and the nursery',
+        }
+      hours: 3
+      effort: 1
+  good: [kids]
+  crowd: [3, 2, 2, 3, 2, 2, 4, 2, 2, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Parque de 57,5 hectáreas de monte nativo sobre el cerro Santa Ana, con una cruz de hormigón de 82 m a la que se sube en ascensor. Hay también capilla, orquideario, anfiteatro natural y dos senderos.'
+    en: 'A 57.5-hectare park of native forest on Cerro Santa Ana, with an 82 m concrete cross you ride a lift up. There is also a chapel, orchid house, natural amphitheatre and two trails.'
+  todo:
+    es:
+      [
+        'Subir a los brazos de la cruz para ver el paisaje',
+        'Caminar el sendero de interpretación',
+        'Pasar por el mariposario',
+      ]
+    en:
+      [
+        'Go up to the cross’s arms for the view',
+        'Walk the interpretation trail',
+        'Visit the butterfly house',
+      ]
+  tip:
+    es: 'Desde la RN 12 se entra por la RP 103; el pueblo de Santa Ana queda a 14 km. Hay colectivo desde Santa Ana pero con pocos horarios: mejor con auto. Comprá las entradas y confirmá horarios antes de ir.'
+    en: 'From RN 12 you enter by RP 103; the town of Santa Ana is 14 km away. A bus runs from Santa Ana but with few departures: a car is better. Buy tickets and confirm hours before going.'
+  sources:
+    - {
+        title: 'Parque Temático de la Cruz (Ministerio de Turismo de Misiones)',
+        url: 'https://misiones.tur.ar/cruz/',
+      }
+
+- id: jardin-botanico-alberto-roth
+  name: { es: 'Jardín Botánico Alberto Roth', en: 'Alberto Roth Botanical Garden' }
+  role: visit
+  kind: park
+  worth: 1
+  appeal: { nature: 2, relax: 2 }
+  pos: [-27.4082, -55.8965]
+  tags: [forest, water]
+  plans:
+    - id: jardin
+      what:
+        {
+          es: 'Caminar los senderos del jardín entre árboles nativos hasta la desembocadura del arroyo Zaimán en el Paraná',
+          en: 'Walk the garden’s paths among native trees down to where the Zaimán stream meets the Paraná',
+        }
+      hours: 1.5
+      effort: 1
+  good: [kids, picnic, dogs]
+  crowd: [3, 3, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  about:
+    es: 'Jardín botánico municipal de unas 11 hectáreas, en el sur de Posadas, con más de 150 especies de árboles, arbustos y enredaderas, la mayoría nativas. Tiene orquideario, biblioteca y fuente.'
+    en: 'A municipal botanical garden of about 11 hectares in southern Posadas, with over 150 species of trees, shrubs and climbers, mostly native. It has an orchid house, a library and a fountain.'
+  todo:
+    es: ['Recorrer los senderos y buscar aves', 'Pasar por el orquideario']
+    en: ['Walk the paths and look for birds', 'Stop by the orchid house']
+  tip:
+    es: 'En verano ir a la mañana temprano, antes del calor. Confirmá horarios antes de salir.'
+    en: 'In summer go early in the morning, before the heat. Confirm hours before setting off.'
+  wikipedia: 'Jardín botánico Alberto Roth'
+  sources:
+    - {
+        title: 'Jardín botánico Alberto Roth (Wikipedia)',
+        url: 'https://es.wikipedia.org/wiki/Jard%C3%ADn_bot%C3%A1nico_Alberto_Roth',
+      }
+
+- id: parque-provincial-canadon-de-profundidad
+  name:
+    { es: 'Parque Provincial Cañadón de Profundidad', en: 'Cañadón de Profundidad Provincial Park' }
+  role: visit
+  kind: park
+  worth: 1
+  appeal: { nature: 3 }
+  pos: [-27.5576, -55.7098]
+  tags: [forest, water, wildlife]
+  plans:
+    - id: sendero
+      what:
+        {
+          es: 'Caminar por la selva en galería hasta el salto de 12 m y mirar aves',
+          en: 'Walk through the gallery forest to the 12 m fall and watch birds',
+        }
+      hours: 2
+      effort: 1
+      best: morning
+  good: [kids]
+  crowd: [3, 3, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Reserva de 19 hectáreas a unos 36 km de Posadas, con un resto de selva misionera y un cañadón con un salto de unos 12 m. Tiene infraestructura básica para visitantes y sirve para mirar aves.'
+    en: 'A 19-hectare reserve about 36 km from Posadas, with a remnant of Misiones forest and a gully with a fall of some 12 m. It has basic visitor facilities and is good for birdwatching.'
+  todo:
+    es: ['Caminar hasta el salto', 'Buscar aves en el borde de la selva']
+    en: ['Walk to the fall', 'Look for birds at the forest edge']
+  tip:
+    es: 'Se llega por la RN 12 y la RP 204; si llovió, el tramo de tierra se complica. Llevá repelente.'
+    en: 'Reached by RN 12 and RP 204; if it has rained the dirt stretch gets difficult. Bring repellent.'
+  wikipedia: 'Parque provincial Cañadón de Profundidad'
+  sources:
+    - {
+        title: 'Parque provincial Cañadón de Profundidad (Wikipedia)',
+        url: 'https://es.wikipedia.org/wiki/Parque_provincial_Ca%C3%B1ad%C3%B3n_de_Profundidad',
+      }
+    - {
+        title: 'Rincones turísticos de Misiones (Ministerio de Turismo)',
+        url: 'https://misiones.tur.ar/rincones-turisticos/',
+      }
+
+- id: parque-federal-campo-san-juan
+  name: { es: 'Parque Federal Campo San Juan', en: 'Campo San Juan Federal Park' }
+  role: visit
+  kind: park
+  worth: 1
+  appeal: { nature: 2, wildlife: 2 }
+  pos: [-27.3965, -55.6541]
+  tags: [wildlife, culture]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Caminar por los pastizales y ver los restos del viejo ingenio azucarero',
+          en: 'Walk the grasslands and see the remains of the old sugar mill',
+        }
+      hours: 2.5
+      effort: 1
+      best: morning
+  good: [kids]
+  crowd: [3, 3, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Área protegida nacional sobre la RN 12, a unos 42 km de Posadas, que guarda una muestra de los campos y malezales, un ambiente que ocupa menos del 1 % del país. Conserva además restos del ingenio San Juan.'
+    en: 'A national protected area on RN 12, about 42 km from Posadas, preserving a sample of the campos y malezales grassland, which covers under 1% of the country. It also keeps remains of the San Juan sugar mill.'
+  todo:
+    es: ['Caminar el pastizal buscando aves y fauna', 'Ver los restos del ingenio']
+    en: ['Walk the grassland looking for birds and fauna', 'See the mill remains']
+  tip:
+    es: 'No hay sombra en el pastizal y en verano pega fuerte el sol. Confirmá horarios y servicios antes de ir.'
+    en: 'There is no shade in the grassland and the summer sun is strong. Confirm hours and services before going.'
+  sources:
+    - {
+        title: 'Rincones turísticos de Misiones (Ministerio de Turismo)',
+        url: 'https://misiones.tur.ar/rincones-turisticos/',
+      }
+
+- id: museo-juan-szychowski
+  name: { es: 'Museo Juan Szychowski', en: 'Juan Szychowski Museum' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-27.998, -55.7739]
+  tags: [culture]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Ver la película sobre la yerba mate, recorrer el museo y probar infusiones',
+          en: 'Watch the film on yerba mate, tour the museum and taste infusions',
+        }
+      hours: 1
+      effort: 1
+  good: [rain, kids]
+  crowd: [2, 2, 1, 2, 1, 1, 2, 2, 2, 2, 2, 2]
+  openDays: [0, 3, 4, 5, 6]
+  access: paved
+  car: needed
+  about:
+    es: 'Museo de la yerbatera más antigua de la provincia, en un entorno de monte, cerca de Apóstoles. Cuenta cómo se hace la yerba mate y termina con una degustación.'
+    en: 'A museum of the province’s oldest yerba mate company, in a woodland setting near Apóstoles. It explains how yerba mate is made and ends with a tasting.'
+  todo:
+    es: ['Hacer la visita guiada de una hora', 'Tomar mate o tereré en la degustación']
+    en: ['Take the hour-long tour', 'Drink mate or tereré at the tasting']
+  notes:
+    - {
+        es: 'Abre de miércoles a domingo de 10 a 17:30 y la entrada es gratuita.',
+        en: 'Open Wednesday to Sunday, 10 to 17:30, with free entry.',
+        checked: '2026-12-25',
+        url: 'https://misiones.tur.ar/museos/',
+      }
+  sources:
+    - {
+        title: 'Museos de Misiones (Ministerio de Turismo)',
+        url: 'https://misiones.tur.ar/museos/',
+      }
+
+- id: salto-berrondo
+  name: { es: 'Salto Berrondo', en: 'Berrondo Falls' }
+  role: visit
+  kind: waterfall
+  worth: 1
+  appeal: { nature: 2, water: 2 }
+  pos: [-27.4799, -55.1964]
+  tags: [water, forest]
+  plans:
+    - id: complejo
+      what:
+        {
+          es: 'Bajar al pie del salto de 13 m, pasear en lago en botes a pedal y almorzar en el predio',
+          en: 'Go down to the foot of the 13 m fall, pedal-boat on the lake and have lunch on site',
+        }
+      hours: 2
+      effort: 1
+  good: [kids, picnic]
+  crowd: [3, 2, 2, 2, 2, 2, 3, 2, 3, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Complejo turístico sobre la RP 103, a 8 km de Oberá, con un salto de unos 13 m de altura y un lago. En la parte baja se conserva la vegetación natural.'
+    en: 'A tourist complex on RP 103, 8 km from Oberá, with a fall about 13 m high and a lake. The lower part keeps its natural vegetation.'
+  todo:
+    es: ['Ver el salto desde abajo', 'Pasear en bote a pedal por el lago']
+    en: ['See the fall from below', 'Take a pedal boat on the lake']
+  tip:
+    es: 'Después de lluvias fuertes el agua se pone marrón. Confirmá horarios y entrada antes de ir.'
+    en: 'After heavy rain the water turns brown. Confirm hours and entry fee before going.'
+  wikipedia: 'Salto Berrondo'
+  sources:
+    - {
+        title: 'Rincones turísticos de Misiones (Ministerio de Turismo)',
+        url: 'https://misiones.tur.ar/rincones-turisticos/',
+      }
+
+- id: obera
+  name: { es: 'Oberá', en: 'Oberá' }
+  role: stay
+  nights: 1
+  pos: [-27.485, -55.1203]
+  tags: [town, culture, forest]
+  kind: town
+  worth: 1
+  appeal: { culture: 3, relax: 2, nature: 2 }
+  crowd: [3, 2, 2, 2, 2, 2, 3, 2, 3, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Segunda ciudad de Misiones, rodeada de sierras, arroyos y saltos, y hogar de más de quince colectividades de inmigrantes. Sirve de base para ver saltos y el jardín botánico.'
+    en: 'The second-largest city in Misiones, ringed by hills, streams and falls, and home to over fifteen immigrant communities. A good base for waterfalls and the botanical garden.'
+  todo:
+    es:
+      [
+        'Ir al [Salto Berrondo](salto-berrondo)',
+        'Visitar el jardín botánico y el museo de ciencias naturales',
+        'Probar las termas de la selva',
+      ]
+    en:
+      [
+        'Go to [Berrondo Falls](salto-berrondo)',
+        'Visit the botanical garden and natural science museum',
+        'Try the Termas de la Selva hot springs',
+      ]
+  tip:
+    es: 'En septiembre es la Fiesta Nacional del Inmigrante: la ciudad se llena, así que reservá alojamiento con tiempo.'
+    en: 'The National Immigrant Festival is in September: the city fills up, so book lodging early.'
+  wikipedia: 'Oberá'
+  sources:
+    - { title: 'Oberá (Wikipedia)', url: 'https://es.wikipedia.org/wiki/Ober%C3%A1' }
+    - {
+        title: 'Turismo en Oberá (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/obera/',
+      }
+
+- id: eldorado
+  name: { es: 'Eldorado', en: 'Eldorado' }
+  role: stopover
+  pos: [-26.4101, -54.635]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  todo:
+    es:
+      [
+        'Ir al parque del [Salto Küppers](salto-kuppers), a 2 km del centro',
+        'Seguir al norte hasta las [Minas de Wanda](minas-de-wanda)',
+      ]
+    en:
+      [
+        'Go to the [Küppers Falls](salto-kuppers) park, 2 km from the centre',
+        'Carry on north to the [Wanda mines](minas-de-wanda)',
+      ]
+
+- id: aristobulo-del-valle
+  name: { es: 'Aristóbulo del Valle', en: 'Aristóbulo del Valle' }
+  role: stopover
+  pos: [-27.1008, -54.8928]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  todo:
+    es: ['Ir a [Salto Encantado](salto-encantado), a unos 12 km sobre la RP 220']
+    en: ['Go to [Salto Encantado](salto-encantado), about 12 km along RP 220']
+
+- id: apostoles
+  name: { es: 'Apóstoles', en: 'Apóstoles' }
+  role: stopover
+  pos: [-27.9159, -55.7554]
+  tags: [town]
+  appeal: {}
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  todo:
+    es: ['Visitar el [Museo Juan Szychowski](museo-juan-szychowski), de la yerba mate']
+    en: ['Visit the [Juan Szychowski Museum](museo-juan-szychowski), on yerba mate']
