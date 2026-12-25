@@ -355,9 +355,7 @@
   color: var(--color-accent-strong);
   text-decoration: underline;
 }
-/* Only a phone folds them: on a wide map they always fit. */
 .vm-credits-toggle {
-  display: none;
   position: relative;
   flex: none;
   order: 1;
@@ -381,19 +379,11 @@
 .vm-credits-toggle:focus-visible {
   outline: 3px solid var(--color-accent-strong);
 }
-@container vm (width < 640px) {
-  .vm-credits-toggle {
-    display: block;
-  }
-  .vm-credits.is-folded {
-    border-radius: 50%;
-  }
-  .vm-credits.is-folded .vm-credits-list {
-    display: none;
-  }
+.vm-credits.is-folded {
+  border-radius: 50%;
 }
-.viajar-map {
-  container: vm / inline-size;
+.vm-credits.is-folded .vm-credits-list {
+  display: none;
 }
 
 @media (prefers-reduced-motion: reduce) {

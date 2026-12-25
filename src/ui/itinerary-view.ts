@@ -700,7 +700,7 @@ export class ItineraryView extends ViajarElement {
     const { ctx } = this;
     const open = this.#open() === `leg-${index}`;
     const { date } = daysOf(trip.query, trip.plan).find((d) => d.leg === index)!;
-    const road = roadDay(ctx.world, leg, date, ctx.habits);
+    const road = roadDay(ctx.world, ctx.trip!.query, leg, date, ctx.habits);
     const fuel = ctx.fuel.get(date);
     return html`<li class="step leg ${leg.over || leg.noRoad ? 'over' : ''}">
       <span class="mark">${icon('car', 16)}</span>
@@ -1007,7 +1007,6 @@ export class ItineraryView extends ViajarElement {
     const { ctx } = this;
     const outing = d.trip && outingOf(ctx.world, trip.query, stop.id, d.trip);
     const fuel = d.trip && ctx.fuel.get(d.date);
-    const tour = d.trip?.length === 1 && placeIn(ctx, d.trip[0]!).tour;
     return html`<li>
       <button
         class="visit row"
@@ -1021,17 +1020,12 @@ export class ItineraryView extends ViajarElement {
                 ><b>${list(d.trip.map((id) => t(placeIn(ctx, id).name)))}</b><br /><span
                   class="small muted"
                   >${
-                    tour
+                    outing
                       ? t({
-                          es: `Excursión de ${hours(tour.hours)}`,
-                          en: `${hours(tour.hours)} tour`,
+                          es: `Unas ${hours(outing.totalHours)}, ${hours(outing.driveHours)} al volante`,
+                          en: `About ${hours(outing.totalHours)}, ${hours(outing.driveHours)} at the wheel`,
                         })
-                      : outing
-                        ? t({
-                            es: `Unas ${hours(outing.totalHours)}, ${hours(outing.driveHours)} al volante`,
-                            en: `About ${hours(outing.totalHours)}, ${hours(outing.driveHours)} at the wheel`,
-                          })
-                        : ''
+                      : ''
                   }</span
                 >
                 ${fuelBadge(ctx, fuel)}

@@ -269,3 +269,14 @@ doesn't belong to a town, it's near several, and the roads say which.
 
 `plans` is optional while the catalogue is moved over, province by province: a place without them has
 `hours`, as before.
+
+## 0037. Where an activity starts depends on where one sleeps (2026-12-25)
+
+Something can be done from more than one side, and each is another day: Champaquí is a 4x4 trip from one
+valley and a climb from the other. So a place that isn't reached by car has no road of its own; its
+activities say where they start, and the planner takes the one that starts nearest (`visitOf` in
+`src/core/planner/world.ts`). A hard one is offered, but only put in a day by itself for who asked for walks.
+
+What's near a town counts little when choosing where to stay. Otherwise the provinces whose sights we've
+written down in detail would win over the rest: with Córdoba in depth, its share of the proposals went from
+17 to 21 % before this, for 17 % of the catalogue.

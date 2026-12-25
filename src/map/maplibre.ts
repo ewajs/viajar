@@ -238,8 +238,7 @@ async function create(container: HTMLElementLike, events: MapEvents): Promise<Ma
     else events.onSelect(null);
   });
   map.on('resize', () => map.setMaxBounds(bounds(viewLimits(aspect()))));
-  // On a phone the credits show for a moment, or until the map is moved by hand, then fold into "©".
-  // (Wider maps never fold them: map.css.)
+  // The credits show for a moment, or until the map is moved by hand, then fold into "©".
   const foldCredits = () => creditsBox.fold(true);
   map.once('dragstart', foldCredits);
   // Or a few seconds after the map shows: long enough to be read, and one tap away after.

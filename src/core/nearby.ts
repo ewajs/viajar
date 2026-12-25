@@ -3,7 +3,7 @@
  * from what the app carries, so it works without signal and nobody is told where the phone is.
  */
 import { legsOf, daysOf, type Leg } from './planner/read.ts';
-import { placeOf, type World } from './planner/world.ts';
+import { nodesOf, type World } from './planner/world.ts';
 import type { LatLng } from './providers.ts';
 import type { Station } from './stations.ts';
 import type { Plan, TripQuery } from './trip.ts';
@@ -96,8 +96,7 @@ export interface Nearby {
 
 /** The road of a drive, through its visits. */
 function lineOf(world: World, query: TripQuery, leg: Leg): LatLng[] {
-  const node = (id: string) => placeOf(world, id).tour?.from ?? id;
-  const ids = [leg.from, ...leg.via, leg.to].map(node);
+  const ids = nodesOf(world, query, [leg.from, ...leg.via, leg.to]);
   return ids
     .slice(1)
     .flatMap((id, i) => (id === ids[i] ? [] : world.table.line(ids[i]!, id, query.gravel)));

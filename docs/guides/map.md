@@ -92,7 +92,7 @@ node dev/perf.ts 300                      # frame and layout times, slowed four 
 
 ## Credits
 
-`maplibreProvider.credits` lists them and the map always shows them (folded into "©" on a
-phone once it's moved): OpenStreetMap, OpenFreeMap and OpenMapTiles for the detail; Natural
+`maplibreProvider.credits` lists them and the map always shows them (folded into "©" after
+a few seconds): OpenStreetMap, OpenFreeMap and OpenMapTiles for the detail; Natural
 Earth (public domain) and the Mapzen terrain tiles, whose sources (SRTM, GMTED2010, ETOPO1)
 ask for the line we print.

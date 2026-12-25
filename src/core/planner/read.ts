@@ -2,17 +2,8 @@
 import { addDays, monthOf, nightsBetween, weekdayOf } from '../dates.ts';
 import type { Route } from '../providers.ts';
 import type { DayTrip, Plan, TripQuery } from '../trip.ts';
-import { DAY_OUT_HOURS, fullDays, outingOf } from './days.ts';
-import {
-  drive,
-  openInMonth,
-  placeOf,
-  tooLong,
-  tooRough,
-  tripMonth,
-  visitHours,
-  type World,
-} from './world.ts';
+import { DAY_OUT_HOURS, fullDays, outingOf, visitsHours } from './days.ts';
+import { drive, openInMonth, placeOf, tooLong, tooRough, tripMonth, type World } from './world.ts';
 
 export interface Leg extends Route {
   readonly from: string;
@@ -149,7 +140,7 @@ export function issuesOf(world: World, query: TripQuery, plan: Plan): Issue[] {
     if (leg.noRoad) issues.push({ level: 'bad', kind: 'no-road', leg });
     else if (leg.over) issues.push({ level: 'bad', kind: 'too-long', leg });
     else {
-      const visits = leg.via.reduce((h, id) => h + visitHours(placeOf(world, id)), 0);
+      const visits = visitsHours(world, query, leg.from, leg.via);
       if (visits && leg.hours + visits > LONG_DAY)
         issues.push({ level: 'warn', kind: 'long-day', leg });
     }

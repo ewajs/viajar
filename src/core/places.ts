@@ -191,7 +191,7 @@ export interface Place {
   /** Days it opens, 0 (Sunday) to 6, when not all of them. */
   readonly openDays?: readonly number[];
   readonly about?: Bilingual;
-  /** Lines may link to a place: `Subir al [Champaquí](champaqui)`. */
+  /** Like `about` and `tip`, lines may link to a place: `Subir al [Champaquí](champaqui)`. */
   readonly todo?: { readonly es: readonly string[]; readonly en: readonly string[] };
   readonly tip?: Bilingual;
   readonly notes?: readonly DatedNote[];
@@ -490,9 +490,11 @@ export function parsePlaces(
           `${place.id}: plan "${plan.id}" leaves from "${plan.from}", which isn't a place with a road`,
         );
     }
-    for (const line of [...(place.todo?.es ?? []), ...(place.todo?.en ?? [])])
+    const { about, tip, todo } = place;
+    const texts = [about, tip].flatMap((x) => [x?.es, x?.en]).filter(isText);
+    for (const line of [...texts, ...(todo?.es ?? []), ...(todo?.en ?? [])])
       for (const [, id] of line.matchAll(PLACE_LINK))
-        if (!ids.has(id)) problems.push(`${place.id}: todo links to unknown "${id}"`);
+        if (!ids.has(id)) problems.push(`${place.id}: a text links to unknown "${id}"`);
   }
   return problems.length ? { ok: false, problems } : { ok: true, places };
 }

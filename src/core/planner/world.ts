@@ -1,6 +1,6 @@
 /** What the planner reasons over, and the questions every part of it asks. */
 import { monthOf, addDays, nightsBetween } from '../dates.ts';
-import type { Place } from '../places.ts';
+import type { Activity, Place } from '../places.ts';
 import type { Route, TravelTable } from '../providers.ts';
 import { INTERESTS, type Interest, type Plan, type TripQuery } from '../trip.ts';
 
@@ -15,8 +15,64 @@ export function placeOf(world: World, id: string): Place {
   return place;
 }
 
-/** Hours it takes to see: what it says, the tour's, or a walk round a town. */
-export const visitHours = (place: Place): number => place.tour?.hours ?? place.hours ?? 2.5;
+/** Something to do at a place in a day, however its entry says it. */
+export interface Visit {
+  /** The activity's; `visit` when the entry has none. */
+  readonly id: string;
+  readonly hours: number;
+  readonly effort: 1 | 2 | 3;
+  /** Where the car is left: the place itself, unless it starts somewhere else. */
+  readonly node: string;
+  readonly activity?: Activity;
+}
+
+const known = new WeakMap<Place, readonly Visit[]>();
+
+/** What can be done there within a day, the usual one first; treks of several days aren't. */
+export function visitsOf(place: Place): readonly Visit[] {
+  const before = known.get(place);
+  if (before) return before;
+  const visits: Visit[] = place.plans
+    ? place.plans
+        .filter((p) => !p.days)
+        .map((activity) => {
+          const { id, hours, effort, from } = activity;
+          return { id, hours, effort, node: from ?? place.id, activity };
+        })
+    : [
+        {
+          id: 'visit',
+          // What it says, the tour's, or a walk round a town.
+          hours: place.tour?.hours ?? place.hours ?? 2.5,
+          effort: 1,
+          node: place.tour?.from ?? place.id,
+        },
+      ];
+  known.set(place, visits);
+  return visits;
+}
+
+/**
+ * What one would do there coming from `near`: the usual, unless another starts closer. Champaquí
+ * is climbed from either side, and which one depends on where one sleeps.
+ */
+export function visitOf(world: World, query: TripQuery, id: string, near?: string): Visit {
+  const place = placeOf(world, id);
+  const [first, ...others] = visitsOf(place);
+  // Only a trek of several days: its first day stands for it.
+  if (!first) return { id: 'visit', hours: 8, effort: 3, node: place.plans?.[0]?.from ?? id };
+  if (!near || others.every((v) => v.node === first.node)) return first;
+  const far = (v: Visit) =>
+    v.node === near ? 0 : (world.table.route(near, v.node, query.gravel)?.hours ?? Infinity);
+  return others.reduce((best, v) => (far(v) < far(best) - 0.01 ? v : best), first);
+}
+
+/** Where the car goes for each of `ids`, driven to in that order. */
+export function nodesOf(world: World, query: TripQuery, ids: readonly string[]): string[] {
+  const nodes: string[] = [];
+  for (const id of ids) nodes.push(visitOf(world, query, id, nodes.at(-1)).node);
+  return nodes;
+}
 
 /** Whether it has somewhere to sleep. */
 export const sleepable = (place: Place): boolean => place.role !== 'visit';
@@ -24,17 +80,16 @@ export const sleepable = (place: Place): boolean => place.role !== 'visit';
 /** Gravel a trip that avoids it still accepts in one drive, in km: a town's or a park's last stretch. */
 export const SHORT_GRAVEL_KM = 20;
 
-/** Where the car goes for a place: a tour is driven to where it leaves from. */
-const nodeOf = (world: World, id: string) => placeOf(world, id).tour?.from ?? id;
-
 /** The drive through all of `ids`, in order; `null` when some part has no road. */
 export function drive(world: World, query: TripQuery, ids: readonly string[]): Route | null {
   let hours = 0;
   let km = 0;
   let unpavedKm = 0;
-  for (let i = 1; i < ids.length; i++) {
-    const from = nodeOf(world, ids[i - 1]!);
-    const to = nodeOf(world, ids[i]!);
+  // A town one sleeps in is where the car is, whatever there is to do in it.
+  const nodes = nodesOf(world, query, ids);
+  for (let i = 1; i < nodes.length; i++) {
+    const from = nodes[i - 1]!;
+    const to = nodes[i]!;
     if (from === to) continue;
     const route = world.table.route(from, to, query.gravel);
     if (!route) return null;

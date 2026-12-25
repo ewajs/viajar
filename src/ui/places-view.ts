@@ -1,6 +1,6 @@
 import { css, html, nothing } from 'lit';
 import { customElement, state } from 'lit/decorators.js';
-import { fitOf, tripMonth, usedIn } from '../core/planner/world.ts';
+import { fitOf, hoursBetween, tripMonth, usedIn } from '../core/planner/world.ts';
 import { REGIONS, PROVINCES, TAGS, type Place, type Region, type Tag } from '../core/places.ts';
 import { t } from '../i18n/i18n.ts';
 import { placeIn, shared, ViajarElement } from './base.ts';
@@ -152,8 +152,7 @@ export class PlacesView extends ViajarElement {
         (!this.lovedOnly || loved.includes(p.id)) &&
         matches(this.text, p.name.es, p.name.en, PROVINCES[p.province].name),
     );
-    const near = (p: Place) =>
-      ctx.world.table.route(query.origin, p.tour?.from ?? p.id, query.gravel)?.hours ?? Infinity;
+    const near = (p: Place) => hoursBetween(ctx.world, query, query.origin, p.id);
     const by: Record<Sort, (p: Place) => number> = {
       fit: (p) => -fitOf(p, query).score,
       popular: (p) => ctx.popularity.get(p.id) ?? Infinity,

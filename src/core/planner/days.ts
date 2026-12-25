@@ -3,6 +3,7 @@
  * them. A day is the list of places it visits, in order, there and back; an empty one is free.
  */
 import { addDays, weekdayOf } from '../dates.ts';
+import type { Place } from '../places.ts';
 import type { Route } from '../providers.ts';
 import type { DayTrip, Stop, TripQuery } from '../trip.ts';
 import {
@@ -13,7 +14,8 @@ import {
   placeOf,
   tooRough,
   tripMonth,
-  visitHours,
+  visitOf,
+  visitsOf,
   type Fit,
   type World,
 } from './world.ts';
@@ -22,6 +24,8 @@ import {
 export const DAY_OUT_HOURS = 12.5;
 /** A guided tour has to leave from this close to the base, in hours. */
 const TOUR_HOURS = 0.75;
+/** A visit this long is the day's plan: nothing else goes with it, in hours. */
+const WHOLE_DAY = 6;
 /** Places in one day, at most. */
 const MOST_PLACES = 4;
 /** When we fill the days: how long they may get, and how much driving one more place may add. */
@@ -40,6 +44,23 @@ export interface Outing {
   readonly totalHours: number;
 }
 
+/** Hours of the visits themselves, one after another from a base. */
+export function visitsHours(
+  world: World,
+  query: TripQuery,
+  base: string,
+  ids: readonly string[],
+): number {
+  let sum = 0;
+  let at = base;
+  for (const id of ids) {
+    const visit = visitOf(world, query, id, at);
+    sum += visit.hours;
+    at = visit.node;
+  }
+  return sum;
+}
+
 /** What a day through these places takes, from a base and back; `null` when there's no road. */
 export function outingOf(
   world: World,
@@ -49,7 +70,7 @@ export function outingOf(
 ): Outing | null {
   const way: Route | null = drive(world, query, [base, ...ids, base]);
   if (!way) return null;
-  const visits = ids.reduce((sum, id) => sum + visitHours(placeOf(world, id)), 0);
+  const visits = visitsHours(world, query, base, ids);
   return {
     driveHours: way.hours,
     km: way.km,
@@ -65,7 +86,8 @@ const holds = (outing: Outing, query: TripQuery): boolean =>
   outing.totalHours <= DAY_OUT_HOURS;
 
 /** Why a place isn't offered as a day trip. */
-export type NotOffered = 'no-road' | 'far' | 'tour-far' | 'long' | 'gravel' | 'rough' | 'closed';
+export type NotOffered =
+  'days' | 'no-road' | 'far' | 'tour-far' | 'long' | 'gravel' | 'rough' | 'closed';
 
 /** Whether a place makes a day trip from a base, by what the traveller asked for; if not, why. */
 export function whyNot(
@@ -76,6 +98,7 @@ export function whyNot(
 ): NotOffered | null {
   const place = placeOf(world, id);
   if (!openInMonth(place, tripMonth(query))) return 'closed';
+  if (!visitsOf(place).length) return 'days';
   if (!drivable(place, query)) return 'rough';
   const there = drive(world, query, [base, id]);
   if (!there) return 'no-road';
@@ -89,10 +112,17 @@ export function whyNot(
 export interface TripIdea extends Outing {
   readonly id: string;
   readonly fit: Fit;
+  readonly bonus: number;
+  /** 3: only for who's used to it. */
+  readonly effort: 1 | 2 | 3;
 }
 
 /** Hours at the wheel against fit: an hour is worth a twentieth of a perfect place. */
-const worth = (idea: { fit: Fit }, driveHours: number) => idea.fit.score - driveHours * 0.05;
+const worth = (idea: { fit: Fit; bonus: number }, driveHours: number) =>
+  idea.fit.score + idea.bonus - driveHours * 0.05;
+/** What our own say of how worth it a place is adds to its fit, up or down. */
+const BONUS = 0.12;
+const bonusOf = (place: Place): number => ((place.worth ?? 2) - 2) * BONUS;
 
 /** Day trips from a base, best first. */
 export function tripIdeas(
@@ -106,7 +136,14 @@ export function tripIdeas(
     if (place.id === base || used.has(place.id) || place.role === 'stopover') continue;
     if (place.id === query.origin || whyNot(world, query, base, place.id)) continue;
     const outing = outingOf(world, query, base, [place.id])!;
-    ideas.push({ id: place.id, fit: fitOf(place, query), ...outing });
+    const { effort } = visitOf(world, query, place.id, base);
+    ideas.push({
+      id: place.id,
+      fit: fitOf(place, query),
+      bonus: bonusOf(place),
+      effort,
+      ...outing,
+    });
   }
   return ideas.sort((x, y) => worth(y, y.driveHours) - worth(x, x.driveHours));
 }
@@ -146,13 +183,13 @@ export function joinIdeas(
   day: DayTrip,
   used: ReadonlySet<string> = new Set(),
 ): JoinIdea[] {
-  // A tour takes the day.
-  if (!day.length || day.length >= MOST_PLACES || day.some((id) => placeOf(world, id).tour))
-    return [];
+  const whole = (id: string) =>
+    Boolean(placeOf(world, id).tour) || visitOf(world, query, id, base).hours >= WHOLE_DAY;
+  if (!day.length || day.length >= MOST_PLACES || day.some(whole)) return [];
   const now = outingOf(world, query, base, day);
   if (!now) return [];
   return tripIdeas(world, query, base, new Set([...used, ...day]))
-    .filter((idea) => !placeOf(world, idea.id).tour)
+    .filter((idea) => !whole(idea.id))
     .flatMap((idea) => {
       const ids = shortestDay(world, query, base, [...day, idea.id]);
       const outing = outingOf(world, query, base, ids);
@@ -225,7 +262,12 @@ export function fillDays(
   const count = fullDays(stop);
   const days = Array.from({ length: count }, (_, i): DayTrip => stop.trips[i] ?? []);
   const best = <T extends TripIdea>(ideas: readonly T[]) =>
-    ideas.find((i) => loved.has(i.id)) ?? ideas.find((i) => i.fit.score >= WORTH_GOING);
+    ideas.find((i) => loved.has(i.id)) ??
+    // Nobody is sent up a hard climb without having said they like to walk.
+    ideas.find(
+      (i) =>
+        i.fit.score + i.bonus >= WORTH_GOING && (i.effort < 3 || (query.interests.trek ?? 0) >= 2),
+    );
   let out = days.filter((day) => day.length).length;
   days.forEach((now, i) => {
     if (now.length || out >= most) return;

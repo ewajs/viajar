@@ -30,6 +30,11 @@ const BED = 8;
  */
 const LOVED_BASE = 300;
 const LOVED_TRIP = 250;
+/**
+ * What a day trip counts for the place it's from, of its own worth. Little: a province whose rivers
+ * and walks are all in the catalogue would win over one we know less about (`npm run data:balance`).
+ */
+const AROUND = 0.18;
 /** What each night short of two per base costs: enough to give up a favourite that doesn't fit. */
 const NIGHT_SHORT = 100;
 
@@ -135,7 +140,7 @@ export function proposePlans(
         if (seen.has(trip.id)) continue;
         seen.add(trip.id);
         taken++;
-        score += Math.max(0, trip.fit.score * 100 - trip.driveHours * 6) * 0.33;
+        score += Math.max(0, trip.fit.score * 100 - trip.driveHours * 6) * AROUND;
         if (wanted.has(trip.id)) score += LOVED_TRIP;
       }
     }
@@ -233,7 +238,7 @@ function pickCandidates(world: World, query: TripQuery, loved: ReadonlySet<strin
     const trips = lovedFirst(tripIdeas(world, query, place.id), loved).slice(0, 6);
     const around = trips
       .slice(0, 3)
-      .reduce((sum, t) => sum + (loved.has(t.id) ? LOVED_TRIP : 0) + t.fit.score * 12, 0);
+      .reduce((sum, t) => sum + (loved.has(t.id) ? LOVED_TRIP : 0) + t.fit.score * 7, 0);
     const worth = fitOf(place, query).score ** 2 * 160 + (loved.has(place.id) ? LOVED_BASE : 0);
     found.push({ id: place.id, worth, trips, rank: worth + around - way.hours * 2.5 });
   }

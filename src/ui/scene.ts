@@ -1,6 +1,6 @@
 /** What the map shows for what's on screen. Pure: the root hands the result to the map. */
 import { legsOf } from '../core/planner/read.ts';
-import { fitOf, placeOf, usedIn, type World } from '../core/planner/world.ts';
+import { fitOf, placeOf, usedIn, nodesOf, visitOf, type World } from '../core/planner/world.ts';
 import type { FuelStop } from '../core/planner/refuel.ts';
 import type { LatLng, MapLine, MapMarker } from '../core/providers.ts';
 import type { Plan, TripQuery } from '../core/trip.ts';
@@ -126,12 +126,13 @@ export function sceneOf(options: SceneOptions): Scene {
 function linesOf(world: World, query: TripQuery, plan: Plan, tone?: Tone): MapLine[] {
   const lines: MapLine[] = [];
   const id = (name: string) => (tone ? `${tone} ${name}` : name);
-  const node = (place: string) => placeOf(world, place).tour?.from ?? place;
-  const path = (ids: readonly string[]) =>
-    ids.slice(1).flatMap((place, i) => {
-      const [from, to] = [node(ids[i]!), node(place)];
+  const path = (ids: readonly string[]) => {
+    const nodes = nodesOf(world, query, ids);
+    return nodes.slice(1).flatMap((to, i) => {
+      const from = nodes[i]!;
       return from === to ? [] : world.table.line(from, to, query.gravel);
     });
+  };
   legsOf(world, query, plan).forEach((leg, i) => {
     const points = path([leg.from, ...leg.via, leg.to]);
     if (points.length)
@@ -149,9 +150,10 @@ function linesOf(world: World, query: TripQuery, plan: Plan, tone?: Tone): MapLi
       if (!day.length) continue;
       // Round, when there's more than one place; there and back is one line.
       const points = path([stop.id, ...day, ...(day.length > 1 ? [stop.id] : [])]);
-      // A tour has no road of its own: a straight line says enough.
-      const { tour, pos } = placeOf(world, day[0]!);
-      if (tour) points.push(placeOf(world, tour.from).pos, pos);
+      // What's reached from somewhere else has no road of its own: a straight line says enough.
+      const last = day.at(-1)!;
+      const { node } = visitOf(world, query, last, stop.id);
+      if (node !== last) points.push(placeOf(world, node).pos, placeOf(world, last).pos);
       if (points.length)
         lines.push({
           id: id(`trip-${stop.id}-${d}`),

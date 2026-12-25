@@ -1,11 +1,17 @@
 /** Links that open the trip, or part of it, in the apps people drive with. No keys, no accounts. */
 import { daysOf, legsOf } from '../core/planner/read.ts';
 import { placeOf, type World } from '../core/planner/world.ts';
-import { PROVINCES } from '../core/places.ts';
+import { hasRoad, PROVINCES, type Place } from '../core/places.ts';
 import type { Plan, TripQuery } from '../core/trip.ts';
 import { t } from '../i18n/i18n.ts';
 
-const at = (world: World, id: string) => placeOf(world, id).pos.join(',');
+/** Where a navigator can take one: what's reached on foot or in a 4x4, from where that starts. */
+function parked(world: World, id: string): Place {
+  const place = placeOf(world, id);
+  const from = place.tour?.from ?? (hasRoad(place) ? undefined : place.plans?.[0]?.from);
+  return from ? placeOf(world, from) : place;
+}
+const at = (world: World, id: string) => parked(world, id).pos.join(',');
 
 /** Phones and tablets, where a Google Maps link may open in its app or its smaller site. */
 const onPhone = () => matchMedia('(pointer: coarse)').matches;
@@ -73,15 +79,17 @@ export interface Stretch {
   readonly to: string;
 }
 
-/** Everything one drives, day by day: visits on the way split a drive, tours aren't driven. */
+/** Everything one drives, day by day: visits on the way split a drive, and what starts at
+ * the door isn't one. */
 export function stretchesOf(world: World, query: TripQuery, plan: Plan): Stretch[] {
   const legs = legsOf(world, query, plan);
   return daysOf(query, plan).flatMap((day) => {
     const { date } = day;
     if (day.trip && day.sleep) {
       const { sleep, trip } = day;
-      if (trip.some((id) => placeOf(world, id).tour)) return [];
-      return trip.map((to, i) => ({ date, from: trip[i - 1] ?? sleep, to }));
+      return trip
+        .map((to, i) => ({ date, from: trip[i - 1] ?? sleep, to }))
+        .filter(({ from, to }) => parked(world, to) !== parked(world, from));
     }
     const leg = day.leg === undefined ? undefined : legs[day.leg];
     if (!leg || leg.noRoad) return [];
