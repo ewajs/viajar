@@ -23,9 +23,16 @@ from a small network of our own, computed once from OpenStreetMap.
 For a driver who avoids gravel, each unpaved kilometre counts as twelve extra minutes when
 choosing. It never changes the time shown.
 
-Each leg also knows where there's fuel along it (stations within 5 km, so that a town the road goes round counts, from the same data, by
-[`fuel.py`](../../scripts/roads/fuel.py)). [`road-day.ts`](../../src/core/planner/road-day.ts)
-joins them to warn about long stretches without any.
+## Fuel
+
+`data/generated/stations.json` has every station in the country, from the same OpenStreetMap extract
+([`fuel.py`](../../scripts/roads/fuel.py)): where it is, its brand, and whether it sells CNG.
+
+[`refuel.ts`](../../src/core/planner/refuel.ts) goes through the whole trip in the order it's driven,
+day trips included, with the stations within 5 km of the road (so a town the road goes round counts).
+It's the greedy rule for the fewest stops: carry on until the tank wouldn't reach the next station with
+the reserve untouched, and fill up at the last one before that. It says where to fill up, where the
+range isn't enough, and where the stretch without any is long enough to mention.
 
 ## How good are the times?
 
@@ -49,7 +56,7 @@ The map ends at the border, so the way to Tierra del Fuego, through Chile, is wr
 scripts/roads/network.sh build   # once; about 10 minutes, 5 GB of disk
 scripts/roads/network.sh up
 OSM_DATE=2026-12-23 npm run data:roads
-OSM_DATE=2026-12-23 npm run data:fuel    # every station, for "near me"
+OSM_DATE=2026-12-23 npm run data:fuel    # every station
 scripts/roads/network.sh down
 ```
 

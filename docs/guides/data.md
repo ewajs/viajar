@@ -53,6 +53,13 @@ File names on Wikimedia Commons, without `File:`, best first, one or two. Landsc
 of the place itself. `npm run data:photos` fetches them with their credits, and refuses
 licences we can't use: see [the pipelines guide](pipelines.md).
 
+## Cars
+
+[`data/cars.yaml`](../../data/cars.yaml) is the library in the settings: tank and measured consumption
+of cars common in Argentina. Take both from one test of one version, by someone who measured it, and
+link that page. The figures at 100 and 130 km/h matter most: the app uses the fastest. If a car's
+figures can't be found, leave it out: "Otro auto" lets anyone set their own range.
+
 ## Drafts
 
 `draft: true` means nobody has checked the entry against its sources yet; the app says so.

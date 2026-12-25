@@ -1,11 +1,15 @@
 /** What the map shows for what's on screen. Pure: the root hands the result to the map. */
 import { legsOf } from '../core/planner/read.ts';
 import { fitOf, placeOf, usedIn, type World } from '../core/planner/world.ts';
+import type { FuelStop } from '../core/planner/refuel.ts';
 import type { LatLng, MapLine, MapMarker } from '../core/providers.ts';
 import type { Plan, TripQuery } from '../core/trip.ts';
 import { t } from '../i18n/i18n.ts';
 import type { Photo } from './base.ts';
 import { hours } from './format.ts';
+
+/** What a fill-up's marker is called, before its number: it isn't a place. */
+export const FUEL_ID = 'fuel:';
 
 type Tone = NonNullable<MapLine['tone']>;
 
@@ -26,6 +30,8 @@ export function sceneOf(
   others: readonly string[],
   /** Which one of several plans it is, when they're compared. */
   tone?: Tone,
+  /** Where to fill up. */
+  fuel: readonly FuelStop[] = [],
 ): Scene {
   const markers: MapMarker[] = [];
   const add = (id: string, kind: MapMarker['kind'], rank: number, number?: number) => {
@@ -66,6 +72,15 @@ export function sceneOf(
       }
     lines.push(...linesOf(world, query, plan, tone));
   }
+  fuel.forEach(({ station }, i) =>
+    markers.push({
+      id: `${FUEL_ID}${i}`,
+      kind: 'fuel',
+      rank: 65,
+      pos: station.pos,
+      label: station.brand || t({ es: 'Cargar', en: 'Fill up' }),
+    }),
+  );
   for (const id of others) {
     if (used.has(id) || id === query?.origin) continue;
     const place = placeOf(world, id);

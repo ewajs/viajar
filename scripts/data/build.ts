@@ -3,7 +3,7 @@
  *
  *   npm run data
  *
- * data/places/*.yaml + data/generated/*.json  →  public/data/*.json
+ * data/places/*.yaml + data/cars.yaml + data/generated/*.json  →  public/data/*.json
  *
  * It touches no network: photos, climate and popularity have their own scripts, whose
  * results are committed in data/generated/. It says which places they haven't reached yet.
@@ -14,6 +14,7 @@ import { join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { Place } from '../../src/core/places.ts';
 import { commonsPage } from './commons.ts';
+import { readCars } from './cars.ts';
 import { readPlaces } from './places.ts';
 
 const root = new URL('../../', import.meta.url);
@@ -23,6 +24,9 @@ const generated = new URL('data/generated/', root);
 const places = readPlaces();
 mkdirSync(out, { recursive: true });
 writeFileSync(new URL('places.json', out), JSON.stringify(places));
+
+const cars = readCars();
+writeFileSync(new URL('cars.json', out), JSON.stringify(cars));
 
 /** A generated file's places, by id; also copied, without its line breaks, for the app. */
 function compile<Entry>(name: string): Record<string, Entry | undefined> {
@@ -86,6 +90,7 @@ writeFileSync(new URL('terrain.json', out), JSON.stringify(tiles));
 
 const drafts = places.filter((p) => p.draft).length;
 console.log(`${places.length} places (${drafts} drafts) → public/data/places.json`);
+console.log(`${cars.length} cars → public/data/cars.json`);
 for (const [what, test] of warnings) {
   const ids = places.filter(test).map((p) => p.id);
   if (!ids.length) continue;

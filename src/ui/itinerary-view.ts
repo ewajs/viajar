@@ -38,7 +38,6 @@ import {
   list,
   monthName,
   nights,
-  number,
   range,
   weekday,
 } from './format.ts';
@@ -46,6 +45,7 @@ import { icon, type IconName } from './icons.ts';
 import { contactLink } from './note-form.ts';
 import { thumb, why } from './parts.ts';
 import { matches } from './search.ts';
+import { fuelBadge, fuelNotes, fuelStyles } from './fuel-notes.ts';
 import { googleMapsLeg, wazeTo } from './navigation.ts';
 import './reorder-list.ts';
 
@@ -73,6 +73,7 @@ export class ItineraryView extends ViajarElement {
 
   static override styles = [
     shared,
+    fuelStyles,
     css`
       :host {
         padding: 12px 16px 32px;
@@ -479,7 +480,7 @@ export class ItineraryView extends ViajarElement {
     const origin = t(placeIn(ctx, query.origin).name);
     let position = 0;
     return html`
-      ${this.#today(trip, legs, days)} ${this.#stats(trip)} ${this.#issues(trip)}
+      ${this.#today(legs, days)} ${this.#stats(trip)} ${this.#issues(trip)}
       ${
         this.reordering
           ? this.#reorder(trip)
@@ -700,8 +701,8 @@ export class ItineraryView extends ViajarElement {
     const key = `leg-${index}`;
     const open = this.open === key;
     const { date } = daysOf(trip.query, trip.plan).find((d) => d.leg === index)!;
-    const road = roadDay(ctx.world, trip.query, leg, date);
-    const dry = Math.max(0, ...road.gaps.map((g) => g.km));
+    const road = roadDay(ctx.world, leg, date, ctx.habits);
+    const fuel = ctx.fuel.get(date);
     return html`<li class="step leg ${leg.over || leg.noRoad ? 'over' : ''}">
       <span class="mark">${icon('car', 16)}</span>
       <div>
@@ -723,7 +724,7 @@ export class ItineraryView extends ViajarElement {
                 >`
               : nothing
           }
-          ${dry ? html`<span class="badge warn">${icon('fuel', 13)}${km(dry)}</span>` : nothing}
+          ${fuelBadge(ctx, fuel)}
           <span class="turn">${icon('open', 18)}</span>
         </button>
         ${leg.via.map(
@@ -740,7 +741,7 @@ export class ItineraryView extends ViajarElement {
           open
             ? html`<div class="fold">
                 <div>
-                  ${this.#road(leg, road)}
+                  ${this.#road(leg, date, road)}
                   <p class="small muted">
                     ${t({ es: 'Para parar en el camino', en: 'To see on the way' })}
                   </p>
@@ -767,9 +768,8 @@ export class ItineraryView extends ViajarElement {
   }
 
   /** What to know before setting off. */
-  #road(leg: Leg, { leaveBy, sunset, gaps }: RoadDay) {
+  #road(leg: Leg, date: string, { leaveBy, sunset }: RoadDay) {
     const { ctx } = this;
-    const name = (id: string) => t(placeIn(ctx, id).name);
     return html`<ul class="ideas road">
       ${
         leaveBy !== null && sunset !== null
@@ -790,24 +790,7 @@ export class ItineraryView extends ViajarElement {
             </li>`
           : nothing
       }
-      ${gaps.map(
-        (g) =>
-          html`<li>
-            ${icon('fuel', 18)}<span
-              >${
-                g.near
-                  ? t({
-                      es: `Llená el tanque en ${name(g.near)}: después hay ${km(g.km)} sin estaciones cerca.`,
-                      en: `Fill up in ${name(g.near)}: then there are ${km(g.km)} without stations nearby.`,
-                    })
-                  : t({
-                      es: `Llená el tanque en el kilómetro ${number(g.fromKm)}: después hay ${km(g.km)} sin estaciones cerca.`,
-                      en: `Fill up at kilometre ${number(g.fromKm)}: then there are ${km(g.km)} without stations nearby.`,
-                    })
-              }</span
-            >
-          </li>`,
-      )}
+      ${fuelNotes(ctx, ctx.fuel.get(date))}
       ${
         leg.unpavedKm >= 1
           ? html`<li>
@@ -840,7 +823,7 @@ export class ItineraryView extends ViajarElement {
   }
 
   /** During the trip: today, first thing. */
-  #today(trip: Trip, legs: readonly Leg[], days: readonly Day[]) {
+  #today(legs: readonly Leg[], days: readonly Day[]) {
     const { ctx } = this;
     const today = days.find((d) => d.date === ctx.today);
     if (!today) return nothing;
@@ -863,7 +846,7 @@ export class ItineraryView extends ViajarElement {
       ${
         leg
           ? html`<p><b>${hours(leg.hours)}</b> <span class="muted">· ${km(leg.km)}</span></p>
-              ${this.#road(leg, roadDay(ctx.world, trip.query, leg, today.date))}`
+              ${this.#road(leg, today.date, roadDay(ctx.world, leg, today.date, ctx.habits))}`
           : today.trip
             ? html`<button class="text-button" @click=${() => ctx.showPlace(today.trip![0]!)}>
                 ${t({ es: 'Ver el lugar', en: 'See the place' })}
@@ -1054,6 +1037,7 @@ export class ItineraryView extends ViajarElement {
   #day(trip: Trip, stop: Stop, d: Day, index: number) {
     const { ctx } = this;
     const outing = d.trip && outingOf(ctx.world, trip.query, stop.id, d.trip);
+    const fuel = d.trip && ctx.fuel.get(d.date);
     const tour = d.trip?.length === 1 && placeIn(ctx, d.trip[0]!).tour;
     return html`<li>
       <button class="visit row" @click=${() => ctx.go({ name: 'days', stop: d.stop!, day: index })}>
@@ -1076,7 +1060,8 @@ export class ItineraryView extends ViajarElement {
                           })
                         : ''
                   }</span
-                ></span
+                >
+                ${fuelBadge(ctx, fuel)}</span
               >`
             : html`<span class="grow muted">${t({ es: 'Día libre', en: 'Free day' })}</span
                 ><span class="small link"

@@ -3,12 +3,16 @@ import { customElement, property, query, state } from 'lit/decorators.js';
 import { calendarFile, type CalendarEntry } from '../core/calendar.ts';
 import { addDays, monthOf, nightsBetween, weekdayOf } from '../core/dates.ts';
 import { addStop, EMPTY_PLAN, fixPlan, makeRoom } from '../core/planner/edit.ts';
+import type { CarModel } from '../core/car.ts';
+import { NEW_BUDGET } from '../core/notebook.ts';
 import { tripIdeas } from '../core/planner/days.ts';
+import { fuelPlan, type DriveFuel, type FuelStop } from '../core/planner/refuel.ts';
+import type { Station } from '../core/stations.ts';
 import { planName, proposePlans, type Proposal } from '../core/planner/propose.ts';
 import { daysOf } from '../core/planner/read.ts';
 import type { World } from '../core/planner/world.ts';
 import { APPEALS, PROVINCES, REGIONS, type Region } from '../core/places.ts';
-import type { Credit, LatLng, MapPadding, WeatherProvider } from '../core/providers.ts';
+import type { Credit, MapPadding, WeatherProvider } from '../core/providers.ts';
 import type { SharedTrip } from '../core/share.ts';
 import { currentTrip, type Action, type State } from '../core/state.ts';
 import type { Plan, Trip, TripQuery } from '../core/trip.ts';
@@ -19,10 +23,11 @@ import { count, list, monthName, range } from './format.ts';
 import { icon } from './icons.ts';
 import { BASE } from './parts.ts';
 import { googleMapsLink } from './navigation.ts';
-import { compareScene, sceneOf, type Scene } from './scene.ts';
+import { compareScene, FUEL_ID, sceneOf, type Scene } from './scene.ts';
 import type { SettingsDialog } from './settings-dialog.ts';
 import type { LinkDialog } from './link-dialog.ts';
 import type { Whereabouts } from './near-view.ts';
+import type { StationDialog } from './station-dialog.ts';
 import type { ShareDialog } from './share-dialog.ts';
 import type { SharedDialog } from './shared-dialog.ts';
 import './bottom-sheet.ts';
@@ -38,6 +43,7 @@ import './settings-dialog.ts';
 import './setup-view.ts';
 import './share-dialog.ts';
 import './shared-dialog.ts';
+import './station-dialog.ts';
 import './trips-view.ts';
 
 /** How long a notice stays, in ms; longer when it can be undone. */
@@ -49,6 +55,8 @@ const WIDE = 840;
 
 /** Screens with a button at the bottom, which a notice mustn't cover. */
 const FOOTED: readonly Screen['name'][] = ['setup', 'proposals', 'explore', 'days'];
+
+const NO_STATIONS: readonly Station[] = [];
 
 interface Toast {
   readonly text: string;
@@ -65,6 +73,7 @@ interface Entry {
 export interface MapState {
   readonly scene: Scene;
   readonly selected: string | null;
+  readonly stations: readonly Station[];
   readonly padding: MapPadding;
   /** Changes when the scene should be framed again; staying the same leaves the view alone. */
   readonly framing: string;
@@ -89,7 +98,8 @@ export class ViajarApp extends LitElement {
   @property({ attribute: false }) saveOffline!: (progress: (done: number) => void) => Promise<void>;
   /** Where the phone is, while it's being followed. */
   @property({ attribute: false }) at: Whereabouts = 'looking';
-  @property({ attribute: false }) stations: readonly LatLng[] | null = null;
+  @property({ attribute: false }) stations: readonly Station[] | null = null;
+  @property({ attribute: false }) cars: readonly CarModel[] = [];
   @property() today = '';
   @property() version = '';
 
@@ -107,6 +117,7 @@ export class ViajarApp extends LitElement {
   #drawn = '';
   @query('bottom-sheet') private sheet!: BottomSheet;
   @query('settings-dialog') private settings!: SettingsDialog;
+  @query('station-dialog') private stationDialog!: StationDialog;
   @query('link-dialog') private linkDialog!: LinkDialog;
   @query('share-dialog') private shareDialog!: ShareDialog;
   @query('shared-dialog') private sharedDialog!: SharedDialog;
@@ -354,6 +365,11 @@ export class ViajarApp extends LitElement {
 
   /** A marker was tapped, or the empty map. */
   select(id: string | null) {
+    if (id?.startsWith(FUEL_ID)) {
+      const stop = this.#fills()[Number(id.slice(FUEL_ID.length))];
+      if (stop) this.station(stop.station);
+      return;
+    }
     if (id) this.#show(id);
     else if (this.place) history.back();
   }
@@ -424,6 +440,11 @@ export class ViajarApp extends LitElement {
       query: trip?.query ?? this.#newQuery(),
       loved: trip?.loved ?? this.state.wishlist,
       today: this.today,
+      car: this.state.settings.car,
+      cars: this.cars,
+      habits: this.state.settings.habits,
+      stations: this.stations,
+      fuel: this.#fuel(trip),
       dispatch: (action) => this.#dispatch(action),
       edit: (plan, done) => this.#edit(plan, done),
       go: (screen) => this.#go(screen),
@@ -436,7 +457,29 @@ export class ViajarApp extends LitElement {
       addTrip: (shared) => this.#add(shared),
       share: (shared) => void this.shareDialog.open(shared),
       toast: (text) => this.notify(text),
+      showStation: (station) => void this.stationDialog.open(station),
+      openSettings: () => this.settings.open(),
     };
+  }
+
+  #fuelOf: { of: readonly unknown[]; plan: ReadonlyMap<string, DriveFuel> } | null = null;
+
+  /** Worked out once for each plan and car: it looks at every station along every road. */
+  #fuel(trip: Trip | undefined): ReadonlyMap<string, DriveFuel> {
+    if (!trip || !this.stations) return new Map();
+    const { car } = this.state.settings;
+    const of = [trip.plan, trip.query, car, this.stations];
+    if (!this.#fuelOf || of.some((x, i) => x !== this.#fuelOf!.of[i]))
+      this.#fuelOf = {
+        of,
+        plan: fuelPlan(this.world, trip.query, trip.plan, this.stations, car),
+      };
+    return this.#fuelOf.plan;
+  }
+
+  /** One of the stations on the map was tapped. */
+  station(station: Station) {
+    void this.stationDialog.open(station);
   }
 
   #share(trip: Trip, all: boolean) {
@@ -475,7 +518,17 @@ export class ViajarApp extends LitElement {
   }
 
   #add(trip: SharedTrip) {
-    this.#dispatch({ type: 'add-trip', id: crypto.randomUUID(), now: Date.now(), trip });
+    const model = this.cars.find((c) => c.id === this.state.settings.car.model);
+    const budget = trip.budget ?? {
+      ...NEW_BUDGET,
+      ...(model && { consumption: model.consumption }),
+    };
+    this.#dispatch({
+      type: 'add-trip',
+      id: crypto.randomUUID(),
+      now: Date.now(),
+      trip: { ...trip, budget },
+    });
     this.#go({ name: 'trip', tab: 'plan' });
   }
 
@@ -660,6 +713,7 @@ export class ViajarApp extends LitElement {
         @copy-link=${(e: CustomEvent<SharedTrip>) =>
           this.dispatchEvent(new CustomEvent<SharedTrip>('copy-link', { detail: e.detail }))}
       ></shared-dialog>
+      <station-dialog .ctx=${ctx}></station-dialog>
       <link-dialog
         .ctx=${ctx}
         @open-link=${(e: CustomEvent<string>) =>
@@ -834,7 +888,7 @@ export class ViajarApp extends LitElement {
       case 'days':
         return html`<days-view .ctx=${ctx} .stop=${screen.stop} .day=${screen.day}></days-view>`;
       case 'near':
-        return html`<near-view .ctx=${ctx} .at=${this.at} .stations=${this.stations}></near-view>`;
+        return html`<near-view .ctx=${ctx} .at=${this.at}></near-view>`;
       case 'trip':
         return ctx.trip ? this.#trip(ctx, ctx.trip, screen.tab) : nothing;
     }
@@ -936,6 +990,20 @@ export class ViajarApp extends LitElement {
     this.dispatchEvent(new CustomEvent<MapState>('map-state', { detail: this.#mapState() }));
   }
 
+  #cng: readonly Station[] | null = null;
+
+  /** The stations that sell what the car takes; the same list each time, for the map. */
+  #visibleStations(): readonly Station[] {
+    const { car, stations: wanted } = this.state.settings;
+    if (!wanted || !this.stations) return NO_STATIONS;
+    if (car.fuel === 'liquid') return this.stations;
+    return (this.#cng ??= this.stations.filter((s) => s.cng));
+  }
+
+  /** Every place to fill up on the open trip, in order. */
+  #fills = (): FuelStop[] =>
+    [...this.#fuel(currentTrip(this.state)).values()].flatMap((day) => day.stops);
+
   #mapState(): MapState {
     const { screen, world } = this;
     const trip = currentTrip(this.state);
@@ -982,7 +1050,16 @@ export class ViajarApp extends LitElement {
             screen.proposals.map((p) => p.plan),
             screen.shown,
           )
-        : sceneOf(world, this.photos, photos, query, plan, others);
+        : sceneOf(
+            world,
+            this.photos,
+            photos,
+            query,
+            plan,
+            others,
+            undefined,
+            screen.name === 'proposals' ? [] : this.#fills(),
+          );
     const scene = around ? { ...drawn, frame: around } : drawn;
     const phone = innerWidth < WIDE;
     const height = this.renderRoot.querySelector('.area')?.clientHeight ?? 0;
@@ -991,6 +1068,7 @@ export class ViajarApp extends LitElement {
       scene,
       framing,
       selected: this.place,
+      stations: this.#visibleStations(),
       padding: { top: 48, right: 64, bottom: (phone ? covered : 0) + 40, left: 48 },
     };
   }

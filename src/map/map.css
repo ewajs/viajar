@@ -402,3 +402,10 @@
 .vm-here[data-vague='true'] {
   opacity: 0.6;
 }
+
+.vm-fuel .vm-body {
+  display: grid;
+  place-items: center;
+  background: var(--color-sun);
+  color: var(--color-on-sun);
+}

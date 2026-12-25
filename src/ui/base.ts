@@ -1,10 +1,13 @@
 /** What every component shares: the base class, the context they're given and the common look. */
 import { css, LitElement } from 'lit';
 import { property } from 'lit/decorators.js';
+import type { Car, CarModel, Habits } from '../core/car.ts';
+import type { DriveFuel } from '../core/planner/refuel.ts';
 import type { Proposal } from '../core/planner/propose.ts';
 import type { World } from '../core/planner/world.ts';
 import type { Place } from '../core/places.ts';
 import type { WeatherProvider } from '../core/providers.ts';
+import type { Station } from '../core/stations.ts';
 import type { SharedTrip } from '../core/share.ts';
 import type { Action, State } from '../core/state.ts';
 import type { Plan, Trip, TripQuery } from '../core/trip.ts';
@@ -58,6 +61,14 @@ export interface Context {
   /** The hearts: the open trip's, or the wishlist. */
   readonly loved: readonly string[];
   readonly today: string;
+  readonly car: Car;
+  /** The cars whose range we know. */
+  readonly cars: readonly CarModel[];
+  readonly habits: Habits;
+  /** Every fuel station; `null` until they load. */
+  readonly stations: readonly Station[] | null;
+  /** What to do about fuel on each of the open trip's days, by date. */
+  readonly fuel: ReadonlyMap<string, DriveFuel>;
   dispatch(action: Action): void;
   /** Changes the open trip's plan, offering to undo it. */
   edit(plan: Plan, done: string): void;
@@ -74,6 +85,9 @@ export interface Context {
   addTrip(trip: SharedTrip): void;
   share(trip: Trip): void;
   toast(text: string): void;
+  showStation(station: Station): void;
+  /** The settings, where the car is. */
+  openSettings(): void;
 }
 
 export const placeIn = (ctx: Context, id: string): Place => ctx.world.places.get(id)!;

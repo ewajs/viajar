@@ -1,6 +1,7 @@
 import { css, html, nothing } from 'lit';
 import { customElement, property, state } from 'lit/decorators.js';
 import { live } from 'lit/directives/live.js';
+import { withRests } from '../core/car.ts';
 import { nearby, type Nearby, type NearPlace } from '../core/nearby.ts';
 import { legsOf } from '../core/planner/read.ts';
 import { fitOf } from '../core/planner/world.ts';
@@ -18,19 +19,16 @@ export type Whereabouts = LatLng | 'looking' | 'denied' | 'unavailable';
 
 /** A stretch without fuel this long is worth saying before it starts, in km. */
 const DRY_KM = 80;
-/** Rests on a long drive: a quarter of an hour every two hours. */
-const REST = 0.125;
 
 /**
  * @component What's ahead on the road: how much is left, the next fuel, towns and sights. With no
  * trip open, or off its roads, what's around.
  *
- * Properties: `at`, where the phone is; `stations`, every fuel station, `null` until they load.
+ * Properties: `at`, where the phone is.
  */
 @customElement('near-view')
 export class NearView extends ViajarElement {
   @property({ attribute: false }) at: Whereabouts = 'looking';
-  @property({ attribute: false }) stations: readonly LatLng[] | null = null;
   /** The drive the traveller says it is; `null` lets us guess. */
   @state() private chosen: number | null = null;
 
@@ -114,7 +112,8 @@ export class NearView extends ViajarElement {
   ];
 
   override render() {
-    const { ctx, at, stations } = this;
+    const { ctx, at } = this;
+    const stations = ctx.stations?.filter((s) => ctx.car.fuel === 'liquid' || s.cng) ?? null;
     if (typeof at === 'string') return this.#wait(at);
     const near = nearby(
       ctx.world,
@@ -204,7 +203,7 @@ export class NearView extends ViajarElement {
     const { leg, leftKm, leftHours } = drive;
     // Argentina keeps UTC-3 all year.
     const now = (((Date.now() / 3_600_000 - 3) % 24) + 24) % 24;
-    const arrival = now + leftHours * (1 + REST);
+    const arrival = now + withRests(leftHours, ctx.habits);
     const sunset = sunOn(ctx.today, placeIn(ctx, leg.to).pos)?.set;
     const dark = sunset !== undefined && arrival > sunset;
     return html`<div class="card drive">
@@ -250,8 +249,9 @@ export class NearView extends ViajarElement {
   }
 
   #fuel({ drive, fuel }: Nearby) {
-    const [next, after] = fuel;
-    if (next === undefined)
+    const { ctx } = this;
+    const [first, second] = fuel;
+    if (first === undefined)
       return drive && drive.leftKm > 5
         ? html`<p class="card fuel dry">
             ${icon('fuel', 26)}<span
@@ -263,12 +263,18 @@ export class NearView extends ViajarElement {
           </p>`
         : nothing;
     // From the next station to the one after, or to the end of the drive.
+    const [next, after] = [first.km, second?.km];
     const gap = drive ? (after ?? drive.leftKm) - next : 0;
     const dry = next > DRY_KM || gap > DRY_KM;
-    return html`<p class="card fuel ${dry ? 'dry' : ''}">
+    return html`<div class="card fuel ${dry ? 'dry' : ''}">
       ${icon('fuel', 26)}<span
-        ><b>${t({ es: `Nafta a ${km(next)}`, en: `Fuel in ${km(next)}` })}</b><br /><span
-          class="small"
+        ><b
+          >${
+            ctx.car.fuel === 'cng'
+              ? t({ es: `GNC a ${km(next)}`, en: `CNG in ${km(next)}` })
+              : t({ es: `Nafta a ${km(next)}`, en: `Fuel in ${km(next)}` })
+          }${first.station.brand ? ` · ${first.station.brand}` : ''}</b
+        ><br /><span class="small"
           >${
             gap > DRY_KM
               ? t({
@@ -281,7 +287,10 @@ export class NearView extends ViajarElement {
           }</span
         ></span
       >
-    </p>`;
+      <button class="button quiet" @click=${() => ctx.showStation(first.station)}>
+        ${t({ es: 'Ir', en: 'Go' })}
+      </button>
+    </div>`;
   }
 
   #list({ drive }: Nearby, places: readonly NearPlace[], title: string, pictures: boolean) {

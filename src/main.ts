@@ -3,7 +3,8 @@ import '@fontsource-variable/inter/wght.css';
 import '@fontsource-variable/overpass/wght.css';
 import { registerSW } from 'virtual:pwa-register';
 import type { Place } from './core/places.ts';
-import { readStations, type FuelFile } from './core/nearby.ts';
+import type { CarModel } from './core/car.ts';
+import { readStations, type StationsFile } from './core/stations.ts';
 import type { LatLng, MapView } from './core/providers.ts';
 import { keepKnown, type SharedTrip } from './core/share.ts';
 import { reduce, type Action, type State } from './core/state.ts';
@@ -85,6 +86,7 @@ function drawMap() {
   map.setMarkers(scene.markers);
   map.setLines(scene.lines);
   map.select(selected);
+  map.setStations(wanted.stations);
   if (framing !== framed && scene.frame.length) {
     map.fit(scene.frame, framed !== '');
     framed = framing;
@@ -103,7 +105,10 @@ async function startMap() {
   container.style.cssText = 'position:absolute;inset:0';
   app.append(container);
   app.credits = [...app.credits, ...maplibreProvider.credits];
-  map = await maplibreProvider.create(container, { onSelect: (id) => app.select(id) });
+  map = await maplibreProvider.create(container, {
+    onSelect: (id) => app.select(id),
+    onStation: (station) => app.station(station),
+  });
   map.setDark(isDark());
   drawMap();
 }
@@ -277,14 +282,16 @@ const applyUpdate = registerSW({
 async function start() {
   const places = await load<Place[]>('places.json');
   const roads = ownRoads(`${base}data/roads.json`);
-  const [table, photos, climate, popularity] = await Promise.all([
+  const [table, photos, climate, popularity, cars] = await Promise.all([
     roads.load(places),
     optional<{ places: Record<string, Photo[]> }>('photos.json', { places: {} }),
     optional<unknown>('climate.json', null),
     optional<{ places: Record<string, { rank: number }> }>('popularity.json', { places: {} }),
+    optional<readonly CarModel[]>('cars.json', []),
   ]);
   app.world = { places: new Map(places.map((p) => [p.id, p])), table };
   app.photos = photos.places;
+  app.cars = cars;
   app.popularity = new Map(Object.entries(popularity.places).map(([id, p]) => [id, p.rank]));
   app.weather = createOpenMeteo(climate);
   app.credits = [roads.credit, app.weather.credit];
@@ -305,7 +312,7 @@ async function start() {
   document.body.replaceChildren(app);
   await receive();
   // Not needed to start, but fetched right away so it's there without signal.
-  void load<FuelFile>('fuel.json')
+  void load<StationsFile>('stations.json')
     .then((file) => (app.stations = readStations(file)))
     .catch(() => undefined);
   await startMap();

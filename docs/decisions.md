@@ -197,3 +197,19 @@ Links and trips saved with the old shape are still read.
 What's offered depends on what the traveller asked for: hours one way, the day's driving in hours
 and kilometres, gravel, and twelve and a half hours for all of it. Searching finds the rest too, says
 why each isn't offered, and lets it be added anyway: it's their trip.
+
+## 0031. Fuel advice follows the traveller's own range (2026-12-25)
+
+Whether a stretch without stations is a problem depends on the car, so the car is a setting: a model
+from a library, its range, and what one wants left in the tank. Fill-ups are worked out on the phone
+for the whole trip in order (`src/core/planner/refuel.ts`), because a tank doesn't start full each
+morning. Before, the app only warned of long gaps, the same for everyone.
+
+A library car's range is its tank over its consumption **at 130 km/h**, measured by a magazine. The
+combined figure is mostly town driving: it makes a hybrid look better than it is on the road, and a
+petrol car worse. The figure at 100 km/h is too good for a loaded car. The range is a slider because
+the standard is only a start. The government's official figures would have been the natural source,
+but their data isn't published in a usable form.
+
+With CNG only the stations that sell it count, and stretches out of its reach are marked as driven on
+petrol, which those cars also carry. Electric cars are left out until there's good data on chargers.

@@ -23,7 +23,5 @@ export const EXTRA_LEGS: readonly RoadLeg[] = [
       [-53.317, -68.655], // San Sebastián, the border again
       [-53.7858, -67.7019],
     ]),
-    // Unknown on the Chilean side: marked at both ends only.
-    fuel: [0, 357],
   },
 ];

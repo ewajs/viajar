@@ -4,6 +4,7 @@
  * fulfils them. Ours come first and work offline; Google's could take their place.
  */
 import type { Place } from './places.ts';
+import type { Station } from './stations.ts';
 
 /** Latitude and longitude, degrees. */
 export type LatLng = readonly [number, number];
@@ -36,8 +37,6 @@ export interface TravelTable {
   route(from: string, to: string, gravel: GravelTolerance): Route | null;
   /** Its line on the map; empty when the provider has none. */
   line(from: string, to: string, gravel: GravelTolerance): LatLng[];
-  /** Where there's fuel on the way, in km from the start, if the provider knows. */
-  fuel?(from: string, to: string, gravel: GravelTolerance): number[];
 }
 
 export interface TravelProvider {
@@ -85,7 +84,7 @@ export interface MapMarker {
   readonly pos: LatLng;
   readonly label: string;
   /** A stop is numbered and always shows; a trip is seen from a stop; a place is a suggestion. */
-  readonly kind: 'home' | 'stop' | 'overnight' | 'trip' | 'place';
+  readonly kind: 'home' | 'stop' | 'overnight' | 'trip' | 'place' | 'fuel';
   readonly number?: number;
   /** A small picture's address. */
   readonly photo?: string;
@@ -126,6 +125,8 @@ export interface MapView {
   flyTo(pos: LatLng, zoom?: number): void;
   /** Zooms in (positive) or out by that many levels: the buttons are the UI's. */
   zoomBy(delta: number): void;
+  /** Fuel stations, drawn up close; none hides them. */
+  setStations(stations: readonly Station[]): void;
   /** Shows where the traveller is, with how many metres it may be off; `null` hides it. */
   setPosition(pos: LatLng | null, accuracy?: number): void;
   setDark(dark: boolean): void;
@@ -133,6 +134,8 @@ export interface MapView {
 }
 
 export interface MapEvents {
+  /** One of the stations was tapped. */
+  onStation(station: Station): void;
   /** A marker was tapped; `null`, the empty map. */
   onSelect(id: string | null): void;
 }

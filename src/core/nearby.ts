@@ -5,6 +5,7 @@
 import { legsOf, daysOf, type Leg } from './planner/read.ts';
 import { placeOf, type World } from './planner/world.ts';
 import type { LatLng } from './providers.ts';
+import type { Station } from './stations.ts';
 import type { Plan, TripQuery } from './trip.ts';
 
 /** Within this of a drive's road, one is on it; in km. */
@@ -16,17 +17,6 @@ const SIGHT_ASIDE = 25;
 /** Winding, against a straight line: enough for "about 30 km away". */
 const WINDING = 1.3;
 const KM_PER_DEGREE = 111.2;
-
-export interface FuelFile {
-  readonly date: string;
-  /** Latitude and longitude by turns, in ten-thousandths of a degree. */
-  readonly points: readonly number[];
-}
-export const readStations = ({ points }: FuelFile): LatLng[] =>
-  Array.from({ length: points.length >> 1 }, (_, i) => [
-    points[i * 2]! / 1e4,
-    points[i * 2 + 1]! / 1e4,
-  ]);
 
 /** Kilometres between two points, near enough at this scale. */
 export const kmBetween = (a: LatLng, b: LatLng): number =>
@@ -77,6 +67,11 @@ export function measureLine(line: readonly LatLng[]) {
   };
 }
 
+export interface NearFuel {
+  readonly km: number;
+  readonly station: Station;
+}
+
 export interface NearPlace {
   readonly id: string;
   /** On a drive, how far ahead; otherwise, about how far away. */
@@ -93,8 +88,8 @@ export interface Nearby {
     readonly leftKm: number;
     readonly leftHours: number;
   } | null;
-  /** Kilometres to the next stations, nearest first. */
-  readonly fuel: readonly number[];
+  /** The next stations, nearest first. */
+  readonly fuel: readonly NearFuel[];
   readonly towns: readonly NearPlace[];
   readonly sights: readonly NearPlace[];
 }
@@ -117,7 +112,7 @@ function lineOf(world: World, query: TripQuery, leg: Leg): LatLng[] {
 export function nearby(
   world: World,
   at: LatLng,
-  stations: readonly LatLng[],
+  stations: readonly Station[],
   trip?: { readonly query: TripQuery; readonly plan: Plan },
   today = '',
   chosen?: number,
@@ -139,8 +134,8 @@ export function nearby(
     return {
       drive: null,
       fuel: stations
-        .map(about)
-        .sort((x, y) => x - y)
+        .map((station) => ({ km: about(station.pos), station }))
+        .sort((x, y) => x.km - y.km)
         .slice(0, 3),
       towns: near(isTown, 3, 300),
       sights: near(isSight, 6, 200),
@@ -166,11 +161,14 @@ export function nearby(
       .slice(0, most);
   const share = line.length ? 1 - along / line.length : 0;
   // One entry per town: stations close together are one stop.
-  const fuel: number[] = [];
-  for (const km of stations
-    .flatMap((pos) => ahead(pos, FUEL_ASIDE)?.km ?? [])
-    .sort((x, y) => x - y))
-    if (km - (fuel.at(-1) ?? -99) > 5) fuel.push(km);
+  const fuel: NearFuel[] = [];
+  for (const next of stations
+    .flatMap((station) => {
+      const on = ahead(station.pos, FUEL_ASIDE);
+      return on ? [{ km: on.km, station }] : [];
+    })
+    .sort((x, y) => x.km - y.km))
+    if (next.km - (fuel.at(-1)?.km ?? -99) > 5) fuel.push(next);
   return {
     drive: { index, leg, leftKm: leg.km * share, leftHours: leg.hours * share },
     fuel,

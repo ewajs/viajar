@@ -49,6 +49,7 @@ const SIZE: Record<MapMarker['kind'], number> = {
   place: 30,
   overnight: 22,
   home: 22,
+  fuel: 24,
 };
 /** A place with no room to be a photo; map.css gets it as `--dot`. */
 const DOT = 10;
@@ -59,6 +60,7 @@ const ORDER: Record<MapMarker['kind'], number> = {
   stop: 4,
   home: 3,
   overnight: 2,
+  fuel: 1,
   trip: 1,
   place: 0,
 };
@@ -79,6 +81,7 @@ const ICONS = {
   // A bed: head board, mattress, legs.
   overnight:
     '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4v8M2 10h12v2M14 10V8a2 2 0 0 0-2-2H7v4M4.6 8.2a1 1 0 1 0 0-.01"/></svg>',
+  fuel: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13h2a2 2 0 0 1 2 2v2a2 2 0 0 0 4 0v-6.998a2 2 0 0 0-.59-1.42L18 5M14 21V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v16M2 21h13M3 9h11"/></svg>',
   home: '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8 8 3l5.5 5M4 7v6h8V7"/></svg>',
 };
 
@@ -343,7 +346,8 @@ export class Overlay {
     entry.width = entry.height = SIZE[marker.kind];
 
     body.replaceChildren();
-    if (marker.kind === 'overnight' || marker.kind === 'home') body.innerHTML = ICONS[marker.kind];
+    if (marker.kind === 'overnight' || marker.kind === 'home' || marker.kind === 'fuel')
+      body.innerHTML = ICONS[marker.kind];
     else if (marker.photo !== undefined) {
       const img = document.createElement('img');
       img.alt = '';
