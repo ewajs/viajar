@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { NEW_CAR, rangeOf } from '../../src/core/car.ts';
+import { consumptionOf, NEW_CAR, rangeOf } from '../../src/core/car.ts';
 import { readCars } from './cars.ts';
 
 describe('the car library', () => {
@@ -16,5 +16,12 @@ describe('the car library', () => {
       consumption: 8,
     });
     expect(() => readCars(entry('{ 100: 5, town: 9 }'))).toThrow('110 km/h or more');
+  });
+
+  it('takes the consumption from the range one says one gets', () => {
+    const car = readCars().find((c) => c.id === NEW_CAR.model)!;
+    expect(consumptionOf(NEW_CAR, car)).toBe(car.consumption);
+    expect(consumptionOf({ ...NEW_CAR, range: 500 }, car)).toBe(8.6);
+    expect(consumptionOf({ ...NEW_CAR, model: null }, undefined)).toBeNull();
   });
 });

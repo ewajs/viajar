@@ -229,3 +229,13 @@ is when a crosswind moves a car. When a day out looks wet (`src/core/weather-adv
 offers to trade it with a dry day at the same stop that's free or doesn't mind rain, or for a place
 that needs the sun less. It never
 changes the plan by itself: a forecast is a guess.
+
+## 0033. The car is set where the trip's driving is (2026-12-25)
+
+The car, its range and one's hours at the wheel are in the setup's fourth step, not in the settings:
+it's part of saying how one will drive, and nobody looks for it behind an icon. The answers are still
+one for all trips and kept on the device, because the car rarely changes between them, and a link
+doesn't carry them: whoever opens it has another car.
+
+The range one sets also gives the consumption the costs start from. A trip's costs follow a change of
+car only until someone types their own figure.

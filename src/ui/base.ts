@@ -27,7 +27,13 @@ export type TripTab = 'today' | 'plan' | 'places' | 'costs';
 export type Screen =
   | { readonly name: 'trips' }
   /** `edit`: changing the open trip's query instead of starting another. */
-  | { readonly name: 'setup'; readonly edit: boolean; readonly query: TripQuery }
+  | {
+      readonly name: 'setup';
+      readonly edit: boolean;
+      readonly query: TripQuery;
+      /** The step it opens on, from 0. */
+      readonly step?: number;
+    }
   | {
       readonly name: 'proposals';
       readonly edit: boolean;
@@ -92,6 +98,8 @@ export interface Context {
   showStation(station: Station): void;
   /** The settings, where the car is. */
   openSettings(): void;
+  /** Goes to where the open trip's car is set. */
+  openCar(): void;
 }
 
 export const placeIn = (ctx: Context, id: string): Place => ctx.world.places.get(id)!;

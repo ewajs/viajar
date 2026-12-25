@@ -318,20 +318,39 @@ test('works with no network after a first visit', async ({ page, context, browse
   await expect(page.getByText('Ningún día pasa de 8 h al volante')).toBeVisible();
 });
 
-test('a car with a shorter range has to fill up more often', async ({ page }) => {
+test('the car is set with the driving, and decides fill-ups and costs', async ({ page }) => {
   await newTrip(page);
   const fills = page.locator('itinerary-view .badge', { hasText: 'Cargar' });
   const range = page.getByLabel('Autonomía con el tanque lleno');
-  await page.getByRole('button', { name: 'Ajustes' }).click();
-  await expect(page.getByLabel('Modelo')).toHaveValue('toyota-corolla-hybrid');
+  const setUp = async () => {
+    await page.getByRole('button', { name: 'Cambiar', exact: true }).click();
+    await page.getByRole('tab', { name: 'Manejo' }).click();
+  };
+  const save = () => page.getByRole('button', { name: 'Guardar', exact: true }).click();
+  const consumption = async () => {
+    await page.getByRole('tab', { name: 'Gastos' }).click();
+    const value = await page.getByLabel(/cada 100 km/).inputValue();
+    await page.getByRole('tab', { name: 'Itinerario' }).click();
+    return value;
+  };
+  expect(await consumption()).toBe('5,7');
+
+  await setUp();
+  await expect(page.getByLabel('Auto', { exact: true })).toHaveValue('toyota-corolla-hybrid');
   await expect(range).toHaveValue('750');
   await range.fill('250');
-  await page.keyboard.press('Escape');
+  await save();
+  await expect(fills.first()).toBeVisible();
   const short = await fills.count();
-  expect(short).toBeGreaterThan(0);
-  await page.getByRole('button', { name: 'Ajustes' }).click();
-  await page.getByLabel('Modelo').selectOption('toyota-hilux');
+  // 43 litres that last 250 km.
+  expect(await consumption()).toBe('17,2');
+
+  await setUp();
+  await page.getByRole('button', { name: 'Volver a 750 km' }).click();
+  await expect(range).toHaveValue('750');
+  await page.getByLabel('Auto', { exact: true }).selectOption('toyota-hilux');
   await expect(range).toHaveValue('860');
-  await page.keyboard.press('Escape');
+  await save();
   await expect.poll(() => fills.count()).toBeLessThan(short);
+  expect(await consumption()).toBe('9,2');
 });

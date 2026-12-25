@@ -7,6 +7,7 @@ import { REGIONS, type Region } from '../core/places.ts';
 import { INTERESTS, type Interest, type TripQuery, type Weight } from '../core/trip.ts';
 import { t } from '../i18n/i18n.ts';
 import { shared, ViajarElement } from './base.ts';
+import './car-form.ts';
 import { hours, nights } from './format.ts';
 import { icon } from './icons.ts';
 import { INTEREST_TEXT } from './texts.ts';
@@ -16,7 +17,8 @@ import { INTEREST_TEXT } from './texts.ts';
  * Used to start a trip and to change one. It keeps nothing: every answer goes up at once, so
  * leaving and coming back finds it as it was.
  *
- * Properties: `query`, the answers so far; `edit`, whether a trip already exists.
+ * Properties: `query`, the answers so far; `edit`, whether a trip already exists; `step`, the one it
+ * opens on.
  * Events: `query-change` (detail: the new query); `keep-plan`, to save it without looking for new
  * plans; `start-over`, to forget the answers.
  */
@@ -24,7 +26,8 @@ import { INTEREST_TEXT } from './texts.ts';
 export class SetupView extends ViajarElement {
   @property({ attribute: false }) query!: TripQuery;
   @property({ type: Boolean }) edit = false;
-  @state() private step = 0;
+  /** Which step it opens on, from 0. */
+  @property({ type: Number }) step = 0;
   @state() private more = false;
 
   static override styles = [
@@ -439,7 +442,17 @@ export class SetupView extends ViajarElement {
     const { query: draft } = this;
     const auto = suggestedBases(draft);
     return html`<section>
-      <h2>${t({ es: '¿Cuánto querés manejar?', en: 'How much do you want to drive?' })}</h2>
+      <h2>${t({ es: '¿En qué vas?', en: 'What do you drive?' })}</h2>
+      <p class="muted small">
+        ${t({
+          es: 'Con esto te decimos dónde cargar y cuánto vas a gastar. Queda para todos tus viajes.',
+          en: 'It tells us where you should fill up and what you’ll spend. It’s kept for all your trips.',
+        })}
+      </p>
+      <car-form .ctx=${this.ctx} .edit=${this.edit}></car-form>
+      <h2 style="margin-top:24px">
+        ${t({ es: '¿Cuánto querés manejar?', en: 'How much do you want to drive?' })}
+      </h2>
       <div class="group">
         <label>
           <span class="row"

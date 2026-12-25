@@ -116,7 +116,7 @@ export function fuelNotes(
               es: `Calculado para ${km(range)} ${ctx.car.fuel === 'cng' ? 'a GNC' : 'con el tanque lleno'}.`,
               en: `Worked out for ${km(range)} on a full tank.`,
             })}
-            <button class="fuel-stop small" @click=${() => ctx.openSettings()}>
+            <button class="fuel-stop small" @click=${() => ctx.openCar()}>
               ${t({ es: 'Cambiar mi auto', en: 'Change my car' })}
             </button></span
           >

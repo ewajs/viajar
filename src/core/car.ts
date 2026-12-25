@@ -33,6 +33,16 @@ export interface Car {
   readonly reserve: number;
 }
 
+/**
+ * Litres every 100 km, going by the range one says one's car has: whoever gets less out of a tank
+ * also pays more. `null` for a car we don't know the tank of.
+ */
+export function consumptionOf(car: Car, model: CarModel | undefined): number | null {
+  if (!model) return null;
+  if (car.fuel === 'cng' || car.range === rangeOf(model)) return model.consumption;
+  return Math.round((model.tank / car.range) * 1000) / 10;
+}
+
 export interface Habits {
   /** When one sets off, as an hour of the day. */
   readonly departure: number;
