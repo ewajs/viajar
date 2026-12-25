@@ -709,8 +709,8 @@
       - 'Walk among the ruins and dead trees'
       - 'Look for the remains of the Venecia hotel'
   tip:
-    es: 'Son unos 8 km desde Carhué y, según OpenStreetMap, casi 4 son de tierra.'
-    en: 'It is about 8 km from Carhué and, according to OpenStreetMap, almost 4 of them are unpaved.'
+    es: 'Son unos 8 km desde Carhué, casi 4 de tierra.'
+    en: 'It is about 8 km from Carhué, almost 4 of them unpaved.'
   photos:
     - Villa Epecuen (45).JPG
     - Calle de Villa Epecuén.jpg
