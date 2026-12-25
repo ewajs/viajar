@@ -8,6 +8,7 @@ import {
   type CarModel,
   type Habits,
 } from '../core/car.ts';
+import { BRANDS } from '../core/stations.ts';
 import { NEW_BUDGET } from '../core/notebook.ts';
 import { locale, t } from '../i18n/i18n.ts';
 import { shared, ViajarElement } from './base.ts';
@@ -54,6 +55,12 @@ export class CarForm extends ViajarElement {
       }
       .chips {
         margin-top: 12px;
+      }
+      .brands {
+        margin-top: 12px;
+      }
+      .chips.tight {
+        margin-top: 6px;
       }
       .under {
         justify-content: space-between;
@@ -154,6 +161,41 @@ export class CarForm extends ViajarElement {
               })
         }
       </p>
+      <p class="brands">${t({ es: 'Cargo en', en: 'I fill up at' })}</p>
+      <div class="chips tight">
+        <button
+          class="chip"
+          aria-pressed=${!car.brands.length}
+          @click=${() => this.#setCar({ brands: [] })}
+        >
+          ${t({ es: 'Cualquiera', en: 'Any' })}
+        </button>
+        ${BRANDS.map(
+          (brand) =>
+            html`<button
+              class="chip"
+              aria-pressed=${car.brands.includes(brand)}
+              @click=${() =>
+                this.#setCar({
+                  brands: car.brands.includes(brand)
+                    ? car.brands.filter((b) => b !== brand)
+                    : [...car.brands, brand],
+                })}
+            >
+              ${brand}
+            </button>`,
+        )}
+      </div>
+      ${
+        car.brands.length
+          ? html`<p class="small muted" style="margin-top:6px">
+              ${t({
+                es: 'Si con esas no llegás, te decimos dónde cargar igual. De 3 de cada 10 estaciones no sabemos la marca: no las contamos.',
+                en: 'If they aren’t enough we’ll tell you where else to fill up. We don’t know the brand of 3 in 10 stations: those don’t count.',
+              })}
+            </p>`
+          : nothing
+      }
       <div class="row under">
         <button
           class="button quiet"

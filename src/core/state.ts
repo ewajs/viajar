@@ -75,6 +75,8 @@ export type Action =
     }
   /** In the open trip, or in the wishlist when there's none. */
   | { readonly type: 'toggle-loved'; readonly place: string }
+  /** On the open trip: what one surely wants to do, what one would if there's time, or neither. */
+  | { readonly type: 'set-wish'; readonly place: string; readonly wish: 'yes' | 'maybe' | null }
   | { readonly type: 'set-draft'; readonly query: TripQuery | null }
   | { readonly type: 'clear-wishlist' }
   /** Changes some of a place's note; what's left empty goes. */
@@ -94,6 +96,7 @@ export function reduce(state: State, action: Action): State {
   switch (action.type) {
     case 'add-trip': {
       const trip: Trip = {
+        maybe: [],
         notes: {},
         budget: NEW_BUDGET,
         ...action.trip,
@@ -127,8 +130,24 @@ export function reduce(state: State, action: Action): State {
           ? list.filter((id) => id !== action.place)
           : [...list, action.place];
       return state.current
-        ? change(state.current, (t) => ({ ...t, loved: toggle(t.loved) }))
+        ? change(state.current, (t) => ({
+            ...t,
+            loved: toggle(t.loved),
+            maybe: t.maybe.filter((id) => id !== action.place),
+          }))
         : { ...state, wishlist: toggle(state.wishlist) };
+    }
+    case 'set-wish': {
+      const { place, wish } = action;
+      const put = (list: readonly string[], on: boolean) => [
+        ...list.filter((id) => id !== place),
+        ...(on ? [place] : []),
+      ];
+      return change(state.current, (t) => ({
+        ...t,
+        loved: put(t.loved, wish === 'yes'),
+        maybe: put(t.maybe, wish === 'maybe'),
+      }));
     }
     case 'set-note':
       return change(state.current, (t) => {
@@ -166,9 +185,12 @@ export function readState(raw: unknown): State {
     const plan = readPlan(t.plan);
     if (!query || !plan) return [];
     const loved = Array.isArray(t.loved) ? t.loved.filter((x) => typeof x === 'string') : [];
+    const maybe = Array.isArray(t.maybe) ? t.maybe.filter((x) => typeof x === 'string') : [];
     const updated = typeof t.updated === 'number' ? t.updated : 0;
     const [notes, budget] = [readNotes(t.notes), readBudget(t.budget)];
-    return [{ id: t.id, name: readName(t.name), query, plan, loved, notes, budget, updated }];
+    return [
+      { id: t.id, name: readName(t.name), query, plan, loved, maybe, notes, budget, updated },
+    ];
   });
   const saved = isObject(raw.settings) ? raw.settings : {};
   const { theme, mode, language } = saved;

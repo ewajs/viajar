@@ -59,6 +59,20 @@ describe('fuelPlan', () => {
     const fuel = fuelPlan(world, query, plan, stations, car({ fuel: 'cng', range: 600 }));
     expect(fuel.get(out)!.stops.map((s) => s.station.cng)).toEqual([true]);
   });
+  it('fills up at one’s own brands, and says when they don’t reach', () => {
+    const shell = (lng: number): Station => ({ ...at(lng), brand: 'Shell' });
+    const mixed = [shell(-58), at(-60), at(-62.5), at(-64), shell(-65), at(-67.99)];
+    const only = fuelPlan(world, query, plan, mixed, car({ brands: ['Shell'] })).get(out)!;
+    // From the Shell at 2° the next is at 9°, out of reach: the last of the others before it, then.
+    expect(only.stops.slice(0, 3).map((s) => [s.station.brand, s.other ?? false])).toEqual([
+      ['Shell', false],
+      ['X', true],
+      ['Shell', false],
+    ]);
+    expect(only.short).toEqual([]);
+    const any = fuelPlan(world, query, plan, mixed, car()).get(out)!;
+    expect(any.stops.every((s) => !s.other)).toBe(true);
+  });
   it('tells long stretches without fuel', () => {
     const fuel = fuelPlan(world, query, plan, [at(-58), at(-59)], car({ range: 3000 }));
     expect(fuel.get(out)!.gaps.map((g) => Math.round(g.km / DEGREE))).toEqual([2, 9]);

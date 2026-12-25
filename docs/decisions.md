@@ -280,3 +280,35 @@ activities say where they start, and the planner takes the one that starts neare
 What's near a town counts little when choosing where to stay. Otherwise the provinces whose sights we've
 written down in detail would win over the rest: with Córdoba in depth, its share of the proposals went from
 17 to 21 % before this, for 17 % of the catalogue.
+
+## 0038. One fills up at one's own brands, and is told when they don't reach (2026-12-25)
+
+People use one or two brands: a card, a discount, trust. The fill-up plan uses those, and only when none is
+within reach does it name another station and say why (`src/core/planner/refuel.ts`). OpenStreetMap doesn't
+say the brand of 3 in 10 stations; those aren't assumed to be anybody's.
+
+## 0039. Days are told in hours, and nobody keeps an agenda (2026-12-25)
+
+A plan says what is done each day and in what order. The hours are worked out each time
+(`src/core/planner/schedule.ts`) from when one leaves, what each thing takes, the road, the rests and the
+meals. Morning, afternoon and evening are only stretches of those hours. So moving one thing moves the rest,
+and there's nothing to correct by hand.
+
+Only three things carry an hour of their own: a visit with a booking (`Plan.hours`), when one leaves on a given
+day (`Plan.starts`) and what the traveller writes (`Plan.own`). The day goes around them. A day is named by its
+stop and its number there (`dayKey`), not by its date, so it moves along when the trip does.
+
+Lunch is put between twelve and half past two, in a town by the road if one is passed then. When leaving at
+another hour is clearly better (lunch at a decent time, daylight, not arriving late to sleep) the app proposes it
+and says what's gained; it never changes the hour by itself.
+
+The day one arrives counts too: what's left of it gets something light nearby.
+
+## 0040. Days are arranged from what one would like to do (2026-12-25)
+
+Choosing places for each day asks two questions at once. "Qué hacer" asks the first, for the whole trip: yes, or
+maybe. `src/core/planner/arrange.ts` answers the second: each wish goes to the stop it's nearest to, the sure
+ones first, close ones together, and an easy day after a big one. What finds no day is told, not dropped.
+
+The same wishes choose where to stay: marked before there's a trip, they weigh more than any drive, and each
+proposal says how many it has.

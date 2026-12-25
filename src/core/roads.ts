@@ -126,6 +126,13 @@ export function createRoadTable(legs: readonly RoadLeg[]): TravelTable {
 
   return {
     route: (from, to, gravel) => treeFrom(from, gravel).routes.get(to) ?? null,
+    path(from, to, gravel) {
+      const { steps, routes } = treeFrom(from, gravel);
+      if (!routes.has(to)) return [];
+      const ids = [to];
+      while (ids[0] !== from) ids.unshift(steps.get(ids[0]!)!.from);
+      return ids;
+    },
     line(from, to, gravel) {
       const { steps } = treeFrom(from, gravel);
       const parts: LatLng[][] = [];

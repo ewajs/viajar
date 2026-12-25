@@ -35,6 +35,8 @@ export interface Route {
 export interface TravelTable {
   /** The best route; `null` when there's no way by car. */
   route(from: string, to: string, gravel: GravelTolerance): Route | null;
+  /** The places it goes through, both ends included; empty when there's no way. */
+  path(from: string, to: string, gravel: GravelTolerance): string[];
   /** Its line on the map; empty when the provider has none. */
   line(from: string, to: string, gravel: GravelTolerance): LatLng[];
 }

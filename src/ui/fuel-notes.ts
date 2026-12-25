@@ -3,7 +3,7 @@ import { css, html, nothing, type TemplateResult } from 'lit';
 import type { DriveFuel, FuelGap } from '../core/planner/refuel.ts';
 import { t } from '../i18n/i18n.ts';
 import { placeIn, type Context } from './base.ts';
-import { km, number } from './format.ts';
+import { km, number, or } from './format.ts';
 import { icon } from './icons.ts';
 
 export const fuelStyles = css`
@@ -57,10 +57,17 @@ export function fuelNotes(
       : t({ es: `Desde el kilómetro ${number(fromKm)}`, en: `From kilometre ${number(fromKm)}` });
   const { range } = ctx.car;
   return html`${fuel.stops.map(
-    ({ km: at, near, station }) =>
+    ({ km: at, near, station, other }) =>
       html`<li>
-        ${icon('fuel', 18)}<span
-          >${t({ es: 'Cargá en', en: 'Fill up at' })}
+        ${icon(other ? 'warn' : 'fuel', 18)}<span
+          >${
+            other
+              ? t({
+                  es: `No llegás a otra ${or(ctx.car.brands)}: cargá en`,
+                  en: `You won’t reach another ${or(ctx.car.brands)}: fill up at`,
+                })
+              : t({ es: 'Cargá en', en: 'Fill up at' })
+          }
           <button class="fuel-stop" @click=${() => ctx.showStation(station)}>
             ${[
               station.brand || t({ es: 'la estación', en: 'the station' }),

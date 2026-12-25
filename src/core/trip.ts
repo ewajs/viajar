@@ -43,16 +43,32 @@ export interface Stop {
   readonly nights: number;
   /** What each full day here is for, the first being the day after arriving. */
   readonly trips: readonly DayTrip[];
+  /** What's done on the day one arrives, once there. */
+  readonly arrival?: DayTrip;
   /** Places visited on the way here. */
   readonly via: readonly string[];
   /** Only a bed on the way: the planner may move it. */
   readonly overnight?: boolean;
 }
 
+/** Something the traveller adds, with an hour of its own: a dinner, a booking, a nap. */
+export interface OwnPlan {
+  /** The day it's on, as `dayKey` in planner/schedule.ts: it moves along with its stop. */
+  readonly day: string;
+  readonly at: number;
+  readonly hours: number;
+  readonly text: string;
+}
+
 export interface Plan {
   readonly stops: readonly Stop[];
   /** Places visited on the way back. */
   readonly homeVia: readonly string[];
+  /** The hour a visit has to begin at, by place, for the few that have one. */
+  readonly hours?: Readonly<Record<string, number>>;
+  /** When one leaves, by `dayKey`, on the days it isn't the usual hour. */
+  readonly starts?: Readonly<Record<string, number>>;
+  readonly own?: readonly OwnPlan[];
 }
 
 export interface Trip {
@@ -62,6 +78,8 @@ export interface Trip {
   readonly plan: Plan;
   /** Places the traveller marked: the planner prefers them. */
   readonly loved: readonly string[];
+  /** The ones they'd do if there's time. */
+  readonly maybe: readonly string[];
   /** Bookings and notes, by place. */
   readonly notes: Notes;
   readonly budget: Budget;

@@ -9,6 +9,7 @@ import { REGIONS, type Region } from './places.ts';
 import {
   INTERESTS,
   type DayTrip,
+  type OwnPlan,
   type Plan,
   type Stop,
   type Trip,
@@ -20,10 +21,19 @@ const VERSION = 1;
 
 /** Notes and money only travel when whoever shares says so. */
 export type SharedTrip = Pick<Trip, 'name' | 'query' | 'plan' | 'loved'> &
-  Partial<Pick<Trip, 'notes' | 'budget'>>;
+  Partial<Pick<Trip, 'maybe' | 'notes' | 'budget'>>;
 
-export const packTrip = ({ name, query, plan, loved, notes, budget }: SharedTrip): string =>
-  JSON.stringify({ v: VERSION, name, query, plan, loved, notes, budget });
+export const packTrip = ({ name, query, plan, loved, maybe, notes, budget }: SharedTrip): string =>
+  JSON.stringify({
+    v: VERSION,
+    name,
+    query,
+    plan,
+    loved,
+    maybe: maybe?.length ? maybe : undefined,
+    notes,
+    budget,
+  });
 
 type Raw = Record<string, unknown>;
 const isObject = (x: unknown): x is Raw => typeof x === 'object' && x !== null && !Array.isArray(x);
@@ -87,6 +97,26 @@ function readDays(raw: unknown): DayTrip[] | null {
   return days.every(isIds) ? days : null;
 }
 
+const isHour = (x: unknown): x is number => typeof x === 'number' && x >= 0 && x < 30;
+const isDayKey = (x: unknown): x is string =>
+  typeof x === 'string' && /^[a-z0-9-]{1,60}:\d{1,2}$/.test(x);
+
+/** Hours by place or by day; `null` when there are none. */
+function readHours(raw: unknown): Record<string, number> | null {
+  if (!isObject(raw)) return null;
+  const good = Object.entries(raw)
+    .slice(0, 100)
+    .filter((e): e is [string, number] => isHour(e[1]) && (isId(e[0]) || isDayKey(e[0])));
+  return good.length ? Object.fromEntries(good) : null;
+}
+function readOwn(raw: unknown): OwnPlan[] {
+  return (Array.isArray(raw) ? (raw as unknown[]) : []).slice(0, 100).flatMap((o): OwnPlan[] => {
+    if (!isObject(o) || !isDayKey(o.day) || !isHour(o.at) || typeof o.text !== 'string') return [];
+    const hours = isHour(o.hours) && o.hours > 0 ? o.hours : 1;
+    return [{ day: o.day, at: o.at, hours, text: o.text.slice(0, 80) }];
+  });
+}
+
 export function readPlan(raw: unknown): Plan | null {
   if (!isObject(raw) || !Array.isArray(raw.stops) || raw.stops.length > 60) return null;
   if (!isIds(raw.homeVia)) return null;
@@ -96,9 +126,23 @@ export function readPlan(raw: unknown): Plan | null {
     const trips = readDays(stop.trips);
     if (!trips || !isIds(stop.via)) return null;
     const { id, nights, via } = stop;
-    stops.push({ id, nights, trips, via, ...(stop.overnight === true && { overnight: true }) });
+    stops.push({
+      id,
+      nights,
+      trips,
+      via,
+      ...(isIds(stop.arrival) && stop.arrival.length && { arrival: stop.arrival }),
+      ...(stop.overnight === true && { overnight: true }),
+    });
   }
-  return { stops, homeVia: raw.homeVia };
+  const [hours, starts, own] = [readHours(raw.hours), readHours(raw.starts), readOwn(raw.own)];
+  return {
+    stops,
+    homeVia: raw.homeVia,
+    ...(hours && { hours }),
+    ...(starts && { starts }),
+    ...(own.length && { own }),
+  };
 }
 
 export const readName = (raw: unknown): string =>
@@ -121,6 +165,7 @@ export function unpackTrip(text: string): SharedTrip | null {
     query,
     plan,
     loved: raw.loved,
+    ...(isIds(raw.maybe) && { maybe: raw.maybe }),
     ...(raw.notes !== undefined && { notes: readNotes(raw.notes) }),
     ...(raw.budget !== undefined && { budget: readBudget(raw.budget) }),
   };
@@ -131,13 +176,16 @@ export function keepKnown<T extends SharedTrip>(trip: T, known: (id: string) => 
   return {
     ...trip,
     loved: trip.loved.filter(known),
+    ...(trip.maybe && { maybe: trip.maybe.filter(known) }),
     plan: {
+      ...trip.plan,
       homeVia: trip.plan.homeVia.filter(known),
       stops: trip.plan.stops
         .filter((s) => known(s.id))
         .map((s) => ({
           ...s,
           trips: s.trips.map((day) => day.filter(known)),
+          ...(s.arrival && { arrival: s.arrival.filter(known) }),
           via: s.via.filter(known),
         })),
     },

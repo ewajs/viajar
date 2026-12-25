@@ -1,11 +1,14 @@
 /** Changing a plan. Every function returns a new one. */
 import { addDays, nightsBetween } from '../dates.ts';
-import type { Plan, Stop, TripQuery } from '../trip.ts';
+import type { OwnPlan, Plan, Stop, TripQuery } from '../trip.ts';
 import { fullDays, seatDays, shortestDay, squeezeDays, trimmed } from './days.ts';
 import { issuesOf } from './read.ts';
 import { splitDrive } from './split.ts';
 import { bestPosition } from './suggest.ts';
 import { drive, fitOf, placeOf, type World } from './world.ts';
+
+const omit = (from: Plan['hours'], key: string): Record<string, number> =>
+  Object.fromEntries(Object.entries(from ?? {}).filter(([k]) => k !== key));
 
 export const EMPTY_PLAN: Plan = { stops: [], homeVia: [] };
 
@@ -19,7 +22,7 @@ const withStop = (plan: Plan, index: number, change: (stop: Stop) => Stop): Plan
 /** Works out again the nights that are only a bed on the way. */
 export function resplit(world: World, query: TripQuery, plan: Plan): Plan {
   const bases = plan.stops.filter((s) => !s.overnight);
-  if (!bases.length) return { stops: [], homeVia: [] };
+  if (!bases.length) return { ...plan, stops: [], homeVia: [] };
   const used = new Set([query.origin, ...bases.map((s) => s.id)]);
   const stops: Stop[] = [];
   const beds = (from: string, to: string, via: readonly string[]): readonly string[] => {
@@ -42,7 +45,7 @@ export function resplit(world: World, query: TripQuery, plan: Plan): Plan {
     stops.push({ ...base, via });
     from = base.id;
   }
-  return { homeVia: beds(from, query.origin, plan.homeVia), stops };
+  return { ...plan, homeVia: beds(from, query.origin, plan.homeVia), stops };
 }
 
 /**
@@ -127,10 +130,14 @@ export function addStop(world: World, query: TripQuery, plan: Plan, id: string):
 /** Takes a place out of day trips and visits on the way. */
 function forget(plan: Plan, id: string): Plan {
   const without = (list: readonly string[]) => list.filter((x) => x !== id);
+  const hours = omit(plan.hours, id);
   return {
+    ...plan,
+    hours,
     homeVia: without(plan.homeVia),
     stops: plan.stops.map((s) => ({
       ...s,
+      ...(s.arrival && { arrival: without(s.arrival) }),
       trips: trimmed(s.trips.map(without)),
       via: without(s.via),
     })),
@@ -170,11 +177,12 @@ export function swapStop(
 
 /** A bed on the way that turned out to be worth staying in (or the other way round). */
 export const setOvernight = (plan: Plan, index: number, overnight: boolean): Plan =>
-  withStop(plan, index, ({ id, nights, trips, via }) => ({
+  withStop(plan, index, ({ id, nights, trips, via, arrival }) => ({
     id,
     nights,
     trips,
     via,
+    ...(arrival && { arrival }),
     ...(overnight && { overnight }),
   }));
 
@@ -209,6 +217,41 @@ export function addTrip(
     return { ...stop, trips };
   });
 }
+
+/** Visits a place on the day one arrives at a stop. */
+export function addArrival(
+  world: World,
+  query: TripQuery,
+  plan: Plan,
+  index: number,
+  id: string,
+): Plan {
+  return withStop(forget(plan, id), index, (stop) => ({
+    ...stop,
+    arrival: shortestDay(world, query, stop.id, [...(stop.arrival ?? []), id]),
+  }));
+}
+
+/** Gives a visit an hour of its own, or takes it back (`null`). */
+export function setHour(plan: Plan, id: string, at: number | null): Plan {
+  const others = omit(plan.hours, id);
+  return { ...plan, hours: at === null ? others : { ...others, [id]: at } };
+}
+
+/** When one leaves on a day, by its `dayKey`; `null` is the usual hour. */
+export function setStart(plan: Plan, key: string, at: number | null): Plan {
+  const others = omit(plan.starts, key);
+  return { ...plan, starts: at === null ? others : { ...others, [key]: at } };
+}
+
+export const addOwn = (plan: Plan, own: OwnPlan): Plan => ({
+  ...plan,
+  own: [...(plan.own ?? []), own],
+});
+export const removeOwn = (plan: Plan, own: OwnPlan): Plan => ({
+  ...plan,
+  own: (plan.own ?? []).filter((o) => o !== own),
+});
 
 /** Takes a place out of wherever it's visited, on a day trip or on the way. */
 export const removeVisit = (plan: Plan, id: string): Plan => forget(plan, id);

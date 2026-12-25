@@ -118,7 +118,10 @@ export const tripMonth = (query: TripQuery): number =>
 
 /** Every place a plan already uses. */
 export const usedIn = (plan: Plan): Set<string> =>
-  new Set([...plan.stops.flatMap((s) => [s.id, ...s.trips.flat(), ...s.via]), ...plan.homeVia]);
+  new Set([
+    ...plan.stops.flatMap((s) => [s.id, ...s.trips.flat(), ...(s.arrival ?? []), ...s.via]),
+    ...plan.homeVia,
+  ]);
 
 /** How good a place is at something, 0 to 5, that month. */
 export function appealOf(place: Place, interest: Interest, month: number): number {

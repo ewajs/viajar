@@ -57,6 +57,7 @@ import './shared-dialog.ts';
 import './station-dialog.ts';
 import './today-view.ts';
 import './trips-view.ts';
+import './wishes-view.ts';
 
 /** How long a notice stays, in ms; longer when it can be undone. */
 const TOAST_MS = 3_000;
@@ -625,8 +626,8 @@ export class ViajarApp extends LitElement {
   }
 
   #share(trip: Trip, all: boolean) {
-    const { name, query, plan, loved, notes, budget } = trip;
-    const detail: SharedTrip = { name, query, plan, loved, ...(all && { notes, budget }) };
+    const { name, query, plan, loved, maybe, notes, budget } = trip;
+    const detail: SharedTrip = { name, query, plan, loved, maybe, ...(all && { notes, budget }) };
     this.dispatchEvent(new CustomEvent<SharedTrip>('share-trip', { detail }));
   }
 
@@ -1143,7 +1144,7 @@ export class ViajarApp extends LitElement {
     const tabs = [
       ['today', t({ es: 'Hoy', en: 'Today' })],
       ['plan', t({ es: 'Itinerario', en: 'Itinerary' })],
-      ['places', t({ es: 'Lugares', en: 'Places' })],
+      ['places', t({ es: 'Qué hacer', en: 'To do' })],
       ['costs', t({ es: 'Gastos', en: 'Costs' })],
     ] as const;
     return html`<div slot="head" class="tabs" role="tablist">
@@ -1186,10 +1187,10 @@ export class ViajarApp extends LitElement {
           ? html`<today-view .ctx=${ctx}></today-view>`
           : tab === 'costs'
             ? html`<budget-view .ctx=${ctx}></budget-view>`
-            : html`<places-view
+            : html`<wishes-view
                 .ctx=${ctx}
                 @places-shown=${(e: CustomEvent<string[]>) => (this.listed = e.detail)}
-              ></places-view>`
+              ></wishes-view>`
     }`;
   }
 
@@ -1207,14 +1208,23 @@ export class ViajarApp extends LitElement {
     this.dispatchEvent(new CustomEvent<MapState>('map-state', { detail: this.#mapState() }));
   }
 
-  #cng: readonly Station[] | null = null;
+  #shown: { of: readonly unknown[]; list: readonly Station[] } | null = null;
 
-  /** The stations that sell what the car takes; the same list each time, for the map. */
+  /** The stations one would use; the same list each time, for the map. */
   #visibleStations(): readonly Station[] {
     const { car, layers } = this.state.settings;
     if (!layers.stations || !this.stations) return NO_STATIONS;
-    if (car.fuel === 'liquid') return this.stations;
-    return (this.#cng ??= this.stations.filter((s) => s.cng));
+    const of = [this.stations, car.fuel, car.brands];
+    if (!this.#shown || of.some((x, i) => x !== this.#shown!.of[i]))
+      this.#shown = {
+        of,
+        list: this.stations.filter(
+          (s) =>
+            (car.fuel === 'liquid' || s.cng) &&
+            (!car.brands.length || car.brands.includes(s.brand)),
+        ),
+      };
+    return this.#shown.list;
   }
 
   /** Every place to fill up on the open trip, in order. */
