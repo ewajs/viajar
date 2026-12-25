@@ -96,6 +96,14 @@ export interface MapMarker {
   /** A stop is numbered and always shows; a trip is seen from a stop; a place is a suggestion. */
   readonly kind: 'home' | 'stop' | 'overnight' | 'trip' | 'place' | 'fuel';
   readonly number?: number;
+  /** What's drawn inside when there's no picture: SVG shapes in a 24 px box. */
+  readonly icon?: string;
+  /** Which of the map's families of places it's from: each has its color. */
+  readonly look?: 'town' | 'water' | 'land' | 'culture';
+  /** Not what's being looked at. */
+  readonly faded?: boolean;
+  /** The zoom it shows from; always, when it doesn't say. */
+  readonly from?: number;
   /** A small picture's address. */
   readonly photo?: string;
   /** Higher wins when labels collide. */
@@ -124,15 +132,26 @@ export interface MapPadding {
   readonly left: number;
 }
 
+/** What part of the map is on screen. */
+export interface Camera {
+  readonly center: LatLng;
+  readonly zoom: number;
+}
+
 export interface MapView {
   setMarkers(markers: readonly MapMarker[]): void;
   setLines(lines: readonly MapLine[]): void;
   /** Rings the marker; `null` for none. */
   select(id: string | null): void;
+  /** Makes a marker stand out while its row in a list is under the mouse. */
+  point(id: string | null): void;
   setPadding(padding: MapPadding): void;
   /** Frames all of the points. */
   fit(points: readonly LatLng[], animate?: boolean): void;
   flyTo(pos: LatLng, zoom?: number): void;
+  /** Where it's looking, and going back there. */
+  camera(): Camera;
+  restore(camera: Camera): void;
   /** Zooms in (positive) or out by that many levels: the buttons are the UI's. */
   zoomBy(delta: number): void;
   /** Fuel stations, drawn up close; none hides them. */
@@ -148,6 +167,8 @@ export interface MapEvents {
   onStation(station: Station): void;
   /** A marker was tapped; `null`, the empty map. */
   onSelect(id: string | null): void;
+  /** The mouse is over a marker, at that point of the map; `null` when it leaves. */
+  onPoint(id: string | null, at: { readonly x: number; readonly y: number }): void;
 }
 
 export interface MapProvider {

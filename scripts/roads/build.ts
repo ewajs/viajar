@@ -13,6 +13,7 @@
  * both kinds of driver find their way. See docs/guides/roads.md.
  */
 import { mkdirSync, writeFileSync } from 'node:fs';
+import { hasRoad } from '../../src/core/places.ts';
 import type { GravelTolerance, LatLng } from '../../src/core/providers.ts';
 import { createRoadTable, encodeLine, type RoadLeg } from '../../src/core/roads.ts';
 import { readPlaces } from '../data/places.ts';
@@ -88,7 +89,7 @@ function simplify(points: LatLng[]): LatLng[] {
   return [...simplify(points.slice(0, at + 1)).slice(0, -1), ...simplify(points.slice(at))];
 }
 
-const places = readPlaces().filter((p) => !p.tour);
+const places = readPlaces().filter(hasRoad);
 const coordinates = places.map((p) => coordinate(p.pos));
 
 /** The route between two places in one network, measured and simplified. */

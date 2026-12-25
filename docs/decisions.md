@@ -249,3 +249,23 @@ documented and could change.
 
 Its phone site ignores the points and looks the names up, and can't find a good part of our places. So
 phones, and single drives anywhere, keep the documented form with coordinates: odd labels, right places.
+
+## 0035. The map shows what the moment asks for (2026-12-25)
+
+It used to show the trip, every other place of the region and the fuel stops at once, framed so that
+home fitted too: the trip itself was a corner of it. Now each moment draws and frames its own
+(`src/ui/moment.ts`), the rest fades or waits behind the layers button, and stations start hidden.
+
+Suggestions are icons and not photos: at that size a photo says nothing, and what one wants to know is
+whether it's a river or a museum. Photos stay for the stops, and for the card that shows before a place
+opens: under the mouse, or after a first tap on a phone.
+
+## 0036. What to do at a place is data, not only text (2026-12-25)
+
+829 things to do lived in the towns' texts, where the app couldn't place them on the map, time them or
+offer them. A place now has a `kind`, a `worth` and `plans`: what one does, how long it takes, how hard it
+is and from where it starts (`Activity` in `src/core/places.ts`). There's still one flat list: a peak
+doesn't belong to a town, it's near several, and the roads say which.
+
+`plans` is optional while the catalogue is moved over, province by province: a place without them has
+`hours`, as before.

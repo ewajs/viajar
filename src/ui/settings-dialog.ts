@@ -45,17 +45,6 @@ export class SettingsDialog extends ViajarElement {
       .sample i + i {
         background: var(--color-surface);
       }
-      .toggle {
-        display: flex;
-        align-items: center;
-        gap: 10px;
-        min-height: 48px;
-      }
-      .toggle input {
-        width: 22px;
-        height: 22px;
-        accent-color: var(--color-accent-strong);
-      }
       .credits li {
         padding: 4px 0;
       }
@@ -128,15 +117,6 @@ export class SettingsDialog extends ViajarElement {
               </button>`,
           )}
         </div>
-        <h3>${t({ es: 'Mapa', en: 'Map' })}</h3>
-        <label class="toggle">
-          <input
-            type="checkbox"
-            .checked=${settings.stations}
-            @change=${(e: Event) => this.#set({ stations: (e.target as HTMLInputElement).checked })}
-          />
-          ${t({ es: 'Mostrar las estaciones de servicio', en: 'Show fuel stations' })}
-        </label>
         <h3>${t({ es: 'Sin señal', en: 'Without signal' })}</h3>
         <p class="small muted">
           ${t({

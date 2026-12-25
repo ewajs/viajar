@@ -1,10 +1,9 @@
 import { css, html, nothing } from 'lit';
 import { customElement } from 'lit/decorators.js';
-import { live } from 'lit/directives/live.js';
 import { costsOf, placesOf, type Budget, type Extra } from '../core/notebook.ts';
 import { t } from '../i18n/i18n.ts';
 import { placeIn, shared, ViajarElement } from './base.ts';
-import { fieldStyles, money, moneyField, textField } from './fields.ts';
+import { fieldStyles, money, moneyField, textField, settle } from './fields.ts';
 import { count, day, km, number } from './format.ts';
 import { icon } from './icons.ts';
 
@@ -178,10 +177,12 @@ export class BudgetView extends ViajarElement {
           <input
             type="text"
             inputmode="decimal"
-            .value=${live(String(budget.consumption).replace('.', t({ es: ',', en: '.' })))}
+            .value=${String(budget.consumption).replace('.', t({ es: ',', en: '.' }))}
             @change=${(e: Event) => {
               const consumption = Number((e.target as HTMLInputElement).value.replace(',', '.'));
-              this.#set(consumption ? { consumption } : {}, false);
+              const kept = consumption || budget.consumption;
+              settle(e, String(kept).replace('.', t({ es: ',', en: '.' })));
+              this.#set({ consumption: kept }, false);
             }}
         /></label>
         ${moneyField(t({ es: 'Peajes', en: 'Tolls' }), budget.tolls, (tolls) => this.#set({ tolls }))}

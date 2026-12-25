@@ -25,8 +25,8 @@ export interface Settings {
   readonly language: 'es' | 'en' | null;
   readonly car: Car;
   readonly habits: Habits;
-  /** Whether the map shows fuel stations up close. */
-  readonly stations: boolean;
+  /** What the map shows besides what one is looking at: nothing, until it's asked for. */
+  readonly layers: { readonly stations: boolean; readonly places: boolean };
 }
 
 export interface State {
@@ -51,7 +51,7 @@ export const INITIAL: State = {
     language: null,
     car: NEW_CAR,
     habits: NEW_HABITS,
-    stations: true,
+    layers: { stations: false, places: false },
   },
 };
 
@@ -172,6 +172,7 @@ export function readState(raw: unknown): State {
   });
   const saved = isObject(raw.settings) ? raw.settings : {};
   const { theme, mode, language } = saved;
+  const layers = isObject(saved.layers) ? saved.layers : {};
   return {
     trips,
     current: trips.some((t) => t.id === raw.current) ? (raw.current as string) : null,
@@ -183,7 +184,7 @@ export function readState(raw: unknown): State {
       language: language === 'es' || language === 'en' ? language : null,
       car: readCar(saved.car),
       habits: readHabits(saved.habits),
-      stations: saved.stations !== false,
+      layers: { stations: layers.stations === true, places: layers.places === true },
     },
   };
 }

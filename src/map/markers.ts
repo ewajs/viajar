@@ -13,7 +13,7 @@
  */
 import type { GeoJSONSource, LngLat, Map as MapLibre } from 'maplibre-gl';
 import { layout, type LayoutItem, type Placement } from '../core/layout.ts';
-import type { LatLng, MapMarker } from '../core/providers.ts';
+import type { LatLng, MapEvents, MapMarker } from '../core/providers.ts';
 import { BLOCKERS } from './style.ts';
 
 /** A line's label: text in a pill at a point. */
@@ -45,8 +45,8 @@ const NAMES = {
 /** Diameter of each kind of marker, in pixels; map.css gets them as `--whole`. */
 const SIZE: Record<MapMarker['kind'], number> = {
   stop: 44,
-  trip: 32,
-  place: 30,
+  trip: 30,
+  place: 26,
   overnight: 22,
   home: 22,
   fuel: 24,
@@ -103,6 +103,9 @@ interface NameEntry extends Entry {
   readonly rank: number;
 }
 interface MarkerEntry extends Entry {
+  /** The zooms it shows between, as a name's. */
+  from: number;
+  readonly to: number;
   marker: MapMarker;
   readonly body: HTMLElement;
   readonly label: HTMLElement;
@@ -139,7 +142,7 @@ export class Overlay {
 
   private readonly map: MapLibre;
 
-  constructor(map: MapLibre, onSelect: (id: string) => void) {
+  constructor(map: MapLibre, events: Pick<MapEvents, 'onSelect' | 'onPoint'>) {
     this.map = map;
     this.placedAt = map.getCenter();
     this.root.className = 'vm-layer';
@@ -157,7 +160,19 @@ export class Overlay {
         pressed !== null &&
         e.detail > 0 &&
         Math.hypot(e.clientX - pressed[0], e.clientY - pressed[1]) > TAP_SLOP;
-      if (button?.dataset.id !== undefined && !dragged) onSelect(button.dataset.id);
+      if (button?.dataset.id !== undefined && !dragged) events.onSelect(button.dataset.id);
+    });
+    const markerOf = (e: PointerEvent) =>
+      e.pointerType === 'mouse' && e.target instanceof Element
+        ? this.markers.get(e.target.closest<HTMLElement>('.vm')?.dataset.id ?? '')
+        : undefined;
+    this.root.addEventListener('pointerover', (e) => {
+      const entry = markerOf(e);
+      if (entry) events.onPoint(entry.marker.id, entry);
+    });
+    this.root.addEventListener('pointerout', (e) => {
+      const entry = markerOf(e);
+      if (entry && !entry.el.contains(e.relatedTarget as Node | null)) events.onPoint(null, entry);
     });
     map.on('move', this.onMove);
     map.on('moveend', this.arrange);
@@ -245,6 +260,12 @@ export class Overlay {
     this.arrange();
   }
 
+  /** Only a look: nothing around it moves, as it comes and goes with the mouse. */
+  point(id: string | null): void {
+    this.root.querySelector('.is-pointed')?.classList.remove('is-pointed');
+    if (id !== null) this.markers.get(id)?.el.classList.add('is-pointed');
+  }
+
   destroy(): void {
     this.map.off('move', this.onMove);
     this.map.off('moveend', this.arrange);
@@ -278,6 +299,8 @@ export class Overlay {
       labelWidth: 0,
       labelHeight: 0,
       state: '',
+      from: marker.from ?? 0,
+      to: Infinity,
     };
     this.fill(entry);
     // Hidden until `place` finds it in view.
@@ -291,11 +314,15 @@ export class Overlay {
     const old = entry.marker;
     entry.marker = marker;
     entry.pos = marker.pos;
+    entry.from = marker.from ?? 0;
+    entry.el.classList.toggle('is-faded', marker.faded ?? false);
     if (
       old.kind !== marker.kind ||
       old.label !== marker.label ||
       old.number !== marker.number ||
-      old.photo !== marker.photo
+      old.photo !== marker.photo ||
+      old.icon !== marker.icon ||
+      old.look !== marker.look
     ) {
       this.fill(entry);
       remeasure.push(entry);
@@ -340,6 +367,8 @@ export class Overlay {
     el.className = `vm vm-${marker.kind}`;
     el.classList.toggle('is-dot', marker.kind === 'place' && dot);
     el.classList.toggle('is-selected', marker.id === this.selected);
+    el.classList.toggle('is-faded', marker.faded ?? false);
+    if (marker.look) el.dataset.look = marker.look;
     el.style.setProperty('--whole', `${SIZE[marker.kind]}px`);
     el.setAttribute('aria-label', marker.label);
     label.textContent = marker.label;
@@ -357,7 +386,8 @@ export class Overlay {
       img.dataset.src = marker.photo;
       img.addEventListener('error', () => img.remove());
       body.append(img);
-    }
+    } else if (marker.icon)
+      body.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${marker.icon}</svg>`;
     if (marker.kind === 'stop' && marker.number !== undefined) {
       const badge = document.createElement('span');
       badge.className = 'vm-badge';
@@ -404,7 +434,10 @@ export class Overlay {
     const move = (entry: Entry | NameEntry) => {
       const point = this.map.project([entry.pos[1], entry.pos[0]]);
       const inView =
-        (!('from' in entry) || (zoom >= entry.from && zoom < entry.to)) &&
+        // What's chosen shows from any distance.
+        (!('from' in entry) ||
+          entry.el.dataset.id === (this.selected ?? undefined) ||
+          (zoom >= entry.from && zoom < entry.to)) &&
         point.x > -MARGIN &&
         point.y > -MARGIN &&
         point.x < width + MARGIN &&
@@ -468,12 +501,14 @@ export class Overlay {
       ...markers.map((entry) => {
         const { marker } = entry;
         const selected = marker.id === this.selected;
+        const lit = marker.faded ? 0 : 1e10;
         return {
           x: entry.x,
           y: entry.y,
           body: entry,
           label: { width: entry.labelWidth, height: entry.labelHeight },
-          rank: selected ? Infinity : ORDER[marker.kind] * 1e9 + marker.rank,
+          // What isn't being looked at names itself last.
+          rank: selected ? Infinity : lit + ORDER[marker.kind] * 1e9 + marker.rank,
           fixed: selected || marker.kind !== 'place',
           small: { width: entry.width * SMALL, height: entry.height * SMALL },
         };

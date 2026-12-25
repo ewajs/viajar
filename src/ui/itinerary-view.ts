@@ -67,8 +67,6 @@ interface Idea {
 export class ItineraryView extends ViajarElement {
   /** Which list of ideas is open: `trip-2`, `way-0`, `swap-1`, `stop`. One at a time. */
   @state() private ideas: string | null = null;
-  /** The drive or stop that's unfolded: `leg-0`, `stop-2`. One at a time keeps it short. */
-  @state() private open: string | null = null;
   @state() private stopText = '';
   @state() private reordering = false;
 
@@ -685,15 +683,22 @@ export class ItineraryView extends ViajarElement {
 
   // ---- The line
 
-  #unfold(key: string) {
-    this.open = this.open === key ? null : key;
+  /** What's open is the root's to know: the map goes there, and a stop tapped on it opens here. */
+  #open = (): string | null => {
+    const { focus } = this.ctx;
+    if (!focus || 'date' in focus) return null;
+    return 'stop' in focus ? `stop-${focus.stop}` : `leg-${focus.leg}`;
+  };
+
+  #unfold(kind: 'stop' | 'leg', index: number) {
+    const same = this.#open() === `${kind}-${index}`;
+    this.ctx.look(same ? null : kind === 'stop' ? { stop: index } : { leg: index });
     this.ideas = null;
   }
 
   #leg(trip: Trip, leg: Leg, index: number) {
     const { ctx } = this;
-    const key = `leg-${index}`;
-    const open = this.open === key;
+    const open = this.#open() === `leg-${index}`;
     const { date } = daysOf(trip.query, trip.plan).find((d) => d.leg === index)!;
     const road = roadDay(ctx.world, leg, date, ctx.habits);
     const fuel = ctx.fuel.get(date);
@@ -704,7 +709,7 @@ export class ItineraryView extends ViajarElement {
           class="facts"
           aria-expanded=${open}
           ?disabled=${leg.noRoad}
-          @click=${() => this.#unfold(key)}
+          @click=${() => this.#unfold('leg', index)}
         >
           ${
             leg.noRoad
@@ -723,7 +728,7 @@ export class ItineraryView extends ViajarElement {
         </button>
         ${leg.via.map(
           (id) =>
-            html`<div class="via">
+            html`<div class="via" data-place=${id}>
               <button class="visit" @click=${() => ctx.showPlace(id)}>
                 <span class="muted">${t({ es: 'De paso:', en: 'On the way:' })}</span>
                 <b>${t(placeIn(ctx, id).name)}</b>
@@ -839,8 +844,7 @@ export class ItineraryView extends ViajarElement {
     const { ctx } = this;
     const { plan, query } = trip;
     const place = placeIn(ctx, stop.id);
-    const key = `stop-${index}`;
-    const open = this.open === key;
+    const open = this.#open() === `stop-${index}`;
     const mine = days.filter((d) => d.stop === index);
     const arrival = mine[0]!.date;
     const free = mine.filter((d) => d.kind === 'free').length;
@@ -857,7 +861,12 @@ export class ItineraryView extends ViajarElement {
     return html`<li class="step">
       <span class="mark stop">${position}</span>
       <div class="card stop-card">
-        <button class="title" aria-expanded=${open} @click=${() => this.#unfold(key)}>
+        <button
+          class="title"
+          data-place=${stop.id}
+          aria-expanded=${open}
+          @click=${() => this.#unfold('stop', index)}
+        >
           ${thumb(ctx, stop.id)}
           <span class="grow">
             <h3>${t(place.name)}</h3>
@@ -941,7 +950,7 @@ export class ItineraryView extends ViajarElement {
         <button
           class="text-button row danger"
           @click=${() => {
-            this.open = null;
+            ctx.look(null);
             ctx.edit(
               removeStop(ctx.world, query, plan, index),
               t({ es: `Sacaste ${t(place.name)}`, en: `Removed ${t(place.name)}` }),
@@ -1000,7 +1009,11 @@ export class ItineraryView extends ViajarElement {
     const fuel = d.trip && ctx.fuel.get(d.date);
     const tour = d.trip?.length === 1 && placeIn(ctx, d.trip[0]!).tour;
     return html`<li>
-      <button class="visit row" @click=${() => ctx.go({ name: 'days', stop: d.stop!, day: index })}>
+      <button
+        class="visit row"
+        data-place=${d.trip?.[0] ?? ''}
+        @click=${() => ctx.go({ name: 'days', stop: d.stop!, day: index })}
+      >
         <span class="date">${weekday(d.date)}<b>${dayNumber(d.date)}</b></span>
         ${
           d.trip
@@ -1136,7 +1149,7 @@ export class ItineraryView extends ViajarElement {
     return html`<ul class="ideas">
       ${ideas.map((idea) => {
         const name = t(placeIn(ctx, idea.id).name);
-        return html`<li>
+        return html`<li data-place=${idea.id}>
           ${thumb(ctx, idea.id)}
           <button class="visit" @click=${() => ctx.showPlace(idea.id)}>
             <b>${name}</b> <span class="small muted">· ${idea.cost}</span><br />

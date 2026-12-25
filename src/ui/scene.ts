@@ -4,9 +4,13 @@ import { fitOf, placeOf, usedIn, type World } from '../core/planner/world.ts';
 import type { FuelStop } from '../core/planner/refuel.ts';
 import type { LatLng, MapLine, MapMarker } from '../core/providers.ts';
 import type { Plan, TripQuery } from '../core/trip.ts';
+import { kindOf } from '../core/places.ts';
 import { t } from '../i18n/i18n.ts';
 import type { Photo } from './base.ts';
 import { hours } from './format.ts';
+import { shapesOf } from './icons.ts';
+import { BASE } from './parts.ts';
+import { KIND_TEXT } from './texts.ts';
 
 /** What a fill-up's marker is called, before its number: it isn't a place. */
 export const FUEL_ID = 'fuel:';
@@ -20,31 +24,55 @@ export interface Scene {
   readonly frame: readonly LatLng[];
 }
 
-export function sceneOf(
-  world: World,
-  photos: Readonly<Record<string, readonly Photo[]>>,
-  photoBase: string,
-  query: TripQuery | undefined,
-  plan: Plan | undefined,
+/** Where to fill up, and what its marker is called. */
+export interface FuelMark extends FuelStop {
+  readonly id: string;
+}
+
+export interface SceneOptions {
+  readonly world: World;
+  readonly photos: Readonly<Record<string, readonly Photo[]>>;
+  readonly query?: TripQuery | undefined;
+  readonly plan?: Plan | undefined;
   /** Places to offer besides the plan's own. */
-  others: readonly string[],
+  readonly others?: readonly string[];
+  /** They're too many to show at once: the lesser ones wait until one comes closer. */
+  readonly many?: boolean;
   /** Which one of several plans it is, when they're compared. */
-  tone?: Tone,
-  /** Where to fill up. */
-  fuel: readonly FuelStop[] = [],
-): Scene {
+  readonly tone?: Tone;
+  readonly fuel?: readonly FuelMark[];
+  /** What's being looked at: the rest is faded. */
+  readonly lit?: ReadonlySet<string> | undefined;
+  readonly litLine?: ((id: string) => boolean) | undefined;
+}
+
+/** The zooms from which a place worth 1, 2 or 3 shows, when there are many. */
+const FROM_ZOOM = { 1: 8.5, 2: 6, 3: 0 };
+
+export function sceneOf(options: SceneOptions): Scene {
+  const { world, photos, query, plan, others = [], many, tone, fuel = [], lit, litLine } = options;
   const markers: MapMarker[] = [];
-  const add = (id: string, kind: MapMarker['kind'], rank: number, number?: number) => {
+  const add = (
+    id: string,
+    kind: MapMarker['kind'],
+    rank: number,
+    more: Partial<Pick<MapMarker, 'number' | 'from'>> = {},
+  ) => {
     const place = placeOf(world, id);
-    const thumb = photos[id]?.[0]?.thumb;
+    const { icon, look } = KIND_TEXT[kindOf(place)];
+    // Pictures are for where one stays: this small, any other says less than an icon.
+    const thumb = kind === 'stop' ? photos[id]?.[0]?.thumb : undefined;
     markers.push({
       id,
       kind,
       rank,
       pos: place.pos,
       label: t(place.name),
-      ...(number !== undefined && { number }),
-      ...(thumb && { photo: photoBase + thumb }),
+      icon: shapesOf(icon),
+      look,
+      ...more,
+      ...(lit && !lit.has(id) && { faded: true }),
+      ...(thumb && { photo: `${BASE}photos/${thumb}` }),
     });
   };
   const lines: MapLine[] = [];
@@ -58,33 +86,35 @@ export function sceneOf(
       if (!stop.overnight) number++;
       if (shown.has(id)) continue;
       shown.add(id);
-      add(
-        id,
-        stop.overnight ? 'overnight' : 'stop',
-        stop.overnight ? 70 : 90,
-        stop.overnight ? undefined : number,
-      );
+      if (stop.overnight) add(id, 'overnight', 70);
+      else add(id, 'stop', 90, { number });
     }
     for (const id of used)
       if (!shown.has(id)) {
         shown.add(id);
         add(id, 'trip', 60);
       }
-    lines.push(...linesOf(world, query, plan, tone));
+    lines.push(
+      ...linesOf(world, query, plan, tone).map((line) =>
+        litLine && !litLine(line.id) ? { ...line, faded: true } : line,
+      ),
+    );
   }
-  fuel.forEach(({ station }, i) =>
+  for (const { id, station } of fuel)
     markers.push({
-      id: `${FUEL_ID}${i}`,
+      id,
       kind: 'fuel',
       rank: 65,
       pos: station.pos,
       label: station.brand || t({ es: 'Cargar', en: 'Fill up' }),
-    }),
-  );
+    });
   for (const id of others) {
     if (used.has(id) || id === query?.origin) continue;
     const place = placeOf(world, id);
-    add(id, 'place', query ? fitOf(place, query).score * 50 : place.role === 'stay' ? 30 : 10);
+    const worth = place.worth ?? 2;
+    const from = place.role === 'stay' ? 0 : FROM_ZOOM[worth];
+    const fit = query ? fitOf(place, query).score * 50 : place.role === 'stay' ? 30 : 10;
+    add(id, 'place', fit + (worth - 2) * 20, many && from ? { from } : {});
   }
   const frame = lines.length
     ? lines.filter((l) => l.kind === 'leg').flatMap((l) => l.points)
@@ -138,22 +168,20 @@ function linesOf(world: World, query: TripQuery, plan: Plan, tone?: Tone): MapLi
 export function compareScene(
   world: World,
   photos: Readonly<Record<string, readonly Photo[]>>,
-  photoBase: string,
   query: TripQuery,
   plans: readonly Plan[],
   shown: number,
 ): Scene {
   const toneOf = (i: number) => (i + 1) as Tone;
   const bases = plans.flatMap((p) => p.stops.filter((s) => !s.overnight).map((s) => s.id));
-  const scene = sceneOf(
+  const scene = sceneOf({
     world,
     photos,
-    photoBase,
     query,
-    plans[shown],
-    [...new Set(bases)],
-    toneOf(shown),
-  );
+    plan: plans[shown],
+    others: [...new Set(bases)],
+    tone: toneOf(shown),
+  });
   const others = plans.flatMap((plan, i) =>
     i === shown
       ? []

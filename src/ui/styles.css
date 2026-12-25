@@ -62,6 +62,11 @@
 }
 
 :root {
+  /* The map's families of places, the same in every theme: water, land, culture and towns. */
+  --color-look-water: light-dark(#0b6fb8, #7cc4f5);
+  --color-look-land: light-dark(#2f7a35, #8fd28a);
+  --color-look-culture: light-dark(#8a4b9c, #d9a9e6);
+  --color-look-town: light-dark(#4f5d6b, #c3ced8);
   --font-ui: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   /* Overpass descends from the lettering on road signs. */
   --font-display: 'Overpass Variable', var(--font-ui);

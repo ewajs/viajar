@@ -5,7 +5,7 @@ import { registerSW } from 'virtual:pwa-register';
 import type { Place } from './core/places.ts';
 import type { CarModel } from './core/car.ts';
 import { readStations, type StationsFile } from './core/stations.ts';
-import type { LatLng, MapView } from './core/providers.ts';
+import type { Camera, LatLng, MapView } from './core/providers.ts';
 import { keepKnown, type SharedTrip } from './core/share.ts';
 import { reduce, type Action, type State } from './core/state.ts';
 import { reloadAllowed, UPDATE_CHECK_MS, updateNow } from './core/updates.ts';
@@ -78,6 +78,8 @@ app.addEventListener('action', (event) => dispatch((event as CustomEvent<Action>
 let map: MapView | undefined;
 let wanted: MapState | undefined;
 let framed = '';
+/** What was on the map before a place opened. */
+let before: { framing: string; camera: Camera } | undefined;
 
 function drawMap() {
   if (!map || !wanted) return;
@@ -87,15 +89,21 @@ function drawMap() {
   map.setLines(scene.lines);
   map.select(selected);
   map.setStations(wanted.stations);
-  if (framing !== framed && scene.frame.length) {
-    map.fit(scene.frame, framed !== '');
-    framed = framing;
-  }
+  if (framing === framed || !scene.frame.length) return;
+  const place = framing.startsWith('place ');
+  if (place && !framed.startsWith('place ')) before = { framing: framed, camera: map.camera() };
+  // Closing a place goes back to what one was looking at, wherever that was.
+  if (!place && before?.framing === framing) map.restore(before.camera);
+  else if (scene.frame.length === 1) map.flyTo(scene.frame[0]!);
+  else map.fit(scene.frame, framed !== '');
+  if (!place) before = undefined;
+  framed = framing;
 }
 app.addEventListener('map-state', (event) => {
   wanted = (event as CustomEvent<MapState>).detail;
   drawMap();
 });
+app.addEventListener('point', (event) => map?.point((event as CustomEvent<string | null>).detail));
 app.addEventListener('zoom', (event) => map?.zoomBy((event as CustomEvent<number>).detail));
 
 async function startMap() {
@@ -107,6 +115,7 @@ async function startMap() {
   app.credits = [...app.credits, ...maplibreProvider.credits];
   map = await maplibreProvider.create(container, {
     onSelect: (id) => app.select(id),
+    onPoint: (id, at) => app.pointed(id, at),
     onStation: (station) => app.station(station),
   });
   map.setDark(isDark());

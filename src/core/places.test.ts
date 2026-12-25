@@ -49,6 +49,27 @@ describe('parsePlaces', () => {
     expect(problems(good, tour)).toEqual(['laguna: tour leaves from unknown "nowhere"']);
     expect(problems(good, { ...tour, tour: { from: 'barreal', hours: 8 } })).toEqual([]);
   });
+  it('knows what to do at a place, and from where', () => {
+    const rest: Record<string, unknown> = { ...good };
+    delete rest.nights;
+    const plan = { id: 'subida', what: { es: 'Subir', en: 'Climb' }, hours: 8, effort: 3 };
+    const peak = {
+      ...rest,
+      id: 'cerro',
+      role: 'visit',
+      kind: 'peak',
+      worth: 3,
+      access: 'walk',
+      plans: [{ ...plan, from: 'barreal' }],
+      todo: { es: ['Dormir en [Barreal](barreal)'], en: ['Sleep in [Barreal](barreal)'] },
+    };
+    expect(problems(good, peak)).toEqual([]);
+    expect(problems(peak)).toHaveLength(3);
+    expect(problems(good, { ...peak, access: 'paved' })[0]).toMatch(/access tour or walk/);
+    expect(problems(good, { ...peak, plans: [{ ...plan, efort: 1 }], access: 'paved' })).toEqual([
+      'cerro: plan "subida": unknown field "efort"',
+    ]);
+  });
   it('refuses repeated ids', () => {
     expect(problems(good, good)).toEqual(['barreal: this id is used twice']);
   });

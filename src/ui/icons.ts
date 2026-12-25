@@ -4,10 +4,12 @@ import {
   ArrowDown,
   ArrowUp,
   BedDouble,
+  Binoculars,
   Bird,
   Building2,
   CalendarDays,
   CarFront,
+  Castle,
   Check,
   ChevronDown,
   ChevronLeft,
@@ -32,8 +34,10 @@ import {
   House,
   Info,
   Landmark,
+  Layers,
   Leaf,
   LocateFixed,
+  Maximize,
   Map as MapIcon,
   MapPin,
   Minus,
@@ -47,12 +51,14 @@ import {
   Search,
   Settings2,
   Share2,
+  ShoppingBasket,
   SlidersHorizontal,
   Snowflake,
   Sparkles,
   Star,
   Sun,
   Tent,
+  ThermometerSun,
   Trash2,
   Trees,
   TriangleAlert,
@@ -70,6 +76,7 @@ const ICONS = {
   up: ArrowUp,
   down: ArrowDown,
   bed: BedDouble,
+  view: Binoculars,
   bird: Bird,
   city: Building2,
   calendar: CalendarDays,
@@ -98,6 +105,11 @@ const ICONS = {
   home: House,
   info: Info,
   culture: Landmark,
+  castle: Castle,
+  layers: Layers,
+  whole: Maximize,
+  market: ShoppingBasket,
+  spa: ThermometerSun,
   leaf: Leaf,
   locate: LocateFixed,
   map: MapIcon,
@@ -152,6 +164,17 @@ const shape = ([tag, a]: IconNode[number]) => {
       return nothing;
   }
 };
+
+/** An icon's shapes as text, for the map: it isn't made with Lit. */
+export const shapesOf = (name: IconName): string =>
+  ICONS[name]
+    .map(
+      ([tag, attributes]) =>
+        `<${tag} ${Object.entries(attributes)
+          .map(([key, value]) => `${key}="${value}"`)
+          .join(' ')}/>`,
+    )
+    .join('');
 
 /** An icon, hidden from screen readers: the text next to it, or its button's label, says it. */
 export const icon = (name: IconName, size = 20, filled = false): TemplateResult =>
