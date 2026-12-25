@@ -795,7 +795,7 @@
   kind: lake
   worth: 2
   appeal: { water: 4, nature: 3 }
-  pos: [-25.2644, -65.3833]
+  pos: [-25.2826, -65.4382]
   tags: [water, mountain]
   plans:
     - id: dia-en-el-dique
