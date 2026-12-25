@@ -92,8 +92,8 @@
 
 - id: rodeo
   name:
-    es: 'Rodeo y Cuesta del Viento'
-    en: 'Rodeo & Cuesta del Viento'
+    es: 'Rodeo'
+    en: 'Rodeo'
   role: stay
   pos: [-30.2117, -69.1355]
   tags: [water, mountain, sky, town]
@@ -103,15 +103,15 @@
   access: paved
   car: needed
   about:
-    es: 'Pueblo de alamedas al pie de la cordillera, a 195 km de San Juan. Al lado está el embalse Cuesta del Viento, conocido por el windsurf y el kitesurf: sopla fuerte casi todo el año.'
-    en: 'A village of poplar avenues at the foot of the Andes, 195 km from San Juan. Next to it is the Cuesta del Viento reservoir, known for windsurfing and kitesurfing: it blows hard most of the year.'
+    es: 'Pueblo de alamedas al pie de la cordillera, a 195 km de San Juan. A unos 7 km queda el embalse [Cuesta del Viento](cuesta-del-viento), el lugar de windsurf y kite.'
+    en: 'A village of poplar avenues at the foot of the Andes, 195 km from San Juan. About 7 km away is the [Cuesta del Viento](cuesta-del-viento) reservoir, the windsurf and kite spot.'
   todo:
     es:
-      - 'Hacer windsurf o kite en el embalse'
+      - 'Hacer windsurf o kite en [Cuesta del Viento](cuesta-del-viento)'
       - 'Pescar o remar en kayak a la mañana, cuando el viento afloja'
       - 'Ver la iglesia de Santo Domingo de Guzmán y el Museo Arqueológico'
     en:
-      - 'Windsurf or kite at the reservoir'
+      - 'Windsurf or kite at [Cuesta del Viento](cuesta-del-viento)'
       - 'Fish or kayak in the morning, when the wind eases'
       - 'See the Santo Domingo de Guzmán church and the Archaeological Museum'
   notes:
@@ -372,6 +372,8 @@
         title: 'Diario de Cuyo, 2023',
         url: 'https://diariodecuyo.com.ar/sanjuan/Cifras-que-dejo-el-turismo-en-enero-ocupacion-del-75-y-gastos-por-mas-de-2-100-millones-20230131-0053.html',
       }
+  photos:
+    - 'Iglesia San José de Jachal W2013.jpg'
   wikipedia: 'San José de Jáchal'
   sources:
     - {
@@ -509,6 +511,9 @@
   tip:
     es: 'El viento zonda es cálido y seco y baja desde el oeste; en verano las temperaturas llegan a unos 40 °C.'
     en: 'The zonda wind is warm and dry and blows down from the west; summer temperatures reach about 40 °C.'
+  photos:
+    - 'Quebrada de Zonda, San Juan, Argentina.jpg'
+    - 'Quebrada de Zonda (San Juan - Argentina).JPG'
   wikipedia: 'Departamento Zonda'
   sources:
     - {
@@ -550,3 +555,50 @@
         url: 'https://www.diariodecuyo.com.ar/noticias/la-ruta-de-los-ancestros-840292.html',
       }
   draft: true
+
+- id: cuesta-del-viento
+  name: { es: 'Embalse Cuesta del Viento', en: 'Cuesta del Viento reservoir' }
+  role: visit
+  kind: lake
+  worth: 2
+  appeal: { water: 4, nature: 2 }
+  pos: [-30.1928, -69.0629]
+  tags: [water, mountain]
+  plans:
+    - id: viento
+      what:
+        es: 'Hacer windsurf, kite o wingfoil, o tomar una clase en las escuelas del dique'
+        en: 'Windsurf, kite or wingfoil, or take a lesson at the schools by the dam'
+      hours: 3
+      effort: 2
+  crowd: [3, 2, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Embalse de unas 1.600 hectáreas a 1.529 metros, en el departamento Iglesia, cerca de Rodeo y al pie de la cordillera. El viento fuerte y parejo lo hizo un lugar de windsurf y kite conocido, con campeonatos internacionales.'
+    en: 'A reservoir of about 1,600 hectares at 1,529 metres, in Iglesia department, near Rodeo and at the foot of the Andes. The strong, steady wind made it a well-known windsurf and kite spot, with international championships.'
+  todo:
+    es:
+      - 'Tomar una clase de wingfoil o windsurf en el parador del dique'
+      - 'Alquilar el equipo y navegar'
+      - 'Mirar a los kiters desde la playa'
+    en:
+      - 'Take a wingfoil or windsurf lesson at the dam’s parador'
+      - 'Rent the gear and sail'
+      - 'Watch the kiters from the beach'
+  tip:
+    es: 'El wingfoil se mueve con unos 10 nudos de viento; el windsurf pide al menos 20. Si no tenés experiencia, empezá con una clase.'
+    en: 'Wingfoil gets going at about 10 knots; windsurf needs at least 20. If you have no experience, start with a lesson.'
+  photos:
+    - 'Dique Cuesta del viento - San Juan 2024.jpg'
+    - 'Dique Cuesta del Viento, San Juan, Argentina.jpg'
+  wikipedia: 'Embalse Cuesta del Viento'
+  sources:
+    - {
+        title: 'Wikipedia: Embalse Cuesta del Viento',
+        url: 'https://es.wikipedia.org/wiki/Embalse_Cuesta_del_Viento',
+      }
+    - {
+        title: 'Wingfoil en Cuesta del Viento (Diario de Cuyo, 2026)',
+        url: 'https://www.diariodecuyo.com.ar/pasiondeportiva/wingfoil-en-cuesta-del-viento-el-furor-de-volar-sobre-el-agua-1827746.html',
+      }

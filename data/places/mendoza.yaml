@@ -172,6 +172,8 @@
       - 'Visit a winery in Gualtallary'
       - 'Watch the night sky from Cristo Rey del Valle, in Los Cerrillos'
       - 'Stop at the viewpoints on the Los Cerrillos and La Carrera roads'
+  photos:
+    - 'Qué lindo, no? (4775321873).jpg'
   wikipedia: 'Tupungato (ciudad)'
   sources:
     - {
@@ -338,8 +340,8 @@
 
 - id: vallecitos
   name:
-    es: 'Vallecitos y Cordón del Plata'
-    en: 'Vallecitos & Cordón del Plata'
+    es: 'Vallecitos'
+    en: 'Vallecitos'
   role: visit
   pos: [-32.9864, -69.3515]
   tags: [mountain, trek]
@@ -458,8 +460,8 @@
 
 - id: aconcagua
   name:
-    es: 'Aconcagua y Puente del Inca'
-    en: 'Aconcagua & Puente del Inca'
+    es: 'Aconcagua'
+    en: 'Aconcagua'
   role: visit
   pos: [-32.8233, -69.943]
   tags: [mountain, trek, culture]
@@ -469,20 +471,17 @@
   access: paved
   car: helps
   about:
-    es: 'La cumbre más alta de América vista desde un sendero corto alrededor de la laguna de Horcones, a unos 75 km de Uspallata por la ruta 7. Muy cerca está el Puente del Inca, un arco natural de travertino sobre el río Cuevas, a 2.700 metros.'
-    en: 'The highest summit in the Americas seen from a short trail around Laguna de Horcones, about 75 km from Uspallata on Route 7. Close by is Puente del Inca, a natural travertine arch over the Cuevas river, at 2,700 metres.'
+    es: 'La cumbre más alta de América vista desde un sendero corto alrededor de la laguna de Horcones, a unos 75 km de Uspallata por la ruta 7. A unos 3 km, sobre la misma ruta, está el [Puente del Inca](puente-del-inca).'
+    en: 'The highest summit in the Americas seen from a short trail around Laguna de Horcones, about 75 km from Uspallata on Route 7. About 3 km away, on the same road, is [Puente del Inca](puente-del-inca).'
   todo:
     es:
       - 'Recorrer el circuito interpretativo de Horcones, con mirador a la pared sur'
       - 'Caminar hasta Confluencia: unas 4 horas de ida, día completo'
-      - 'Ver el Puente del Inca y las ruinas del hotel termal'
+      - 'Parar en el [Puente del Inca](puente-del-inca), a unos 3 km'
     en:
       - 'Walk the Horcones interpretive circuit, with a view of the south face'
       - 'Hike to Confluencia: about 4 hours each way, a full day'
-      - 'See Puente del Inca and the ruins of the spa hotel'
-  tip:
-    es: 'Al Puente del Inca no se sube ni se cruza: es zona intangible desde 1991 y se mira desde la orilla. Sus verdes, naranjas y amarillos los dejaron las aguas termales y los microbios que viven en ellas.'
-    en: 'You cannot climb or cross Puente del Inca: it has been off limits since 1991 and you look at it from the bank. Its greens, oranges and yellows were left by the thermal waters and the microbes living in them.'
+      - 'Stop at [Puente del Inca](puente-del-inca), about 3 km away'
   notes:
     - es: 'Temporada 2026/27: del 1 de diciembre de 2026 al 30 de abril de 2027. Las visitas de día y los trekkings cortos van hasta el 10 de abril; los trekkings largos y los ascensos, hasta el 15 de febrero. Las fechas dependen del clima.'
       en: '2026/27 season: 1 December 2026 to 30 April 2027. Day visits and short treks run until 10 April; long treks and ascents, until 15 February. Dates depend on the weather.'
@@ -494,7 +493,6 @@
       url: https://www.memo.com.ar/economia/el-aconcagua-abre-la-temporada-de-verano-con-nuevas-tarifas-y-reglas-para-visitantes/
   photos:
     - 'Laguna de Horcones y Aconcagua (20878146773).jpg'
-    - 'Puente del Inca 01.jpg'
   wikipedia: 'Aconcagua'
   sources:
     - {
@@ -618,33 +616,27 @@
 
 - id: villa-25-de-mayo
   name:
-    es: 'Villa 25 de Mayo y Los Reyunos'
-    en: 'Villa 25 de Mayo & Los Reyunos'
+    es: 'Villa 25 de Mayo'
+    en: 'Villa 25 de Mayo'
   role: visit
   pos: [-34.5837, -68.5461]
   tags: [town, culture, water]
-  hours: 4
+  hours: 2
   appeal: { relax: 2, water: 3, culture: 3 }
   crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
   access: paved
   car: helps
   about:
-    es: 'Pueblo a unos 25 km de San Rafael, fundado en 1805 junto al fuerte San Rafael del Diamante, del que quedan los cimientos. Unos kilómetros más arriba, el río Diamante forma el embalse Los Reyunos, de unas 750 hectáreas, entre cerros.'
-    en: 'A village about 25 km from San Rafael, founded in 1805 next to the San Rafael del Diamante fort, of which the foundations remain. A few kilometres further up, the Diamante river forms Los Reyunos reservoir, about 750 hectares, among hills.'
+    es: 'Pueblo a unos 25 km de San Rafael, fundado en 1805 junto al fuerte San Rafael del Diamante, del que quedan los cimientos. Unos 9 km más arriba, sobre el río Diamante, queda el [embalse Los Reyunos](los-reyunos).'
+    en: 'A village about 25 km from San Rafael, founded in 1805 next to the San Rafael del Diamante fort, of which the foundations remain. About 9 km further up, on the Diamante river, is [Los Reyunos reservoir](los-reyunos).'
   todo:
     es:
       - 'Ver las ruinas del fuerte, monumento histórico nacional'
-      - 'Salir en catamarán o kayak en Los Reyunos'
-      - 'Comer a la orilla del embalse'
+      - 'Seguir hasta el [embalse Los Reyunos](los-reyunos)'
     en:
       - 'See the ruins of the fort, a national historic monument'
-      - 'Go out by catamaran or kayak on Los Reyunos'
-      - 'Eat by the reservoir'
-  tip:
-    es: 'Desde San Rafael se va por la ruta 143 y, en la rotonda del Cristo, se dobla hacia el embalse. Es casi todo asfalto; los últimos kilómetros tienen curvas cerradas.'
-    en: 'From San Rafael take route 143 and turn towards the reservoir at the Cristo roundabout. It is nearly all paved; the last kilometres have tight bends.'
+      - 'Carry on to [Los Reyunos reservoir](los-reyunos)'
   photos:
-    - 'Embalse Los Reyunos 01.jpg'
     - 'Fuerte San Rafael Mendoza.jpg'
   wikipedia: 'Villa Veinticinco de Mayo'
   sources:
@@ -663,8 +655,8 @@
 
 - id: canon-del-atuel
   name:
-    es: 'Cañón del Atuel y Valle Grande'
-    en: 'Atuel Canyon & Valle Grande'
+    es: 'Valle Grande'
+    en: 'Valle Grande'
   role: stay
   pos: [-34.8246, -68.5126]
   tags: [water, desert, mountain]
@@ -674,16 +666,16 @@
   access: paved
   car: needed
   about:
-    es: 'Valle Grande es un embalse de unas 508 hectáreas entre paredones, a unos 35 km de San Rafael, con rafting en el río Atuel. Aguas arriba, la ruta 173 sigue unos 45 km de ripio por el cañón hasta El Nihuil, entre formaciones como el Sillón de Rivadavia y el Museo de Cera.'
-    en: 'Valle Grande is a reservoir of about 508 hectares between cliffs, some 35 km from San Rafael, with rafting on the Atuel river. Upstream, route 173 runs about 45 km of gravel through the canyon to El Nihuil, past formations such as the Sillón de Rivadavia and the Museo de Cera.'
+    es: 'Valle Grande es un embalse de unas 508 hectáreas entre paredones, a unos 35 km de San Rafael, con rafting en el río Atuel. Desde acá sale la ruta del [cañón del Atuel](canon-del-atuel-ruta-173), que sube hasta El Nihuil.'
+    en: 'Valle Grande is a reservoir of about 508 hectares between cliffs, some 35 km from San Rafael, with rafting on the Atuel river. The [Atuel Canyon](canon-del-atuel-ruta-173) road starts here and climbs to El Nihuil.'
   todo:
     es:
       - 'Hacer rafting en el Atuel con un operador habilitado'
-      - 'Recorrer el cañón en auto, parando en los miradores'
+      - 'Subir en auto por el [cañón del Atuel](canon-del-atuel-ruta-173)'
       - 'Visitar bodegas en San Rafael'
     en:
       - 'Raft the Atuel with a licensed operator'
-      - 'Drive the canyon, stopping at the viewpoints'
+      - 'Drive up the [Atuel Canyon](canon-del-atuel-ruta-173)'
       - 'Visit wineries in San Rafael'
   tip:
     es: 'El cañón es angosto, con curvas y máxima de 40 km/h; no es para hacerlo de noche. Las tormentas de verano lo cortan con aludes y barro: mirá el parte de Vialidad Mendoza ese mismo día. Conviene recorrerlo bajando, de El Nihuil a Valle Grande.'
@@ -695,7 +687,6 @@
       url: https://www.diariomendoza.com.ar/sociedad/haran-nuevo-camino-recuperar-doble-circulacion-canon-atuel-n190017
   photos:
     - 'Verano en Valle Grande.JPG'
-    - 'Cañon de Atuel (Mendoza) 2022-11 (13).jpg'
   wikipedia: 'Cañón del Atuel'
   sources:
     - {
@@ -970,10 +961,10 @@
 
 - id: las-lenas
   name:
-    es: 'Los Molles y Las Leñas'
-    en: 'Los Molles & Las Leñas'
+    es: 'Las Leñas'
+    en: 'Las Leñas'
   role: stay
-  pos: [-35.1655, -69.9389]
+  pos: [-35.1467, -70.0801]
   tags: [mountain, water, trek, spa]
   nights: 2
   appeal: { relax: 3, nature: 4, trek: 3 }
@@ -981,24 +972,18 @@
   access: paved
   car: needed
   about:
-    es: 'Los Molles es un caserío con termas sobre la ruta provincial 222, a unos 60 km de Malargüe, el único antes de Las Leñas, el centro de esquí cuya base está a 2.240 metros. Sin nieve, el valle es para caminar, andar a caballo y parar en lagunas y dolinas al costado de la ruta.'
-    en: 'Los Molles is a hamlet with hot springs on provincial route 222, about 60 km from Malargüe, the only one before Las Leñas, the ski resort whose base is at 2,240 metres. Without snow, the valley is for hiking, riding and stopping at lakes and sinkholes by the road.'
+    es: 'Las Leñas es el centro de esquí al final de la ruta provincial 222, pasando [Los Molles](los-molles), con la base a 2.240 metros. Sin nieve, el valle es para caminar y andar a caballo.'
+    en: 'Las Leñas is the ski resort at the end of provincial route 222, past [Los Molles](los-molles), with its base at 2,240 metres. Without snow, the valley is for hiking and riding.'
   todo:
     es:
-      - 'Parar en la laguna de la Niña Encantada'
-      - 'Asomarse al Pozo de las Ánimas'
-      - 'Darse un baño termal en Los Molles'
+      - 'Parar en [Los Molles](los-molles) a darte un baño termal'
       - 'Caminar o cabalgar por el valle'
     en:
-      - 'Stop at Laguna de la Niña Encantada'
-      - 'Look into the Pozo de las Ánimas sinkhole'
-      - 'Soak in the hot springs at Los Molles'
+      - 'Stop at [Los Molles](los-molles) for a soak in the hot springs'
       - 'Hike or ride in the valley'
   tip:
     es: 'La ruta es asfalto hasta Las Leñas. Después sigue de tierra hacia Valle Hermoso: empinada, con caracoles y piedra suelta, no es para auto bajo.'
     en: 'The road is paved as far as Las Leñas. Beyond, it carries on as dirt towards Valle Hermoso: steep, with hairpins and loose stone, not for a low car.'
-  photos:
-    - 'Laguna de la Niña Encantada - 27362553565.jpg'
   wikipedia: 'Las Leñas'
   sources:
     - {
@@ -1170,4 +1155,197 @@
     - {
         title: 'Wikipedia: Reserva La Payunia',
         url: 'https://es.wikipedia.org/wiki/Reserva_La_Payunia',
+      }
+
+- id: puente-del-inca
+  name: { es: 'Puente del Inca', en: 'Puente del Inca' }
+  role: visit
+  kind: park
+  worth: 3
+  appeal: { nature: 3, culture: 2 }
+  pos: [-32.8265, -69.9112]
+  tags: [mountain, culture]
+  plans:
+    - id: mirador
+      what:
+        es: 'Mirar el arco de travertino desde la orilla del río Cuevas y recorrer las ruinas del hotel termal'
+        en: 'Look at the travertine arch from the bank of the Cuevas river and walk around the ruins of the spa hotel'
+      hours: 1
+      effort: 1
+  crowd: [4, 4, 3, 3, 2, 2, 3, 2, 2, 3, 3, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Arco natural de travertino sobre el río Cuevas, a unos 2.700 metros, al costado de la ruta 7 hacia Chile. Los verdes, naranjas y amarillos de la roca los dejaron cuatro vertientes termales.'
+    en: 'A natural travertine arch over the Cuevas river, at about 2,700 metres, beside Route 7 towards Chile. Its greens, oranges and yellows were left by four hot springs.'
+  todo:
+    es:
+      - 'Mirar el puente desde la orilla noreste del río'
+      - 'Ver las ruinas del hotel y de la capilla termales, abandonados después del alud de 1965'
+    en:
+      - 'Look at the bridge from the north-east bank of the river'
+      - 'See the ruins of the spa hotel and chapel, abandoned after the 1965 avalanche'
+  tip:
+    es: 'No se puede subir ni cruzar el puente: es zona intangible desde 1991 y se lo ve desde la orilla.'
+    en: 'You cannot climb or cross the bridge: it has been off limits since 1991 and you look at it from the bank.'
+  wikipedia: 'Monumento natural Puente del Inca'
+  photos:
+    - 'Puente del Inca 01.jpg'
+  sources:
+    - {
+        title: 'Wikipedia: Monumento natural Puente del Inca',
+        url: 'https://es.wikipedia.org/wiki/Monumento_natural_Puente_del_Inca',
+      }
+
+- id: los-reyunos
+  name: { es: 'Embalse Los Reyunos', en: 'Los Reyunos reservoir' }
+  role: visit
+  kind: lake
+  worth: 1
+  appeal: { water: 3, relax: 2 }
+  pos: [-34.6028, -68.6411]
+  tags: [water, mountain]
+  plans:
+    - id: embalse
+      what:
+        es: 'Salir en catamarán o en kayak por el embalse y comer a la orilla'
+        en: 'Go out by catamaran or kayak on the reservoir and eat on the shore'
+      hours: 3
+      effort: 1
+  good: [picnic]
+  crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Embalse del río Diamante, a unos 35 km de San Rafael, de unas 750 hectáreas, con un dique construido entre 1973 y 1983. En la costa hay club náutico, restaurantes, camping y cabañas.'
+    en: 'A reservoir on the Diamante river, about 35 km from San Rafael, of some 750 hectares, with a dam built between 1973 and 1983. The shore has a nautical club, restaurants, campsites and cabins.'
+  todo:
+    es:
+      - 'Salir en catamarán o en kayak'
+      - 'Probar esquí acuático o wakeboard en el club náutico'
+      - 'Comer un asado a la orilla del embalse'
+    en:
+      - 'Go out by catamaran or kayak'
+      - 'Try water skiing or wakeboarding at the nautical club'
+      - 'Have a barbecue by the reservoir'
+  tip:
+    es: 'Desde San Rafael se va por la ruta 143 y, en la rotonda del Cristo, se dobla hacia el embalse. Es casi todo asfalto; los últimos kilómetros tienen curvas cerradas.'
+    en: 'From San Rafael take route 143 and turn towards the reservoir at the Cristo roundabout. It is nearly all paved; the last kilometres have tight bends.'
+  notes:
+    - es: 'En enero de 2026 el micro de Buttini hacía cuatro viajes por día entre la terminal de San Rafael y el dique, en temporada alta. Confirmá los horarios antes de ir.'
+      en: 'In January 2026 the Buttini bus ran four trips a day between the San Rafael terminal and the dam, in high season. Confirm the times before you go.'
+      checked: '2026-12-25'
+      url: 'https://www.sitioandino.com.ar/turismo/como-llegar-los-reyunos-la-guia-definitiva-ir-auto-o-colectivo-n5716086'
+  wikipedia: 'Represa de Los Reyunos'
+  photos:
+    - 'Embalse Los Reyunos 01.jpg'
+  sources:
+    - {
+        title: 'Wikipedia: Represa de Los Reyunos',
+        url: 'https://es.wikipedia.org/wiki/Represa_de_Los_Reyunos',
+      }
+    - {
+        title: 'Cómo llegar a Los Reyunos (Sitio Andino, 2026)',
+        url: 'https://www.sitioandino.com.ar/turismo/como-llegar-los-reyunos-la-guia-definitiva-ir-auto-o-colectivo-n5716086',
+      }
+
+- id: canon-del-atuel-ruta-173
+  name: { es: 'Cañón del Atuel', en: 'Atuel Canyon' }
+  role: visit
+  kind: road
+  worth: 3
+  appeal: { nature: 4 }
+  pos: [-34.8817, -68.5688]
+  tags: [mountain, water, desert]
+  plans:
+    - id: ruta-173
+      what:
+        es: 'Manejar la ruta 173 por el cañón, parando en los miradores y en las formaciones'
+        en: 'Drive route 173 through the canyon, stopping at the viewpoints and the formations'
+      hours: 4
+      effort: 1
+      best: morning
+  good: [picnic]
+  crowd: [4, 4, 2, 3, 1, 1, 3, 2, 2, 2, 2, 3]
+  access: gravel
+  car: needed
+  about:
+    es: 'La ruta provincial 173 une los embalses de Valle Grande y El Nihuil por unos 45 km entre paredes rojas, ocres y grises. En el camino están el Sillón de Rivadavia, el Museo de Cera y Los Monjes, junto a centrales hidroeléctricas y embalses chicos.'
+    en: 'Provincial route 173 links the Valle Grande and El Nihuil reservoirs over about 45 km between red, ochre and grey walls. On the way are the Sillón de Rivadavia, the Museo de Cera and Los Monjes, next to hydroelectric plants and small reservoirs.'
+  todo:
+    es:
+      - 'Parar en las formaciones: el Sillón de Rivadavia, el Museo de Cera y Los Monjes'
+      - 'Hacerlo de El Nihuil hacia Valle Grande, con la luz de la mañana'
+      - 'Almorzar de picnic junto al río, en las áreas habilitadas'
+    en:
+      - 'Stop at the formations: the Sillón de Rivadavia, the Museo de Cera and Los Monjes'
+      - 'Drive it from El Nihuil towards Valle Grande, in the morning light'
+      - 'Have a picnic lunch by the river, in the allowed areas'
+  tip:
+    es: 'El cañón es angosto, con curvas y máxima de 40 km/h; no es para hacerlo de noche. Las tormentas lo cortan seguido: mirá el parte de Vialidad Mendoza ese mismo día.'
+    en: 'The canyon road is narrow and winding, with a 40 km/h limit; do not drive it at night. Storms close it often: check the Mendoza roads report that same day.'
+  notes:
+    - es: 'Desde noviembre de 2026 el circuito no se puede hacer de punta a punta: un hundimiento del 7 de noviembre, cerca del Club de Pescadores, cortó el paso desde el lado de Valle Grande, y al cañón solo se entra por El Nihuil (43 de los 45 km siguen abiertos). Vialidad anunció para el 4 de enero de 2027 el inicio de una traza nueva de unos 500 m para recuperar el paso en los dos sentidos.'
+      en: 'Since November 2026 the circuit cannot be driven end to end: a collapse on 7 November, near the Club de Pescadores, cut the way from the Valle Grande side, and the canyon is entered only through El Nihuil (43 of the 45 km remain open). The roads authority announced that work on a new 500 m alignment to restore two-way traffic starts on 4 January 2027.'
+      checked: '2026-12-25'
+      url: 'https://www.diariomendoza.com.ar/sociedad/haran-nuevo-camino-recuperar-doble-circulacion-canon-atuel-n190017'
+  wikipedia: 'Cañón del Atuel'
+  photos:
+    - 'Cañon de Atuel (Mendoza) 2022-11 (13).jpg'
+  sources:
+    - {
+        title: 'Nuevo camino para recuperar la doble circulación (Diario Mendoza, 18/12/2026)',
+        url: 'https://www.diariomendoza.com.ar/sociedad/haran-nuevo-camino-recuperar-doble-circulacion-canon-atuel-n190017',
+      }
+    - {
+        title: 'Ruta 173 (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/sanrafael/canon-del-atuel-ruta-173-nihuil-valle-grande.html',
+      }
+    - { title: 'Cañón del Atuel (Mendoza.ar)', url: 'https://mendoza.ar/lugar/canon-del-atuel/' }
+
+- id: los-molles
+  name: { es: 'Los Molles', en: 'Los Molles' }
+  role: visit
+  kind: spa
+  worth: 2
+  appeal: { relax: 3, nature: 2 }
+  pos: [-35.1655, -69.9389]
+  tags: [spa, mountain]
+  plans:
+    - id: termas
+      what:
+        es: 'Darte un baño termal y caminar o cabalgar por el valle'
+        en: 'Soak in the hot springs and hike or ride in the valley'
+      hours: 3
+      effort: 1
+    - id: laguna-y-pozo
+      what:
+        es: 'Parar en la laguna de la Niña Encantada y asomarte al Pozo de las Ánimas'
+        en: 'Stop at Laguna de la Niña Encantada and look into the Pozo de las Ánimas'
+      hours: 1.5
+      effort: 1
+  crowd: [3, 3, 2, 2, 1, 1, 4, 4, 3, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Caserío con termas en un valle de álamos sobre la ruta provincial 222, a unos 60 km de Malargüe y antes de Las Leñas. Tiene cabañas, hosterías y casas de té, y a pocos minutos en auto quedan la laguna de la Niña Encantada y el Pozo de las Ánimas.'
+    en: 'A hamlet with hot springs in a poplar valley on provincial route 222, about 60 km from Malargüe and before Las Leñas. It has cabins, inns and tea houses, and the Laguna de la Niña Encantada and the Pozo de las Ánimas are a few minutes away by car.'
+  todo:
+    es:
+      - 'Darte un baño termal'
+      - 'Parar en la laguna de la Niña Encantada y en el Pozo de las Ánimas'
+      - 'Caminar o cabalgar por el valle'
+    en:
+      - 'Soak in the hot springs'
+      - 'Stop at Laguna de la Niña Encantada and the Pozo de las Ánimas'
+      - 'Hike or ride in the valley'
+  tip:
+    es: 'En invierno mirá el estado de la ruta antes de salir: es común que haya operativos de limpieza de nieve. Llevá abrigo en cualquier estación.'
+    en: 'In winter check the road before you set out: snow clearing is common. Bring warm clothes in any season.'
+  photos:
+    - 'Laguna de la Niña Encantada - 27362553565.jpg'
+  sources:
+    - {
+        title: 'Los Molles, valle termal de la ruta 222 (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/laslenas/los-molles-valle-termal-de-la-ruta-222.html',
       }

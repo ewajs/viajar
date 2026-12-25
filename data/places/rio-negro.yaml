@@ -43,8 +43,8 @@
 
 - id: circuito-chico
   name:
-    es: 'Circuito Chico y Llao Llao'
-    en: 'Circuito Chico & Llao Llao'
+    es: 'Circuito Chico'
+    en: 'Circuito Chico'
   role: visit
   pos: [-41.0717, -71.5224]
   tags: [water, forest, mountain, trek]
@@ -59,12 +59,12 @@
   todo:
     es:
       - Subir en aerosilla al cerro Campanario, en el km 17
-      - Ver la capilla San Eduardo y el hotel Llao Llao, en la península
+      - Ver la capilla San Eduardo y el hotel Llao Llao, en la península, y caminar en el [parque Llao Llao](llao-llao)
       - Parar en Bahía López y en el Punto Panorámico
       - Desviarte a Colonia Suiza por el camino consolidado
     en:
       - Take the chairlift up Cerro Campanario, at km 17
-      - See the San Eduardo chapel and the Llao Llao hotel on the peninsula
+      - See the San Eduardo chapel and the Llao Llao hotel on the peninsula, and walk in the [Llao Llao park](llao-llao)
       - Stop at Bahía López and the Punto Panorámico
       - Detour to Colonia Suiza on the compacted side road
   tip:
@@ -91,8 +91,8 @@
 
 - id: tronador
   name:
-    es: 'Cerro Tronador y Pampa Linda'
-    en: 'Mount Tronador & Pampa Linda'
+    es: 'Cerro Tronador'
+    en: 'Cerro Tronador'
   role: visit
   pos: [-41.2306, -71.7732]
   tags: [mountain, forest, trek, water]
@@ -559,3 +559,58 @@
   access: paved
   car: no
   wikipedia: 'Ingeniero Jacobacci'
+
+- id: llao-llao
+  name: { es: 'Parque Municipal Llao Llao', en: 'Llao Llao Municipal Park' }
+  role: visit
+  kind: trail
+  worth: 2
+  appeal: { nature: 3, trek: 2 }
+  pos: [-41.0546, -71.5445]
+  tags: [forest, water, trek]
+  plans:
+    - id: arrayanes
+      what:
+        es: 'Caminar el sendero de los Arrayanes hasta el bosque, por la costa del lago Moreno'
+        en: 'Walk the Arrayanes trail to the myrtle forest, along the shore of Lake Moreno'
+      hours: 2
+      effort: 1
+      km: 6
+      climb: 35
+  good: [kids]
+  crowd: [4, 4, 3, 2, 2, 2, 4, 3, 2, 3, 3, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Parque municipal en la península Llao Llao, con senderos fáciles entre coihues, cipreses y arrayanes. El de los Arrayanes arranca junto al centro de informes, a 1 km de Puerto Pañuelo, sobre el Circuito Chico.'
+    en: 'A municipal park on the Llao Llao peninsula, with easy trails among coihues, cypresses and arrayanes. The Arrayanes trail starts next to the information centre, 1 km past Puerto Pañuelo, on the Circuito Chico.'
+  todo:
+    es:
+      - 'Caminar los 3 km del sendero de los Arrayanes, ida y vuelta en unas 2 horas'
+      - 'Mirar los cerros López y Goye y la isla Conejos desde la costa del Moreno'
+    en:
+      - 'Walk the 3 km of the Arrayanes trail, about 2 hours there and back'
+      - 'Look at Cerros López and Goye and Conejos island from the shore of Lake Moreno'
+  tip:
+    es: 'No se puede entrar con mascotas ni en bici, ni hacer fuego. Los días de viento fuerte el parque cierra.'
+    en: 'Pets, bikes and fires are not allowed. On windy days the park closes.'
+  notes:
+    - es: 'Hay que registrarte y pagar la entrada antes de pasar, en línea o con el QR de la entrada. Los residentes, jubilados y menores de 12 años no pagan. En verano abre de 8 a 22.'
+      en: 'You must register and pay before entering, online or with the QR code at the entrance. Residents, retirees and children under 12 enter free. In summer it opens from 8:00 to 22:00.'
+      checked: '2026-12-25'
+      url: 'https://barilochetrekking.com/en/sendero-mb1/'
+  photos:
+    - 'Argentina Bariloche CircuitoChico.jpg'
+  sources:
+    - {
+        title: 'Arrayanes trail, Llao Llao Municipal Park (Bariloche Trekking)',
+        url: 'https://barilochetrekking.com/en/sendero-mb1/',
+      }
+    - {
+        title: 'Villa Tacul: los senderos más lindos sin excursiones (Diario Río Negro)',
+        url: 'https://www.rionegro.com.ar/?p=731982',
+      }
+    - {
+        title: 'Wikipedia: Península Llao Llao',
+        url: 'https://es.wikipedia.org/wiki/Pen%C3%ADnsula_Llao_Llao',
+      }

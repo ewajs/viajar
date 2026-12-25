@@ -581,8 +581,8 @@
       url: https://es.wikipedia.org/wiki/Sierra_de_la_Ventana
 - id: cerro-ventana
   name:
-    es: Cerro Ventana y parque Tornquist
-    en: Cerro Ventana & Tornquist Park
+    es: 'Cerro Ventana'
+    en: 'Cerro Ventana'
   role: visit
   pos: [-38.0708, -62.0215]
   tags: [mountain, trek, wildlife]

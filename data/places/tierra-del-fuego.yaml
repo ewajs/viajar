@@ -141,6 +141,8 @@
       en: 'You may not start the trail after 3 pm in spring and summer, or after noon in autumn and winter. No pets.'
       checked: '2026-12-24'
       url: https://findelmundo.tur.ar/en/senderos/2262
+  photos:
+    - 'Laguna Esmeralda, Tierra Del Fuego (39986280174).jpg'
   sources:
     - {
         title: 'Sendero Laguna Esmeralda (Instituto Fueguino de Turismo)',
@@ -149,7 +151,9 @@
 
 - id: paso-garibaldi
   province: tierra-del-fuego
-  name: { es: 'Paso Garibaldi y lago Escondido', en: 'Garibaldi Pass & Lago Escondido' }
+  name:
+    es: 'Paso Garibaldi'
+    en: 'Garibaldi Pass'
   role: visit
   pos: [-54.6893, -67.8408]
   tags: [mountain, forest, water]

@@ -33,8 +33,8 @@ const MISSING_METRES = 1000;
 /** A straight line's length to a winding track's, and how fast one drives it, in km/h. */
 const WINDING = 1.4;
 const TRACK_SPEED = 25;
-/** Shapes are simplified to this, in degrees: about 200 m, less than a pixel at zoom 9. */
-const TOLERANCE = 0.002;
+/** Shapes are simplified to this, in degrees: about 120 m, two or three pixels where the map goes to see a stop. */
+const TOLERANCE = 0.0012;
 
 interface TableAnswer {
   code: string;

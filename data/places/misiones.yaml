@@ -155,31 +155,30 @@
 
 - id: santa-ana-y-loreto
   name:
-    es: 'Misiones de Santa Ana y Loreto'
-    en: 'Santa Ana & Loreto missions'
+    es: 'Misión de Santa Ana'
+    en: 'Santa Ana mission'
   role: visit
   pos: [-27.3884, -55.5806]
   tags: [culture, forest]
-  hours: 3
+  hours: 1.5
   appeal: { culture: 4, nature: 2, relax: 2 }
   crowd: [2, 1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
   access: paved
   car: needed
   about:
-    es: 'Dos reducciones jesuíticas sobre la RN 12, entre Posadas y San Ignacio, parte del sitio Patrimonio Mundial. La selva avanzó sobre las dos: quedan plazas, iglesias y viviendas entre raíces y árboles.'
-    en: 'Two Jesuit missions on RN 12, between Posadas and San Ignacio, part of the World Heritage site. The forest advanced over both: plazas, churches and dwellings remain among roots and trees.'
+    es: 'Reducción jesuítica a unos 700 m de la RN 12, entre Posadas y San Ignacio, parte del sitio Patrimonio Mundial. La selva avanzó sobre ella: quedan la plaza, la iglesia y viviendas entre raíces y árboles.'
+    en: 'A Jesuit mission about 700 m off RN 12, between Posadas and San Ignacio, part of the World Heritage site. The forest advanced over it: the plaza, church and dwellings remain among roots and trees.'
   todo:
     es:
       - 'Caminar Santa Ana, a unos 700 m de la RN 12'
-      - 'Seguir hasta Loreto, a 2 km de la ruta'
+      - 'Seguir hasta la [misión de Loreto](mision-loreto), a 2 km de la ruta'
       - 'Comparar con San Ignacio Miní, más restaurado'
     en:
       - 'Walk Santa Ana, about 700 m off RN 12'
-      - 'Go on to Loreto, 2 km off the road'
+      - 'Go on to the [Loreto mission](mision-loreto), 2 km off the road'
       - 'Compare with San Ignacio Miní, which is more restored'
   photos:
     - 'Ruinas Jesuíticas de Santa Ana.JPG'
-    - 'Iglesia -Ruinas de Loreto -Misiones- Argentina.JPG'
   wikipedia: 'Misión jesuítica de Nuestra Señora de Santa Ana'
   sources:
     - {
@@ -397,4 +396,43 @@
     - {
         title: 'Saltos del Moconá (Ministerio de Turismo de Misiones)',
         url: 'https://misiones.tur.ar/mocona/',
+      }
+
+- id: mision-loreto
+  name: { es: 'Misión de Loreto', en: 'Loreto mission' }
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-27.3312, -55.5166]
+  tags: [culture, forest]
+  plans:
+    - id: ruinas
+      what:
+        es: 'Caminar lo que queda de la reducción, entre árboles y raíces'
+        en: 'Walk what is left of the mission, among trees and roots'
+      hours: 1.5
+      effort: 1
+  crowd: [2, 1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Reducción jesuítica fundada en 1686, a unos 2 km de la RN 12 y a unos 50 km de Posadas, parte del sitio Patrimonio Mundial. Fue importante por el lino y la yerba, y tuvo una imprenta donde se hicieron algunos de los primeros libros del país.'
+    en: 'A Jesuit mission founded in 1686, about 2 km off RN 12 and some 50 km from Posadas, part of the World Heritage site. It was important for linen and yerba, and had a press that printed some of the country’s first books.'
+  todo:
+    es:
+      - 'Recorrer lo que quedó de la reducción, tomada por la selva'
+      - 'Combinarla con Santa Ana, que queda cerca'
+    en:
+      - 'Walk what remains of the mission, taken over by the forest'
+      - 'Combine it with Santa Ana, which is nearby'
+  tip:
+    es: 'Después de la expulsión de los jesuitas el lugar fue saqueado y quemado, y queda poco en pie: andá con expectativas modestas. Si querés ruinas más restauradas, San Ignacio Miní.'
+    en: 'After the Jesuits were expelled the site was looted and burned, and little is left standing: keep expectations modest. For more restored ruins, go to San Ignacio Miní.'
+  photos:
+    - 'Iglesia -Ruinas de Loreto -Misiones- Argentina.JPG'
+  sources:
+    - {
+        title: 'Misiones jesuíticas: Santa Ana, Loreto y Santa María (Página/12)',
+        url: 'https://www.pagina12.com.ar/diario/suplementos/turismo/9-587-2005-04-17.html',
       }
