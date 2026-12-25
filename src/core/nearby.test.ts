@@ -1,8 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import { kmBetween, measureLine, nearby, readStations } from './nearby.ts';
+import { kmBetween, measureLine, nearby } from './nearby.ts';
 import { place, QUERY, road } from './planner/testing.ts';
 import { createRoadTable, encodeLine } from './roads.ts';
 import type { LatLng } from './providers.ts';
+import { readStations } from './stations.ts';
 
 // A road due west along 33° S: a degree is 93 km.
 const DEGREE = 93.3;
@@ -29,13 +30,14 @@ const trip = {
   query: QUERY,
   plan: { stops: [{ id: 'inn', nights: 2, trips: [], via: [] }], homeVia: [] },
 };
-const stations: LatLng[] = [
+const spots: LatLng[] = [
   [-33, -60.2],
   [-33.01, -61.5],
   [-33.01, -61.52],
   [-33, -63.9],
   [-33.4, -62],
 ];
+const stations = spots.map((pos) => ({ pos, brand: '', cng: false }));
 const at: LatLng = [-33.01, -61];
 
 describe('measureLine', () => {
@@ -57,7 +59,7 @@ describe('nearby', () => {
     expect(near.drive?.leftKm).toBeCloseTo(3 * DEGREE, 0);
     expect(near.drive?.leftHours).toBeCloseTo(3, 1);
     // Two stations in one town are one stop; the one 44 km off the road isn't there.
-    expect(near.fuel.map((km) => Math.round((km / DEGREE) * 10) / 10)).toEqual([0.5, 2.9]);
+    expect(near.fuel.map(({ km }) => Math.round((km / DEGREE) * 10) / 10)).toEqual([0.5, 2.9]);
     expect(near.towns.map((p) => p.id)).toEqual(['village', 'inn']);
     expect(near.sights.map((p) => p.id)).toEqual(['lake', 'inn']);
   });
@@ -75,6 +77,8 @@ describe('nearby', () => {
     expect(lost.fuel).toHaveLength(3);
   });
   it('unpacks the stations', () => {
-    expect(readStations({ date: '', points: [-330000, -602000] })).toEqual([[-33, -60.2]]);
+    expect(readStations({ date: '', brands: ['', 'YPF'], points: [-330000, -602000, 3] })).toEqual([
+      { pos: [-33, -60.2], brand: 'YPF', cng: true },
+    ]);
   });
 });

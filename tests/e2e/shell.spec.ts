@@ -317,3 +317,21 @@ test('works with no network after a first visit', async ({ page, context, browse
   await newTrip(page);
   await expect(page.getByText('Ningún día pasa de 8 h al volante')).toBeVisible();
 });
+
+test('a car with a shorter range has to fill up more often', async ({ page }) => {
+  await newTrip(page);
+  const fills = page.locator('itinerary-view .badge', { hasText: 'Cargar' });
+  const range = page.getByLabel('Autonomía con el tanque lleno');
+  await page.getByRole('button', { name: 'Ajustes' }).click();
+  await expect(page.getByLabel('Modelo')).toHaveValue('toyota-corolla-hybrid');
+  await expect(range).toHaveValue('750');
+  await range.fill('250');
+  await page.keyboard.press('Escape');
+  const short = await fills.count();
+  expect(short).toBeGreaterThan(0);
+  await page.getByRole('button', { name: 'Ajustes' }).click();
+  await page.getByLabel('Modelo').selectOption('toyota-hilux');
+  await expect(range).toHaveValue('860');
+  await page.keyboard.press('Escape');
+  await expect.poll(() => fills.count()).toBeLessThan(short);
+});

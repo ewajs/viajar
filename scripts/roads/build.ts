@@ -12,9 +12,9 @@
  * It's done twice, over the network with any road and over the one that prefers asphalt, so
  * both kinds of driver find their way. See docs/guides/roads.md.
  */
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { mkdirSync, writeFileSync } from 'node:fs';
 import type { GravelTolerance, LatLng } from '../../src/core/providers.ts';
-import { createRoadTable, encodeLine, thinMarks, type RoadLeg } from '../../src/core/roads.ts';
+import { createRoadTable, encodeLine, type RoadLeg } from '../../src/core/roads.ts';
 import { readPlaces } from '../data/places.ts';
 import { EXTRA_LEGS } from './extra.ts';
 
@@ -88,38 +88,6 @@ function simplify(points: LatLng[]): LatLng[] {
   return [...simplify(points.slice(0, at + 1)).slice(0, -1), ...simplify(points.slice(at))];
 }
 
-const cache = process.env.ROADS_DIR ?? new URL('../../.cache/roads', import.meta.url).pathname;
-const stations = JSON.parse(readFileSync(`${cache}/fuel.json`, 'utf8')) as [number, number][];
-/** A station this close to the route counts, in metres: a town the road goes round is worth the detour. */
-const FUEL_METRES = 5000;
-/** Stations by hundredth of a degree, so each stretch only looks at those around it. */
-const cell = (lat: number, lng: number) => `${Math.floor(lat * 100)} ${Math.floor(lng * 100)}`;
-const stationsIn = Map.groupBy(stations, ([lat, lng]) => cell(lat, lng));
-
-/** Where there's fuel along a route, in km from its start. */
-function fuelAlong(points: [number, number][]): number[] {
-  const marks = new Set<number>();
-  let metres = 0;
-  points.forEach((point, i) => {
-    const before = points[i - 1];
-    // Long straights have few points: look every kilometre.
-    const length = before ? metresBetween(before, point) : 0;
-    const steps = Math.max(1, Math.ceil(length / 1000));
-    for (let k = 1; k <= steps; k++) {
-      const share = before ? k / steps : 1;
-      const lng = before ? before[0] + (point[0] - before[0]) * share : point[0];
-      const lat = before ? before[1] + (point[1] - before[1]) * share : point[1];
-      for (let y = -5; y <= 5; y++)
-        for (let x = -6; x <= 6; x++)
-          for (const [slat, slng] of stationsIn.get(cell(lat + y / 100, lng + x / 100)) ?? [])
-            if (metresBetween([lng, lat], [slng, slat]) < FUEL_METRES)
-              marks.add(Math.round((metres + length * share) / 1000));
-    }
-    metres += length;
-  });
-  return thinMarks([...marks].sort((x, y) => x - y));
-}
-
 const places = readPlaces().filter((p) => !p.tour);
 const coordinates = places.map((p) => coordinate(p.pos));
 
@@ -152,7 +120,6 @@ async function legBetween(url: string, a: number, b: number): Promise<RoadLeg> {
     km: Math.round((route.distance / 1000 + track) * 10) / 10,
     unpavedKm: Math.round((unpaved / 1000 + track) * 10) / 10,
     line: encodeLine(simplify(points)),
-    fuel: fuelAlong(route.geometry.coordinates),
   };
 }
 

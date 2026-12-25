@@ -2,6 +2,7 @@
  * Everything the app remembers and the only way it changes: `reduce(state, action)`, pure.
  * Plans are edited with core/planner and arrive here whole, so undo is just the plan before.
  */
+import { NEW_CAR, NEW_HABITS, readCar, readHabits, type Car, type Habits } from './car.ts';
 import {
   cleanNote,
   NEW_BUDGET,
@@ -22,6 +23,10 @@ export interface Settings {
   readonly mode: Mode;
   /** `null` follows the browser. */
   readonly language: 'es' | 'en' | null;
+  readonly car: Car;
+  readonly habits: Habits;
+  /** Whether the map shows fuel stations up close. */
+  readonly stations: boolean;
 }
 
 export interface State {
@@ -40,7 +45,14 @@ export const INITIAL: State = {
   current: null,
   draft: null,
   wishlist: [],
-  settings: { theme: 'argento', mode: 'auto', language: null },
+  settings: {
+    theme: 'argento',
+    mode: 'auto',
+    language: null,
+    car: NEW_CAR,
+    habits: NEW_HABITS,
+    stations: true,
+  },
 };
 
 export type Action =
@@ -169,6 +181,9 @@ export function readState(raw: unknown): State {
       theme: THEMES.find((x) => x === theme) ?? INITIAL.settings.theme,
       mode: mode === 'light' || mode === 'dark' ? mode : 'auto',
       language: language === 'es' || language === 'en' ? language : null,
+      car: readCar(saved.car),
+      habits: readHabits(saved.habits),
+      stations: saved.stations !== false,
     },
   };
 }

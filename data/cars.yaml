@@ -1,0 +1,666 @@
+# Cars common in Argentina, for how far each goes on a full tank.
+#
+# Tank and consumption are from the same test of the same version, by an Argentine magazine; the
+# page is in `source`, and `tested` is its year. `consumption` is litres per 100 km at each steady
+# speed, and in town. Only figures read on that page: a car without them stays out.
+# `npm run data` checks this and keeps, for the app, the fastest speed (decision 0031).
+
+- id: chevrolet-cruze
+  brand: Chevrolet
+  model: Cruze
+  version: LTZ 1.4 turbo 153 cv AT
+  tested: 2021
+  fuel: gasoline
+  tank: 52
+  consumption: { 100: 6.1, 130: 7.6, town: 9.4 }
+  source: https://autotest.com.ar/pruebas/test-drive-chevrolet-cruze-ltz/
+
+- id: chevrolet-montana
+  brand: Chevrolet
+  model: Montana
+  version: Premier 1.2 turbo 132 cv AT
+  tested: 2023
+  fuel: gasoline
+  tank: 44
+  consumption: { 100: 6, 130: 8.6, town: 11.1 }
+  source: https://autotest.com.ar/pruebas/test-drive-chevrolet-montana-premier/
+
+- id: chevrolet-onix-14
+  brand: Chevrolet
+  model: Onix
+  version: LTZ 1.4 98 cv MT
+  tested: 2013
+  fuel: gasoline
+  tank: 54
+  consumption: { 100: 5.7, 120: 6.9, 130: 7.5, town: 9.7 }
+  source: https://www.16valvulas.com.ar/doble-prueba-del-chevrolet-onix-y-prisma-1-4-ltz/
+
+- id: chevrolet-onix-rs
+  brand: Chevrolet
+  model: Onix
+  version: RS 1.0 turbo 116 cv MT
+  tested: 2021
+  fuel: gasoline
+  tank: 44
+  consumption: { 100: 4.8, 130: 6.3, town: 11.5 }
+  source: https://autotest.com.ar/pruebas/test-drive-chevrolet-onix-rs/
+
+- id: chevrolet-prisma
+  brand: Chevrolet
+  model: Prisma
+  version: LT 1.4 92 cv MT
+  tested: 2012
+  fuel: gasoline
+  tank: 54
+  consumption: { 120: 7.4 }
+  source: https://www.16valvulas.com.ar/probamos-el-chevrolet-prisma-lt/
+
+- id: chevrolet-s10
+  brand: Chevrolet
+  model: S10
+  version: LTZ 2.8 diesel 200 cv AT
+  tested: 2022
+  fuel: diesel
+  tank: 76
+  consumption: { 100: 9, 130: 12.7, town: 14.2 }
+  source: https://autotest.com.ar/pruebas/test-drive-chevrolet-s10-ltz/
+
+- id: chevrolet-spin
+  brand: Chevrolet
+  model: Spin
+  version: 1.8 105 cv AT
+  tested: 2025
+  fuel: gasoline
+  tank: 53
+  consumption: { 100: 6.3, 130: 9.5, town: 14 }
+  source: https://autotest.com.ar/pruebas/chevrolet-spin-test-drive/
+
+- id: chevrolet-tracker
+  brand: Chevrolet
+  model: Tracker
+  version: Premier 1.2 turbo 132 cv AT
+  tested: 2022
+  fuel: gasoline
+  tank: 44
+  consumption: { 100: 5.6, 130: 7.1, town: 12 }
+  source: https://autotest.com.ar/pruebas/test-drive-chevrolet-tracker-premier/
+
+- id: citroen-c3-feel
+  brand: Citroën
+  model: C3
+  version: Feel Pack 1.6 115 cv AT
+  tested: 2023
+  fuel: gasoline
+  tank: 47
+  consumption: { 100: 6.8, 130: 8.2, town: 11.3 }
+  source: https://autotest.com.ar/pruebas/test-drive-citroen-c3-feel-pack-1-6-at/
+
+- id: citroen-c3-first-edition
+  brand: Citroën
+  model: C3
+  version: First Edition 1.2 PureTech 82 cv MT
+  tested: 2023
+  fuel: gasoline
+  tank: 47
+  consumption: { 100: 6.5, 130: 7.5, town: 8.2 }
+  source: https://autotest.com.ar/pruebas/citroen-c3-first-edition-1-2-puretech/
+
+- id: citroen-c4
+  brand: Citroën
+  model: C4
+  version: Plus 1.2 turbo 145 cv DCT
+  tested: 2026
+  fuel: gasoline
+  tank: 50
+  consumption: { 100: 5.5, 130: 6.7, town: 9.5 }
+  source: https://autotest.com.ar/pruebas/test-drive-citroen-c4/
+
+- id: fiat-argo
+  brand: Fiat
+  model: Argo
+  version: Precision 1.8 130 cv MT
+  tested: 2021
+  fuel: gasoline
+  tank: 48
+  consumption: { 100: 7.6, 130: 8.5, town: 10.9 }
+  source: https://autotest.com.ar/pruebas/fiat-argo-precision-pack-premium-1-8-mt/
+
+- id: fiat-cronos
+  brand: Fiat
+  model: Cronos
+  version: Precision 1.3 99 cv CVT
+  tested: 2023
+  fuel: gasoline
+  tank: 48
+  consumption: { 100: 7, 130: 8.1, town: 10.1 }
+  source: https://autotest.com.ar/pruebas/test-drive-fiat-cronos-precision-cvt/
+
+- id: fiat-grand-siena
+  brand: Fiat
+  model: Grand Siena
+  version: Essence 1.6 E.torQ 115 cv MT
+  tested: 2012
+  fuel: gasoline
+  tank: 48
+  consumption: { 100: 5.8, 130: 7.6, town: 9.7 }
+  source: https://www.16valvulas.com.ar/probamos-el-fiat-grand-siena-1-6-etorq-essence/
+
+- id: fiat-pulse
+  brand: Fiat
+  model: Pulse
+  version: Impetus Turbo 200 1.0 turbo 120 cv CVT
+  tested: 2022
+  fuel: gasoline
+  tank: 47
+  consumption: { 100: 6.4, 130: 9.3, town: 12.8 }
+  source: https://autotest.com.ar/pruebas/test-drive-fiat-pulse-impetus-turbo-200/
+
+- id: fiat-strada
+  brand: Fiat
+  model: Strada
+  version: Endurance 1.4 85 cv MT
+  tested: 2021
+  fuel: gasoline
+  tank: 55
+  consumption: { 100: 5.9, 130: 10.1, town: 11.1 }
+  source: https://autotest.com.ar/pruebas/test-drive-fiat-strada-endurance/
+
+- id: fiat-toro-diesel
+  brand: Fiat
+  model: Toro
+  version: 2.2 diesel 200 cv AT 4x4
+  tested: 2026
+  fuel: diesel
+  tank: 60
+  consumption: { 100: 5.1, 130: 7.3, town: 8.8 }
+  source: https://autotest.com.ar/pruebas/test-drive-fiat-toro-2026/
+
+- id: fiat-toro-turbo
+  brand: Fiat
+  model: Toro
+  version: Volcano 1.3 turbo 175 cv AT
+  tested: 2022
+  fuel: gasoline
+  tank: 60
+  consumption: { 100: 5.8, 130: 8.1, town: 9.8 }
+  source: https://autotest.com.ar/pruebas/test-drive-fiat-toro-turbo-nafta/
+
+- id: ford-ecosport-20
+  brand: Ford
+  model: EcoSport
+  version: Titanium 2.0 170 cv AT
+  tested: 2017
+  fuel: gasoline
+  tank: 52
+  consumption: { 100: 7.5, 120: 8.2, 130: 9.1 }
+  source: https://www.16valvulas.com.ar/prueba-nueva-ford-ecosport-2-0-titanium-at/
+
+- id: ford-fiesta
+  brand: Ford
+  model: Fiesta
+  version: SE Plus 1.6 130 cv AT
+  tested: 2021
+  fuel: gasoline
+  tank: 47
+  consumption: { 100: 6.4, 130: 8.1, town: 8.4 }
+  source: https://autotest.com.ar/pruebas/ford-fiesta-se-plus-1-6-at/
+
+- id: ford-focus
+  brand: Ford
+  model: Focus
+  version: Titanium 2.0 170 cv AT 5p
+  tested: 2013
+  fuel: gasoline
+  tank: 55
+  consumption: { 100: 6.9, 130: 8.7, town: 12 }
+  source: https://www.autoweb.com.ar/2013/09/27/prueba-ford-focus-titanium-2-0-at-5p/
+
+- id: ford-ka
+  brand: Ford
+  model: Ka
+  version: SEL 1.5 105 cv MT
+  tested: 2016
+  fuel: gasoline
+  tank: 51
+  consumption: { 100: 5.05, 120: 6.3, 130: 7.2, town: 8.1 }
+  source: https://www.16valvulas.com.ar/prueba-nuevo-ford-ka-sel-1-5/
+
+- id: ford-maverick
+  brand: Ford
+  model: Maverick
+  version: Lariat 2.0 turbo 253 cv AT 4x4
+  tested: 2022
+  fuel: gasoline
+  tank: 64
+  consumption: { 100: 6.5, 130: 9.1, town: 13.9 }
+  source: https://autotest.com.ar/pruebas/test-drive-ford-maverick-lariat-4x4/
+
+- id: ford-maverick-hybrid
+  brand: Ford
+  model: Maverick Hybrid
+  version: 2.5 hybrid 194 cv eCVT
+  tested: 2023
+  fuel: hybrid
+  tank: 57
+  consumption: { 100: 6.1, 130: 7.3, town: 4.4 }
+  source: https://autotest.com.ar/pruebas/probamos-ford-maverick-hibrida/
+
+- id: ford-ranger
+  brand: Ford
+  model: Ranger
+  version: Limited 3.0 V6 diesel 250 cv AT 4x4
+  tested: 2023
+  fuel: diesel
+  tank: 80
+  consumption: { 100: 7.9, 130: 11.5, town: 13.7 }
+  source: https://autotest.com.ar/pruebas/test-drive-ford-ranger-limited/
+
+- id: ford-territory
+  brand: Ford
+  model: Territory
+  version: Titanium 1.5 turbo 143 cv CVT
+  tested: 2022
+  fuel: gasoline
+  tank: 52
+  consumption: { 100: 6.7, 130: 7.1, town: 11.5 }
+  source: https://autotest.com.ar/pruebas/test-drive-ford-territory-titanium/
+
+- id: ford-territory-hybrid
+  brand: Ford
+  model: Territory Hybrid
+  version: 1.5 hybrid 150 cv DHT
+  tested: 2026
+  fuel: hybrid
+  tank: 60
+  consumption: { 100: 6.5, 130: 8, town: 6.8 }
+  source: https://autotest.com.ar/pruebas/ford-territory-hibrida-test-drive/
+
+- id: honda-hr-v
+  brand: Honda
+  model: HR-V
+  version: EX-L 1.5 121 cv CVT
+  tested: 2024
+  fuel: gasoline
+  tank: 50
+  consumption: { 100: 5.2, 130: 7.5, town: 12.3 }
+  source: https://autotest.com.ar/pruebas/honda-hr-v-ex-l-test-drive/
+
+- id: honda-wr-v
+  brand: Honda
+  model: WR-V
+  version: EX-L 1.5 121 cv CVT
+  tested: 2026
+  fuel: gasoline
+  tank: 40
+  consumption: { 100: 5.4, 130: 8.8, town: 10.3 }
+  source: https://autotest.com.ar/pruebas/honda-wr-v-test-drive/
+
+- id: jeep-compass-diesel
+  brand: Jeep
+  model: Compass
+  version: Limited Plus 2.0 diesel 170 cv AT 4x4
+  tested: 2021
+  fuel: diesel
+  tank: 60
+  consumption: { 100: 6.4, 130: 7.9, town: 8.3 }
+  source: https://autotest.com.ar/pruebas/test-drive-jeep-compass-limited-plus/
+
+- id: jeep-compass-gasoline
+  brand: Jeep
+  model: Compass
+  version: Limited Plus 1.3 turbo 175 cv AT
+  tested: 2022
+  fuel: gasoline
+  tank: 60
+  consumption: { 100: 5.8, 130: 7.9, town: 12.5 }
+  source: https://autotest.com.ar/pruebas/test-drive-jeep-compass-2022/
+
+- id: jeep-renegade
+  brand: Jeep
+  model: Renegade
+  version: Trailhawk 1.3 turbo 175 cv AT
+  tested: 2022
+  fuel: gasoline
+  tank: 60
+  consumption: { 100: 5.8, 130: 6.7, town: 12.3 }
+  source: https://autotest.com.ar/pruebas/test-drive-jeep-renegade-trailhawk-2022/
+
+- id: nissan-frontier
+  brand: Nissan
+  model: Frontier
+  version: X-Gear 2.3 biturbo diesel 190 cv AT
+  tested: 2021
+  fuel: diesel
+  tank: 80
+  consumption: { 100: 7, 130: 10.3, town: 11.1 }
+  source: https://autotest.com.ar/pruebas/test-drive-nissan-frontier-x-gear/
+
+- id: nissan-kicks
+  brand: Nissan
+  model: Kicks
+  version: Exclusive 1.0 turbo 120 cv DCT
+  tested: 2026
+  fuel: gasoline
+  tank: 47
+  consumption: { 100: 6.6, 130: 8.2, town: 10.3 }
+  source: https://autotest.com.ar/pruebas/nissan-kicks-exclusive-test-drive/
+
+- id: nissan-versa
+  brand: Nissan
+  model: Versa
+  version: Exclusive 1.6 119 cv CVT
+  tested: 2021
+  fuel: gasoline
+  tank: 41
+  consumption: { 100: 5.4, 130: 6.7, town: 11.8 }
+  source: https://autotest.com.ar/pruebas/test-drive-nissan-versa-exclusive/
+
+- id: peugeot-208-allure
+  brand: Peugeot
+  model: '208'
+  version: Allure 1.6 115 cv MT
+  tested: 2022
+  fuel: gasoline
+  tank: 47
+  consumption: { 100: 5.9, 130: 7.4, town: 8.7 }
+  source: https://autotest.com.ar/pruebas/test-drive-peugeot-208-allure/
+
+- id: peugeot-208-gt
+  brand: Peugeot
+  model: '208'
+  version: GT 1.2 turbo 130 cv AT
+  tested: 2021
+  fuel: gasoline
+  tank: 44
+  consumption: { 100: 6.1, 130: 7.8, town: 11.2 }
+  source: https://autotest.com.ar/pruebas/test-drive-peugeot-208-gt/
+
+- id: renault-alaskan
+  brand: Renault
+  model: Alaskan
+  version: Iconic 2.3 biturbo diesel 190 cv AT 4x4
+  tested: 2021
+  fuel: diesel
+  tank: 80
+  consumption: { 100: 6.9, 130: 9.4, town: 10.6 }
+  source: https://autotest.com.ar/pruebas/test-drive-renault-alaskan-iconic/
+
+- id: renault-duster
+  brand: Renault
+  model: Duster
+  version: Iconic 1.3 turbo 155 cv MT 4x4
+  tested: 2022
+  fuel: gasoline
+  tank: 50
+  consumption: { 100: 6.3, 130: 9.2, town: 12.3 }
+  source: https://autotest.com.ar/pruebas/test-drive-renault-duster-iconic/
+
+- id: renault-kangoo-stepway
+  brand: Renault
+  model: Kangoo
+  version: Stepway 1.6 SCe 114 cv MT
+  tested: 2018
+  fuel: gasoline
+  tank: 50
+  consumption: { 100: 8, 120: 10.4, 130: 11.5, town: 9.5 }
+  source: https://www.16valvulas.com.ar/test-drive-nuevo-renault-kangoo-stepway-1-6-sce/
+
+- id: renault-kardian
+  brand: Renault
+  model: Kardian
+  version: Intens 1.6 115 cv MT
+  tested: 2025
+  fuel: gasoline
+  tank: 50
+  consumption: { 100: 6.4, 130: 8.5, town: 10.5 }
+  source: https://autotest.com.ar/pruebas/test-drive-renault-kardian-1-6/
+
+- id: renault-kwid
+  brand: Renault
+  model: Kwid
+  version: 1.0 66 cv MT
+  tested: 2025
+  fuel: gasoline
+  tank: 38
+  consumption: { 100: 5.8, 130: 7.9, town: 8 }
+  source: https://autotest.com.ar/pruebas/renault-kwid-test-drive/
+
+- id: renault-logan
+  brand: Renault
+  model: Logan
+  version: Intens 1.6 115 cv CVT
+  tested: 2020
+  fuel: gasoline
+  tank: 50
+  consumption: { 100: 6.1, 120: 7.5, 130: 8.1, town: 11.5 }
+  source: https://www.16valvulas.com.ar/prueba-nuevo-renault-logan-intens-con-caja-cvt/
+
+- id: renault-oroch
+  brand: Renault
+  model: Oroch
+  version: Iconic 1.3 turbo 163 cv CVT 4x2
+  tested: 2022
+  fuel: gasoline
+  tank: 45
+  consumption: { 100: 9.1, 130: 10.8, town: 12 }
+  source: https://autotest.com.ar/pruebas/test-drive-renault-oroch-iconic-1-3t-4x2/
+
+- id: renault-sandero
+  brand: Renault
+  model: Sandero
+  version: Privilege Pack 1.6 16V 105 cv MT
+  tested: 2015
+  fuel: gasoline
+  tank: 50
+  consumption: { 100: 6.6, 120: 7.9, 130: 8.9, town: 10 }
+  source: https://www.16valvulas.com.ar/renault-sandero-privilege-pack-prueba-a-fondo/
+
+- id: renault-sandero-rs
+  brand: Renault
+  model: Sandero
+  version: RS 2.0 145 cv MT
+  tested: 2021
+  fuel: gasoline
+  tank: 50
+  consumption: { 100: 6.7, 130: 8.5, town: 11.2 }
+  source: https://autotest.com.ar/pruebas/test-drive-renault-sandero-rs/
+
+- id: renault-stepway
+  brand: Renault
+  model: Stepway
+  version: Intens 1.6 115 cv CVT
+  tested: 2024
+  fuel: gasoline
+  tank: 50
+  consumption: { 100: 6.5, 130: 8.6, town: 12.5 }
+  source: https://autotest.com.ar/pruebas/renault-stepway-intens-cvt-test-drive/
+
+- id: toyota-corolla-18
+  brand: Toyota
+  model: Corolla
+  version: SE-G 1.8 140 cv CVT
+  tested: 2017
+  fuel: gasoline
+  tank: 57
+  consumption: { 100: 5.4, 120: 6.2, 130: 7.9, town: 11 }
+  source: https://www.16valvulas.com.ar/prueba-nuevo-toyota-corolla-se-g-cvt/
+
+- id: toyota-corolla-cross
+  brand: Toyota
+  model: Corolla Cross
+  version: XEI 2.0 170 cv CVT
+  tested: 2022
+  fuel: gasoline
+  tank: 47
+  consumption: { 100: 5.1, 130: 8.5, town: 13.1 }
+  source: https://autotest.com.ar/pruebas/test-drive-toyota-corolla-cross-xei-2-0/
+
+- id: toyota-corolla-hybrid
+  brand: Toyota
+  model: Corolla Hybrid
+  version: SEG 1.8 hybrid 122 cv eCVT
+  tested: 2026
+  fuel: hybrid
+  tank: 43
+  consumption: { 100: 4.3, 130: 5.7, town: 5.9 }
+  source: https://autotest.com.ar/noticias/1-000-km-con-un-tanque-cuanto-gasta-el-toyota-corolla-hibrido/
+
+- id: toyota-etios
+  brand: Toyota
+  model: Etios
+  version: XLS 1.5 103 cv AT
+  tested: 2016
+  fuel: gasoline
+  tank: 45
+  consumption: { 100: 5.6, 120: 6.9, 130: 8.3, town: 9.1 }
+  source: https://www.16valvulas.com.ar/prueba-nuevo-toyota-etios-2016-xls-automatico/
+
+- id: toyota-hilux
+  brand: Toyota
+  model: Hilux
+  version: SRX 2.8 diesel 204 cv AT
+  tested: 2025
+  fuel: diesel
+  tank: 80
+  consumption: { 100: 7, 130: 9.2, town: 12.7 }
+  source: https://autotest.com.ar/pruebas/toyota-hilux-test-drive/
+
+- id: toyota-sw4
+  brand: Toyota
+  model: SW4
+  version: SRX 2.8 diesel 204 cv MT 4x4
+  tested: 2021
+  fuel: diesel
+  tank: 80
+  consumption: { 100: 7.4, 130: 9, town: 12.5 }
+  source: https://autotest.com.ar/pruebas/test-drive-toyota-sw4-srx/
+
+- id: toyota-yaris-cross
+  brand: Toyota
+  model: Yaris Cross
+  version: 1.5 106 cv CVT
+  tested: 2026
+  fuel: gasoline
+  tank: 42
+  consumption: { 100: 6.2, 130: 8.6, town: 9 }
+  source: https://autotest.com.ar/pruebas/toyota-yaris-cross-test-drive/
+
+- id: volkswagen-amarok-trendline
+  brand: Volkswagen
+  model: Amarok
+  version: Trendline 2.0 diesel 140 cv MT
+  tested: 2023
+  fuel: diesel
+  tank: 80
+  consumption: { 100: 8.2, 130: 9.9, town: 11.4 }
+  source: https://autotest.com.ar/pruebas/probamos-volkswagen-amarok-trendline/
+
+- id: volkswagen-amarok-v6
+  brand: Volkswagen
+  model: Amarok
+  version: V6 3.0 diesel 258 cv AT
+  tested: 2024
+  fuel: diesel
+  tank: 80
+  consumption: { 100: 8.4, 130: 11.2, town: 13 }
+  source: https://autotest.com.ar/pruebas/volkswagen-amarok-v6-test-drive/
+
+- id: volkswagen-gol-msi-at
+  brand: Volkswagen
+  model: Gol
+  version: Comfortline 1.6 MSI 110 cv Tiptronic AT
+  tested: 2019
+  fuel: gasoline
+  tank: 55
+  consumption: { 100: 5.2, 120: 6.1, 130: 7.6, town: 10.2 }
+  source: https://www.16valvulas.com.ar/test-drive-volkswagen-gol-comfortline-msi-automatico/
+
+- id: volkswagen-gol-trend
+  brand: Volkswagen
+  model: Gol Trend
+  version: Pack III 1.6 101 cv MT 5p
+  tested: 2013
+  fuel: gasoline
+  tank: 55
+  consumption: { 100: 7.1, 120: 7.8, 130: 8.1, town: 9.7 }
+  source: https://www.16valvulas.com.ar/probamos-nuevo-volkswagen-gol-trend-5-puertas-pack-iii/
+
+- id: volkswagen-nivus
+  brand: Volkswagen
+  model: Nivus
+  version: 170 TSI 1.0 turbo 95 cv MT
+  tested: 2022
+  fuel: gasoline
+  tank: 52
+  consumption: { 100: 4.6, 130: 7.1, town: 10.6 }
+  source: https://autotest.com.ar/pruebas/test-drive-volkswagen-nivus-170-tsi/
+
+- id: volkswagen-polo
+  brand: Volkswagen
+  model: Polo
+  version: Highline 1.6 110 cv AT
+  tested: 2022
+  fuel: gasoline
+  tank: 50
+  consumption: { 100: 6, 130: 7.7, town: 10.3 }
+  source: https://autotest.com.ar/pruebas/test-drive-volkswagen-polo-highline-2022/
+
+- id: volkswagen-saveiro
+  brand: Volkswagen
+  model: Saveiro
+  version: 1.6 110 cv MT
+  tested: 2024
+  fuel: gasoline
+  tank: 55
+  consumption: { 100: 6.1, 130: 7.8, town: 10.7 }
+  source: https://autotest.com.ar/pruebas/volkswagen-saveiro-test-drive/
+
+- id: volkswagen-suran
+  brand: Volkswagen
+  model: Suran
+  version: Highline 1.6 16V 110 cv MT
+  tested: 2015
+  fuel: gasoline
+  tank: 50
+  consumption: { 100: 5.8, 130: 7.3, town: 9.8 }
+  source: https://www.autoweb.com.ar/?p=10626
+
+- id: volkswagen-taos
+  brand: Volkswagen
+  model: Taos
+  version: Comfortline 1.4 TSI 150 cv AT
+  tested: 2022
+  fuel: gasoline
+  tank: 50
+  consumption: { 100: 5.7, 130: 8.3, town: 11.6 }
+  source: https://autotest.com.ar/pruebas/test-drive-volkswagen-taos-comfortline/
+
+- id: volkswagen-tera
+  brand: Volkswagen
+  model: Tera
+  version: 1.0 101 cv AT
+  tested: 2025
+  fuel: gasoline
+  tank: 52
+  consumption: { 100: 4.9, 130: 8.2, town: 10 }
+  source: https://autotest.com.ar/pruebas/volkswagen-tera-test-drive/
+
+- id: volkswagen-vento-gli
+  brand: Volkswagen
+  model: Vento
+  version: GLI 2.0 TSI 230 cv DSG
+  tested: 2023
+  fuel: gasoline
+  tank: 50
+  consumption: { 100: 5.6, 130: 6.9, town: 11.4 }
+  source: https://autotest.com.ar/pruebas/volkswagen-vento-gli-ficha-tecnica-fotos/
+
+- id: volkswagen-virtus
+  brand: Volkswagen
+  model: Virtus
+  version: GTS 1.4 TSI 150 cv AT
+  tested: 2021
+  fuel: gasoline
+  tank: 50
+  consumption: { 100: 5.4, 130: 6.8, town: 10.5 }
+  source: https://autotest.com.ar/pruebas/test-drive-volkswagen-virtus-gts/

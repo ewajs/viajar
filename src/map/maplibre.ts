@@ -22,7 +22,9 @@ import type {
 } from '../core/providers.ts';
 import { ARGENTINA, viewLimits, type Box } from '../core/terrain.ts';
 import { Detail } from './detail.ts';
+import type { Station } from '../core/stations.ts';
 import { Lines } from './lines.ts';
+import { Stations } from './stations.ts';
 import './map.css';
 import { Overlay, type PlaceName } from './markers.ts';
 import { DARK, LIGHT } from './palette.ts';
@@ -219,6 +221,7 @@ async function create(container: HTMLElementLike, events: MapEvents): Promise<Ma
   });
   const overlay = new Overlay(map, (id) => events.onSelect(id));
   const lines = new Lines(map);
+  const stations = new Stations(map);
   overlay.setNames(
     (base?.features ?? []).flatMap((feature) => {
       const { t, n, k } = feature.properties as { t: string; n: string; k: PlaceName['kind'] };
@@ -229,7 +232,10 @@ async function create(container: HTMLElementLike, events: MapEvents): Promise<Ma
   );
 
   map.on('click', (e) => {
-    if (!overlay.owns(e.originalEvent.target)) events.onSelect(null);
+    if (overlay.owns(e.originalEvent.target)) return;
+    const station = stations.at(e.point);
+    if (station) events.onStation(station);
+    else events.onSelect(null);
   });
   map.on('resize', () => map.setMaxBounds(bounds(viewLimits(aspect()))));
   // On a phone the credits show for a moment, or until the map is moved by hand, then fold into "©".
@@ -288,6 +294,7 @@ async function create(container: HTMLElementLike, events: MapEvents): Promise<Ma
         maxDuration: 1600,
       });
     },
+    setStations: (next: readonly Station[]) => stations.set(next),
     setPosition(pos: LatLng | null, accuracy = 0) {
       here?.remove();
       here = null;
