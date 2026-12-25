@@ -33,8 +33,11 @@ const MISSING_METRES = 1000;
 /** A straight line's length to a winding track's, and how fast one drives it, in km/h. */
 const WINDING = 1.4;
 const TRACK_SPEED = 25;
-/** Shapes are simplified to this, in degrees: about 120 m, two or three pixels where the map goes to see a stop. */
-const TOLERANCE = 0.0012;
+/**
+ * How much a shape is simplified, in degrees: about 120 m for a short leg, two or three pixels where the map
+ * goes to see a stop. Up to 300 m for a long one, still under a pixel when all of it fits on a phone.
+ */
+const tolerance = (km: number) => Math.min(0.003, Math.max(0.0012, km * 0.00002));
 
 interface TableAnswer {
   code: string;
@@ -72,7 +75,7 @@ function metresBetween(a: [number, number], b: [number, number]): number {
 }
 
 /** Ramer-Douglas-Peucker: drops the points a straight line nearly passes through. */
-function simplify(points: LatLng[]): LatLng[] {
+function simplify(points: LatLng[], within: number): LatLng[] {
   if (points.length < 3) return points;
   const [a, b] = [points[0]!, points.at(-1)!];
   const [dy, dx] = [b[0] - a[0], b[1] - a[1]];
@@ -85,8 +88,11 @@ function simplify(points: LatLng[]): LatLng[] {
       : Math.hypot(p[0] - a[0], p[1] - a[1]);
     if (d > far) [far, at] = [d, i];
   });
-  if (far <= TOLERANCE) return [a, b];
-  return [...simplify(points.slice(0, at + 1)).slice(0, -1), ...simplify(points.slice(at))];
+  if (far <= within) return [a, b];
+  return [
+    ...simplify(points.slice(0, at + 1), within).slice(0, -1),
+    ...simplify(points.slice(at), within),
+  ];
 }
 
 const places = readPlaces().filter(hasRoad);
@@ -120,7 +126,7 @@ async function legBetween(url: string, a: number, b: number): Promise<RoadLeg> {
     hours: Math.round((route.duration / 3600 + track / TRACK_SPEED) * 100) / 100,
     km: Math.round((route.distance / 1000 + track) * 10) / 10,
     unpavedKm: Math.round((unpaved / 1000 + track) * 10) / 10,
-    line: encodeLine(simplify(points)),
+    line: encodeLine(simplify(points, tolerance(route.distance / 1000))),
   };
 }
 

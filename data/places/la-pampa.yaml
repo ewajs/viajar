@@ -15,13 +15,19 @@
     en: 'The capital of La Pampa, where national Routes 5 and 35 cross. It works as a night halfway along a long drive and as a base for Parque Luro, 35 km away.'
   todo:
     es:
-      - 'Pasear por el parque de la laguna Don Tomás'
+      - 'Pasear por el [parque de la laguna Don Tomás](parque-don-tomas)'
+      - 'Ir a [Parque Luro](parque-luro), a 35 km'
       - 'Empezar por el Centro Cívico, de Clorindo Testa'
-      - 'Visitar el Museo Provincial de Historia Natural'
+      - 'Visitar el [Museo Provincial de Historia Natural](museo-provincial-de-historia-natural)'
+      - 'Ver el [Museo Provincial de Artes](museo-provincial-de-artes-santa-rosa) y el Teatro Español'
+      - 'Cruzar a Toay a la [casa de Olga Orozco](casa-museo-olga-orozco)'
     en:
-      - 'Stroll through the park around Don Tomás lagoon'
+      - 'Stroll through the [park around Don Tomás lagoon](parque-don-tomas)'
+      - 'Go to [Parque Luro](parque-luro), 35 km away'
       - "Start at Clorindo Testa's Centro Cívico"
-      - 'Visit the provincial natural history museum'
+      - 'Visit the [provincial natural history museum](museo-provincial-de-historia-natural)'
+      - 'See the [Provincial Arts Museum](museo-provincial-de-artes-santa-rosa) and the Teatro Español'
+      - 'Head to Toay for the [Olga Orozco house](casa-museo-olga-orozco)'
   photos:
     - Santa Rosa y Laguna Santo Tomás.jpg
     - Santa Rosa, La Pampa Province, Argentina - panoramio (5).jpg
@@ -40,7 +46,16 @@
   role: visit
   pos: [-36.9016, -64.2842]
   tags: [forest, wildlife, culture]
-  hours: 4
+  kind: park
+  worth: 3
+  plans:
+    - id: recorrido
+      what:
+        es: 'Visitar el castillo, el tambo y la sala de carruajes y caminar entre caldenes'
+        en: 'Visit the castle, the dairy and the carriage hall and walk among the caldén trees'
+      hours: 4
+      effort: 1
+  good: [kids, picnic]
   appeal: { nature: 4, wildlife: 4, culture: 3, relax: 3 }
   crowd: [2, 2, 3, 3, 2, 1, 2, 1, 2, 2, 2, 2]
   access: paved
@@ -74,7 +89,16 @@
   role: visit
   pos: [-37.2059, -63.58]
   tags: [desert, wildlife]
-  hours: 2
+  kind: desert
+  worth: 2
+  plans:
+    - id: salina
+      what:
+        es: 'Caminar por los sectores abiertos de la salina y buscar flamencos en las lagunas rosadas'
+        en: 'Walk the open parts of the salt flat and look for flamingos on the pink lagoons'
+      hours: 2
+      effort: 1
+      best: afternoon
   appeal: { nature: 3, wildlife: 3 }
   crowd: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
   access: gravel
@@ -116,13 +140,13 @@
     en: A town in the south-east of La Pampa, 171 km from Santa Rosa, with a protected lagoon reached by 12 km of paved road and thermal baths of very salty water that rises at 32 °C from 240 m down. It is the base for visiting the Nueva Esperanza Mennonite colony.
   todo:
     es:
-      - Meterse en las termas, que abren en verano
-      - Ir a la laguna de Guatraché
-      - Visitar la colonia menonita
+      - 'Meterse en las termas'
+      - 'Ir a la [laguna de Guatraché](laguna-de-guatrache)'
+      - 'Visitar la [colonia menonita](colonia-menonita-nueva-esperanza)'
     en:
-      - Soak in the thermal baths, open in summer
-      - Go out to Guatraché lagoon
-      - Visit the Mennonite colony
+      - 'Soak in the thermal baths'
+      - 'Go out to [Guatraché lagoon](laguna-de-guatrache)'
+      - 'Visit the [Mennonite colony](colonia-menonita-nueva-esperanza)'
   photos:
     - Estación Guatraché.JPG
   wikipedia: Guatraché
@@ -137,7 +161,16 @@
   role: visit
   pos: [-37.5816, -63.8926]
   tags: [culture]
-  hours: 3
+  kind: heritage
+  worth: 2
+  plans:
+    - id: visita
+      what:
+        es: 'Entrar a una quesería y una carpintería y comprar quesos o dulces en el almacén'
+        en: 'Step into a dairy and a carpentry shop and buy cheese or sweets at the store'
+      hours: 3
+      effort: 1
+  good: [kids]
   appeal: { culture: 4 }
   crowd: [2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
   access: gravel
@@ -153,8 +186,8 @@
       - 'Step into a dairy and a carpentry shop'
       - 'Buy cheese or sweets at the general store'
   tip:
-    es: 'Desde Guatraché son unos 40 km por la ruta provincial 24 y la 3: pasados los primeros 7 km de asfalto, hay más de 30 km de tierra según OpenStreetMap. Es el lugar donde vive una comunidad, no un parque temático: pedí permiso antes de sacar fotos.'
-    en: 'From Guatraché it is about 40 km along Provincial Routes 24 and 3: after the first 7 km of tarmac there are more than 30 km of unpaved road according to OpenStreetMap. This is where a community lives, not a theme park: ask before taking photos.'
+    es: 'Desde Guatraché son unos 40 km por la ruta provincial 24 y la 3: pasados los primeros 7 km de asfalto, hay más de 30 km de tierra. Es el lugar donde vive una comunidad, no un parque temático: pedí permiso antes de sacar fotos.'
+    en: 'From Guatraché it is about 40 km along Provincial Routes 24 and 3: after the first 7 km of tarmac there are more than 30 km of unpaved road. This is where a community lives, not a theme park: ask before taking photos.'
   sources:
     - title: 'Colonia menonita en La Pampa (Argentina.travel)'
       url: https://www.argentina.travel/actividades/colonia-menonita-en-la-pampa
@@ -177,11 +210,13 @@
     en: 'A town in southern La Pampa, 106 km from Santa Rosa along national Routes 35 and 152, with the Utracán lagoon municipal reserve about 10 km to the north. It lies on the way to Lihué Calel, about 120 km south-west.'
   todo:
     es:
-      - 'Ir a la laguna de Utracán, rodeada de caldenal, y recorrer sus senderos'
+      - 'Ir a la [laguna de Utracán](laguna-de-utracan), rodeada de caldenal, y recorrer sus senderos'
       - 'Ver la estación de tren y la plaza General Belgrano'
+      - 'Seguir a [Lihué Calel](lihue-calel), unos 120 km al sudoeste'
     en:
-      - 'Go to Utracán lagoon, ringed by caldén woodland, and walk its trails'
+      - 'Go to [Utracán lagoon](laguna-de-utracan), ringed by caldén woodland, and walk its trails'
       - 'See the railway station and Plaza General Belgrano'
+      - 'Continue to [Lihué Calel](lihue-calel), about 120 km south-west'
   photos:
     - Paseo Yrigoyen General Acha.jpg
     - Hotel paris - panoramio.jpg
@@ -198,7 +233,23 @@
   role: visit
   pos: [-38.0042, -65.5948]
   tags: [mountain, trek, wildlife, desert, culture]
-  hours: 5
+  kind: park
+  worth: 3
+  plans:
+    - id: cerro
+      what:
+        es: 'Subir desde el camping al cerro de la Sociedad Científica Argentina, unos 45 minutos'
+        en: 'Climb from the campsite to Cerro de la Sociedad Científica Argentina, about 45 minutes'
+      hours: 2
+      effort: 1
+      best: morning
+    - id: pinturas
+      what:
+        es: 'Ir por 21 km de ripio, ida y vuelta, al Valle de las Pinturas y caminar 600 m hasta el alero'
+        en: 'Drive 21 km of gravel, round trip, to the Valle de las Pinturas and walk 600 m to the rock shelter'
+      hours: 3
+      effort: 1
+      best: morning
   appeal: { nature: 4, trek: 1, wildlife: 3, sky: 3, relax: 3 }
   crowd: [1, 1, 2, 2, 1, 1, 2, 1, 2, 2, 1, 1]
   access: gravel
@@ -243,7 +294,15 @@
   role: visit
   pos: [-37.3288, -65.6513]
   tags: [culture, town]
-  hours: 1
+  kind: heritage
+  worth: 1
+  plans:
+    - id: parada
+      what:
+        es: 'Parar en la pulpería histórica y tomar algo'
+        en: 'Stop at the historic general store and have a drink'
+      hours: 1
+      effort: 1
   appeal: { culture: 3 }
   crowd: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
   access: paved
@@ -282,11 +341,11 @@
   todo:
     es:
       - 'Ver la plaza Héroes de Cochicó y su monumento'
-      - 'Caminar el parque Los Pisaderos, entre caldenes'
+      - 'Caminar el [parque Los Pisaderos](parque-los-pisaderos), entre caldenes'
       - 'Buscar los monumentos ranqueles del parque indígena'
     en:
       - 'See Plaza Héroes de Cochicó and its monument'
-      - 'Walk Los Pisaderos park, among caldén trees'
+      - 'Walk [Los Pisaderos park](parque-los-pisaderos), among caldén trees'
       - 'Look for the Ranquel monuments in the indigenous park'
   notes:
     - es: 'A principios de febrero se hace la Fiesta Nacional de la Ganadería del Oeste Pampeano, con ocho noches de festival en la plaza. Las fechas cambian cada año: confirmalas con la municipalidad.'
@@ -322,4 +381,363 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
+  todo:
+    es:
+      - 'Pasar el día en las playas del [embalse](embalse-de-casa-de-piedra)'
+      - 'Pescar pejerrey o trucha, de diciembre a agosto'
+    en:
+      - 'Spend the day on the [reservoir](embalse-de-casa-de-piedra) beaches'
+      - 'Fish for pejerrey or trout, from December to August'
   wikipedia: Casa de Piedra (La Pampa)
+
+- id: parque-don-tomas
+  name: { es: 'Parque Don Tomás', en: 'Don Tomás Park' }
+  role: visit
+  kind: park
+  worth: 2
+  appeal: { relax: 3, water: 2, nature: 1 }
+  pos: [-36.6195, -64.3292]
+  tags: [water]
+  plans:
+    - id: tarde
+      what:
+        es: 'Pasar la tarde junto a la laguna: caminar, andar en bici, alquilar canoa o pedalín y mirar la Isla de los Pájaros'
+        en: 'Spend the afternoon by the lagoon: walk, cycle, rent a canoe or pedal boat and look at Bird Island'
+      hours: 3
+      effort: 1
+      best: afternoon
+  good: [kids, picnic]
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  about:
+    es: 'Parque de 500 hectáreas alrededor de la laguna Don Tomás, a unas veinte cuadras del centro de Santa Rosa. Tiene parrillas, ciclovía, juegos y la estancia La Malvina, hoy centro cultural.'
+    en: 'A 500-hectare park around Don Tomás lagoon, about twenty blocks from the centre of Santa Rosa. It has barbecue areas, a cycle track, playgrounds and La Malvina estancia, now a cultural centre.'
+  todo:
+    es:
+      - 'Alquilar una canoa o un pedalín'
+      - 'Hacer un asado en las parrillas'
+    en:
+      - 'Rent a canoe or pedal boat'
+      - 'Have a barbecue at the grills'
+  tip:
+    es: 'Los fines de semana hay paseos en lancha de media hora por la laguna. La pesca de pejerrey y carpa rinde sobre todo de marzo a julio o agosto.'
+    en: 'At weekends there are half-hour boat rides on the lagoon. Pejerrey and carp fishing is best from March to July or August.'
+  sources:
+    - {
+        title: 'Parque Don Tomás y estancia La Malvina (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/santarosa/parque-don-tomas.html',
+      }
+
+- id: museo-provincial-de-artes-santa-rosa
+  name: { es: 'Museo Provincial de Artes', en: 'Provincial Arts Museum' }
+  role: visit
+  kind: museum
+  worth: 1
+  appeal: { culture: 2 }
+  pos: [-36.6201, -64.2953]
+  tags: [city, culture]
+  plans:
+    - id: visita
+      what:
+        es: 'Ver las pinturas, esculturas, cerámicas y fotos de artistas pampeanos y nacionales'
+        en: 'See the paintings, sculptures, ceramics and photographs by La Pampa and national artists'
+      hours: 1
+      effort: 1
+  good: [rain]
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  about:
+    es: 'Museo de arte en el centro de Santa Rosa, en 9 de Julio y Villegas, con obra de artistas provinciales y nacionales. Es un buen plan para una tarde de lluvia o de calor.'
+    en: 'An art museum in central Santa Rosa, at 9 de Julio and Villegas, with work by provincial and national artists. A good plan for a rainy or hot afternoon.'
+  todo:
+    es:
+      - 'Recorrer la colección permanente'
+    en:
+      - 'Walk the permanent collection'
+  tip:
+    es: 'Confirmá los horarios antes de ir.'
+    en: 'Check the opening hours before you go.'
+  sources:
+    - {
+        title: 'City tour de Santa Rosa (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/santarosa/city-tour-santa-rosa.html',
+      }
+
+- id: museo-provincial-de-historia-natural
+  name: { es: 'Museo Provincial de Historia Natural', en: 'Provincial Natural History Museum' }
+  role: visit
+  kind: museum
+  worth: 1
+  appeal: { culture: 2 }
+  pos: [-36.6186, -64.2927]
+  tags: [city, culture]
+  plans:
+    - id: visita
+      what:
+        es: 'Ver la fauna y la botánica regional y las salas de arqueología, con restos de Casa de Piedra y arte rupestre'
+        en: 'See the regional fauna and botany and the archaeology rooms, with finds from Casa de Piedra and rock art'
+      hours: 1.5
+      effort: 1
+  good: [rain, kids]
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  about:
+    es: 'Museo de ciencias naturales de Santa Rosa, con una sección de fauna y botánica de la región y otra de arqueología. Guarda hallazgos de Casa de Piedra y pinturas de las sierras de Lihué Calel.'
+    en: 'A natural science museum in Santa Rosa, with a section on regional fauna and botany and another on archaeology. It holds finds from Casa de Piedra and paintings from the Lihué Calel hills.'
+  todo:
+    es:
+      - 'Ver la sección de arqueología'
+      - 'Mirar la fauna de la región'
+    en:
+      - 'See the archaeology section'
+      - "Look at the region's fauna"
+  tip:
+    es: 'Confirmá los horarios antes de ir.'
+    en: 'Check the opening hours before you go.'
+  sources:
+    - {
+        title: 'City tour de Santa Rosa (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/santarosa/city-tour-santa-rosa.html',
+      }
+
+- id: casa-museo-olga-orozco
+  name: { es: 'Casa Museo Olga Orozco', en: 'Olga Orozco house museum' }
+  role: visit
+  kind: museum
+  worth: 1
+  appeal: { culture: 2 }
+  pos: [-36.676, -64.3742]
+  tags: [culture]
+  plans:
+    - id: visita
+      what:
+        es: 'Recorrer la casa donde creció la poeta, con su galería, sus libros y su archivo'
+        en: 'Walk the house where the poet grew up, with its gallery, her books and her archive'
+      hours: 1
+      effort: 1
+  good: [rain]
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Casa de la poeta Olga Orozco en Toay, a unos 10 km de Santa Rosa, con unos 4.500 libros, revistas y su archivo personal. Es una visita corta y tranquila.'
+    en: 'The house of the poet Olga Orozco in Toay, some 10 km from Santa Rosa, with about 4,500 books, magazines and her personal archive. A short, quiet visit.'
+  todo:
+    es:
+      - 'Ver la galería y la placa con sus versos'
+      - 'Mirar los libros y el archivo'
+    en:
+      - 'See the gallery and the plaque with her verses'
+      - 'Look at the books and archive'
+  tip:
+    es: 'Confirmá los horarios antes de ir.'
+    en: 'Check the opening hours before you go.'
+  sources:
+    - {
+        title: 'Casa Museo Olga Orozco (InterPatagonia)',
+        url: 'https://www.interpatagonia.com/santarosa/casa-museo-olga-orozco-en-toay.html',
+      }
+
+- id: laguna-de-utracan
+  name: { es: 'Laguna de Utracán', en: 'Utracán lagoon' }
+  role: visit
+  kind: lake
+  worth: 1
+  appeal: { nature: 2, wildlife: 2, relax: 2 }
+  pos: [-37.2814, -64.5892]
+  tags: [water, forest, wildlife]
+  plans:
+    - id: laguna
+      what:
+        es: 'Caminar los senderos entre caldenes, mirar aves y remar en kayak o pescar pejerrey'
+        en: 'Walk the trails among caldén trees, look for birds and paddle a kayak or fish for pejerrey'
+      hours: 3
+      effort: 1
+  good: [kids, swim, picnic]
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: gravel
+  car: needed
+  openDays: [0, 2, 3, 4, 5, 6]
+  about:
+    es: 'Reserva municipal de lagunas, caldenal y médanos a unos 10 km al norte de General Acha, con más de 150 especies de aves. Hay camping, proveeduría, piletas y senderos.'
+    en: 'A municipal reserve of lagoons, caldén woodland and dunes about 10 km north of General Acha, with over 150 bird species. There is a campsite, shop, pools and trails.'
+  todo:
+    es:
+      - 'Pescar pejerrey, mejor en otoño e invierno'
+      - 'Mirar aves'
+    en:
+      - 'Fish for pejerrey, best in autumn and winter'
+      - 'Watch birds'
+  tip:
+    es: 'No se puede entrar con mascotas y hay que llevarse la basura.'
+    en: 'Pets are not allowed and you must take your rubbish with you.'
+  notes:
+    - es: 'En mayo de 2026 se informaba apertura de martes a domingo, de 8 a 20. Confirmá horarios y valor de la entrada.'
+      en: 'In May 2026 opening was reported as Tuesday to Sunday, 8 am to 8 pm. Check hours and the entry fee.'
+      checked: '2026-12-25'
+      url: 'https://www.canal26.com/turismo/2026/05/31/un-oasis-de-silencio-y-relajacion-la-laguna-poco-conocida-perfecta-para-pescar-pejerrey-en-los-meses-mas-frios-del-ano/'
+  sources:
+    - {
+        title: 'Laguna de Utracán (Canal 26, 2026)',
+        url: 'https://www.canal26.com/turismo/2026/05/31/un-oasis-de-silencio-y-relajacion-la-laguna-poco-conocida-perfecta-para-pescar-pejerrey-en-los-meses-mas-frios-del-ano/',
+      }
+    - {
+        title: 'General Acha (Argentina.travel)',
+        url: 'https://www.argentina.travel/actividades/general-acha',
+      }
+
+- id: laguna-de-guatrache
+  name: { es: 'Laguna de Guatraché', en: 'Guatraché lagoon' }
+  role: visit
+  kind: lake
+  worth: 1
+  appeal: { wildlife: 3, nature: 2 }
+  pos: [-37.749, -63.5376]
+  tags: [water, wildlife]
+  plans:
+    - id: costa
+      what:
+        es: 'Caminar la costa de la laguna salada y buscar flamencos y otras aves'
+        en: 'Walk the shore of the salt lagoon and look for flamingos and other birds'
+      hours: 2
+      effort: 1
+      best: morning
+  crowd: [2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Reserva provincial de unas 6.400 hectáreas alrededor de una laguna de agua muy salada, a unos 10 km de Guatraché. Hay flamenco austral, coscoroba y rapaces entre pastizales y caldenes.'
+    en: 'A provincial reserve of about 6,400 hectares around a very salty lagoon, some 10 km from Guatraché. There are Chilean flamingos, coscoroba swans and raptors among grassland and caldén trees.'
+  todo:
+    es:
+      - 'Mirar las aves desde la costa'
+    en:
+      - 'Watch the birds from the shore'
+  tip:
+    es: 'No hay sombra: en verano andá temprano, con agua y protección solar. Las termas están en el pueblo.'
+    en: 'There is no shade: in summer go early, with water and sun protection. The thermal baths are in town.'
+  wikipedia: 'Reserva natural Laguna Guatraché'
+  sources:
+    - {
+        title: 'Wikipedia: Reserva natural Laguna Guatraché',
+        url: 'https://es.wikipedia.org/wiki/Reserva_natural_Laguna_Guatrach%C3%A9',
+      }
+
+- id: laguna-la-arocena
+  name: { es: 'Laguna La Arocena', en: 'La Arocena lagoon' }
+  role: visit
+  kind: lake
+  worth: 1
+  appeal: { water: 2, relax: 2 }
+  pos: [-35.6827, -63.6992]
+  tags: [water]
+  plans:
+    - id: costa
+      what:
+        es: 'Pasar la tarde en la costa de la laguna: caminar, pescar o hacer deportes náuticos'
+        en: 'Spend the afternoon on the lagoon shore: walk, fish or do water sports'
+      hours: 2
+      effort: 1
+      best: afternoon
+  good: [kids, picnic]
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Laguna de unas 150 hectáreas a 5 km al sudeste de General Pico, con deportes náuticos y pesca. Desde la costa se ven los edificios de la ciudad.'
+    en: 'A lagoon of about 150 hectares 5 km south-east of General Pico, with water sports and fishing. From the shore you can see the city buildings.'
+  todo:
+    es:
+      - 'Pescar o navegar'
+      - 'Caminar por la costa'
+    en:
+      - 'Fish or sail'
+      - 'Walk along the shore'
+  wikipedia: 'Laguna La Arocena'
+  sources:
+    - {
+        title: 'Wikipedia: Laguna La Arocena',
+        url: 'https://es.wikipedia.org/wiki/Laguna_La_Arocena',
+      }
+
+- id: embalse-de-casa-de-piedra
+  name: { es: 'Embalse de Casa de Piedra', en: 'Casa de Piedra reservoir' }
+  role: visit
+  kind: lake
+  worth: 2
+  appeal: { water: 3, beach: 2, nature: 2 }
+  pos: [-38.231, -67.2102]
+  tags: [water, desert]
+  plans:
+    - id: playa
+      what:
+        es: 'Pasar el día en las playas del embalse, navegar o seguir el camino costero hasta los miradores'
+        en: 'Spend the day on the reservoir beaches, sail or follow the coast road to the viewpoints'
+      hours: 4
+      effort: 1
+  good: [kids, picnic]
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Embalse de unos 360 km² sobre el río Colorado, en el límite con Río Negro, con playas de pendiente suave y un parador. Se pesca pejerrey y trucha y se navega a vela, remo o motor.'
+    en: 'A reservoir of about 360 km² on the Colorado river, on the border with Río Negro, with gently sloping beaches and a beach café. You can fish pejerrey and trout and sail, row or motor.'
+  todo:
+    es:
+      - 'Pescar de diciembre a agosto'
+      - 'Seguir el camino costero hasta los miradores'
+    en:
+      - 'Fish from December to August'
+      - 'Follow the coast road to the viewpoints'
+  tip:
+    es: 'El sol es fuerte todo el año y no hay sombra: llevá protección. Está lejos de todo, a unos 120 km de Catriel, 25 de Mayo o General Roca: cargá combustible y agua.'
+    en: 'The sun is strong all year and there is no shade: bring protection. It is far from everything, some 120 km from Catriel, 25 de Mayo or General Roca: fill up with fuel and carry water.'
+  wikipedia: 'Embalse de Casa de Piedra'
+  sources:
+    - {
+        title: 'Wikipedia: Embalse de Casa de Piedra',
+        url: 'https://es.wikipedia.org/wiki/Embalse_de_Casa_de_Piedra',
+      }
+    - {
+        title: 'Casa de Piedra, un oasis en La Pampa (Canal 26)',
+        url: 'https://www.canal26.com/turismo/2022/06/25/casa-de-piedra-el-pueblo-mas-joven-de-la-argentina-y-un-oasis-en-la-pampa/',
+      }
+
+- id: parque-los-pisaderos
+  name: { es: 'Parque Los Pisaderos', en: 'Los Pisaderos park' }
+  role: visit
+  kind: park
+  worth: 1
+  appeal: { nature: 2, wildlife: 2 }
+  pos: [-36.21, -65.4413]
+  tags: [forest, wildlife, culture]
+  plans:
+    - id: caminata
+      what:
+        es: 'Caminar entre caldenes y buscar aves'
+        en: 'Walk among caldén trees and look for birds'
+      hours: 1.5
+      effort: 1
+      best: morning
+  good: [kids, picnic]
+  crowd: [1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  access: paved
+  car: no
+  about:
+    es: 'Parque de caldenal en Victorica, lugar histórico y patrimonio cultural de la provincia. Tiene aves como el naranjero y el churrinche, y especies amenazadas como el águila coronada.'
+    en: 'A caldén woodland park in Victorica, a historic site and cultural heritage of the province. It has birds such as the naranjero and the vermilion flycatcher, and threatened species such as the crowned eagle.'
+  todo:
+    es:
+      - 'Caminar entre los caldenes'
+      - 'Mirar las aves'
+    en:
+      - 'Walk among the caldén trees'
+      - 'Look at the birds'
+  sources:
+    - {
+        title: 'Parque Los Pisaderos (Wildlife Conservation Society)',
+        url: 'https://argentina.wcs.org/es-es/Quienes-somos/Noticias/articleType/ArticleView/articleId/24044/Se-realizo-un-encuentro-en-Victorica-para-potenciar-la-conservacion-del-Parque-Los-Pisaderos.aspx',
+      }

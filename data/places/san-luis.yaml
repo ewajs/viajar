@@ -15,15 +15,17 @@
     en: 'The most popular destination in San Luis, at the foot of the Comechingones range facing the Conlara valley, known for its microclimate. From town a mountain road climbs to the ridge, with lookouts at 1,470 metres and higher.'
   todo:
     es:
-      - 'Subir al Mirador del Sol y seguir al Mirador de los Cóndores'
-      - 'Caminar con guía al Salto del Tabaquillo, una cascada de 18 metros'
-      - 'Ver el Algarrobo Abuelo, en Piedra Blanca'
-      - 'Recorrer las reservas Rincón del Este o Mogote Bayo'
+      - 'Subir al [Mirador del Sol](mirador-del-sol) y seguir al Mirador de los Cóndores'
+      - 'Caminar con guía al [Salto del Tabaquillo](salto-del-tabaquillo), una cascada de 18 metros'
+      - 'Ver el [Algarrobo Abuelo](algarrobo-abuelo), en Piedra Blanca'
+      - 'Recorrer las reservas Rincón del Este o [Mogote Bayo](reserva-mogote-bayo)'
+      - 'Pasar el día en [Pasos Malos](pasos-malos), junto al arroyo'
     en:
-      - 'Drive up to Mirador del Sol and on to Mirador de los Cóndores'
-      - 'Hike with a guide to Salto del Tabaquillo, an 18-metre waterfall'
-      - 'See the Algarrobo Abuelo tree, in Piedra Blanca'
-      - 'Explore the Rincón del Este or Mogote Bayo reserves'
+      - 'Drive up to [Mirador del Sol](mirador-del-sol) and on to Mirador de los Cóndores'
+      - 'Hike with a guide to [Salto del Tabaquillo](salto-del-tabaquillo), an 18-metre waterfall'
+      - 'See the [Algarrobo Abuelo](algarrobo-abuelo) tree, in Piedra Blanca'
+      - 'Explore the Rincón del Este or [Mogote Bayo](reserva-mogote-bayo) reserves'
+      - 'Spend the day at [Pasos Malos](pasos-malos), by the stream'
   notes:
     - es: 'En enero de 2026 la ocupación fue del 71 %.'
       en: 'In January 2026 occupancy was 71%.'
@@ -64,7 +66,25 @@
   role: visit
   pos: [-32.4936, -67.006]
   tags: [desert, trek, wildlife]
-  hours: 4
+  kind: park
+  worth: 3
+  plans:
+    - id: miradores
+      what:
+        es: 'Hacer el sendero autoguiado de los miradores sobre el Potrero de la Aguada'
+        en: 'Walk the self-guided lookout trail above the Potrero de la Aguada'
+      hours: 2
+      effort: 1
+      best: morning
+    - id: farallones
+      what:
+        es: 'Caminar con guía los 9 km del sendero de los Farallones'
+        en: 'Hike the 9 km Farallones trail with a guide'
+      hours: 4
+      effort: 2
+      best: morning
+      km: 9
+      guide: true
   appeal: { nature: 4, trek: 3, sky: 2, culture: 2, wildlife: 2 }
   crowd: [2, 2, 2, 3, 2, 2, 3, 2, 2, 2, 2, 2]
   access: paved
@@ -133,15 +153,15 @@
     en: 'A mining village founded in 1792 at the foot of Cerro Tomolasta, at about 1,600 metres and 86 km from San Luis on RP 9: one long cobbled street between stone houses. The gold rush tunnels remain and are visited with a guide, and in 2023 UN Tourism named it one of the best tourism villages in the world.'
   todo:
     es:
-      - 'Entrar a la mina con un guía local'
+      - 'Entrar a la [mina](mina-de-oro-de-la-carolina) con un guía local'
       - 'Visitar el Museo de la Poesía Manuscrita, casa de Juan Crisóstomo Lafinur'
       - 'Subir al cerro Tomolasta'
-      - 'Seguir hasta la gruta de Inti Huasi'
+      - 'Seguir hasta la [gruta de Inti Huasi](inti-huasi)'
     en:
-      - 'Go into the mine with a local guide'
+      - 'Go into the [mine](mina-de-oro-de-la-carolina) with a local guide'
       - 'Visit the Museum of Handwritten Poetry, the house of Juan Crisóstomo Lafinur'
       - 'Climb Cerro Tomolasta'
-      - 'Continue to the Inti Huasi cave'
+      - 'Continue to the [Inti Huasi cave](inti-huasi)'
   photos:
     - 'Carolina-San Luis-Argentina - 19713458920.jpg'
   wikipedia: 'La Carolina (San Luis)'
@@ -176,13 +196,17 @@
     en: 'A resort village around a reservoir among hills, 17 km from San Luis through the Quebrada de los Cóndores. The lake is ringed by a 6.25 km racing circuit and only motor-free water sports are allowed.'
   todo:
     es:
-      - 'Dar la vuelta al lago a pie o en bici'
-      - 'Caminar al Salto de la Moneda'
+      - '[Dar la vuelta al lago](circuito-del-lago-potrero) a pie o en bici'
+      - 'Caminar al [Salto de la Moneda](salto-de-la-moneda)'
       - 'Remar en kayak o pescar pejerrey'
+      - 'Pasar por la [Quebrada de los Cóndores](quebrada-de-los-condores-san-luis), en el camino desde San Luis'
+      - 'Bajar a bañarte al [Salto Colorado](salto-colorado-el-volcan), en El Volcán'
     en:
-      - 'Go round the lake on foot or by bike'
-      - 'Walk to the Salto de la Moneda waterfall'
+      - '[Go round the lake](circuito-del-lago-potrero) on foot or by bike'
+      - 'Walk to the [Salto de la Moneda](salto-de-la-moneda) waterfall'
       - 'Kayak or fish for pejerrey'
+      - 'Drive through the [Quebrada de los Cóndores](quebrada-de-los-condores-san-luis) on the way from San Luis'
+      - 'Go down for a swim at [Salto Colorado](salto-colorado-el-volcan), in El Volcán'
   notes:
     - es: 'En enero de 2026 la ocupación fue del 74 %.'
       en: 'In January 2026 occupancy was 74%.'
@@ -231,12 +255,14 @@
     en: 'A summer village in a valley of the San Luis hills, about 40 km from the capital on provincial motorways 20 and 9, crossed by the Trapiche river. It is named after the mill that crushed gold ore from La Carolina in 1792; La Florida reservoir is at its entrance.'
   todo:
     es:
-      - 'Bañarte en el río Trapiche'
-      - 'Pasar la tarde en el embalse La Florida'
+      - 'Bañarte en el río Trapiche, en [Siete Cajones](siete-cajones)'
+      - 'Pasar la tarde en el [embalse La Florida](embalse-la-florida)'
+      - 'Ver los animales en la [reserva florofaunística](reserva-florofaunistica-la-florida)'
       - 'Seguir por la RP 9 hasta La Carolina'
     en:
-      - 'Swim in the Trapiche river'
-      - 'Spend the afternoon at La Florida reservoir'
+      - 'Swim in the Trapiche river, at [Siete Cajones](siete-cajones)'
+      - 'Spend the afternoon at [La Florida reservoir](embalse-la-florida)'
+      - 'See the animals at the [wildlife reserve](reserva-florofaunistica-la-florida)'
       - 'Continue on RP 9 to La Carolina'
   photos:
     - 'Dique La Florida - Trapiche - San Luis - Argentina - 17321907708.jpg'
@@ -259,7 +285,16 @@
   role: visit
   pos: [-33.5015, -66.6515]
   tags: [desert]
-  hours: 2
+  kind: desert
+  worth: 1
+  plans:
+    - id: salar
+      what:
+        es: 'Caminar sobre el salar y quedarte hasta el atardecer, cuando las parvas se ponen rosadas'
+        en: 'Walk on the salt flat and stay until sunset, when the salt piles turn pink'
+      hours: 2
+      effort: 1
+      best: afternoon
   appeal: { nature: 3, relax: 1 }
   crowd: [2, 2, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
   access: paved
@@ -299,7 +334,16 @@
   role: visit
   pos: [-32.8349, -65.9629]
   tags: [culture, mountain]
-  hours: 1
+  kind: cave
+  worth: 2
+  plans:
+    - id: visita
+      what:
+        es: 'Recorrer la gruta y sus dos socavones, y sumar La Carolina en el mismo día'
+        en: 'Walk the cave and its two hollows, and add La Carolina on the same day'
+      hours: 1
+      effort: 1
+  good: [kids]
   appeal: { culture: 3, nature: 2 }
   crowd: [3, 2, 1, 2, 1, 1, 2, 1, 1, 1, 1, 2]
   access: paved
@@ -350,12 +394,14 @@
   todo:
     es:
       - 'Caminar la Reserva Natural Quebrada de Villa Elena'
+      - 'Subir a la [cascada Esmeralda](cascada-esmeralda), desde el dique Parrilla'
       - 'Pasar el día en el balneario Arroyo Benítez'
-      - 'Ir al dique Piscu Yaco'
+      - 'Ir al [dique Piscu Yaco](dique-piscu-yaco)'
     en:
       - 'Hike the Quebrada de Villa Elena nature reserve'
+      - 'Climb to the [Esmeralda waterfall](cascada-esmeralda), from Parrilla dam'
       - 'Spend the day at the Arroyo Benítez bathing spot'
-      - 'Go to the Piscu Yaco dam'
+      - 'Go to the [Piscu Yaco dam](dique-piscu-yaco)'
   photos:
     - 'Junín Department, San Luis Province, Argentina - panoramio (2).jpg'
   wikipedia: 'Cortaderas'
@@ -376,7 +422,13 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
-
+  todo:
+    es:
+      - 'Caminar la Calle Angosta, de una sola vereda'
+      - 'Visitar el [Centro Nativista Héctor Aubert](centro-nativista-hector-aubert), con museo y réplica de pulpería'
+    en:
+      - 'Walk the Calle Angosta, with a single pavement'
+      - 'Visit the [Héctor Aubert Nativist Centre](centro-nativista-hector-aubert), with a museum and a replica pulpería'
 - id: san-luis
   name: { es: San Luis, en: San Luis }
   role: stopover
@@ -386,3 +438,912 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
+  todo:
+    es:
+      - 'Recorrer el [Museo Histórico de San Luis](museo-historico-de-san-luis)'
+      - 'Ir a la [réplica del Cabildo](replica-del-cabildo-la-punta), en La Punta'
+      - 'Subir a [Potrero de los Funes](potrero-de-los-funes), por la Quebrada de los Cóndores'
+      - 'Ver las parvas de las [Salinas del Bebedero](salinas-del-bebedero) al atardecer'
+    en:
+      - 'Visit the [San Luis history museum](museo-historico-de-san-luis)'
+      - 'Go to the [Cabildo replica](replica-del-cabildo-la-punta), in La Punta'
+      - 'Head up to [Potrero de los Funes](potrero-de-los-funes), through the Quebrada de los Cóndores'
+      - 'See the salt piles of the [Salinas del Bebedero](salinas-del-bebedero) at sunset'
+
+- id: salto-de-la-moneda
+  name: { es: 'Salto de la Moneda', en: 'Salto de la Moneda' }
+  role: visit
+  kind: waterfall
+  worth: 1
+  appeal: { nature: 2, trek: 1 }
+  pos: [-33.2015, -66.2308]
+  tags: [water, mountain, trek]
+  plans:
+    - id: caminata
+      what:
+        es: 'Cruzar el vado del río desde el pueblo y seguir el cauce a pie hasta la cascada y su olla'
+        en: 'Cross the river ford from the village and follow the stream on foot to the waterfall and its pool'
+      hours: 2
+      effort: 1
+      from: potrero-de-los-funes
+  crowd: [4, 3, 2, 2, 1, 1, 3, 1, 1, 2, 2, 2]
+  access: walk
+  car: no
+  about:
+    es: 'Cascada de unos 12 a 15 metros que cae en una olla profunda, a una caminata corta del centro de Potrero de los Funes. Es la salida a pie más corriente del pueblo.'
+    en: "A waterfall of some 12 to 15 metres dropping into a deep pool, a short walk from the centre of Potrero de los Funes. It is the village's most usual outing on foot."
+  todo:
+    es:
+      - 'Caminar por el cauce hasta la olla'
+      - 'Sumar el circuito del lago a la tarde'
+    en:
+      - 'Walk up the streambed to the pool'
+      - 'Add the lake circuit in the afternoon'
+  tip:
+    es: 'El río Potrero lleva agua solo cuando llueve: en época seca la cascada puede estar casi sin caudal, y con una tormenta en la sierra el vado se complica. Con lluvia fuerte, no lo cruces.'
+    en: 'The Potrero river carries water only when it rains: in the dry season the fall can be almost dry, and after a storm in the hills the ford gets difficult. In heavy rain, do not cross it.'
+  sources:
+    - {
+        title: 'Salto de la Moneda (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/sanluis/salto-de-la-moneda.html',
+      }
+    - {
+        title: 'Potrero de los Funes (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/sanluis/villa-turistica-potrero-funes.html',
+      }
+
+- id: quebrada-de-los-condores-san-luis
+  name: { es: 'Quebrada de los Cóndores', en: 'Quebrada de los Cóndores' }
+  role: visit
+  kind: road
+  worth: 1
+  appeal: { nature: 3 }
+  pos: [-33.2376, -66.2391]
+  tags: [mountain]
+  plans:
+    - id: recorrido
+      what:
+        es: 'Hacer en auto la quebrada entre paredes de granito y parar a mirar a quienes escalan'
+        en: 'Drive the gorge between granite walls and stop to watch the climbers'
+      hours: 1
+      effort: 1
+  crowd: [4, 3, 2, 2, 1, 1, 3, 1, 1, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Garganta de paredes de granito por la que baja la ruta provincial 18 entre San Luis y Potrero de los Funes, unos 17 km. Es también zona de escalada.'
+    en: 'A gorge of granite walls through which provincial route 18 runs between San Luis and Potrero de los Funes, some 17 km. It is also a climbing area.'
+  todo:
+    es:
+      - 'Parar en la boca de la quebrada y mirar las paredes'
+    en:
+      - 'Stop at the mouth of the gorge and look up at the walls'
+  sources:
+    - {
+        title: 'Potrero de los Funes (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/sanluis/villa-turistica-potrero-funes.html',
+      }
+
+- id: circuito-del-lago-potrero
+  name: { es: 'Circuito del lago de Potrero de los Funes', en: 'Potrero de los Funes lake circuit' }
+  role: visit
+  kind: road
+  worth: 2
+  appeal: { relax: 3, water: 3, nature: 2 }
+  pos: [-33.2329, -66.2265]
+  tags: [water]
+  plans:
+    - id: vuelta
+      what:
+        es: 'Dar la vuelta al lago por el circuito de 6,25 km, a pie o en bici, y alquilar un kayak o un pedalín en el parque'
+        en: 'Go round the lake on the 6.25 km circuit, on foot or by bike, and rent a kayak or pedal boat at the park'
+      hours: 2.5
+      effort: 1
+      km: 6.25
+  good: [kids, picnic]
+  crowd: [4, 3, 2, 2, 1, 1, 3, 1, 1, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Camino de 6,25 km que rodea el embalse y sirve de autódromo para carreras de nivel nacional. Cuando no hay carreras es un paseo plano para caminar, andar en bici o correr.'
+    en: 'A 6.25 km road around the reservoir that doubles as a motor-racing track for national-level races. When there is no racing it is a flat route for walking, cycling or running.'
+  todo:
+    es:
+      - 'Alquilar kayak o pedalín en el parque nativo'
+      - 'Hacer el circuito en bici'
+    en:
+      - 'Rent a kayak or pedal boat at the native park'
+      - 'Ride the circuit by bike'
+  tip:
+    es: 'En fechas de carreras el circuito puede estar cerrado: confirmalo antes de ir.'
+    en: 'On race dates the circuit can be closed: check before you go.'
+  wikipedia: 'Potrero de los Funes'
+  sources:
+    - {
+        title: 'Wikipedia: Potrero de los Funes',
+        url: 'https://es.wikipedia.org/wiki/Potrero_de_los_Funes',
+      }
+    - {
+        title: 'Potrero de los Funes (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/sanluis/villa-turistica-potrero-funes.html',
+      }
+
+- id: salto-colorado-el-volcan
+  name: { es: 'Salto Colorado', en: 'Salto Colorado' }
+  role: visit
+  kind: river
+  worth: 2
+  appeal: { water: 3, nature: 2, relax: 2 }
+  pos: [-33.2508, -66.1828]
+  tags: [water]
+  plans:
+    - id: balneario
+      what:
+        es: 'Bañarte en las pozas del río Volcán y mirar las rocas rojizas y las cuevitas del salto'
+        en: 'Swim in the pools of the Volcán river and look at the red rocks and small caves around the fall'
+      hours: 2.5
+      effort: 1
+      best: afternoon
+  good: [kids, swim, picnic]
+  crowd: [4, 3, 2, 2, 1, 1, 3, 1, 1, 2, 2, 2]
+  access: gravel
+  car: helps
+  about:
+    es: 'Salto y pozas de roca rojiza en el río Volcán, que corre todo el año y tiene agua cristalina y templada. Está en El Volcán, a unos 15 km de la capital.'
+    en: 'A fall and pools of reddish rock on the Volcán river, which runs all year with clear, mild water. It is in El Volcán, some 15 km from the capital.'
+  todo:
+    es:
+      - 'Bañarte en las pozas'
+      - 'Seguir por la costanera del río hasta otros balnearios'
+    en:
+      - 'Swim in the pools'
+      - 'Follow the riverside to other bathing spots'
+  tip:
+    es: 'Después de una tormenta fuerte en la sierra el río sube rápido: salí del agua si ves que cambia el color o el caudal.'
+    en: 'After a heavy storm in the hills the river rises fast: get out of the water if its colour or flow changes.'
+  wikipedia: 'El Volcán (San Luis)'
+  sources:
+    - {
+        title: 'Wikipedia: El Volcán (San Luis)',
+        url: 'https://es.wikipedia.org/wiki/El_Volc%C3%A1n_(San_Luis)',
+      }
+
+- id: replica-del-cabildo-la-punta
+  name: { es: 'Réplica del Cabildo de La Punta', en: 'La Punta Cabildo replica' }
+  role: visit
+  kind: heritage
+  worth: 1
+  appeal: { culture: 2 }
+  pos: [-33.1602, -66.3258]
+  tags: [culture]
+  plans:
+    - id: visita
+      what:
+        es: 'Recorrer la réplica del Cabildo de 1810 y las de la Casa de Tucumán y el Cabildo de Salta'
+        en: 'Walk through the replica of the 1810 Cabildo and those of the Casa de Tucumán and the Salta Cabildo'
+      hours: 1.5
+      effort: 1
+  good: [rain, kids]
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Copia del Cabildo de Buenos Aires inaugurada en 2010 en La Punta, a 20 km de San Luis, con salas de muestras y mobiliario de época. Cerca están las réplicas de la Casa de Tucumán y del Cabildo de Salta.'
+    en: 'A copy of the Buenos Aires Cabildo opened in 2010 in La Punta, 20 km from San Luis, with exhibition rooms and period furniture. The Casa de Tucumán and Salta Cabildo replicas are nearby.'
+  todo:
+    es:
+      - 'Entrar a las salas del Cabildo'
+      - 'Caminar entre las tres réplicas'
+    en:
+      - 'Step into the Cabildo rooms'
+      - 'Walk among the three replicas'
+  tip:
+    es: 'Confirmá los horarios de visita antes de ir.'
+    en: 'Check the visiting hours before you go.'
+  sources:
+    - {
+        title: 'Réplica del Cabildo en San Luis (Billiken)',
+        url: 'https://billiken.lat/mi-pais/como-es-la-replica-exacta-del-cabildo-que-se-conserva-en-san-luis/',
+      }
+
+- id: reserva-florofaunistica-la-florida
+  name: { es: 'Reserva Florofaunística La Florida', en: 'La Florida wildlife reserve' }
+  role: visit
+  kind: wildlife
+  worth: 2
+  appeal: { wildlife: 3, nature: 2 }
+  pos: [-33.0996, -66.0299]
+  tags: [wildlife, forest]
+  plans:
+    - id: senderos
+      what:
+        es: 'Caminar los senderos junto al embalse y ver los animales serranos, algunos en semicautiverio'
+        en: 'Walk the trails by the reservoir and see the hill animals, some in semi-captivity'
+      hours: 2
+      effort: 1
+  good: [kids]
+  crowd: [4, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Reserva de 347 hectáreas en la costa norte del embalse La Florida, cerca de El Trapiche. Protege bosque serrano con pumas, ciervos, cóndores y aves acuáticas.'
+    en: 'A 347-hectare reserve on the north shore of La Florida reservoir, near El Trapiche. It protects hill woodland with pumas, deer, condors and waterbirds.'
+  todo:
+    es:
+      - 'Ver los animales desde los senderos'
+      - 'Seguir al embalse y quedarte hasta la tarde'
+    en:
+      - 'See the animals from the trails'
+      - 'Continue to the reservoir and stay into the afternoon'
+  tip:
+    es: 'Confirmá los días y horarios de apertura antes de ir.'
+    en: 'Check the opening days and hours before you go.'
+  wikipedia: 'Reserva de flora y fauna La Florida'
+  sources:
+    - {
+        title: 'Wikipedia: Reserva de flora y fauna La Florida',
+        url: 'https://es.wikipedia.org/wiki/Reserva_de_flora_y_fauna_La_Florida',
+      }
+    - { title: 'El Trapiche (Argentina.gob.ar)', url: 'https://www.argentina.gob.ar/node/239601' }
+
+- id: siete-cajones
+  name: { es: 'Siete Cajones', en: 'Siete Cajones' }
+  role: visit
+  kind: river
+  worth: 2
+  appeal: { water: 3, nature: 3 }
+  pos: [-33.0794, -66.0558]
+  tags: [water]
+  plans:
+    - id: pozas
+      what:
+        es: 'Bañarte en las pozas que el río forma entre las rocas y caminar por la orilla'
+        en: 'Swim in the pools the river forms between the rocks and walk along the bank'
+      hours: 2.5
+      effort: 1
+  good: [swim, picnic]
+  crowd: [4, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
+  access: gravel
+  car: helps
+  about:
+    es: 'Tramo del río donde el agua pasa entre rocas y arma pozas hondas, a unos 3 km de El Trapiche. Es el baño más buscado del pueblo.'
+    en: "A stretch of river where the water squeezes between rocks and forms deep pools, some 3 km from El Trapiche. It is the village's most sought-after swim."
+  todo:
+    es:
+      - 'Bañarte en las pozas'
+      - 'Comer algo sobre las piedras'
+    en:
+      - 'Swim in the pools'
+      - 'Have a picnic on the rocks'
+  tip:
+    es: 'Hay remolinos y corrientes en algunas pozas: fijate dónde bañarte, y con el río crecido después de tormentas, no entres. Los últimos 3 km son de tierra, con cartel desde la ruta 9.'
+    en: 'Some pools have eddies and currents: pick your spot, and with the river high after storms, stay out. The last 3 km are dirt, signposted from route 9.'
+  sources:
+    - {
+        title: 'Siete Cajones (C5N)',
+        url: 'https://www.c5n.com/lifestyle/turismo-argentina-el-destino-un-rio-atrapado-las-piedras-disfrutar-el-verano-n219204',
+      }
+    - { title: 'El Trapiche (Argentina.gob.ar)', url: 'https://www.argentina.gob.ar/node/239601' }
+
+- id: embalse-la-florida
+  name: { es: 'Embalse La Florida', en: 'La Florida reservoir' }
+  role: visit
+  kind: lake
+  worth: 1
+  appeal: { water: 3, relax: 2 }
+  pos: [-33.1008, -66.0077]
+  tags: [water]
+  plans:
+    - id: costa
+      what:
+        es: 'Pasar la tarde en la costa del embalse: pescar, navegar o hacer buceo'
+        en: 'Spend the afternoon on the reservoir shore: fish, sail or dive'
+      hours: 3
+      effort: 1
+  crowd: [4, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Embalse a la entrada de El Trapiche, rodeado de sierras, con deportes náuticos, buceo y pesca. En su costa norte está la reserva florofaunística.'
+    en: 'A reservoir at the entrance to El Trapiche, ringed by hills, with water sports, diving and fishing. The wildlife reserve is on its north shore.'
+  todo:
+    es:
+      - 'Pescar en la costa'
+      - 'Ver el atardecer sobre el agua'
+    en:
+      - 'Fish from the shore'
+      - 'Watch the sunset over the water'
+  sources:
+    - { title: 'El Trapiche (Argentina.gob.ar)', url: 'https://www.argentina.gob.ar/node/239601' }
+    - {
+        title: 'El Trapiche (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/sanluis/villa-turistica-el-trapiche.html',
+      }
+
+- id: quebrada-de-las-higueritas
+  name: { es: 'Reserva Quebrada de las Higueritas', en: 'Quebrada de las Higueritas reserve' }
+  role: visit
+  kind: park
+  worth: 2
+  appeal: { nature: 3, wildlife: 3, trek: 2 }
+  pos: [-32.4462, -65.894]
+  tags: [forest, wildlife, trek]
+  plans:
+    - id: senderos
+      what:
+        es: 'Caminar los senderos autoguiados de la quebrada y buscar cóndores y otras aves'
+        en: 'Walk the self-guided trails of the ravine and look for condors and other birds'
+      hours: 3
+      effort: 1
+      best: morning
+  crowd: [2, 2, 1, 1, 1, 1, 2, 1, 1, 1, 1, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Reserva serrana cerca de Luján, en el departamento Ayacucho, con una quebrada de unos 7 km de largo y más de cien especies de aves. Hay cóndor andino, águila coronada y cardenal amarillo.'
+    en: 'A hill reserve near Luján, in Ayacucho department, with a ravine some 7 km long and over a hundred bird species. There are Andean condors, crowned eagles and yellow cardinals.'
+  todo:
+    es:
+      - 'Hacer los senderos autoguiados'
+      - 'Llevar prismáticos para las aves'
+    en:
+      - 'Walk the self-guided trails'
+      - 'Bring binoculars for the birds'
+  tip:
+    es: 'Hay serpientes, algunas venenosas: usá botas o zapatillas cerradas y no metas las manos entre las piedras. En verano, caminá temprano.'
+    en: 'There are snakes, some venomous: wear boots or closed shoes and keep your hands out of rock crevices. In summer, walk early.'
+  notes:
+    - es: 'Al reabrir, en diciembre de 2020, se podía entrar todos los días de 9 a 17, solo por senderos autoguiados. Confirmá horarios y reglas actuales.'
+      en: 'When it reopened in December 2020 it was open every day from 9 am to 5 pm, on self-guided trails only. Check the current hours and rules.'
+      checked: '2026-12-25'
+      url: 'https://www.nortepuntano.com/hoy-reabre-sus-puertas-el-parque-provincial-las-higueritas/'
+  wikipedia: 'Reserva Quebrada de las Higueritas'
+  sources:
+    - {
+        title: 'Wikipedia: Reserva Quebrada de las Higueritas',
+        url: 'https://es.wikipedia.org/wiki/Reserva_Quebrada_de_las_Higueritas',
+      }
+    - {
+        title: 'Reabre el parque provincial Las Higueritas (Norte Puntano)',
+        url: 'https://www.nortepuntano.com/hoy-reabre-sus-puertas-el-parque-provincial-las-higueritas/',
+      }
+
+- id: escuela-de-sarmiento
+  name: { es: 'Escuela de Sarmiento', en: "Sarmiento's school" }
+  role: visit
+  kind: heritage
+  worth: 1
+  appeal: { culture: 3 }
+  pos: [-32.6167, -66.1266]
+  tags: [culture]
+  plans:
+    - id: visita
+      what:
+        es: 'Ver la escuelita donde Sarmiento dio clases de joven, bajo su cobertizo, y caminar por el pueblo'
+        en: 'See the little school where Sarmiento taught as a young man, under its shelter, and stroll round the village'
+      hours: 1
+      effort: 1
+  good: [kids]
+  crowd: [2, 2, 1, 1, 1, 1, 2, 1, 1, 1, 1, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Escuela de adobe de San Francisco del Monte de Oro donde Sarmiento empezó a enseñar hacia 1828. Ya no funciona como escuela, está protegida por un cobertizo y es Monumento Histórico Nacional desde 1941.'
+    en: 'An adobe school in San Francisco del Monte de Oro where Sarmiento began teaching around 1828. It no longer works as a school, a shelter protects it, and it has been a National Historic Monument since 1941.'
+  todo:
+    es:
+      - 'Mirar la escuela y su cobertizo'
+      - 'Pasar por la plaza y la iglesia de enfrente'
+    en:
+      - 'Look at the school and its shelter'
+      - 'Walk by the square and the church opposite'
+  tip:
+    es: 'Es una visita corta: sumala a un día por la zona. Confirmá los horarios en el pueblo.'
+    en: 'It is a short visit: combine it with a day in the area. Check the hours in the village.'
+  sources:
+    - {
+        title: 'La primera escuela de Sarmiento (Billiken)',
+        url: 'https://billiken.lat/interesante/san-francisco-del-monte-de-oro-la-primera-escuela-que-fundo-sarmiento/',
+      }
+
+- id: mina-de-oro-de-la-carolina
+  name: { es: 'Mina de oro de La Carolina', en: 'La Carolina gold mine' }
+  role: visit
+  kind: cave
+  worth: 3
+  appeal: { culture: 4, nature: 2 }
+  pos: [-32.8045, -66.0858]
+  tags: [culture, mountain]
+  plans:
+    - id: recorrido
+      what:
+        es: 'Entrar a los túneles de la vieja mina con casco y botas, y escuchar la historia de la fiebre del oro'
+        en: 'Go into the old mine tunnels with helmet and boots, and hear the story of the gold rush'
+      hours: 1.5
+      effort: 1
+      guide: true
+  good: [kids]
+  crowd: [3, 3, 2, 2, 1, 1, 3, 1, 1, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Galerías de una mina de oro del siglo XVIII al pie del cerro Tomolasta, con formaciones minerales y túneles de hasta 300 m. Se visita con un operador local, en una hora de recorrido, y es apta para toda la familia.'
+    en: 'Galleries of a gold mine from the eighteenth century at the foot of Cerro Tomolasta, with mineral formations and tunnels up to 300 m. It is visited with a local operator, on a one-hour tour, and suits the whole family.'
+  todo:
+    es:
+      - 'Recorrer las galerías con casco y lámpara'
+      - 'Probar el lavado de oro en el río Amarillo'
+    en:
+      - 'Walk the galleries with helmet and lamp'
+      - 'Try gold panning in the Amarillo river'
+  tip:
+    es: 'Se entra solo con operador local: contratalo en el pueblo. Casco, lámpara y botas de goma van incluidos.'
+    en: 'Entry is only with a local operator: book one in the village. Helmet, lamp and rubber boots are provided.'
+  sources:
+    - {
+        title: 'Turismo minero (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/sanluis/turismo-minero.html',
+      }
+    - {
+        title: 'Turismo minero en San Luis (El Economista)',
+        url: 'https://eleconomista.com.ar/actualidad/el-turismo-minero-propone-disfrutar-paisajes-experiencias-e-historias-san-luis-n55978',
+      }
+
+- id: mina-los-condores
+  name: { es: 'Mina Los Cóndores', en: 'Los Cóndores mine' }
+  role: visit
+  kind: cave
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-32.5723, -65.3216]
+  tags: [culture]
+  plans:
+    - id: recorrido
+      what:
+        es: 'Bajar a los túneles húmedos de la vieja mina de tungsteno con un guía que fue minero'
+        en: 'Go down into the damp tunnels of the old tungsten mine with a guide who used to be a miner'
+      hours: 1.5
+      effort: 1
+      guide: true
+  crowd: [2, 2, 1, 1, 1, 1, 2, 1, 1, 1, 1, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Mina de tungsteno a 10 km al sudoeste de Concarán y unos 120 km de San Luis, con túneles en varios niveles y paredes azuladas. El pueblo minero que la rodeaba hoy está abandonado.'
+    en: 'A tungsten mine 10 km south-west of Concarán and some 120 km from San Luis, with tunnels on several levels and bluish walls. The mining village around it is now abandoned.'
+  todo:
+    es:
+      - 'Recorrer los túneles con el guía'
+      - 'Caminar entre las ruinas del pueblo minero'
+    en:
+      - 'Walk the tunnels with the guide'
+      - 'Walk among the ruins of the mining village'
+  tip:
+    es: 'Se visita con guía, con equipo de seguridad. Confirmá precio y horarios antes de ir: cambian.'
+    en: 'It is visited with a guide, with safety gear. Check price and hours before you go: they change.'
+  sources:
+    - {
+        title: 'Turismo minero en San Luis (El Economista)',
+        url: 'https://eleconomista.com.ar/actualidad/el-turismo-minero-propone-disfrutar-paisajes-experiencias-e-historias-san-luis-n55978',
+      }
+
+- id: mirador-del-sol
+  name: { es: 'Mirador del Sol', en: 'Mirador del Sol' }
+  role: visit
+  kind: viewpoint
+  worth: 3
+  appeal: { nature: 4 }
+  pos: [-32.3624, -64.9497]
+  tags: [mountain, sky]
+  plans:
+    - id: atardecer
+      what:
+        es: 'Subir por el camino de montaña a 1.470 m, mirar el valle y, si el día está calmo, seguir al Mirador de los Cóndores'
+        en: 'Drive the mountain road up to 1,470 m, look over the valley and, if the day is calm, go on to Mirador de los Cóndores'
+      hours: 2.5
+      effort: 1
+      best: afternoon
+  crowd: [4, 4, 2, 3, 1, 1, 4, 2, 2, 2, 2, 3]
+  access: paved
+  car: needed
+  about:
+    es: 'Mirador a 1.470 m sobre Merlo, al que se llega por un camino de montaña sinuoso, a unos 20 km del pueblo. Más arriba está el Mirador de los Cóndores, famoso por el vuelo en parapente y los atardeceres.'
+    en: 'A viewpoint at 1,470 m above Merlo, reached by a winding mountain road some 20 km from town. Higher up is Mirador de los Cóndores, known for paragliding and sunsets.'
+  todo:
+    es:
+      - 'Subir hasta el atardecer'
+      - 'Seguir al Mirador de los Cóndores, con confitería'
+    en:
+      - 'Go up for the sunset'
+      - 'Continue to Mirador de los Cóndores, which has a café'
+  tip:
+    es: 'Elegí un día sin viento para el circuito. El camino es sinuoso: manejá despacio y con el tanque lleno.'
+    en: 'Choose a windless day for the circuit. The road is winding: drive slowly and with a full tank.'
+  sources:
+    - {
+        title: 'Filo Serrano y miradores (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/merlo/filo-serrano-mirador-del-sol-y-mirador-de-los-condores.html',
+      }
+
+- id: salto-del-tabaquillo
+  name: { es: 'Salto del Tabaquillo', en: 'Salto del Tabaquillo' }
+  role: visit
+  kind: waterfall
+  worth: 2
+  appeal: { nature: 3, trek: 4 }
+  pos: [-32.3461, -64.9443]
+  tags: [water, trek, mountain]
+  plans:
+    - id: trekking
+      what:
+        es: 'Caminar con guía por el arroyo El Molino hasta la cascada y bajar en rapel por la pared'
+        en: 'Hike with a guide along the El Molino stream to the waterfall and rappel down the wall'
+      hours: 5
+      effort: 3
+      guide: true
+      from: merlo
+  crowd: [4, 4, 2, 3, 1, 1, 4, 2, 2, 2, 2, 3]
+  access: tour
+  car: no
+  about:
+    es: 'Cascada en la sierra sobre Merlo, a la que se llega con una excursión técnica de trekking y rapel de más de 45 m. Sale de la reserva Rincón del Paraíso, y el acceso es en 4x4.'
+    en: 'A waterfall in the hills above Merlo, reached on a technical trekking and rappel excursion of over 45 m. It starts at the Rincón del Paraíso reserve, and access is by 4x4.'
+  todo:
+    es:
+      - 'Hacer el trekking con guía por el arroyo'
+      - 'Bajar en rapel'
+    en:
+      - 'Hike the stream with a guide'
+      - 'Rappel down'
+  tip:
+    es: 'Es una salida técnica, con tramos de trepada. Usá calzado firme: las cortaderas cortan y las piedras del arroyo resbalan. Se va con agencia, que pone cuerdas y arnés.'
+    en: 'It is a technical outing with scrambles. Wear firm shoes: the cortaderas grass cuts and the stream stones are slippery. Go with an agency, which supplies ropes and harness.'
+  sources:
+    - {
+        title: 'Trekking y rapel en el Salto del Tabaquillo (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/merlo/trekking-rappel-salto-tabaquillo.html',
+      }
+
+- id: algarrobo-abuelo
+  name: { es: 'Algarrobo Abuelo', en: 'Algarrobo Abuelo' }
+  role: visit
+  kind: park
+  worth: 2
+  appeal: { nature: 2, culture: 2 }
+  pos: [-32.3191, -65.0444]
+  tags: [forest, culture]
+  plans:
+    - id: visita
+      what:
+        es: 'Ver el algarrobo de varios siglos, con las ramas apoyadas en el suelo'
+        en: 'See the centuries-old carob tree, its branches resting on the ground'
+      hours: 1
+      effort: 1
+  good: [kids]
+  crowd: [4, 4, 2, 3, 1, 1, 4, 2, 2, 2, 2, 3]
+  access: gravel
+  car: needed
+  about:
+    es: 'Algarrobo de varios siglos en Piedra Blanca, el primer poblado de la zona, que inspiró al poeta Antonio Esteban Agüero. Las estimaciones de edad van de 800 a más de 1.200 años.'
+    en: 'A carob tree several centuries old in Piedra Blanca, the first settlement in the area, which inspired the poet Antonio Esteban Agüero. Age estimates range from 800 to over 1,200 years.'
+  todo:
+    es:
+      - 'Rodear el árbol y sacar fotos'
+      - 'Sumar el Museo Lolma, en Piedra Blanca'
+    en:
+      - 'Walk round the tree and take photos'
+      - 'Add the Lolma museum in Piedra Blanca'
+  sources:
+    - {
+        title: 'Qué hacer en Merlo (InterPatagonia)',
+        url: 'https://www.interpatagonia.com/merlo/que-hacer-en-villa-de-merlo-imperdibles.html',
+      }
+
+- id: pasos-malos
+  name: { es: 'Pasos Malos', en: 'Pasos Malos' }
+  role: visit
+  kind: river
+  worth: 2
+  appeal: { nature: 3, water: 2, relax: 2 }
+  pos: [-32.3204, -64.9732]
+  tags: [water, mountain]
+  plans:
+    - id: arroyo
+      what:
+        es: 'Pasar el día junto al arroyo, sobre las piedras al sol, y subir si querés por el sendero a la cascada Olvidada'
+        en: 'Spend the day by the stream, on the sunny rocks, and climb the trail to the Olvidada waterfall if you like'
+      hours: 3
+      effort: 1
+  good: [kids, picnic]
+  crowd: [4, 4, 2, 3, 1, 1, 4, 2, 2, 2, 2, 3]
+  access: paved
+  car: needed
+  about:
+    es: 'Quebrada con arroyo de agua todo el año, piedras para tomar sol y fogones para el chivito, a la que se llega por camino asfaltado. De ahí sale un sendero a una cascada.'
+    en: 'A ravine with a stream of water all year, rocks for sunbathing and fire pits for the goat roast, reached by a paved road. A trail leaves from here to a waterfall.'
+  todo:
+    es:
+      - 'Hacer un asado en los fogones'
+      - 'Subir por el sendero a la cascada Olvidada'
+    en:
+      - 'Cook a barbecue at the fire pits'
+      - 'Climb the trail to the Olvidada waterfall'
+  sources:
+    - {
+        title: 'Qué hacer en Merlo (InterPatagonia)',
+        url: 'https://www.interpatagonia.com/merlo/que-hacer-en-villa-de-merlo-imperdibles.html',
+      }
+
+- id: reserva-mogote-bayo
+  name: { es: 'Reserva Mogote Bayo', en: 'Mogote Bayo reserve' }
+  role: visit
+  kind: park
+  worth: 2
+  appeal: { nature: 3, trek: 2 }
+  pos: [-32.354, -64.9628]
+  tags: [forest, wildlife, trek]
+  plans:
+    - id: senderos
+      what:
+        es: 'Hacer los senderos autoguiados, de 40 minutos a 3 horas, entre bosque de tabaquillos y pozones del arroyo'
+        en: 'Walk the self-guided trails, from 40 minutes to 3 hours, among tabaquillo woodland and stream pools'
+      hours: 2
+      effort: 1
+      best: morning
+  good: [kids, picnic]
+  crowd: [4, 4, 2, 3, 1, 1, 4, 2, 2, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Reserva de 113 hectáreas sobre Merlo, con bosque de tabaquillos y cóndores. Tiene senderos para todos los niveles, uno de ellos gratuito.'
+    en: 'A 113-hectare reserve above Merlo, with tabaquillo woodland and condors. It has trails for all levels, one of them free.'
+  todo:
+    es:
+      - 'Hacer el sendero corto, gratuito'
+      - 'Buscar aves y el cóndor'
+    en:
+      - 'Walk the short, free trail'
+      - 'Look for birds and the condor'
+  tip:
+    es: 'En verano, andá temprano o al final de la tarde: no hay sombra en todos los tramos.'
+    en: 'In summer, go early or late in the day: not every stretch has shade.'
+  wikipedia: 'Reserva provincial natural Mogote Bayo'
+  sources:
+    - {
+        title: 'Wikipedia: Reserva Mogote Bayo',
+        url: 'https://es.wikipedia.org/wiki/Reserva_provincial_natural_Mogote_Bayo',
+      }
+    - {
+        title: 'Qué hacer en Merlo (InterPatagonia)',
+        url: 'https://www.interpatagonia.com/merlo/que-hacer-en-villa-de-merlo-imperdibles.html',
+      }
+
+- id: dique-piscu-yaco
+  name: { es: 'Dique Piscu Yaco', en: 'Piscu Yaco reservoir' }
+  role: visit
+  kind: lake
+  worth: 1
+  appeal: { water: 3, relax: 3 }
+  pos: [-32.5521, -64.9555]
+  tags: [water]
+  plans:
+    - id: playa
+      what:
+        es: 'Pasar el día en la playa del dique: nadar, remar en kayak o ir en pedalín, o bajar por el tobogán'
+        en: 'Spend the day on the reservoir beach: swim, paddle a kayak or pedal boat, or ride the water slide'
+      hours: 3.5
+      effort: 1
+  good: [kids, swim, picnic]
+  crowd: [3, 3, 1, 2, 1, 1, 2, 1, 1, 1, 1, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Dique en los Comechingones, cerca de Cortaderas, con playa de arena, agua clara y deportes sin motor. Hay tobogán, tirolesa, cabalgatas y puestos de artesanos.'
+    en: 'A reservoir in the Comechingones, near Cortaderas, with a sandy beach, clear water and non-motorised sports. There is a water slide, zipline, horse rides and craft stalls.'
+  todo:
+    es:
+      - 'Remar o pedalear en el dique'
+      - 'Mirar el atardecer con los patos'
+    en:
+      - 'Paddle or pedal on the reservoir'
+      - 'Watch the sunset with the ducks'
+  sources:
+    - {
+        title: 'Dique Piscu Yacu (Argentina.travel)',
+        url: 'https://www.argentina.travel/actividades/dique-piscu-yacu',
+      }
+    - {
+        title: 'Cortaderas (Ámbito, 2026)',
+        url: 'https://www.ambito.com/lifestyle/refugio-paz-el-pueblo-escondido-san-luis-que-pocos-conocen-y-enamora-su-tranquilidad-n6268082',
+      }
+
+- id: cascada-esmeralda
+  name: { es: 'Cascada Esmeralda', en: 'Cascada Esmeralda' }
+  role: visit
+  kind: waterfall
+  worth: 2
+  appeal: { nature: 3, trek: 3 }
+  pos: [-32.5019, -64.9559]
+  tags: [water, trek, mountain]
+  plans:
+    - id: caminata
+      what:
+        es: 'Cruzar el arroyo en el dique Parrilla y subir por un sendero angosto, unos 45 minutos, hasta la cascada'
+        en: 'Cross the stream at Parrilla dam and climb a narrow trail, about 45 minutes, to the waterfall'
+      hours: 2.5
+      effort: 2
+      best: morning
+  crowd: [3, 3, 1, 2, 1, 1, 2, 1, 1, 1, 1, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Cascada con olla en la quebrada de Villa Elena, a unos 1.330 m de altura y dentro del parque provincial Presidente Perón. Se llega a pie desde el dique Parrilla.'
+    en: 'A waterfall with a pool in the Villa Elena gorge, at about 1,330 m and inside Presidente Perón provincial park. You reach it on foot from Parrilla dam.'
+  todo:
+    es:
+      - 'Subir por el sendero angosto'
+      - 'Refrescarte en la olla si el agua lo permite'
+    en:
+      - 'Climb the narrow trail'
+      - 'Cool off in the pool if the water allows'
+  tip:
+    es: 'El sendero es angosto y empinado, con zarzamoras: llevá pantalón largo y calzado firme, y si no conocés la zona, andá con un guía local. Respetá las normas del área protegida. Si el arroyo viene crecido después de tormentas, no lo cruces.'
+    en: 'The trail is narrow and steep, with brambles: wear long trousers and firm shoes, and go with a local guide if you do not know the area. Follow the protected-area rules. If the stream is high after storms, do not cross it.'
+  sources:
+    - { title: 'Cascada Esmeralda (Komoot)', url: 'https://www.komoot.com/highlight/3845669' }
+    - {
+        title: 'Cortaderas (Ámbito, 2026)',
+        url: 'https://www.ambito.com/lifestyle/refugio-paz-el-pueblo-escondido-san-luis-que-pocos-conocen-y-enamora-su-tranquilidad-n6268082',
+      }
+
+- id: chorro-de-san-ignacio
+  name: { es: 'Chorro de San Ignacio', en: 'Chorro de San Ignacio' }
+  role: visit
+  kind: waterfall
+  worth: 2
+  appeal: { nature: 3, water: 2 }
+  pos: [-32.6361, -64.9563]
+  tags: [water, mountain]
+  plans:
+    - id: caminata
+      what:
+        es: 'Caminar unos 20 minutos por el arroyo hasta el salto y bañarte en el arroyo o en las piletas del complejo'
+        en: 'Walk about 20 minutes along the stream to the fall and swim in the stream or the complex pools'
+      hours: 2.5
+      effort: 1
+  good: [kids, swim]
+  crowd: [3, 3, 2, 2, 1, 1, 3, 1, 1, 2, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Salto de agua en las sierras de Villa Larca, a unos 180 km de San Luis y 250 de Córdoba, al que se llega por un sendero corto. Tiene arroyo de poco caudal, apto para bañarse, y un complejo con piletas.'
+    en: 'A waterfall in the hills of Villa Larca, some 180 km from San Luis and 250 from Córdoba, reached by a short trail. The stream has a gentle flow, suitable for swimming, and there is a complex with pools.'
+  todo:
+    es:
+      - 'Caminar el sendero al salto'
+      - 'Bañarte en el arroyo o en las piletas'
+    en:
+      - 'Walk the trail to the fall'
+      - 'Swim in the stream or the pools'
+  tip:
+    es: 'Hay que cruzar el arroyo sobre piedras en algunos puntos: llevá calzado que se pueda mojar. Con lluvias fuertes en la sierra, no vayas.'
+    en: 'You have to cross the stream on stones in places: wear shoes that can get wet. After heavy rain in the hills, do not go.'
+  notes:
+    - es: 'En enero de 2025 la entrada al complejo costaba $ 2.000 por persona de lunes a viernes, $ 3.000 los fines de semana y $ 1.500 por vehículo.'
+      en: 'In January 2025 entry to the complex cost $ 2,000 per person on weekdays, $ 3,000 at weekends and $ 1,500 per vehicle.'
+      checked: '2026-12-25'
+      url: 'https://www.cadena3.com/noticia/caminos-escenicos/el-chorro-de-san-ignacio-un-paraiso-natural-en-san-luis_405115'
+  sources:
+    - {
+        title: 'El Chorro de San Ignacio (Cadena 3)',
+        url: 'https://www.cadena3.com/noticia/caminos-escenicos/el-chorro-de-san-ignacio-un-paraiso-natural-en-san-luis_405115',
+      }
+
+- id: palmar-de-papagayos
+  name: { es: 'Palmar de Papagayos', en: 'Papagayos palm grove' }
+  role: visit
+  kind: park
+  worth: 2
+  appeal: { nature: 3, culture: 2, water: 1 }
+  pos: [-32.7778, -65.0202]
+  tags: [forest, water]
+  plans:
+    - id: palmar
+      what:
+        es: 'Caminar o cabalgar entre los palmares de caranday y bañarte en el arroyo'
+        en: 'Walk or ride among the caranday palm groves and swim in the stream'
+      hours: 2.5
+      effort: 1
+  good: [kids, swim, picnic]
+  crowd: [3, 3, 2, 2, 1, 1, 3, 1, 1, 2, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Palmares de caranday en Papagayos, un pueblo de unos 750 habitantes en los Comechingones, donde las familias hacen artesanías con la palma. Hay arroyo, balneario Las Palmeras y una algarroba histórica.'
+    en: 'Caranday palm groves at Papagayos, a village of about 750 people in the Comechingones, where families make crafts from the palm. There is a stream, Las Palmeras bathing spot and a historic carob tree.'
+  todo:
+    es:
+      - 'Caminar entre las palmeras'
+      - 'Bañarte en el balneario Las Palmeras'
+    en:
+      - 'Walk among the palms'
+      - 'Swim at the Las Palmeras bathing spot'
+  tip:
+    es: 'No hay transporte público: hace falta auto. Está a unos 50 km al sur de Merlo, por las rutas provinciales.'
+    en: 'There is no public transport: you need a car. It is some 50 km south of Merlo, on provincial roads.'
+  sources:
+    - {
+        title: 'Papagayos, un pueblo de palmares (Todo Jujuy)',
+        url: 'https://www.todojujuy.com/pais/el-pueblo-san-luis-750-habitantes-y-palmares-unicos-que-sorprende-al-turismo-n291109',
+      }
+
+- id: museo-historico-de-san-luis
+  name: { es: 'Museo Histórico de San Luis', en: 'San Luis history museum' }
+  role: visit
+  kind: museum
+  worth: 1
+  appeal: { culture: 2 }
+  pos: [-33.3042, -66.3373]
+  tags: [city, culture]
+  plans:
+    - id: visita
+      what:
+        es: 'Recorrer las salas con objetos de la historia y las leyendas de la región'
+        en: 'Walk the rooms with objects from the history and legends of the region'
+      hours: 1
+      effort: 1
+  good: [rain]
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  about:
+    es: 'Museo de la capital puntana con piezas de la historia y las leyendas de la región. Sirve para un rato de lluvia o de siesta.'
+    en: "A museum in the provincial capital with pieces of the region's history and legends. It works for a rainy hour or a siesta break."
+  todo:
+    es:
+      - 'Ver las salas de historia regional'
+    en:
+      - 'See the regional history rooms'
+  tip:
+    es: 'Confirmá los horarios antes de ir.'
+    en: 'Check the opening hours before you go.'
+  sources:
+    - { title: 'San Luis (Welcome Argentina)', url: 'https://www.welcomeargentina.com/sanluis/' }
+
+- id: centro-nativista-hector-aubert
+  name: { es: 'Centro Nativista Héctor Aubert', en: 'Héctor Aubert Nativist Centre' }
+  role: visit
+  kind: museum
+  worth: 1
+  appeal: { culture: 2 }
+  pos: [-33.6905, -65.4713]
+  tags: [city, culture]
+  plans:
+    - id: visita
+      what:
+        es: 'Recorrer el museo y la réplica de una pulpería antigua, y mirar el anfiteatro'
+        en: 'Walk the museum and the replica of an old pulpería, and look at the amphitheatre'
+      hours: 1.5
+      effort: 1
+  good: [rain, kids]
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  about:
+    es: 'Centro cultural de Villa Mercedes con museo, anfiteatro, tres auditorios y una réplica de pulpería. Es la visita bajo techo de la ciudad.'
+    en: "A cultural centre in Villa Mercedes with a museum, amphitheatre, three auditoriums and a replica pulpería. It is the city's indoor visit."
+  todo:
+    es:
+      - 'Entrar a la réplica de la pulpería'
+      - 'Ver las muestras del museo'
+    en:
+      - 'Step into the replica pulpería'
+      - 'See the museum displays'
+  tip:
+    es: 'Confirmá los horarios antes de ir.'
+    en: 'Check the opening hours before you go.'
+  sources:
+    - {
+        title: 'Villa Mercedes, San Luis (Argentina.travel)',
+        url: 'https://www.argentina.travel/actividades/villa-mercedes-san-luis',
+      }

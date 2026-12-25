@@ -15,13 +15,15 @@
     en: 'The first resort of the Partido de la Costa for anyone arriving from Buenos Aires. Nearby are Punta Rasa, a stopover for thousands of migratory birds from the northern hemisphere, and the San Antonio lighthouse, in operation since 1892.'
   todo:
     es:
-      - 'Ir a Punta Rasa a mirar aves migratorias'
+      - 'Ir a [Punta Rasa](punta-rasa) a mirar aves migratorias'
       - 'Ver el faro San Antonio, de 58 m'
-      - 'Entrar a las Termas Marinas, de agua salada a 43 °C, a pocos metros del faro'
+      - 'Entrar a las [Termas Marinas](termas-marinas), de agua salada a 43 °C, a pocos metros del faro'
+      - 'Pasar el día en [Mundo Marino](mundo-marino)'
     en:
-      - 'Drive out to Punta Rasa to watch migratory birds'
+      - 'Drive out to [Punta Rasa](punta-rasa) to watch migratory birds'
       - 'See the San Antonio lighthouse, 58 m tall'
-      - 'Soak at the Termas Marinas, salt water at 43 °C, a few metres from the lighthouse'
+      - 'Soak at the [Termas Marinas](termas-marinas), salt water at 43 °C, a few metres from the lighthouse'
+      - 'Spend the day at [Mundo Marino](mundo-marino)'
   photos:
     - San Clemente playa.jpg
   wikipedia: San Clemente del Tuyú
@@ -84,13 +86,13 @@
     en: A beach village inside a forest planted over dunes, about 8 km south of Villa Gesell. The streets are sand and bend around the trees; there is no seafront road, and you reach the sea on foot along paths over the dunes.
   todo:
     es:
-      - Bajar a la playa caminando por los senderos
-      - Caminar o pedalear por el bosque hasta Mar Azul y Las Gaviotas
-      - Ir a la reserva del faro Querandí, unos 17 km al sur
+      - 'Bajar a la playa caminando por los senderos'
+      - 'Caminar o pedalear por el bosque hasta Mar Azul y Las Gaviotas'
+      - 'Ir a la [reserva del faro Querandí](reserva-faro-querandi), unos 17 km al sur'
     en:
-      - Walk down to the beach along the paths
-      - Walk or cycle through the forest to Mar Azul and Las Gaviotas
-      - Visit the Faro Querandí reserve, about 17 km south
+      - 'Walk down to the beach along the paths'
+      - 'Walk or cycle through the woods to Mar Azul and Las Gaviotas'
+      - 'Go to the [Querandí lighthouse reserve](reserva-faro-querandi), some 17 km south'
   photos:
     - Av. El Lucero y Querandíes - Mar de Las Pampas.jpg
   wikipedia: Mar de las Pampas
@@ -106,7 +108,17 @@
   role: visit
   pos: [-37.7463, -57.427]
   tags: [water, wildlife, beach]
-  hours: 3
+  kind: park
+  worth: 2
+  plans:
+    - id: sendero
+      what:
+        es: 'Hacer el sendero interpretativo Albufera Este hasta la boca y mirar aves'
+        en: 'Walk the Albufera Este interpretive trail to the mouth and watch birds'
+      hours: 2.5
+      effort: 1
+      best: morning
+  good: [picnic, dogs]
   appeal: { nature: 4, wildlife: 4, water: 3, relax: 3 }
   crowd: [3, 3, 2, 1, 1, 1, 1, 1, 1, 1, 2, 2]
   access: paved
@@ -153,15 +165,19 @@
     en: 'The largest resort city on the Atlantic coast, about 400 km from Buenos Aires on route 2. It has what other resorts lack: a large fishing port, theatres and life all year round.'
   todo:
     es:
-      - Caminar la costa hasta el Torreón del Monje, sobre el acantilado
-      - Visitar Villa Victoria, la casa de verano de Victoria Ocampo
-      - Comer pescado en el puerto
-      - Pasear por el Casino Central y la rambla
+      - 'Caminar la costa hasta el Torreón del Monje, sobre el acantilado'
+      - 'Visitar [Villa Victoria](villa-victoria-ocampo), la casa de verano de Victoria Ocampo'
+      - 'Ver los lobos marinos de la [escollera sur](loberia-del-puerto)'
+      - 'Comer pescado en el puerto'
+      - 'Pasear por el Casino Central y la rambla'
+      - 'Ir a la [laguna de los Padres](laguna-de-los-padres), a unos 12 km'
     en:
-      - Walk the coast to the Torreón del Monje, on the cliff
-      - Visit Villa Victoria, the summer house of Victoria Ocampo
-      - Eat fish at the port
-      - Stroll past the Casino Central and the seafront
+      - 'Walk the coast to the Torreón del Monje, on the cliff'
+      - "Visit [Villa Victoria](villa-victoria-ocampo), Victoria Ocampo's summer house"
+      - 'Watch the sea lions on the [south breakwater](loberia-del-puerto)'
+      - 'Eat fish at the port'
+      - 'Stroll the Casino Central and the boardwalk'
+      - 'Go to [Laguna de los Padres](laguna-de-los-padres), some 12 km away'
   tip:
     es: 'Fuera de enero y febrero es otra ciudad: la misma costa, sin colas.'
     en: 'Outside January and February it is a different city: the same coast without the queues.'
@@ -183,7 +199,22 @@
   role: visit
   pos: [-37.8481, -58.2551]
   tags: [town, culture, mountain]
-  hours: 3
+  kind: museum
+  worth: 3
+  plans:
+    - id: museo
+      what:
+        es: 'Recorrer el museo Fangio y las obras de Salamone del pueblo'
+        en: "Visit the Fangio museum and the town's Salamone works"
+      hours: 2.5
+      effort: 1
+    - id: barrosa
+      what:
+        es: 'Subir a la cruz de la sierra La Barrosa'
+        en: 'Climb to the cross on the La Barrosa hill'
+      hours: 1.5
+      effort: 2
+  good: [rain]
   appeal: { culture: 3, nature: 2, trek: 1 }
   crowd: [2, 2, 2, 2, 1, 1, 2, 1, 1, 1, 1, 2]
   access: paved
@@ -196,10 +227,12 @@
       - 'Recorrer el museo Fangio'
       - 'Subir hasta la cruz de la sierra La Barrosa, de 334 m y de acceso libre'
       - 'Ver las obras de Salamone: el ex matadero, hoy centro cultural, el portal del cementerio y la plaza Libertad'
+      - 'Ir a la [laguna La Brava](laguna-la-brava), unos 20 km al sudeste, sobre la ruta 226'
     en:
-      - 'Tour the Fangio museum'
-      - 'Climb to the cross on the La Barrosa hill, 334 m high and open to all'
-      - "See Salamone's works: the former slaughterhouse, now a cultural centre, the cemetery gate and Plaza Libertad"
+      - 'Visit the Fangio museum'
+      - 'Climb to the cross on the La Barrosa hill, 334 m and open access'
+      - 'See the Salamone works: the former slaughterhouse, now a cultural centre, the cemetery gate and Plaza Libertad'
+      - 'Go to [Laguna La Brava](laguna-la-brava), some 20 km southeast, on Route 226'
   tip:
     es: 'Está sobre la ruta 226, de paso entre Mar del Plata y Tandil.'
     en: 'It sits on Route 226, on the way between Mar del Plata and Tandil.'
@@ -261,13 +294,15 @@
     en: A city with wide beaches and a park of about 640 hectares with over a million trees, mostly conifers. The port sits at the mouth of the Quequén Grande river.
   todo:
     es:
-      - Pasar un día en el parque Miguel Lillo
-      - Ir a Las Grutas, unos 8 km al sudoeste, donde el mar cavó la costa
-      - Remontar el Quequén hasta Las Cascadas, a unos 12 km
+      - 'Pasar un día en el [parque Miguel Lillo](parque-miguel-lillo)'
+      - 'Ir a Las Grutas, unos 8 km al sudoeste, donde el mar cavó la costa'
+      - 'Remontar el Quequén hasta Las Cascadas, a unos 12 km'
+      - 'Ver el [faro de Quequén](faro-quequen), a unos 7 km'
     en:
-      - Spend a day in Parque Miguel Lillo
-      - Go to Las Grutas, about 8 km south-west, where the sea has carved the coast
-      - Follow the Quequén up to Las Cascadas, about 12 km away
+      - 'Spend a day in [Parque Miguel Lillo](parque-miguel-lillo)'
+      - 'Go to Las Grutas, some 8 km southwest, where the sea has carved the coast'
+      - 'Follow the Quequén up to Las Cascadas, some 12 km away'
+      - 'See the [Quequén lighthouse](faro-quequen), some 7 km away'
   tip:
     es: 'Las playas del centro son muy anchas: fijate dónde dejás el auto y cuánto te queda hasta el agua.'
     en: 'The central beaches are very wide: check where you leave the car and how far you will have to walk to the water.'
@@ -297,15 +332,15 @@
     en: 'A resort in the Tres Arroyos district with 25 km of beach and a 54 m lighthouse about 2 km from the centre. A stream separates it from Dunamar, a wooded neighbourhood on the dunes that Ernesto Gesell and his wife reforested.'
   todo:
     es:
-      - 'Caminar hasta el faro, de 54 m y 278 escalones'
+      - 'Caminar hasta el [faro](faro-claromeco), de 54 m y 278 escalones'
       - 'Remar en kayak o canoa por el arroyo Claromecó'
       - 'Hacer el paseo de las siete cascadas, arroyo arriba'
       - 'Cruzar a Dunamar y recorrer su bosque de unas 500 hectáreas'
     en:
-      - 'Walk to the lighthouse, 54 m tall with 278 steps'
-      - 'Paddle a kayak or canoe on the Claromecó stream'
-      - 'Take the walk to the seven cascades, upstream'
-      - 'Cross to Dunamar and wander its forest of about 500 hectares'
+      - 'Walk to the [lighthouse](faro-claromeco), 54 m and 278 steps'
+      - 'Kayak or canoe on the Claromecó stream'
+      - 'Do the seven waterfalls outing, upstream'
+      - 'Cross to Dunamar and tour its forest of about 500 hectares'
   notes:
     - es: 'Los días y horarios de visita al faro hay que confirmarlos al llegar.'
       en: "Check the lighthouse's visiting days and hours on arrival."
@@ -339,15 +374,15 @@
     en: 'A resort in the south of the province whose coast runs east to west: the sun both rises and sets over the sea. It has about 32 km of beach and lies 107 km from Bahía Blanca, paved all the way.'
   todo:
     es:
-      - Ver el amanecer y el atardecer sobre el mar desde la misma playa
-      - Mirar de cerca el faro Recalada, una torre de 67 m de 1906 que no se sube
-      - Ir a la laguna Sauce Grande, unos 9 km al noroeste, a pescar pejerrey
-      - Ver las huellas humanas de más de 7.000 años en la reserva, solo con guía del museo de ciencias naturales
+      - 'Ver el amanecer y el atardecer sobre el mar desde la misma playa'
+      - 'Mirar de cerca el faro Recalada, una torre de 67 m de 1906 que no se sube'
+      - 'Ir a la laguna Sauce Grande, unos 9 km al noroeste, a pescar pejerrey'
+      - 'Ver las [huellas humanas](huellas-pehuen-co) de más de 7.000 años en la reserva, solo con guía del museo de ciencias naturales'
     en:
-      - Watch both sunrise and sunset over the sea from the same beach
-      - See the Recalada lighthouse up close, a 67 m tower from 1906 that you cannot climb
-      - Go to Laguna Sauce Grande, about 9 km north-west, to fish for pejerrey
-      - See the human footprints over 7,000 years old in the reserve, only with a guide from the natural science museum
+      - 'Watch sunrise and sunset over the sea from the same beach'
+      - 'Look at the Recalada lighthouse up close, a 67 m tower from 1906 that cannot be climbed'
+      - 'Go to Laguna Sauce Grande, some 9 km northwest, to fish pejerrey'
+      - 'See the more than 7,000-year-old [human footprints](huellas-pehuen-co) in the reserve, only with a guide from the natural science museum'
   photos:
     - Monte Hermoso, costanera central 05.jpg
     - Atardecer en Monte Hermoso.jpg
@@ -374,13 +409,13 @@
     en: 'A village of streets lined with pines and eucalyptus, planted to hold the dunes, about 80 km from Bahía Blanca. On the beach, sea and wind uncover a clay platform with tracks of animals from the last ice age.'
   todo:
     es:
-      - 'Buscar las huellas fósiles en la playa, sin pisarlas ni tocarlas'
+      - 'Buscar las [huellas fósiles](huellas-pehuen-co) en la playa, sin pisarlas ni tocarlas'
       - 'Pasar por la Casa Barco'
       - 'Caminar entre los pinos del pueblo'
     en:
-      - 'Look for the fossil tracks on the beach, without stepping on or touching them'
+      - 'Look for the [fossil footprints](huellas-pehuen-co) on the beach, without stepping on or touching them'
       - 'Stop by the Casa Barco'
-      - "Stroll among the village's pines"
+      - "Walk among the town's pines"
   tip:
     es: 'Las huellas aparecen cuando el mar y el viento mueven la arena, así que no siempre se ven.'
     en: 'The tracks show up when sea and wind shift the sand, so they are not always visible.'
@@ -416,8 +451,8 @@
       - 'Fish from the pebble shore'
       - 'Walk the waterfront'
   notes:
-    - es: 'Desde Carmen de Patagones son 102 km: 45 por la ruta 3 asfaltada y 57 de ripio desde el paraje La Querencia. El único parte de estado del ripio que encontramos es de 2015 y la propia página lo marca como viejo, así que preguntá antes de salir.'
-      en: "From Carmen de Patagones it is 102 km: 45 on paved Route 3 and 57 of gravel from Paraje La Querencia. The only report on the gravel's condition we found dates from 2015 and the page itself marks it as old, so ask before setting out."
+    - es: 'Desde Carmen de Patagones son 102 km: 45 por la ruta 3 asfaltada y 57 de ripio desde el paraje La Querencia. Preguntá cómo está el ripio antes de salir.'
+      en: 'From Carmen de Patagones it is 102 km: 45 on paved Route 3 and 57 of gravel from Paraje La Querencia. Ask how the gravel is before setting out.'
       checked: '2026-12-24'
       url: https://www.ruta0.com/ruta/argentina/carmen-de-patagones-a-bahia-san-blas/
   photos:
@@ -484,15 +519,17 @@
     en: A city among low granite hills, about 350 km from Buenos Aires. People come to hike the hills and to see where the Piedra Movediza, a rocking boulder that fell in 1912, once stood.
   todo:
     es:
-      - Subir al cerro La Movediza, donde hay una réplica de la piedra desde 2007
-      - Caminar el Monte Calvario y su vía crucis
-      - Ir al cerro El Centinela, a unos 4 km del centro
-      - Dar la vuelta al Lago del Fuerte
+      - 'Subir al cerro La Movediza, en el [Parque Lítico](parque-litico-la-movediza), donde hay una réplica de la piedra desde 2007'
+      - 'Caminar el [Monte Calvario](monte-calvario) y su vía crucis'
+      - 'Ir al [cerro El Centinela](cerro-el-centinela), a unos 4 km del centro'
+      - 'Conocer la [reserva Sierra del Tigre](reserva-sierra-del-tigre)'
+      - 'Dar la vuelta al Lago del Fuerte'
     en:
-      - Climb Cerro La Movediza, where a replica of the rock has stood since 2007
-      - Walk Monte Calvario and its Way of the Cross
-      - Go to Cerro El Centinela, about 4 km from the centre
-      - Walk around the Lago del Fuerte
+      - 'Climb Cerro La Movediza, in the [Stone Park](parque-litico-la-movediza), where a replica of the stone has stood since 2007'
+      - 'Walk up [Monte Calvario](monte-calvario) and its way of the cross'
+      - 'Go to [Cerro El Centinela](cerro-el-centinela), some 4 km from downtown'
+      - 'Visit the [Sierra del Tigre reserve](reserva-sierra-del-tigre)'
+      - 'Walk around Lago del Fuerte'
   tip:
     es: 'En Semana Santa se llena por el Calvario: reservá con tiempo o elegí otra fecha.'
     en: 'It fills up at Easter because of the Calvario: book early or pick another date.'
@@ -525,10 +562,12 @@
       - 'Pararse frente al portal del cementerio'
       - 'Cruzar la plaza San Martín, de Salamone'
       - 'Ver el portal del parque municipal, también de Salamone'
+      - 'Seguir la ruta de Salamone hasta el [cementerio de Laprida](cementerio-de-laprida)'
     en:
       - 'Stand in front of the cemetery gate'
       - 'Cross Plaza San Martín, by Salamone'
       - 'See the municipal park gate, also by Salamone'
+      - 'Follow the Salamone trail to the [Laprida cemetery](cementerio-de-laprida)'
   photos:
     - AzulPlazaSanMartin.jpg
   wikipedia: Azul (Argentina)
@@ -556,15 +595,19 @@
     en: A village at the foot of the province’s highest hills, about 125 km from Bahía Blanca. It is the base for hiking Tornquist park; Tres Picos, at 1,239 m the highest point in Buenos Aires province, is nearby.
   todo:
     es:
-      - Hacer base para subir los cerros del parque Tornquist
-      - Pasar la tarde junto al arroyo San Bernardo
-      - Visitar el museo de la vieja estación de tren
-      - Ir hasta Villa Ventana, más chica y más cerca del parque
+      - 'Hacer base para los cerros del parque Tornquist: [Ventana](cerro-ventana) y [Bahía Blanca](cerro-bahia-blanca)'
+      - 'Caminar a los [Piletones Naturales](piletones-naturales)'
+      - 'Subir al [cerro Ceferino](cerro-ceferino), en las puertas del pueblo'
+      - 'Pasar la tarde junto al arroyo San Bernardo'
+      - 'Visitar el museo de la vieja estación de tren'
+      - 'Ir hasta Villa Ventana, más chica y más cerca del parque, y ver las [ruinas del Club Hotel](club-hotel-villa-ventana)'
     en:
-      - Use it as a base for climbing the hills of Tornquist park
-      - Spend the afternoon by the San Bernardo creek
-      - Visit the museum in the old railway station
-      - Go on to Villa Ventana, smaller and closer to the park
+      - 'Use it as a base for the Tornquist Park hills: [Ventana](cerro-ventana) and [Bahía Blanca](cerro-bahia-blanca)'
+      - 'Walk to the [Piletones Naturales](piletones-naturales)'
+      - 'Climb [Cerro Ceferino](cerro-ceferino), at the edge of town'
+      - 'Spend the afternoon by the San Bernardo stream'
+      - 'Visit the old railway station museum'
+      - 'Go to Villa Ventana, smaller and closer to the park, and see the [Club Hotel ruins](club-hotel-villa-ventana)'
   tip:
     es: Villa Ventana queda a unos 8 km del cerro Ventana y el pueblo de Sierra de la Ventana, a unos 21, pero acá hay más lugares para dormir.
     en: Villa Ventana is about 8 km from Cerro Ventana and the town of Sierra de la Ventana about 21, but here there are more places to sleep.
@@ -586,7 +629,23 @@
   role: visit
   pos: [-38.0708, -62.0215]
   tags: [mountain, trek, wildlife]
-  hours: 6
+  kind: park
+  worth: 3
+  plans:
+    - id: ventana
+      what:
+        es: 'Subir con guía habilitado hasta la ventana de roca de la cumbre'
+        en: 'Climb with a licensed guide to the rock window near the summit'
+      hours: 6
+      effort: 3
+      best: morning
+      guide: true
+    - id: olvidada
+      what:
+        es: 'Caminar el sendero autoguiado a la Garganta Olvidada, una caída de agua chica en la ladera'
+        en: 'Walk the self-guided trail to the Garganta Olvidada, a small waterfall on the slope'
+      hours: 1.5
+      effort: 1
   appeal: { trek: 4, nature: 4, wildlife: 2 }
   crowd: [3, 3, 2, 3, 2, 2, 3, 2, 2, 2, 2, 2]
   access: paved
@@ -597,10 +656,14 @@
   todo:
     es:
       - 'Subir al cerro Ventana con guía: unas 6 horas ida y vuelta, exigente'
-      - Subir al cerro Bahía Blanca, más corto y sin guía obligatorio
+      - 'Subir al [cerro Bahía Blanca](cerro-bahia-blanca), más corto y sin guía obligatorio'
+      - 'Caminar a los [Piletones Naturales](piletones-naturales), unas 2 horas'
+      - 'Salir a la [Garganta del Diablo](garganta-del-diablo-tornquist) con guía, en las fechas que se ofrezca'
     en:
       - 'Climb Cerro Ventana with a guide: about 6 hours round trip, demanding'
-      - Climb Cerro Bahía Blanca, shorter and with no mandatory guide
+      - 'Climb [Cerro Bahía Blanca](cerro-bahia-blanca), shorter and without a compulsory guide'
+      - 'Walk to the [Piletones Naturales](piletones-naturales), about 2 hours'
+      - 'Join the guided [Garganta del Diablo](garganta-del-diablo-tornquist) crossing, on the dates it is offered'
   tip:
     es: Para el Ventana piden dos litros de agua por persona, vianda, calzado cerrado con cordones, protección solar y abrigo.
     en: For Cerro Ventana they ask for two litres of water per person, packed food, laced shoes, sun protection and a warm layer.
@@ -626,7 +689,15 @@
   role: visit
   pos: [-38.205, -61.7696]
   tags: [town, culture]
-  hours: 1.5
+  kind: heritage
+  worth: 2
+  plans:
+    - id: salamone
+      what:
+        es: 'Ver el portal del cementerio y la plaza con la delegación municipal, de Salamone'
+        en: 'See the cemetery gate and the square with the municipal office, by Salamone'
+      hours: 1.5
+      effort: 1
   appeal: { culture: 3, relax: 1 }
   crowd: [2, 2, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
   access: paved
@@ -666,15 +737,15 @@
     en: 'A city on the shore of Lake Epecuén, whose waters are mineral-rich: in winter the hotels heat them for pools that pass 30 °C. On the square stands Salamone’s 1938 town hall, with a tall tower and a geometric clock, and 7 km away, the ruins of Villa Epecuén.'
   todo:
     es:
-      - Meterse en una pileta termal con agua del lago
-      - Ver el atardecer sobre el Epecuén
-      - Mirar el palacio municipal de Salamone
-      - Ir a las ruinas de Villa Epecuén
+      - 'Meterse en una pileta termal con agua del lago'
+      - 'Ver el atardecer sobre el Epecuén'
+      - 'Mirar el palacio municipal de Salamone'
+      - 'Ir a las ruinas de [Villa Epecuén](villa-epecuen)'
     en:
-      - Soak in a thermal pool filled with lake water
-      - Watch the sunset over Epecuén
-      - Look at Salamone’s town hall
-      - Go to the ruins of Villa Epecuén
+      - 'Soak in a thermal pool with water from the lake'
+      - 'Watch the sunset over Epecuén'
+      - "Look at Salamone's town hall"
+      - 'Go to the ruins of [Villa Epecuén](villa-epecuen)'
   photos:
     - Vista al palacio municipal desde la plaza principal Tte. Gral. Nicolás Levalle..jpg
     - Atardecer en el Lago Epecuen.jpg
@@ -693,7 +764,16 @@
   role: visit
   pos: [-37.1325, -62.8087]
   tags: [culture, water]
-  hours: 2.5
+  kind: heritage
+  worth: 3
+  plans:
+    - id: ruinas
+      what:
+        es: 'Caminar entre las ruinas y los árboles secos, y buscar los restos del hotel Venecia'
+        en: 'Walk among the ruins and dead trees, and look for the remains of the Venecia hotel'
+      hours: 2.5
+      effort: 1
+  good: [dogs]
   appeal: { culture: 4, nature: 2, wildlife: 2 }
   crowd: [3, 3, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
   access: gravel
@@ -709,8 +789,8 @@
       - 'Walk among the ruins and dead trees'
       - 'Look for the remains of the Venecia hotel'
   tip:
-    es: 'Son unos 8 km desde Carhué y, según OpenStreetMap, casi 4 son de tierra.'
-    en: 'It is about 8 km from Carhué and, according to OpenStreetMap, almost 4 of them are unpaved.'
+    es: 'Son unos 8 km desde Carhué, casi 4 de tierra.'
+    en: 'It is about 8 km from Carhué, almost 4 of them unpaved.'
   photos:
     - Villa Epecuen (45).JPG
     - Calle de Villa Epecuén.jpg
@@ -759,12 +839,21 @@
       url: https://www.welcomeargentina.com/chascomus/escaparse_chascomus.html
 - id: tigre
   name:
-    es: Tigre y el Delta
-    en: Tigre & the Delta
+    es: Delta del Tigre
+    en: Tigre Delta
   role: visit
   pos: [-34.4227, -58.5809]
   tags: [water, town, culture]
-  hours: 5
+  kind: river
+  worth: 3
+  plans:
+    - id: delta
+      what:
+        es: 'Tomar una lancha colectiva o un catamarán por los ríos y arroyos del Delta y caminar la costanera'
+        en: "Take a shared launch or a catamaran along the Delta's rivers and streams and walk the waterfront"
+      hours: 4
+      effort: 1
+  good: [kids]
   appeal: { water: 4, nature: 3, relax: 3, culture: 3 }
   crowd: [3, 3, 3, 3, 2, 2, 3, 2, 3, 3, 3, 3]
   access: paved
@@ -774,15 +863,15 @@
     en: The gateway to the Paraná delta, north of Buenos Aires and reached by direct train from Retiro in a little over an hour. Shared boats and catamarans leave from the river station to cruise the rivers and creeks of the islands.
   todo:
     es:
-      - Tomar una lancha colectiva o un catamarán por el delta
-      - Recorrer el Puerto de Frutos, el mercado a cielo abierto
-      - Visitar el Museo de Arte Tigre
-      - Caminar el Paseo Victorica, junto al río
+      - 'Tomar una lancha colectiva o un catamarán por el delta'
+      - 'Recorrer el [Puerto de Frutos](puerto-de-frutos), el mercado a cielo abierto'
+      - 'Visitar el [Museo de Arte Tigre](museo-de-arte-tigre)'
+      - 'Caminar el Paseo Victorica, junto al río'
     en:
-      - Take a shared boat or a catamaran around the delta
-      - Wander through the Puerto de Frutos open-air market
-      - Visit the Museo de Arte Tigre
-      - Walk the Paseo Victorica along the river
+      - 'Take a shared launch or a catamaran through the delta'
+      - 'Walk around the [Puerto de Frutos](puerto-de-frutos), the open-air market'
+      - 'Visit the [Museo de Arte Tigre](museo-de-arte-tigre)'
+      - 'Walk the Paseo Victorica, beside the river'
   tip:
     es: 'Los fines de semana y feriados se llena, sobre todo el Puerto de Frutos: andá en tren y, si podés, un día de semana.'
     en: 'Weekends and holidays are packed, the Puerto de Frutos most of all: go by train and, if you can, on a weekday.'
@@ -813,13 +902,13 @@
     en: A town founded in 1730, about 115 km from Buenos Aires on route 8, tied to gaucho tradition and to Güiraldes’s novel Don Segundo Sombra. It has silverwork and leatherwork workshops, and estancias around it that take visitors.
   todo:
     es:
-      - Cruzar el Puente Viejo, de 1857, hacia el Museo Gauchesco y el Parque Criollo
-      - Entrar a un taller de platería
-      - Pasar un día de campo en una estancia, con comida y cabalgata
+      - 'Cruzar el Puente Viejo, de 1857, hacia el [Museo Gauchesco](museo-gauchesco-guiraldes) y el Parque Criollo'
+      - 'Entrar a un taller de platería'
+      - 'Pasar un día de campo en una estancia, con comida y cabalgata'
     en:
-      - Cross the Puente Viejo, from 1857, to the Museo Gauchesco and the Parque Criollo
-      - Step into a silverwork workshop
-      - Spend a day at an estancia, with a meal and a horse ride
+      - 'Cross the Puente Viejo, from 1857, to the [Gaucho Museum](museo-gauchesco-guiraldes) and the Parque Criollo'
+      - "Step into a silversmith's workshop"
+      - 'Spend a country day on an estancia, with food and horse riding'
   tip:
     es: 'La Semana de la Tradición es en noviembre, con desfiles de tropillas y destrezas criollas: el pueblo se llena y conviene reservar.'
     en: 'The Semana de la Tradición is in November, with parades of horse herds and gaucho skills: the town fills up, so book ahead.'
@@ -841,7 +930,16 @@
   role: visit
   pos: [-34.4864, -59.2192]
   tags: [town, culture]
-  hours: 3
+  kind: town
+  worth: 1
+  plans:
+    - id: paseo
+      what:
+        es: 'Almorzar en un restaurante de campo y recorrer la estación, el granero y la feria de artesanos'
+        en: 'Have lunch at a country restaurant and walk the station, the granary and the crafts fair'
+      hours: 3
+      effort: 1
+  good: [kids]
   appeal: { relax: 3, culture: 2 }
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
@@ -876,7 +974,16 @@
   role: visit
   pos: [-35.1239, -58.8921]
   tags: [town, culture]
-  hours: 3
+  kind: town
+  worth: 1
+  plans:
+    - id: paseo
+      what:
+        es: 'Dar la vuelta a la plaza octogonal, entrar a la iglesia y almorzar un asado en una pulpería'
+        en: 'Walk round the octagonal square, step into the church and have a barbecue lunch at a pulpería'
+      hours: 3
+      effort: 1
+  good: [kids]
   appeal: { relax: 3, culture: 2 }
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
@@ -912,6 +1019,17 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
+  todo:
+    es:
+      - 'Recorrer el [Museo de La Plata](museo-de-la-plata), en el Paseo del Bosque'
+      - 'Subir en el ascensor de la [catedral](catedral-de-la-plata)'
+      - 'Ver la [Casa Curutchet](casa-curutchet), de Le Corbusier'
+      - 'Salir al [Parque Pereyra Iraola](parque-pereyra-iraola)'
+    en:
+      - 'See the [La Plata Museum](museo-de-la-plata), in the Paseo del Bosque'
+      - 'Ride the lift of the [cathedral](catedral-de-la-plata)'
+      - 'See the [Casa Curutchet](casa-curutchet), by Le Corbusier'
+      - 'Head out to the [Pereyra Iraola Park](parque-pereyra-iraola)'
   wikipedia: La Plata
 - id: junin
   name:
@@ -924,6 +1042,13 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
+  todo:
+    es:
+      - 'Ir a la [laguna de Gómez](laguna-de-gomez) a pescar, navegar o hacer un asado'
+      - 'Caminar por el centro y la plaza'
+    en:
+      - 'Go to [Laguna de Gómez](laguna-de-gomez) to fish, sail or have a barbecue'
+      - 'Walk around the centre and the square'
   wikipedia: Junín (Buenos Aires)
 - id: pergamino
   name:
@@ -996,6 +1121,13 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
+  todo:
+    es:
+      - 'Salir a la costa de [Claromecó](claromeco)'
+      - 'Seguir hacia [Monte Hermoso](monte-hermoso) y [Pehuen-Có](pehuen-co)'
+    en:
+      - 'Head out to the coast at [Claromecó](claromeco)'
+      - 'Go on to [Monte Hermoso](monte-hermoso) and [Pehuen-Có](pehuen-co)'
   wikipedia: Tres Arroyos
 - id: bahia-blanca
   name:
@@ -1008,4 +1140,1818 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
+  todo:
+    es:
+      - 'Visitar el [Museo del Puerto](museo-del-puerto-white), en Ingeniero White'
+      - 'Seguir hacia las sierras de [Sierra de la Ventana](sierra-de-la-ventana)'
+      - 'Bajar a la costa de [Monte Hermoso](monte-hermoso) y [Pehuen-Có](pehuen-co)'
+    en:
+      - 'Visit the [Port Museum](museo-del-puerto-white), in Ingeniero White'
+      - 'Go on to the hills of [Sierra de la Ventana](sierra-de-la-ventana)'
+      - 'Head down to the coast at [Monte Hermoso](monte-hermoso) and [Pehuen-Có](pehuen-co)'
   wikipedia: Bahía Blanca
+
+- id: museo-de-arte-tigre
+  name: { es: 'Museo de Arte Tigre', en: 'Tigre Art Museum' }
+  role: visit
+  kind: museum
+  worth: 1
+  appeal: { culture: 3 }
+  pos: [-34.4091, -58.5908]
+  tags: [city, culture]
+  plans:
+    - id: museo
+      what:
+        {
+          es: 'Recorrer las salas del museo en el viejo club, con vista al río, y la costanera',
+          en: 'Go through the museum rooms in the old club, with river views, and walk the waterfront',
+        }
+      hours: 1.5
+      effort: 1
+  good: [rain]
+  crowd: [4, 4, 3, 3, 2, 2, 3, 2, 2, 3, 3, 4]
+  access: paved
+  car: helps
+  about:
+    es: 'Museo de arte en un edificio de 1910 sobre el río Luján, declarado monumento histórico. Queda en el Paseo Victorica y se combina con el paseo por el río.'
+    en: 'An art museum in a 1910 building on the Luján river, a national monument. It stands on the Paseo Victorica and pairs well with a river outing.'
+  todo:
+    es:
+      [
+        'Mirar el edificio, con sus torres y su mirador',
+        'Recorrer las muestras de arte argentino',
+        'Caminar el Paseo Victorica',
+      ]
+    en:
+      [
+        'Look at the building, with its towers and lookout',
+        'Go through the Argentine art shows',
+        'Walk the Paseo Victorica',
+      ]
+  tip:
+    es: 'Confirmá días y horarios en su sitio antes de ir. En fin de semana de verano, Tigre se llena y estacionar cuesta.'
+    en: 'Confirm days and hours on its site before going. On summer weekends Tigre is packed and parking is hard.'
+  wikipedia: 'Museo de Arte Tigre'
+  sources:
+    - {
+        title: 'Wikipedia: Museo de Arte de Tigre',
+        url: 'https://es.wikipedia.org/wiki/Museo_de_Arte_Tigre',
+      }
+
+- id: puerto-de-frutos
+  name: { es: 'Puerto de Frutos', en: 'Puerto de Frutos' }
+  role: visit
+  kind: market
+  worth: 2
+  appeal: { culture: 2, relax: 2 }
+  pos: [-34.4194, -58.5718]
+  tags: [town, water, culture]
+  plans:
+    - id: mercado
+      what:
+        {
+          es: 'Recorrer el mercado de artesanías y comidas junto a los canales y comer algo en la costa',
+          en: 'Browse the craft and food market beside the canals and eat something on the waterfront',
+        }
+      hours: 2
+      effort: 1
+  good: [kids]
+  crowd: [4, 4, 3, 3, 2, 2, 3, 2, 3, 3, 3, 4]
+  access: paved
+  car: helps
+  about:
+    es: 'Mercado a cielo abierto sobre el arroyo Tigre, que fue puerto de frutas del Delta y hoy vende artesanías, muebles y comida. Es una parada entre la estación fluvial y el paseo en lancha.'
+    en: "An open-air market on the Tigre stream that was the Delta's fruit port and now sells crafts, furniture and food. A stop between the river station and the boat trip."
+  todo:
+    es:
+      [
+        'Revolver los puestos de artesanías y muebles',
+        'Almorzar frente al canal',
+        'Combinarlo con un paseo en lancha por el Delta',
+      ]
+    en:
+      [
+        'Browse the craft and furniture stalls',
+        'Have lunch by the canal',
+        'Combine it with a boat trip through the Delta',
+      ]
+  tip:
+    es: 'Los fines de semana se llena y el tránsito para entrar es lento. Confirmá los días de apertura de cada sector.'
+    en: 'Weekends are crowded and traffic to get in is slow. Confirm opening days for each section.'
+  sources:
+    - {
+        title: 'Wikipedia: Tigre (Buenos Aires)',
+        url: 'https://es.wikipedia.org/wiki/Tigre_(Buenos_Aires)',
+      }
+
+- id: temaiken
+  name: { es: 'Bioparque Temaikèn', en: 'Temaikèn Bioparque' }
+  role: visit
+  kind: wildlife
+  worth: 2
+  appeal: { wildlife: 3 }
+  pos: [-34.3657, -58.8029]
+  tags: [wildlife, forest]
+  plans:
+    - id: bioparque
+      what:
+        {
+          es: 'Recorrer las áreas de África, Asia, fauna autóctona y el acuario, y ver las aves',
+          en: 'Go through the Africa, Asia and native fauna areas and the aquarium, and see the birds',
+        }
+      hours: 5
+      effort: 1
+  good: [kids]
+  crowd: [4, 3, 3, 3, 2, 2, 5, 2, 3, 3, 3, 3]
+  access: paved
+  car: needed
+  about:
+    es: 'Bioparque de unas 34 hectáreas en Escobar, a unos 50 km de la ciudad, con áreas de África, Asia, fauna autóctona y un acuario. Es una salida de día entero con chicos.'
+    en: 'A bioparque of about 34 hectares in Escobar, some 50 km from the city, with Africa, Asia, native fauna and an aquarium. A full-day outing with children.'
+  todo:
+    es:
+      [
+        'Ver los hipopótamos y los tigres',
+        'Pasar por el acuario con los tiburones',
+        'Recorrer la zona de fauna patagónica',
+      ]
+    en:
+      [
+        'See the hippos and the tigers',
+        'Visit the aquarium with the sharks',
+        'Walk the Patagonian fauna area',
+      ]
+  tip:
+    es: 'Confirmá días, horarios y precios en temaiken.org.ar, y comprá las entradas antes en vacaciones. Tiene estacionamiento propio.'
+    en: 'Confirm days, hours and prices on temaiken.org.ar, and buy tickets ahead in holidays. It has its own car park.'
+  wikipedia: 'Temaikèn'
+  sources:
+    - { title: 'Wikipedia: Temaikèn', url: 'https://es.wikipedia.org/wiki/Temaik%C3%A8n' }
+
+- id: museo-gauchesco-guiraldes
+  name: { es: 'Museo Gauchesco Ricardo Güiraldes', en: 'Ricardo Güiraldes Gaucho Museum' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 4 }
+  pos: [-34.2375, -59.4815]
+  tags: [town, culture]
+  plans:
+    - id: museo
+      what:
+        {
+          es: 'Recorrer las salas del museo, la pulpería, la ermita y el parque criollo',
+          en: 'Go through the museum rooms, the pulpería, the chapel and the criollo park',
+        }
+      hours: 1.5
+      effort: 1
+  good: [kids, picnic]
+  crowd: [2, 2, 3, 3, 3, 3, 4, 3, 3, 4, 5, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Museo y parque criollo junto al pueblo, inaugurados en 1938 en homenaje a Güiraldes y a su Don Segundo Sombra. Hay platería, ropa de época y cuadros de Figari.'
+    en: 'A museum and criollo park by the town, opened in 1938 in tribute to Güiraldes and his Don Segundo Sombra. It has silverwork, period clothing and Figari paintings.'
+  todo:
+    es:
+      [
+        'Ver la platería y el vestuario gaucho',
+        'Mirar los cuadros de Figari',
+        'Pasear por el parque y la pulpería',
+      ]
+    en:
+      [
+        'See the silverwork and gaucho clothing',
+        'Look at the Figari paintings',
+        'Stroll the park and the pulpería',
+      ]
+  tip:
+    es: 'Los horarios cambian entre verano e invierno; confirmalos antes de ir. Por la Fiesta de la Tradición, en noviembre, el pueblo se llena de gente y conviene reservar alojamiento.'
+    en: 'Hours change between summer and winter; confirm before going. During the Fiesta de la Tradición in November the town fills up and lodging should be booked ahead.'
+  sources:
+    - {
+        title: 'La Nación: Museo Gauchesco y Parque Criollo Ricardo Güiraldes',
+        url: 'https://www.lanacion.com.ar/turismo/museo-gauchesco-y-parque-criollo-ricardo-guiraldes-nid1964506/',
+      }
+    - {
+        title: 'Welcome Argentina: Museo Güiraldes',
+        url: 'https://www.welcomeargentina.com/sanantoniodeareco/museo-guiraldes.html',
+      }
+
+- id: basilica-de-lujan
+  name: { es: 'Basílica de Luján', en: 'Basilica of Luján' }
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { culture: 4 }
+  pos: [-34.5644, -59.1215]
+  tags: [town, culture]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Entrar a la basílica, ver la imagen de la Virgen, bajar a la cripta y recorrer la plaza',
+          en: 'Enter the basilica, see the image of the Virgin, go down to the crypt and walk the square',
+        }
+      hours: 1.5
+      effort: 1
+  good: [rain]
+  crowd: [3, 3, 3, 3, 3, 3, 3, 3, 3, 5, 3, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Santuario nacional dedicado a la patrona de la Argentina, un templo neogótico de dos torres de 106 metros que se construyó entre 1890 y 1935. Es la meta de las peregrinaciones de octubre.'
+    en: "The national shrine of Argentina's patroness, a neo-Gothic church with two 106 m towers built between 1890 and 1935. It is the goal of the October pilgrimages."
+  todo:
+    es:
+      [
+        'Entrar a la basílica y a la cripta',
+        'Ver la muestra histórica del santuario',
+        'Seguir al Cabildo y su museo, a una cuadra',
+      ]
+    en:
+      [
+        'Enter the basilica and the crypt',
+        "See the sanctuary's historical exhibition",
+        'Continue to the Cabildo and its museum, one block away',
+      ]
+  tip:
+    es: 'En la peregrinación de octubre la ciudad se llena de gente y el acceso es difícil. Los domingos también hay mucha gente y conviene llegar temprano.'
+    en: 'In the October pilgrimage the city fills up and access is hard. Sundays are busy too, so arrive early.'
+  wikipedia: 'Basílica de Nuestra Señora de Luján'
+  sources:
+    - {
+        title: 'Wikipedia: Basílica de Nuestra Señora de Luján',
+        url: 'https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_de_Luj%C3%A1n',
+      }
+    - {
+        title: 'Wikipedia: Luján (Buenos Aires)',
+        url: 'https://es.wikipedia.org/wiki/Luj%C3%A1n_(Buenos_Aires)',
+      }
+
+- id: complejo-museografico-udaondo
+  name: { es: 'Complejo Museográfico Enrique Udaondo', en: 'Enrique Udaondo Museum Complex' }
+  role: visit
+  kind: museum
+  worth: 1
+  appeal: { culture: 3 }
+  pos: [-34.5631, -59.122]
+  tags: [town, culture]
+  plans:
+    - id: museos
+      what:
+        {
+          es: 'Recorrer el Cabildo y la Casa del Virrey, con arte religioso, objetos gauchescos y pertenencias de Rosas',
+          en: "Go through the Cabildo and the Viceroy's House, with religious art, gaucho items and Rosas's belongings",
+        }
+      hours: 2
+      effort: 1
+  good: [rain]
+  crowd: [3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 3, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Complejo de museos en el Cabildo y la Casa del Virrey, alrededor de la plaza Belgrano. Muestra arte religioso, uniformes, moda de 1860 y costumbres gauchas.'
+    en: "A museum complex in the Cabildo and the Viceroy's House, around Plaza Belgrano. It shows religious art, uniforms, 1860s fashion and gaucho customs."
+  todo:
+    es:
+      [
+        'Ver las pertenencias de Rosas',
+        'Entrar a la casa de Pepa Galarza, la más antigua de la ciudad',
+        'Pasar por el museo del transporte',
+      ]
+    en:
+      [
+        "See Rosas's belongings",
+        "Step into Pepa Galarza's house, the town's oldest",
+        'Visit the transport museum',
+      ]
+  tip:
+    es: 'Queda en la misma plaza que la basílica: se combinan en un día. Confirmá días y horarios antes de ir.'
+    en: 'It stands on the same square as the basilica: combine them in one day. Confirm days and hours before going.'
+  sources:
+    - {
+        title: 'Wikipedia: Luján (Buenos Aires)',
+        url: 'https://es.wikipedia.org/wiki/Luj%C3%A1n_(Buenos_Aires)',
+      }
+
+- id: museo-de-la-plata
+  name: { es: 'Museo de La Plata', en: 'La Plata Museum' }
+  role: visit
+  kind: museum
+  worth: 3
+  appeal: { culture: 5 }
+  pos: [-34.909, -57.9355]
+  tags: [city, culture]
+  plans:
+    - id: museo
+      what:
+        {
+          es: 'Recorrer las salas de paleontología, zoología, geología y antropología',
+          en: 'Go through the halls of palaeontology, zoology, geology and anthropology',
+        }
+      hours: 3
+      effort: 1
+  good: [kids, rain]
+  crowd: [2, 2, 3, 3, 3, 3, 4, 3, 3, 3, 3, 3]
+  access: paved
+  car: helps
+  openDays: [0, 3, 4, 5, 6]
+  about:
+    es: 'Museo de ciencias naturales en el Paseo del Bosque, fundado en 1884, con unas veinte salas y más de tres millones de piezas. Tiene una sala egipcia y salas de fósiles.'
+    en: 'A natural history museum in the Paseo del Bosque, founded in 1884, with some twenty halls and over three million items. It has an Egyptian hall and fossil halls.'
+  todo:
+    es:
+      [
+        'Ver los esqueletos de animales prehistóricos',
+        'Pasar por la sala egipcia',
+        'Caminar el Paseo del Bosque',
+      ]
+    en:
+      [
+        'See the prehistoric animal skeletons',
+        'Pass through the Egyptian hall',
+        'Walk the Paseo del Bosque',
+      ]
+  tip:
+    es: 'Cierra los lunes y martes. En el Paseo del Bosque se estaciona sin problema.'
+    en: 'Closed on Mondays and Tuesdays. There is no trouble parking in the Paseo del Bosque.'
+  notes:
+    - {
+        es: 'Abre de miércoles a domingo y feriados, de 10 a 18 h.',
+        en: 'It opens Wednesday to Sunday and on public holidays, 10 am to 6 pm.',
+        checked: '2026-12-25',
+        url: 'https://es.wikipedia.org/wiki/Museo_de_La_Plata',
+      }
+  wikipedia: 'Museo de La Plata'
+  sources:
+    - {
+        title: 'Wikipedia: Museo de La Plata',
+        url: 'https://es.wikipedia.org/wiki/Museo_de_La_Plata',
+      }
+
+- id: catedral-de-la-plata
+  name: { es: 'Catedral de La Plata', en: 'La Plata Cathedral' }
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { culture: 4 }
+  pos: [-34.9228, -57.9561]
+  tags: [city, culture]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Entrar a la catedral y a su museo y subir en el ascensor mirador con guía',
+          en: 'Enter the cathedral and its museum and ride the lookout lift with a guide',
+        }
+      hours: 1
+      effort: 1
+  good: [rain]
+  crowd: [2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Catedral neogótica de ladrillo y piedra, con torres de 112 metros, construida entre 1884 y 1932. Su museo tiene un ascensor que sube con guía y da una vista de la ciudad.'
+    en: 'A neo-Gothic cathedral with 112 m towers, built between 1884 and 1932. Its museum has a guided lift with a view of the city.'
+  todo:
+    es:
+      ['Subir con el ascensor del museo', 'Ver la cripta de Dardo Rocha', 'Cruzar la plaza Moreno']
+    en: ['Ride the museum lift', "See Dardo Rocha's crypt", 'Cross Plaza Moreno']
+  tip:
+    es: 'La subida es con guía, desde las 10.30 de martes a domingo; los fines de semana hay cola. Confirmá los horarios antes.'
+    en: 'The ride is guided, from 10.30 am Tuesday to Sunday; weekends have queues. Confirm times beforehand.'
+  wikipedia: 'Catedral de La Plata'
+  sources:
+    - {
+        title: 'Wikipedia: Catedral de La Plata',
+        url: 'https://es.wikipedia.org/wiki/Catedral_de_La_Plata',
+      }
+
+- id: casa-curutchet
+  name: { es: 'Casa Curutchet', en: 'Casa Curutchet' }
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-34.9114, -57.9418]
+  tags: [city, culture]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Recorrer la casa que proyectó Le Corbusier, con su rampa, su patio y sus ventanas',
+          en: 'Tour the house designed by Le Corbusier, with its ramp, courtyard and windows',
+        }
+      hours: 1
+      effort: 1
+  good: [rain]
+  crowd: [2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Casa que Le Corbusier proyectó entre 1949 y 1953 y que en 2016 la Unesco incluyó en la lista del patrimonio mundial. Hoy funciona el Colegio de Arquitectos.'
+    en: "A house Le Corbusier designed between 1949 and 1953, added to the Unesco World Heritage list in 2016. It is now the headquarters of the architects' association."
+  todo:
+    es:
+      [
+        'Recorrer la casa y la rampa',
+        'Mirar la terraza y el patio',
+        'Seguir al Paseo del Bosque, a unas cuadras',
+      ]
+    en:
+      [
+        'Tour the house and the ramp',
+        'Look at the terrace and the courtyard',
+        'Walk on to the Paseo del Bosque, a few blocks away',
+      ]
+  tip:
+    es: 'Se visita en horarios acotados: confirmalos con el Colegio de Arquitectos antes de ir.'
+    en: "Visits run in limited hours: confirm with the architects' association before going."
+  wikipedia: 'Casa Curutchet'
+  sources:
+    - { title: 'Wikipedia: Casa Curutchet', url: 'https://es.wikipedia.org/wiki/Casa_Curutchet' }
+
+- id: parque-pereyra-iraola
+  name: { es: 'Parque Pereyra Iraola', en: 'Pereyra Iraola Park' }
+  role: visit
+  kind: park
+  worth: 1
+  appeal: { nature: 2, relax: 2 }
+  pos: [-34.8454, -58.1167]
+  tags: [forest, wildlife]
+  plans:
+    - id: estacion
+      what:
+        {
+          es: 'Recorrer en auto la estación de cría de animales silvestres, ver el bosque y hacer un picnic',
+          en: 'Drive through the wild-animal breeding station, see the woodland and picnic',
+        }
+      hours: 3
+      effort: 1
+  good: [kids, picnic]
+  crowd: [3, 3, 3, 3, 2, 2, 3, 2, 3, 3, 3, 3]
+  access: paved
+  car: needed
+  about:
+    es: 'Reserva de biosfera de la Unesco de más de 10.000 hectáreas, entre La Plata y Berazategui, con bosques y pastizales. Una parte se recorre en auto por una estación de cría de animales.'
+    en: 'A Unesco biosphere reserve of over 10,000 hectares between La Plata and Berazategui, with woods and grassland. Part of it is driven through a wild-animal breeding station.'
+  todo:
+    es:
+      [
+        'Recorrer en auto la estación de cría de animales silvestres',
+        'Hacer un picnic bajo los árboles',
+        'Mirar aves en los bosques',
+      ]
+    en:
+      [
+        'Drive through the wild-animal breeding station',
+        'Picnic under the trees',
+        'Watch birds in the woods',
+      ]
+  tip:
+    es: 'El recorrido en auto se hace solo en temporada y se paga: confirmá fechas y horarios antes de ir. Ese recorrido es solo en auto.'
+    en: 'The drive-through runs in season only and is charged: confirm dates and hours before going. It is by car only.'
+  wikipedia: 'Parque Pereyra Iraola'
+  sources:
+    - {
+        title: 'Wikipedia: Parque Pereyra Iraola',
+        url: 'https://es.wikipedia.org/wiki/Parque_Pereyra_Iraola',
+      }
+
+- id: parque-nacional-ciervo-de-los-pantanos
+  name: { es: 'Parque Nacional Ciervo de los Pantanos', en: 'Ciervo de los Pantanos National Park' }
+  role: visit
+  kind: park
+  worth: 2
+  appeal: { wildlife: 3, nature: 3 }
+  pos: [-34.2376, -58.8843]
+  tags: [wildlife, water]
+  plans:
+    - id: senderos
+      what:
+        {
+          es: 'Caminar los senderos entre bañados y lomas, mirando aves y carpinchos',
+          en: 'Walk the paths among marshes and hills, watching birds and capybaras',
+        }
+      hours: 3
+      effort: 1
+      best: morning
+  good: [kids, picnic]
+  crowd: [2, 2, 3, 3, 3, 2, 3, 2, 3, 3, 3, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Parque nacional de unas 5.500 hectáreas de humedales cerca de Campana, a unos 69 km de la ciudad, creado en 2018. Viven el ciervo de los pantanos, carpinchos y más de 200 especies de aves.'
+    en: 'A national park of about 5,500 hectares of wetlands near Campana, some 69 km from the city, created in 2018. It is home to the marsh deer, capybaras and over 200 bird species.'
+  todo:
+    es:
+      [
+        'Caminar los senderos de 10.30 a 17',
+        'Buscar el ciervo de los pantanos y los carpinchos',
+        'Mirar aves en los pastizales',
+      ]
+    en:
+      [
+        'Walk the paths from 10.30 am to 5 pm',
+        'Look for the marsh deer and capybaras',
+        'Watch birds in the grasslands',
+      ]
+  tip:
+    es: 'Los senderos son solo a pie. Llevá repelente, agua y protector. Desde la Panamericana hay unos 2 km por la calle principal hasta la entrada.'
+    en: 'Paths are on foot only. Bring repellent, water and sunscreen. From the Panamericana it is about 2 km along the main street to the entrance.'
+  notes:
+    - {
+        es: 'Abre todos los días de 10 a 18 h; los senderos, de 10.30 a 17 h.',
+        en: 'It opens daily from 10 am to 6 pm; the paths from 10.30 am to 5 pm.',
+        checked: '2026-12-25',
+        url: 'https://www.argentina.gob.ar/node/138491',
+      }
+  wikipedia: 'Parque nacional Ciervo de los Pantanos'
+  sources:
+    - {
+        title: 'Parques Nacionales: Ciervo de los Pantanos',
+        url: 'https://www.argentina.gob.ar/node/138491',
+      }
+    - {
+        title: 'Wikipedia: Parque nacional Ciervo de los Pantanos',
+        url: 'https://es.wikipedia.org/wiki/Parque_nacional_Ciervo_de_los_Pantanos',
+      }
+
+- id: vuelta-de-obligado
+  name: { es: 'Vuelta de Obligado', en: 'Vuelta de Obligado' }
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { culture: 3, nature: 2 }
+  pos: [-33.598, -59.8089]
+  tags: [culture, water]
+  plans:
+    - id: sitio
+      what:
+        {
+          es: 'Ver el monumento a la batalla de 1845 y caminar la reserva sobre la barranca del Paraná',
+          en: 'See the monument to the 1845 battle and walk the reserve above the Paraná bluff',
+        }
+      hours: 1.5
+      effort: 1
+  good: [kids, picnic]
+  crowd: [3, 3, 3, 3, 2, 2, 3, 2, 3, 3, 4, 3]
+  access: gravel
+  car: needed
+  about:
+    es: 'Lugar de la batalla de 1845, en la que una escuadra anglo-francesa forzó las cadenas tendidas sobre el Paraná. El monumento de la Soberanía, de 2010, está en una reserva sobre la barranca.'
+    en: 'Site of the 1845 battle in which an Anglo-French fleet broke the chains stretched across the Paraná. The 2010 Sovereignty monument stands in a reserve above the bluff.'
+  todo:
+    es:
+      [
+        'Ver el monumento de las cadenas',
+        'Caminar la reserva sobre el río',
+        'Venir el 20 de noviembre, Día de la Soberanía',
+      ]
+    en:
+      [
+        'See the chain monument',
+        'Walk the reserve along the river',
+        'Come on 20 November, Sovereignty Day',
+      ]
+  tip:
+    es: 'El 20 de noviembre se hacen actos y hay mucha gente. Confirmá cómo está el camino de acceso antes de ir.'
+    en: 'On 20 November there are ceremonies and big crowds. Check the state of the access road before going.'
+  wikipedia: 'Batalla de la Vuelta de Obligado'
+  sources:
+    - {
+        title: 'Wikipedia: Batalla de la Vuelta de Obligado',
+        url: 'https://es.wikipedia.org/wiki/Batalla_de_la_Vuelta_de_Obligado',
+      }
+
+- id: laguna-de-lobos
+  name: { es: 'Laguna de Lobos', en: 'Laguna de Lobos' }
+  role: visit
+  kind: lake
+  worth: 1
+  appeal: { water: 3, relax: 2 }
+  pos: [-35.2829, -59.1208]
+  tags: [water, wildlife]
+  plans:
+    - id: laguna
+      what:
+        {
+          es: 'Pescar pejerrey, andar en bote y caminar por la costanera de la laguna',
+          en: "Fish for pejerrey, go boating and walk the lagoon's waterfront",
+        }
+      hours: 3
+      effort: 1
+  good: [kids, picnic, dogs]
+  crowd: [3, 3, 3, 3, 2, 3, 3, 3, 3, 3, 3, 4]
+  access: paved
+  car: needed
+  about:
+    es: 'Laguna a unos 15 km de la ciudad de Lobos y a unos 115 km de Buenos Aires. Es conocida por la pesca de pejerrey y tiene muelle, costanera y botes de alquiler.'
+    en: 'A lagoon about 15 km from the town of Lobos and 115 km from Buenos Aires. Known for pejerrey fishing, with a pier, waterfront and rental boats.'
+  todo:
+    es:
+      [
+        'Pescar pejerrey desde el muelle o en bote',
+        'Caminar la costanera',
+        'Mirar aves en la orilla',
+      ]
+    en:
+      [
+        'Fish for pejerrey from the pier or a boat',
+        'Walk the waterfront',
+        'Watch birds on the shore',
+      ]
+  tip:
+    es: 'Las sequías bajan el nivel de agua y cambian lo que se puede hacer: preguntá antes en el club de pesca. En diciembre hay una fiesta del pescador y el lugar se llena.'
+    en: "Droughts lower the water and change what is possible: ask at the fishing club first. December brings a fishermen's festival and crowds."
+  sources:
+    - {
+        title: 'Wikipedia: Lobos (Buenos Aires)',
+        url: 'https://es.wikipedia.org/wiki/Lobos_(Buenos_Aires)',
+      }
+
+- id: laguna-de-gomez
+  name: { es: 'Laguna de Gómez', en: 'Laguna de Gómez' }
+  role: visit
+  kind: lake
+  worth: 1
+  appeal: { water: 3, relax: 2 }
+  pos: [-34.658, -61.0247]
+  tags: [water, forest]
+  plans:
+    - id: parque
+      what:
+        {
+          es: 'Pasar el día en el parque de la laguna: costa, deportes náuticos, pesca y asado',
+          en: 'Spend the day in the lagoon park: shore, water sports, fishing and a barbecue',
+        }
+      hours: 4
+      effort: 1
+  good: [kids, swim, picnic]
+  crowd: [5, 4, 3, 2, 1, 1, 2, 1, 2, 3, 3, 4]
+  access: paved
+  car: needed
+  about:
+    es: 'Parque natural de más de 200 hectáreas en el borde sur de Junín, a unos 11 km del centro, sobre la laguna. Se viene a navegar, pescar pejerrey y hacer asado bajo los eucaliptos.'
+    en: "A nature park of over 200 hectares on Junín's south edge, about 11 km from the centre, on the lagoon. People come to sail, fish for pejerrey and grill under the eucalyptus."
+  todo:
+    es:
+      [
+        'Pescar pejerrey',
+        'Navegar o practicar kitesurf',
+        'Hacer un asado en las parrillas del parque',
+      ]
+    en: ['Fish for pejerrey', 'Sail or kitesurf', "Barbecue at the park's grills"]
+  tip:
+    es: 'En ráfagas fuertes se caen ramas de los eucaliptos: no acampes bajo los árboles con viento. En verano se llena los fines de semana.'
+    en: "Strong gusts drop eucalyptus branches: don't camp under the trees in wind. It is crowded on summer weekends."
+  wikipedia: 'Laguna de Gómez'
+  sources:
+    - {
+        title: 'Wikipedia: Laguna de Gómez',
+        url: 'https://es.wikipedia.org/wiki/Laguna_de_G%C3%B3mez',
+      }
+
+- id: parque-costero-del-sur
+  name: { es: 'Parque Costero del Sur', en: 'Parque Costero del Sur' }
+  role: visit
+  kind: park
+  worth: 1
+  appeal: { nature: 2, wildlife: 2 }
+  pos: [-35.2644, -57.2512]
+  tags: [forest, wildlife]
+  plans:
+    - id: sendero
+      what:
+        {
+          es: 'Caminar el sendero interpretativo por el talar, la costa y los arroyos',
+          en: 'Walk the interpretive path through the tala woods, the shore and the streams',
+        }
+      hours: 2
+      effort: 1
+  good: [dogs]
+  crowd: [3, 3, 2, 2, 1, 1, 1, 1, 2, 2, 2, 3]
+  access: gravel
+  car: needed
+  about:
+    es: 'Reserva de biosfera de unas 23.500 hectáreas sobre la costa del Río de la Plata, entre Magdalena y Punta Indio, con talares y lagunas. Es un lugar tranquilo para caminar y mirar aves.'
+    en: 'A biosphere reserve of about 23,500 hectares on the Río de la Plata coast between Magdalena and Punta Indio, with tala woods and lagoons. A quiet place to walk and watch birds.'
+  todo:
+    es:
+      [
+        'Caminar entre talas centenarios',
+        'Mirar aves en lagunas y arroyos',
+        'Visitar una estancia de la zona',
+      ]
+    en:
+      [
+        'Walk among old tala trees',
+        'Watch birds on lagoons and streams',
+        'Visit an estancia nearby',
+      ]
+  tip:
+    es: 'Los caminos de la zona son de tierra y se ponen mal con lluvia. Preguntá en Magdalena por el estado del acceso.'
+    en: 'Roads in the area are dirt and get bad in rain. Ask in Magdalena about access.'
+  wikipedia: 'Parque Costero del Sur'
+  sources:
+    - {
+        title: 'Wikipedia: Parque Costero del Sur',
+        url: 'https://es.wikipedia.org/wiki/Parque_Costero_del_Sur',
+      }
+
+- id: villa-gesell
+  name: { es: 'Villa Gesell', en: 'Villa Gesell' }
+  role: stay
+  nights: 3
+  pos: [-37.2557, -56.9679]
+  tags: [beach, forest, town]
+  kind: town
+  worth: 2
+  appeal: { beach: 4, relax: 3, nature: 2, water: 2 }
+  crowd: [5, 5, 3, 2, 1, 1, 2, 1, 1, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Ciudad balnearia plantada sobre médanos, con calles entre pinos y una playa larga que se recorre de punta a punta. Al sur siguen Mar de las Pampas y Mar Azul, más tranquilos, y la reserva del faro Querandí.'
+    en: 'A beach resort built on dunes, with streets among pines and a long beach you can follow end to end. To the south come the quieter Mar de las Pampas and Mar Azul, and the Querandí lighthouse reserve.'
+  todo:
+    es:
+      - 'Caminar por el muelle y la avenida 3, con su feria de artesanos'
+      - 'Pasear en bici o a caballo por el bosque'
+      - 'Salir en 4x4 o cuatriciclo hasta la [reserva del faro Querandí](reserva-faro-querandi)'
+    en:
+      - 'Walk the pier and Avenida 3, with its crafts fair'
+      - 'Ride a bike or a horse through the woods'
+      - 'Go by 4x4 or quad bike to the [Querandí lighthouse reserve](reserva-faro-querandi)'
+  tip:
+    es: 'Las calles están numeradas y los cruces con la playa se llaman paseos: anotá el número del paseo donde dejás el auto o dormís, porque ayuda a ubicarse.'
+    en: 'Streets are numbered and the ones reaching the beach are called paseos: note the number of the paseo where you park or sleep, it helps you find your way.'
+  wikipedia: 'Villa Gesell'
+  sources:
+    - { title: 'Villa Gesell (Wikipedia)', url: 'https://es.wikipedia.org/wiki/Villa_Gesell' }
+    - {
+        title: 'Villa Gesell, guía de turismo (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/villagesell/',
+      }
+
+- id: miramar
+  name: { es: 'Miramar', en: 'Miramar' }
+  role: stay
+  nights: 2
+  pos: [-38.2704, -57.8388]
+  tags: [beach, forest, town]
+  kind: town
+  worth: 1
+  appeal: { beach: 3, relax: 3, nature: 2 }
+  crowd: [5, 4, 2, 2, 1, 1, 2, 1, 1, 1, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Ciudad balnearia a unos 46 km de Mar del Plata, con playas anchas y un vivero que se plantó para frenar los médanos. Es más familiar que sus vecinas más grandes y sirve de base para Mar del Sud y la costa de acantilados.'
+    en: 'A beach resort about 46 km from Mar del Plata, with wide beaches and a nursery planted to hold back the dunes. It is calmer than its bigger neighbours and a base for Mar del Sud and the cliff coast.'
+  todo:
+    es:
+      - 'Pasar una tarde en el [vivero dunícola Florentino Ameghino](vivero-dunicola-miramar)'
+      - 'Hacer playa y caminar la costanera'
+      - 'Seguir hasta [Mar del Sud](mar-del-sud), a 17 km'
+    en:
+      - 'Spend an afternoon at the [Florentino Ameghino dune nursery](vivero-dunicola-miramar)'
+      - 'Hit the beach and walk the seafront'
+      - 'Go on to [Mar del Sud](mar-del-sud), 17 km away'
+  wikipedia: 'Miramar (Buenos Aires)'
+  sources:
+    - { title: 'Miramar (Wikipedia)', url: 'https://es.wikipedia.org/wiki/Miramar_(Buenos_Aires)' }
+
+- id: punta-rasa
+  name: { es: 'Punta Rasa', en: 'Punta Rasa' }
+  role: visit
+  kind: wildlife
+  worth: 2
+  appeal: { wildlife: 4, nature: 2 }
+  pos: [-36.3065, -56.7732]
+  tags: [beach, wildlife]
+  plans:
+    - id: faro-aves
+      what:
+        {
+          es: 'Subir al faro San Antonio y caminar la punta mirando aves migratorias',
+          en: 'Climb the San Antonio lighthouse and walk the point watching migratory birds',
+        }
+      hours: 2
+      effort: 1
+      best: morning
+  good: [kids]
+  crowd: [5, 4, 2, 2, 1, 1, 2, 1, 1, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Punta donde el río de la Plata se junta con el mar, con un faro de hierro de 58 m que funciona desde 1892. Hacia ahí viajan miles de aves migratorias.'
+    en: 'The point where the Río de la Plata meets the sea, with a 58 m iron lighthouse in service since 1892. Thousands of migratory birds stop here.'
+  todo:
+    es:
+      - 'Subir los 298 escalones del faro, si está abierto'
+      - 'Llevar binoculares para las aves de la punta'
+      - 'Terminar el día en las [Termas Marinas](termas-marinas), pegadas al faro'
+    en:
+      - "Climb the lighthouse's 298 steps, if it is open"
+      - 'Bring binoculars for the birds on the point'
+      - 'End the day at the [Termas Marinas](termas-marinas), next to the lighthouse'
+  tip:
+    es: 'El faro se puede visitar, pero la subida depende del día y de la Armada: confirmá antes de ir. Con viento fuerte la punta es muy abierta, llevá abrigo.'
+    en: 'The lighthouse can be visited, but the climb depends on the day and on the Navy: confirm before going. The point is wide open in a strong wind: bring a jacket.'
+  wikipedia: 'Faro San Antonio'
+  sources:
+    - {
+        title: 'Punta Rasa: faro, geografía y aves de migración (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/sanclementedeltuyu/hito-geografico-punta-rasa.html',
+      }
+    - {
+        title: 'Faro San Antonio (Wikipedia)',
+        url: 'https://es.wikipedia.org/wiki/Faro_San_Antonio',
+      }
+
+- id: termas-marinas
+  name: { es: 'Termas Marinas', en: 'Termas Marinas' }
+  role: visit
+  kind: spa
+  worth: 2
+  appeal: { relax: 3 }
+  pos: [-36.3079, -56.7706]
+  tags: [spa, beach]
+  plans:
+    - id: piletas
+      what:
+        {
+          es: 'Pasar la tarde en las piletas de agua salada caliente',
+          en: 'Spend the afternoon in the hot salt-water pools',
+        }
+      hours: 4
+      effort: 1
+  good: [kids, swim]
+  crowd: [5, 4, 2, 2, 1, 1, 2, 1, 1, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Parque termal de agua salada en San Clemente, al lado del faro San Antonio. Sirve también cuando el día no da para playa.'
+    en: 'A salt-water thermal park in San Clemente, next to the San Antonio lighthouse. Good too when it is not a beach day.'
+  todo:
+    es:
+      [
+        'Alternar las piletas calientes',
+        'Combinarlo con el faro y las aves de [Punta Rasa](punta-rasa)',
+      ]
+    en:
+      [
+        'Move between the hot pools',
+        'Combine it with the lighthouse and birds of [Punta Rasa](punta-rasa)',
+      ]
+  tip:
+    es: 'Los días de apertura cambian según la temporada: confirmalos antes de ir.'
+    en: 'Opening days change with the season: check them before going.'
+  sources:
+    - {
+        title: 'Las Termas Marinas (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/sanclementedeltuyu/visita-termas-marinas.html',
+      }
+
+- id: mundo-marino
+  name: { es: 'Mundo Marino', en: 'Mundo Marino' }
+  role: visit
+  kind: wildlife
+  worth: 2
+  appeal: { wildlife: 3 }
+  pos: [-36.3408, -56.747]
+  tags: [wildlife, beach]
+  plans:
+    - id: dia
+      what:
+        {
+          es: 'Recorrer el oceanario y ver las presentaciones de animales marinos',
+          en: 'Tour the oceanarium and watch the marine animal shows',
+        }
+      hours: 5
+      effort: 1
+  good: [kids]
+  crowd: [5, 4, 2, 2, 1, 1, 2, 1, 1, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'El oceanario más grande del país, en un parque de 40 hectáreas al norte de San Clemente. Es plan de día entero con chicos, y se combina con las Termas Marinas, que están pegadas.'
+    en: 'The biggest oceanarium in the country, in a 40-hectare park north of San Clemente. It is a full day with children, easy to combine with the Termas Marinas next door.'
+  todo:
+    es:
+      - 'Ver las presentaciones y recorrer el parque'
+      - 'Combinarlo con las termas y el faro de Punta Rasa'
+    en:
+      - 'Watch the shows and tour the park'
+      - 'Combine it with the thermal pools and the Punta Rasa lighthouse'
+  wikipedia: 'Mundo Marino'
+  sources:
+    - { title: 'Mundo Marino (Wikipedia)', url: 'https://es.wikipedia.org/wiki/Mundo_Marino' }
+    - {
+        title: 'San Clemente del Tuyú, qué hacer (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/sanclementedeltuyu/visita-termas-marinas.html',
+      }
+
+- id: reserva-faro-querandi
+  name: { es: 'Reserva Faro Querandí', en: 'Faro Querandí Reserve' }
+  role: visit
+  kind: park
+  worth: 3
+  appeal: { nature: 4, beach: 2 }
+  pos: [-37.4644, -57.1142]
+  tags: [beach, forest, wildlife]
+  plans:
+    - id: excursion
+      what:
+        {
+          es: 'Cruzar médanos en 4x4 o cuatriciclo hasta el faro, caminar el sendero Los Senecios y probar sandboard',
+          en: 'Cross dunes by 4x4 or quad bike to the lighthouse, walk the Los Senecios trail and try sandboarding',
+        }
+      hours: 4
+      effort: 1
+      from: mar-de-las-pampas
+      guide: true
+  good: [kids]
+  crowd: [4, 4, 2, 2, 1, 1, 2, 1, 1, 1, 2, 3]
+  access: tour
+  tour: { from: mar-de-las-pampas, hours: 4 }
+  car: no
+  about:
+    es: 'Reserva municipal de unas 5.500 hectáreas de dunas entre Mar Azul y el límite sur del partido, con un faro de 54 m de 1922 rodeado de pinos. Al faro se llega por la playa y los médanos, y el viaje es la mitad del paseo.'
+    en: 'A municipal reserve of some 5,500 hectares of dunes between Mar Azul and the southern edge of the district, with a 54 m lighthouse from 1922 among pines. You reach it along the beach and over the dunes, and the ride is half the outing.'
+  todo:
+    es:
+      - 'Subir al faro, de 54 m y 276 escalones, si está abierto'
+      - 'Caminar el sendero interpretativo Los Senecios'
+      - 'Bajar dunas en tabla'
+    en:
+      - 'Climb the lighthouse, 54 m and 276 steps, if it is open'
+      - 'Walk the Los Senecios interpretive trail'
+      - 'Slide down the dunes on a board'
+  tip:
+    es: 'Se va por la playa, así que la marea manda: salí con la marea baja o con quien conozca el camino. No entres por tu cuenta si no tenés 4x4 y experiencia en arena; en los médanos anidan aves, seguí las huellas del guía.'
+    en: "The way runs along the beach, so the tide rules: go at low tide or with someone who knows the track. Do not drive in on your own without a 4x4 and sand experience; birds nest in the dunes, stay on the guide's tracks."
+  notes:
+    - {
+        es: 'La excursión en 4x4 suele durar unas 4 horas y se paga una entrada para el predio del faro. Confirmá días, precios y salidas con las agencias de Villa Gesell o Mar de las Pampas.',
+        en: 'According to a 2009 article (updated 2020), the 4x4 trip usually takes about 4 hours and the lighthouse grounds charge an entrance fee. Confirm days, prices and departures with agencies in Villa Gesell or Mar de las Pampas.',
+        checked: '2026-12-25',
+        url: 'https://www.lanacion.com.ar/turismo/reserva-municipal-faro-querandi-nid1963537',
+      }
+  wikipedia: 'Faro Querandí'
+  sources:
+    - {
+        title: 'Reserva Municipal Faro Querandí (La Nación)',
+        url: 'https://www.lanacion.com.ar/turismo/reserva-municipal-faro-querandi-nid1963537',
+      }
+    - {
+        title: 'Visita al faro Querandí (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/mardelaspampas/faro-querandi.html',
+      }
+    - {
+        title: 'Faro Querandí (Wikipedia)',
+        url: 'https://es.wikipedia.org/wiki/Faro_Querand%C3%AD',
+      }
+
+- id: villa-victoria-ocampo
+  name: { es: 'Villa Victoria Ocampo', en: 'Villa Victoria Ocampo' }
+  role: visit
+  kind: museum
+  worth: 1
+  appeal: { culture: 3 }
+  pos: [-38.0197, -57.5528]
+  tags: [culture, city]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Recorrer la casona de hierro y madera y sus jardines',
+          en: 'Visit the iron-and-timber mansion and its gardens',
+        }
+      hours: 1.5
+      effort: 1
+  good: [rain]
+  crowd: [4, 4, 2, 2, 1, 1, 2, 1, 1, 1, 2, 3]
+  access: paved
+  car: no
+  about:
+    es: 'Casa de veraneo de la familia Ocampo, levantada en 1912 con hierro y madera traídos de Inglaterra y rodeada de jardines. Hoy es centro cultural de la ciudad, en el barrio Los Troncos.'
+    en: "The Ocampo family's summer house, built in 1912 with iron and timber brought from England and set in gardens. It is now a municipal cultural centre, in the Los Troncos district."
+  todo:
+    es:
+      - 'Recorrer la casa y los jardines'
+      - 'Ver si hay una muestra o un concierto en cartel'
+    en:
+      - 'Tour the house and the gardens'
+      - 'Check whether an exhibition or a concert is on'
+  tip:
+    es: 'Los horarios cambian con la temporada y con las muestras: confirmalos antes de ir.'
+    en: 'Hours change with the season and the exhibitions: confirm them before going.'
+  wikipedia: 'Villa Victoria (Mar del Plata)'
+  sources:
+    - {
+        title: 'Villa Victoria (Wikipedia)',
+        url: 'https://es.wikipedia.org/wiki/Villa_Victoria_(Mar_del_Plata)',
+      }
+
+- id: loberia-del-puerto
+  name: { es: 'Lobería del puerto de Mar del Plata', en: 'Mar del Plata harbour sea lion colony' }
+  role: visit
+  kind: wildlife
+  worth: 2
+  appeal: { wildlife: 3 }
+  pos: [-38.0439, -57.5279]
+  tags: [wildlife, beach]
+  plans:
+    - id: lobos
+      what:
+        {
+          es: 'Mirar los lobos marinos desde la escollera y pasar después por la banquina de pescadores',
+          en: "Watch the sea lions from the breakwater, then stop by the fishermen's quay",
+        }
+      hours: 1.5
+      effort: 1
+  good: [kids]
+  crowd: [5, 5, 2, 2, 1, 1, 2, 1, 1, 1, 2, 3]
+  access: paved
+  car: no
+  about:
+    es: 'Colonia de lobos marinos de un pelo sobre la escollera sur, a minutos del centro, a la que se puede mirar de cerca desde una pasarela. Es una de las pocas loberías que se ven sin salir de una ciudad grande.'
+    en: 'A colony of South American sea lions on the south breakwater, minutes from downtown, which you can watch up close from a walkway. It is one of the few sea lion colonies you can see without leaving a big city.'
+  todo:
+    es:
+      - 'Mirar a los lobos desde la pasarela, sin pasar las vallas'
+      - 'Caminar hasta la banquina de pescadores y comer pescado'
+    en:
+      - 'Watch the sea lions from the walkway, without crossing the fences'
+      - "Walk to the fishermen's quay and eat fish"
+  tip:
+    es: 'Los lobos muerden: no te acerques ni los toques. Si hay un aviso sanitario, el acceso a la escollera puede estar cerrado.'
+    en: 'Sea lions bite: do not get close or touch them. If a health alert is on, access to the breakwater may be closed.'
+  notes:
+    - {
+        es: 'En 2023 el acceso peatonal a la escollera sur estuvo cerrado varios meses por un brote de gripe aviar en lobos marinos. Confirmá que esté abierto.',
+        en: 'In 2023 pedestrian access to the south breakwater was closed for several months because of an avian flu outbreak among sea lions. Check that it is open.',
+        checked: '2026-12-25',
+        url: 'https://www.lacapitalmdp.com/luego-del-brote-de-gripe-aviar-reabrieron-la-escollera-sur/',
+      }
+  sources:
+    - {
+        title: 'La reserva de lobos marinos en Mar del Plata (Cadena 3, 2026)',
+        url: 'https://www.cadena3.com/noticia/operativo-verano-2026/la-reserva-de-lobos-marinos-en-mar-del-plata-un-plan-ideal-para-ir-en-familia_509555',
+      }
+    - {
+        title: 'Reabrieron la Escollera Sur (La Capital de Mar del Plata, 2023)',
+        url: 'https://www.lacapitalmdp.com/luego-del-brote-de-gripe-aviar-reabrieron-la-escollera-sur/',
+      }
+
+- id: laguna-de-los-padres
+  name: { es: 'Laguna de los Padres', en: 'Laguna de los Padres' }
+  role: visit
+  kind: lake
+  worth: 2
+  appeal: { nature: 2, relax: 2, water: 1 }
+  pos: [-37.9411, -57.7352]
+  tags: [water, culture, wildlife]
+  plans:
+    - id: reserva
+      what:
+        {
+          es: 'Caminar la orilla de la laguna y visitar la misión jesuita y el museo José Hernández',
+          en: 'Walk the lagoon shore and visit the Jesuit mission and the José Hernández museum',
+        }
+      hours: 3
+      effort: 1
+  good: [kids, picnic]
+  crowd: [4, 4, 2, 2, 1, 1, 2, 1, 1, 1, 2, 3]
+  access: paved
+  car: needed
+  about:
+    es: 'Laguna de unos 4 km² a 12 km del centro de Mar del Plata, dentro de una reserva municipal de casi 700 hectáreas. En el predio están la misión jesuita Nuestra Señora del Pilar y el museo José Hernández.'
+    en: 'A lagoon of about 4 km² some 12 km from downtown Mar del Plata, inside a municipal reserve of almost 700 hectares. The grounds hold the Nuestra Señora del Pilar Jesuit mission and the José Hernández museum.'
+  todo:
+    es:
+      - 'Caminar por la orilla y mirar aves'
+      - 'Pasar por la capilla y el museo José Hernández'
+      - 'Seguir por la ruta hacia las sierras de Sierra de los Padres'
+    en:
+      - 'Walk the shore and watch birds'
+      - 'Visit the chapel and the José Hernández museum'
+      - 'Continue up the road to the Sierra de los Padres hills'
+  tip:
+    es: 'Se entra por el km 12,5 de la ruta 226, camino a Balcarce. El museo y las visitas tienen horarios propios: confirmalos.'
+    en: 'The entrance is at km 12.5 of Route 226, on the way to Balcarce. The museum and the visits keep their own hours: confirm them.'
+  wikipedia: 'Laguna de los Padres'
+  sources:
+    - {
+        title: 'Laguna de los Padres (Wikipedia)',
+        url: 'https://es.wikipedia.org/wiki/Laguna_de_los_Padres',
+      }
+    - {
+        title: 'Sierra de los Padres (Wikipedia)',
+        url: 'https://es.wikipedia.org/wiki/Sierra_de_los_Padres',
+      }
+
+- id: vivero-dunicola-miramar
+  name: { es: 'Vivero Dunícola Florentino Ameghino', en: 'Florentino Ameghino Dune Nursery' }
+  role: visit
+  kind: park
+  worth: 2
+  appeal: { nature: 2, relax: 3 }
+  pos: [-38.2992, -57.8754]
+  tags: [forest, beach]
+  plans:
+    - id: paseo
+      what:
+        {
+          es: 'Caminar o pedalear por el bosque plantado sobre los médanos y hacer un picnic',
+          en: 'Walk or cycle through the forest planted over the dunes and have a picnic',
+        }
+      hours: 2
+      effort: 1
+  good: [kids, picnic, dogs]
+  crowd: [4, 4, 2, 2, 1, 1, 2, 1, 1, 1, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Bosque de pinos y eucaliptos que se plantó desde 1923 para inmovilizar los médanos que invadían los campos. Hoy es parque público y el mejor refugio del viento a pocos minutos de Miramar.'
+    en: 'A forest of pines and eucalyptus planted from 1923 to fix the dunes that were burying the fields. Today it is a public park and the best shelter from the wind a few minutes from Miramar.'
+  todo:
+    es:
+      - 'Pasear entre los árboles y hacer un picnic'
+      - 'Salir a la playa vecina por los senderos'
+    en:
+      - 'Stroll among the trees and have a picnic'
+      - 'Walk to the neighbouring beach along the paths'
+  wikipedia: 'Miramar (Buenos Aires)'
+  sources:
+    - { title: 'Miramar (Wikipedia)', url: 'https://es.wikipedia.org/wiki/Miramar_(Buenos_Aires)' }
+
+- id: parque-miguel-lillo
+  name: { es: 'Parque Miguel Lillo', en: 'Miguel Lillo Park' }
+  role: visit
+  kind: park
+  worth: 2
+  appeal: { nature: 2, relax: 3 }
+  pos: [-38.5931, -58.7636]
+  tags: [forest, water, beach]
+  plans:
+    - id: dia
+      what:
+        {
+          es: 'Recorrer el bosque, los jardines y el lago de los Cisnes, y salir a la playa',
+          en: 'Tour the forest, the gardens and Swan Lake, and walk out to the beach',
+        }
+      hours: 4
+      effort: 1
+  good: [kids, picnic, dogs]
+  crowd: [5, 4, 2, 2, 1, 1, 2, 1, 1, 1, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Parque de 640 hectáreas con más de un millón de árboles, casi todos coníferas, que se plantaron desde 1948 sobre médanos que avanzaban sobre la ciudad. Tiene anfiteatro, jardín japonés, lago, tren y vivero, y bordea la playa.'
+    en: 'A 640-hectare park with over a million trees, mostly conifers, planted from 1948 on dunes that were advancing on the city. It has an amphitheatre, a Japanese garden, a lake, a small train and a nursery, and runs along the beach.'
+  todo:
+    es:
+      - 'Ver el jardín japonés y el lago de los Cisnes'
+      - 'Pedalear por el bosque'
+      - 'Salir a la playa por los senderos'
+    en:
+      - 'See the Japanese garden and Swan Lake'
+      - 'Cycle through the forest'
+      - 'Walk out to the beach along the paths'
+  wikipedia: 'Parque Miguel Lillo'
+  sources:
+    - {
+        title: 'Parque Miguel Lillo (Wikipedia)',
+        url: 'https://es.wikipedia.org/wiki/Parque_Miguel_Lillo',
+      }
+
+- id: faro-quequen
+  name: { es: 'Faro Quequén', en: 'Quequén Lighthouse' }
+  role: visit
+  kind: heritage
+  worth: 1
+  appeal: { culture: 2, nature: 1 }
+  pos: [-38.5669, -58.6888]
+  tags: [culture, beach, water]
+  plans:
+    - id: faro
+      what:
+        {
+          es: 'Ver el faro y la desembocadura del río Quequén Grande, y pasar por el puerto',
+          en: 'See the lighthouse and the mouth of the Quequén Grande river, and look in at the port',
+        }
+      hours: 1
+      effort: 1
+  good: [dogs]
+  crowd: [4, 4, 2, 2, 1, 1, 1, 1, 1, 1, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Faro de 1921 en la boca del río Quequén Grande, a unos 7 km de Necochea. Desde ahí se ve la entrada del puerto y la costa de acantilados hacia el este.'
+    en: 'A 1921 lighthouse at the mouth of the Quequén Grande river, about 7 km from Necochea. It overlooks the port entrance and the cliff coast to the east.'
+  todo:
+    es:
+      - 'Mirar el faro y la boca del río'
+      - 'Ver pasar los barcos por la entrada del puerto'
+    en:
+      - 'Look at the lighthouse and the river mouth'
+      - 'Watch the ships pass the port entrance'
+  tip:
+    es: 'El faro es de la Armada y no siempre se sube: consultá antes de ir.'
+    en: 'The lighthouse belongs to the Navy and cannot always be climbed: ask before going.'
+  wikipedia: 'Faro Quequén'
+  sources:
+    - { title: 'Faro Quequén (Wikipedia)', url: 'https://es.wikipedia.org/wiki/Faro_Quequ%C3%A9n' }
+
+- id: faro-claromeco
+  name: { es: 'Faro Claromecó', en: 'Claromecó Lighthouse' }
+  role: visit
+  kind: heritage
+  worth: 1
+  appeal: { culture: 2, nature: 2 }
+  pos: [-38.858, -60.0518]
+  tags: [culture, beach]
+  plans:
+    - id: faro
+      what:
+        {
+          es: 'Subir los 278 escalones, si está abierto, y caminar hasta la desembocadura del arroyo',
+          en: 'Climb the 278 steps, if it is open, and walk to the mouth of the stream',
+        }
+      hours: 1
+      effort: 2
+  good: [dogs]
+  crowd: [4, 4, 2, 2, 1, 1, 1, 1, 1, 1, 1, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Torre de 54 m pintada a franjas blancas y negras, a unos 2 km del centro de Claromecó y cerca de la desembocadura del arroyo. Es uno de los faros más altos de la costa argentina.'
+    en: 'A 54 m tower painted in black and white bands, about 2 km from the centre of Claromecó and near the mouth of the stream. It is one of the tallest lighthouses on the Argentine coast.'
+  todo:
+    es:
+      - 'Subir al faro y mirar la costa desde arriba'
+      - 'Caminar por la playa hasta la boca del arroyo'
+    en:
+      - 'Climb the lighthouse and look at the coast from above'
+      - 'Walk along the beach to the stream mouth'
+  tip:
+    es: 'Es un faro habitado de la Armada: los horarios para subir cambian, confirmalos en la oficina de turismo.'
+    en: 'It is a Navy lighthouse with people living in it: climbing hours change, confirm them at the tourist office.'
+  wikipedia: 'Faro Claromecó'
+  sources:
+    - {
+        title: 'Faro Claromecó (Wikipedia)',
+        url: 'https://es.wikipedia.org/wiki/Faro_Claromec%C3%B3',
+      }
+
+- id: huellas-pehuen-co
+  name: { es: 'Huellas fósiles de Pehuen-Có', en: 'Pehuen-Có Fossil Footprints' }
+  role: visit
+  kind: heritage
+  worth: 3
+  appeal: { culture: 4, nature: 3 }
+  pos: [-39.0006, -61.5065]
+  tags: [beach, culture]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Caminar la plataforma de arcilla con un guía y ver las huellas de animales del Pleistoceno',
+          en: 'Walk the clay platform with a guide and see Pleistocene animal footprints',
+        }
+      hours: 2
+      effort: 1
+      guide: true
+  good: [kids]
+  crowd: [4, 3, 2, 2, 1, 1, 1, 1, 1, 1, 1, 2]
+  access: gravel
+  car: helps
+  about:
+    es: 'Franja de playa de la reserva Pehuen-Có – Monte Hermoso, donde el mar deja a la vista capas de arcilla con huellas de megaterios, aves y personas de hace miles de años. Fue declarada lugar histórico nacional en 2014.'
+    en: 'A stretch of beach in the Pehuen-Có – Monte Hermoso reserve where the sea uncovers clay layers with footprints of ground sloths, birds and people from thousands of years ago. It was declared a national historic site in 2014.'
+  todo:
+    es:
+      - 'Hacer la visita guiada y mirar sin pisar'
+      - 'Ver el museo de interpretación en el pueblo'
+    en:
+      - 'Take the guided visit and look without stepping'
+      - 'See the interpretive museum in town'
+  tip:
+    es: 'Las huellas aparecen según la marea y el viento: consultá el horario con el guía y no las toques ni las pises.'
+    en: 'The footprints show up depending on the tide and the wind: ask the guide for the time and do not touch or step on them.'
+  wikipedia: 'Reserva natural Pehuen Có-Monte Hermoso'
+  sources:
+    - {
+        title: 'Reserva Natural Pehuen-Có – Monte Hermoso (Wikipedia)',
+        url: 'https://es.wikipedia.org/wiki/Reserva_natural_Pehuen_C%C3%B3-Monte_Hermoso',
+      }
+
+- id: parque-litico-la-movediza
+  name: { es: 'Parque Lítico La Movediza', en: 'La Movediza Stone Park' }
+  role: visit
+  kind: viewpoint
+  worth: 2
+  appeal: { nature: 2, culture: 2 }
+  pos: [-37.3079, -59.1685]
+  tags: [mountain, culture]
+  plans:
+    - id: cerro
+      what:
+        {
+          es: 'Subir al cerro, ver la réplica de la Piedra Movediza y mirar la ciudad',
+          en: 'Go up the hill, see the Piedra Movediza replica and look over the city',
+        }
+      hours: 1.5
+      effort: 1
+      best: afternoon
+  good: [kids, picnic, dogs]
+  crowd: [3, 3, 3, 4, 2, 2, 3, 2, 2, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Cerro donde se balanceaba la Piedra Movediza, un bloque de unas 300 toneladas que cayó en 1912; desde 2007 hay una réplica en el mismo lugar. Es el símbolo de Tandil y tiene buena vista de la ciudad.'
+    en: 'The hill where the Piedra Movediza, a block of about 300 tonnes, was balanced until it fell in 1912; a replica has stood in the same spot since 2007. It is the symbol of Tandil and has a good view of the city.'
+  todo:
+    es:
+      - 'Ver la réplica de la piedra y el predio'
+      - 'Mirar la ciudad desde el cerro'
+    en:
+      - 'See the replica of the stone and the grounds'
+      - 'Look over the city from the hill'
+  wikipedia: 'Piedra movediza de Tandil'
+  sources:
+    - {
+        title: 'Piedra movediza de Tandil (Wikipedia)',
+        url: 'https://es.wikipedia.org/wiki/Piedra_movediza_de_Tandil',
+      }
+    - {
+        title: 'Tandil, guía de turismo (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/tandil/',
+      }
+
+- id: cerro-el-centinela
+  name: { es: 'Cerro El Centinela', en: 'Cerro El Centinela' }
+  role: visit
+  kind: peak
+  worth: 2
+  appeal: { nature: 3, trek: 1 }
+  pos: [-37.3602, -59.1672]
+  tags: [mountain, trek]
+  plans:
+    - id: cerro
+      what:
+        {
+          es: 'Subir al mirador y ver de cerca la roca que le da nombre',
+          en: 'Go up to the lookout and see the rock that gives it its name up close',
+        }
+      hours: 1.5
+      effort: 1
+      best: afternoon
+  good: [picnic, dogs]
+  crowd: [3, 3, 3, 4, 2, 2, 3, 2, 2, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Cerro de 298 m a unos 5 km de Tandil, coronado por una roca con silueta de centinela. Tiene un mirador hacia las sierras y la ciudad.'
+    en: 'A 298 m hill about 5 km from Tandil, topped by a rock shaped like a sentry. It has a lookout over the hills and the city.'
+  todo:
+    es:
+      - 'Subir al mirador'
+      - 'Ver la roca del Centinela desde abajo'
+    en:
+      - 'Go up to the lookout'
+      - 'See the Centinela rock from below'
+  tip:
+    es: 'Mejor al atardecer; con viento fuerte el mirador es muy abierto.'
+    en: 'Best near sunset; in a strong wind the lookout is very exposed.'
+  wikipedia: 'El Centinela (Buenos Aires)'
+  sources:
+    - {
+        title: 'El Centinela (Wikipedia)',
+        url: 'https://es.wikipedia.org/wiki/El_Centinela_(Buenos_Aires)',
+      }
+
+- id: monte-calvario
+  name: { es: 'Monte Calvario', en: 'Monte Calvario' }
+  role: visit
+  kind: heritage
+  worth: 1
+  appeal: { culture: 2 }
+  pos: [-37.3279, -59.1523]
+  tags: [culture, mountain]
+  plans:
+    - id: via-crucis
+      what:
+        {
+          es: 'Subir por el vía crucis, entre eucaliptos y pinos, hasta el Cristo en la cruz y mirar la ciudad',
+          en: 'Walk up the way of the cross among eucalyptus and pines to the Christ on the cross and look over the city',
+        }
+      hours: 1.5
+      effort: 1
+  good: [kids, dogs]
+  crowd: [3, 3, 3, 5, 2, 2, 3, 2, 2, 2, 2, 3]
+  access: paved
+  car: no
+  about:
+    es: 'Cerro con un vía crucis de catorce grupos escultóricos que termina en un Cristo en la cruz, inaugurado en 1943. Está pegado al centro y tiene vista de la ciudad y las sierras.'
+    en: 'A hill with a way of the cross of fourteen sculpture groups ending in a Christ on the cross, opened in 1943. It sits next to downtown and looks over the city and the hills.'
+  todo:
+    es:
+      - 'Subir por las estaciones'
+      - 'Mirar Tandil desde la cruz'
+    en:
+      - 'Walk up past the stations'
+      - 'Look at Tandil from the cross'
+  tip:
+    es: 'En Semana Santa se llena por las procesiones: andá otro día o muy temprano.'
+    en: 'At Easter it fills up with processions: go another day or very early.'
+  sources:
+    - {
+        title: 'Recorrido por el Vía Crucis en Tandil (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/tandil/visita-calvario.html',
+      }
+
+- id: reserva-sierra-del-tigre
+  name: { es: 'Reserva Sierra del Tigre', en: 'Sierra del Tigre Reserve' }
+  role: visit
+  kind: park
+  worth: 2
+  appeal: { nature: 2, trek: 2, wildlife: 1 }
+  pos: [-37.371, -59.1271]
+  tags: [mountain, wildlife]
+  plans:
+    - id: reserva
+      what:
+        {
+          es: 'Recorrer los senderos entre canteras viejas y pasar por el centro de interpretación',
+          en: 'Walk the trails among old quarries and look in at the interpretation centre',
+        }
+      hours: 2
+      effort: 1
+  good: [kids, picnic]
+  crowd: [3, 3, 3, 4, 2, 2, 3, 2, 2, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Reserva natural de 150 hectáreas a unos 6 km de Tandil, entre sierras de granito, creada en 1973. Hay una estación biológica, un centro de interpretación y senderos entre viejas canteras.'
+    en: 'A 150-hectare nature reserve about 6 km from Tandil, among granite hills, created in 1973. It has a biological station, an interpretation centre and trails among old quarries.'
+  todo:
+    es:
+      - 'Recorrer los senderos y ver las casas de los canteristas'
+      - 'Pasar por el centro de interpretación'
+    en:
+      - "Walk the trails and see the quarrymen's old houses"
+      - 'Look in at the interpretation centre'
+  tip:
+    es: 'Confirmá los días y horarios de ingreso antes de ir.'
+    en: 'Confirm the days and entry hours before going.'
+  wikipedia: 'Reserva natural Sierra del Tigre'
+  sources:
+    - {
+        title: 'Reserva natural Sierra del Tigre (Wikipedia)',
+        url: 'https://es.wikipedia.org/wiki/Reserva_natural_Sierra_del_Tigre',
+      }
+
+- id: laguna-la-brava
+  name: { es: 'Laguna La Brava', en: 'Laguna La Brava' }
+  role: visit
+  kind: lake
+  worth: 2
+  appeal: { nature: 3, water: 2, relax: 2 }
+  pos: [-37.8832, -57.9755]
+  tags: [water, mountain, wildlife]
+  plans:
+    - id: orilla
+      what:
+        {
+          es: 'Pasear por la orilla con la sierra Brava de fondo, pescar o mirar aves',
+          en: 'Stroll the shore with the Sierra Brava behind, fish or watch birds',
+        }
+      hours: 2
+      effort: 1
+  good: [kids, picnic, dogs]
+  crowd: [3, 3, 2, 3, 1, 1, 2, 1, 1, 2, 2, 3]
+  access: paved
+  car: needed
+  about:
+    es: 'Laguna de 430 hectáreas en el km 40 de la ruta 226, entre Mar del Plata y Balcarce, con la sierra Brava al oeste. El paisaje se parece a un lago patagónico.'
+    en: 'A 430-hectare lagoon at km 40 of Route 226, between Mar del Plata and Balcarce, with the Sierra Brava to the west. The landscape looks like a Patagonian lake.'
+  todo:
+    es:
+      - 'Hacer un picnic en el área de la orilla norte'
+      - 'Pescar o mirar aves'
+    en:
+      - 'Have a picnic in the north shore area'
+      - 'Fish or watch birds'
+  wikipedia: 'Laguna La Brava'
+  sources:
+    - { title: 'Laguna La Brava (Wikipedia)', url: 'https://es.wikipedia.org/wiki/Laguna_La_Brava' }
+
+- id: cerro-bahia-blanca
+  name: { es: 'Cerro Bahía Blanca', en: 'Cerro Bahía Blanca' }
+  role: visit
+  kind: peak
+  worth: 2
+  appeal: { nature: 3, trek: 3 }
+  pos: [-38.0719, -61.9729]
+  tags: [mountain, trek, wildlife]
+  plans:
+    - id: cumbre
+      what:
+        {
+          es: 'Subir por el sendero autoguiado hasta la cima, con vista al abra y al cerro Ventana',
+          en: 'Climb the self-guided trail to the summit, with a view of the gap and Cerro Ventana',
+        }
+      hours: 3
+      effort: 2
+      best: morning
+  crowd: [3, 3, 2, 3, 2, 1, 2, 1, 2, 2, 2, 3]
+  access: paved
+  car: needed
+  about:
+    es: 'Cima de unos 740 m en el parque provincial Tornquist, con su propio acceso por la ruta 76. Es la subida corta y sin guía obligatorio del parque, con vista al cerro Ventana y a las sierras.'
+    en: "A summit of about 740 m in Tornquist Provincial Park, with its own entrance off Route 76. It is the park's short climb without a compulsory guide, looking over Cerro Ventana and the hills."
+  todo:
+    es:
+      - 'Subir a la cima'
+      - 'Mirar si hay guanacos en el pastizal al volver'
+    en:
+      - 'Climb to the summit'
+      - 'Look for guanacos on the grassland on the way back'
+  tip:
+    es: 'El sendero cierra el ingreso temprano por la tarde (suele ser a las 15) y se suspende con lluvia, nieve o nubes bajas. Llevá agua, calzado cerrado y abrigo.'
+    en: 'The trail stops admitting visitors early in the afternoon (usually 15:00) and is suspended in rain, snow or low cloud. Bring water, closed shoes and a jacket.'
+  notes:
+    - {
+        es: 'Los senderos autoguiados tienen horario límite de ingreso y el cupo diario se cubre por orden de llegada, sin reservas previas. Confirmá horarios y tarifas en el parque.',
+        en: 'Self-guided trails have a cut-off time for entry and the daily quota is filled on a first-come basis, without bookings. Confirm hours and fees at the park.',
+        checked: '2026-12-25',
+        url: 'https://www.lanacion.com.ar/turismo/sierra-de-ventana-parque-provincial-tornquist-nid1963598',
+      }
+  wikipedia: 'Cerro Bahía Blanca'
+  sources:
+    - {
+        title: 'Parque Provincial Tornquist: senderos (La Nación)',
+        url: 'https://www.lanacion.com.ar/turismo/sierra-de-ventana-parque-provincial-tornquist-nid1963598',
+      }
+    - {
+        title: 'Parque Tornquist sin subir a la Ventana (InterPatagonia)',
+        url: 'https://www.interpatagonia.com/sierradelaventana/parque-tornquist-pastizal-guanacos-y-cerro-bahia-blanca.html',
+      }
+    - {
+        title: 'Cerro Bahía Blanca (Wikipedia)',
+        url: 'https://es.wikipedia.org/wiki/Cerro_Bah%C3%ADa_Blanca',
+      }
+
+- id: garganta-del-diablo-tornquist
+  name:
+    { es: 'Garganta del Diablo del parque Tornquist', en: 'Garganta del Diablo (Tornquist Park)' }
+  role: visit
+  kind: trail
+  worth: 2
+  appeal: { nature: 3, trek: 4 }
+  pos: [-38.0708, -62.0215]
+  tags: [mountain, trek]
+  plans:
+    - id: travesia
+      what:
+        {
+          es: 'Hacer la travesía guiada por el pastizal hasta el cañadón de la Garganta del Diablo',
+          en: 'Take the guided crossing of the grassland to the Garganta del Diablo ravine',
+        }
+      hours: 6
+      effort: 3
+      best: morning
+      guide: true
+  crowd: [3, 3, 2, 3, 2, 1, 2, 1, 2, 2, 2, 3]
+  access: paved
+  car: needed
+  about:
+    es: 'Travesía guiada de unas seis horas por el pastizal del parque Tornquist hasta un cañadón. Tiene cupo limitado y edad mínima, y es la salida más exigente del parque después del cerro Ventana.'
+    en: "A guided crossing of about six hours over the Tornquist Park grassland to a ravine. It has a limited quota and a minimum age, and it is the park's most demanding outing after Cerro Ventana."
+  todo:
+    es:
+      - 'Consultar en la base del cerro Ventana qué días sale la travesía'
+      - 'Llevar dos litros de agua por persona, vianda y abrigo'
+    en:
+      - 'Ask at the Cerro Ventana base which days the crossing runs'
+      - 'Bring two litres of water per person, packed lunch and a jacket'
+  tip:
+    es: 'No sale todos los días ni con mal tiempo, y es solo para mayores de 12 años: preguntá en el parque o en la oficina de turismo antes de armar el día.'
+    en: 'It does not run every day or in bad weather, and only for ages 12 and up: ask at the park or the tourist office before planning the day.'
+  notes:
+    - {
+        es: 'En 2024 la travesía se ofrecía en fechas puntuales (por ejemplo, algunos sábados a las 9) con cupo limitado. Confirmá el calendario vigente.',
+        en: 'In 2024 the crossing was offered on specific dates (for example some Saturdays at 9) with a limited quota. Confirm the current calendar.',
+        checked: '2026-12-25',
+        url: 'https://revista-airelibre.com/2024/06/12/fin-de-semana-largo-en-tornquist',
+      }
+  sources:
+    - {
+        title: 'Fin de semana largo en Tornquist (Revista Aire Libre, 2024)',
+        url: 'https://revista-airelibre.com/2024/06/12/fin-de-semana-largo-en-tornquist',
+      }
+    - {
+        title: 'Parque Tornquist sin subir a la Ventana (InterPatagonia)',
+        url: 'https://www.interpatagonia.com/sierradelaventana/parque-tornquist-pastizal-guanacos-y-cerro-bahia-blanca.html',
+      }
+
+- id: piletones-naturales
+  name: { es: 'Piletones Naturales', en: 'Piletones Naturales' }
+  role: visit
+  kind: river
+  worth: 2
+  appeal: { nature: 3, trek: 2, water: 1 }
+  pos: [-38.0708, -62.0215]
+  tags: [water, mountain, trek]
+  plans:
+    - id: sendero
+      what:
+        {
+          es: 'Caminar el sendero autoguiado hasta las pozas del arroyo en la ladera del cerro Ventana',
+          en: 'Walk the self-guided trail to the stream pools on the slope of Cerro Ventana',
+        }
+      hours: 3
+      effort: 2
+  good: [picnic]
+  crowd: [3, 3, 2, 3, 2, 1, 2, 1, 2, 2, 2, 3]
+  access: paved
+  car: needed
+  about:
+    es: 'Sendero de unas dos horas desde la base del cerro Ventana hasta pozas naturales del arroyo, en el parque Tornquist. Es esfuerzo moderado y no pide guía.'
+    en: 'A trail of about two hours from the Cerro Ventana base to natural pools on the stream, in Tornquist Park. It takes moderate effort and needs no guide.'
+  todo:
+    es:
+      - 'Caminar hasta las pozas'
+      - 'Sumar la Garganta Olvidada, una hora más corta'
+    en:
+      - 'Walk to the pools'
+      - 'Add the Garganta Olvidada, a shorter hour-long walk'
+  tip:
+    es: 'Abre más tarde que el cerro Ventana (suele ser desde las 10:30) y se suspende con lluvia o agua alta en los cruces. Llevá agua y calzado cerrado.'
+    en: 'It opens later than the Cerro Ventana climb (usually from 10:30) and is suspended in rain or high water at the crossings. Bring water and closed shoes.'
+  sources:
+    - {
+        title: 'Parque Tornquist sin subir a la Ventana (InterPatagonia)',
+        url: 'https://www.interpatagonia.com/sierradelaventana/parque-tornquist-pastizal-guanacos-y-cerro-bahia-blanca.html',
+      }
+    - {
+        title: 'Fin de semana largo en Tornquist (Revista Aire Libre, 2024)',
+        url: 'https://revista-airelibre.com/2024/06/12/fin-de-semana-largo-en-tornquist',
+      }
+
+- id: club-hotel-villa-ventana
+  name: { es: 'Ruinas del Club Hotel', en: 'Club Hotel Ruins' }
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-38.1041, -61.9375]
+  tags: [culture, forest]
+  plans:
+    - id: ruinas
+      what:
+        {
+          es: 'Caminar entre los restos del antiguo hotel y casino de Villa Ventana',
+          en: 'Walk among the remains of the old hotel and casino at Villa Ventana',
+        }
+      hours: 1
+      effort: 1
+  good: [dogs]
+  crowd: [3, 3, 2, 3, 2, 1, 2, 1, 2, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Restos del Club Hotel, inaugurado en 1911 y cerrado en 1920: el primer complejo hotelero de Sudamérica y uno de los primeros casinos del país. Un incendio lo dejó en ruinas en 1983.'
+    en: "Remains of the Club Hotel, opened in 1911 and closed in 1920: the first hotel resort in South America and one of the country's first casinos. A fire left it in ruins in 1983."
+  todo:
+    es:
+      - 'Recorrer las ruinas'
+      - 'Seguir por Villa Ventana, entre arboledas'
+    en:
+      - 'Walk through the ruins'
+      - 'Go on through Villa Ventana, among its groves'
+  wikipedia: 'Club Hotel de la Ventana'
+  sources:
+    - {
+        title: 'Club Hotel de la Ventana (Wikipedia)',
+        url: 'https://es.wikipedia.org/wiki/Club_Hotel_de_la_Ventana',
+      }
+
+- id: cerro-ceferino
+  name: { es: 'Cerro Ceferino', en: 'Cerro Ceferino' }
+  role: visit
+  kind: peak
+  worth: 1
+  appeal: { nature: 2, trek: 1 }
+  pos: [-38.129, -61.79]
+  tags: [mountain, trek]
+  plans:
+    - id: cerro
+      what:
+        {
+          es: 'Subir al cerro del Amor y mirar el pueblo y las sierras',
+          en: 'Climb Cerro del Amor and look over the town and the hills',
+        }
+      hours: 1.5
+      effort: 1
+      best: afternoon
+  good: [dogs]
+  crowd: [3, 3, 2, 3, 2, 1, 2, 1, 2, 2, 2, 3]
+  access: paved
+  car: no
+  about:
+    es: 'Cerro de 320 m sobre Villa Arcadia y Sierra de la Ventana, también llamado Cerro del Amor. Queda a las puertas del pueblo, así que es una subida corta para media tarde.'
+    en: 'A 320 m hill above Villa Arcadia and Sierra de la Ventana, also called Cerro del Amor. It is right on the edge of town, so a short climb for mid-afternoon.'
+  todo:
+    es:
+      - 'Subir hasta la cumbre'
+      - 'Mirar las sierras del parque Tornquist desde arriba'
+    en:
+      - 'Climb to the summit'
+      - 'Look at the Tornquist Park hills from above'
+  wikipedia: 'Cerro Ceferino'
+  sources:
+    - { title: 'Cerro Ceferino (Wikipedia)', url: 'https://es.wikipedia.org/wiki/Cerro_Ceferino' }
+
+- id: cementerio-de-laprida
+  name: { es: 'Cementerio de Laprida', en: 'Laprida Cemetery' }
+  role: visit
+  kind: heritage
+  worth: 1
+  appeal: { culture: 3 }
+  pos: [-37.5631, -60.8307]
+  tags: [culture, town]
+  plans:
+    - id: portal
+      what:
+        {
+          es: 'Ver el pórtico y la cruz de 30 m de Francisco Salamone, y pasar por el centro de interpretación de su obra',
+          en: "See Francisco Salamone's portico and 30 m cross, and look in at the centre about his work",
+        }
+      hours: 1.5
+      effort: 1
+  crowd: [2, 2, 1, 2, 1, 1, 1, 1, 1, 1, 1, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Obra del ingeniero y arquitecto Francisco Salamone en Laprida: un pórtico de líneas geométricas y una cruz de 30 m, de las más altas de Sudamérica. En el pueblo hay además un centro de interpretación sobre su trabajo.'
+    en: 'Work by engineer and architect Francisco Salamone in Laprida: a geometric portico and a 30 m cross, among the tallest in South America. The town also has an interpretation centre on his work.'
+  todo:
+    es:
+      - 'Ver el pórtico y la cruz'
+      - 'Pasar por el centro de interpretación de Salamone'
+    en:
+      - 'See the portico and the cross'
+      - 'Look in at the Salamone interpretation centre'
+  tip:
+    es: 'Queda a más de 80 km de Azul y de Tandil: tiene sentido solo si te interesa Salamone o hacés la ruta de sus obras.'
+    en: 'It is over 80 km from Azul and from Tandil: worth it only if you care about Salamone or are doing the trail of his works.'
+  wikipedia: 'Laprida (Buenos Aires)'
+  sources:
+    - { title: 'Laprida (Wikipedia)', url: 'https://es.wikipedia.org/wiki/Laprida_(Buenos_Aires)' }
+
+- id: museo-del-puerto-white
+  name: { es: 'Museo del Puerto de Ingeniero White', en: 'Ingeniero White Port Museum' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-38.7871, -62.2666]
+  tags: [culture, town, water]
+  plans:
+    - id: museo
+      what:
+        {
+          es: 'Visitar el museo de la historia del puerto, escuchar los relatos de sus trabajadores y caminar por el barrio',
+          en: "Visit the museum on the history of the port, hear its workers' stories and walk around the district",
+        }
+      hours: 2
+      effort: 1
+  good: [rain]
+  crowd: [2, 2, 2, 2, 2, 1, 2, 1, 2, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Museo comunitario de la ciudad portuaria de Ingeniero White, fundado en 1987 y centrado en la vida de los trabajadores y vecinos del puerto. Su archivo guarda más de 1.100 entrevistas.'
+    en: "A community museum in the port town of Ingeniero White, founded in 1987 and focused on the lives of the port's workers and neighbours. Its archive holds over 1,100 interviews."
+  todo:
+    es:
+      - 'Recorrer las salas del museo'
+      - 'Caminar el barrio y mirar los silos y barcos desde la costa'
+    en:
+      - 'Tour the museum rooms'
+      - 'Walk the district and watch the silos and ships from the shore'
+  tip:
+    es: 'Los horarios y las actividades de los domingos cambian: confirmalos antes de ir.'
+    en: 'Hours and Sunday activities change: confirm them before going.'
+  wikipedia: 'Museo del Puerto de Ingeniero White'
+  sources:
+    - {
+        title: 'Museo del Puerto de Ingeniero White (Wikipedia)',
+        url: 'https://es.wikipedia.org/wiki/Museo_del_Puerto_de_Ingeniero_White',
+      }

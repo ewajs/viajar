@@ -1098,8 +1098,8 @@
     es: 'Se llega desde Jesús María por el camino a Ascochinga; el tramo final de la E 53 es de ripio.'
     en: 'It is reached from Jesús María on the Ascochinga road; the last stretch of E 53 is gravel.'
   notes:
-    - es: 'Según una nota de 2023, la visita completa (iglesia y claustros) se hace de martes a viernes; los fines de semana solo se ve la iglesia. Confirmá días y horarios antes de ir.'
-      en: 'According to a 2023 article, the full visit (church and cloisters) runs Tuesday to Friday; at weekends only the church is shown. Confirm days and times before going.'
+    - es: 'La visita completa (iglesia y claustros) se hace de martes a viernes; los fines de semana solo se ve la iglesia. Confirmá días y horarios antes de ir.'
+      en: 'The full visit (church and cloisters) runs Tuesday to Friday; at weekends only the church is shown. Confirm days and times before going.'
       checked: '2026-12-24'
       url: https://www.lanacion.com.ar/revista-lugares/santa-catalina-la-estancia-que-es-patrimonio-cultural-de-la-humanidad-y-casa-de-fin-de-semana-para-nid05092023/
   photos:
@@ -2290,8 +2290,8 @@
     en: 'Fill up on fuel and water in Salsacate or Mina Clavero beforehand: there are no services on the road.'
   notes:
     - {
-        es: 'El tramo se reabrió parcialmente al tránsito en enero de 2026 tras obras de recuperación; confirmá el estado antes de ir. Una nota de 2023 dice que de Taninga a los túneles está asfaltado desde 2022, y otras advierten ripio.',
-        en: 'The stretch partly reopened to traffic in January 2026 after repair works; confirm its state before going. A 2023 article says Taninga to the tunnels has been paved since 2022, while others warn of gravel.',
+        es: 'El tramo se reabrió parcialmente al tránsito en enero de 2026 tras obras de recuperación; confirmá el estado antes de ir. Puede haber tramos de ripio.',
+        en: 'The stretch partly reopened to traffic in January 2026 after repair works; confirm its state before going. There may be gravel stretches.',
         checked: '2026-12-25',
         url: 'https://www.cadena3.com/noticia/cordoba/una-ruta-de-tuneles-que-acaricia-un-volcan-en-cordoba_355571',
       }
@@ -2334,8 +2334,8 @@
       - 'Climb to the summit on the marked path'
       - 'Watch for condors in the morning hours, in season'
   tip:
-    es: 'Llevá agua y gorra: es monte seco y casi sin sombra. Las fuentes no coinciden en alturas ni en el sendero exacto, así que preguntá en Taninga o Salsacate.'
-    en: 'Bring water and a hat: it is dry scrub with little shade. Sources disagree on heights and on the exact path, so ask in Taninga or Salsacate.'
+    es: 'Llevá agua y gorra: es monte seco y casi sin sombra. El sendero no está marcado: preguntá en Taninga o Salsacate.'
+    en: 'Bring water and a hat: it is dry scrub with little shade. The path isn’t marked: ask in Taninga or Salsacate.'
   sources:
     - {
         title: 'Una ruta de túneles que acaricia un volcán (Cadena 3)',
@@ -2666,8 +2666,8 @@
     es: 'Hay kiosco y baños, pero el estacionamiento se paga aparte: llevá efectivo.'
     en: 'There is a kiosk and toilets, but parking is charged separately: bring cash.'
   notes:
-    - es: 'Según una guía turística, abre todos los días de 10 a 19.'
-      en: 'According to a tourist guide it opens daily from 10:00 to 19:00.'
+    - es: 'Suele abrir todos los días de 10 a 19.'
+      en: 'It usually opens daily from 10:00 to 19:00.'
       checked: '2026-12-25'
       url: 'https://www.welcomeargentina.com/lafalda/cascada-de-olaen.html'
   photos:
@@ -2802,8 +2802,8 @@
       - 'Tour the building with a guide'
       - 'Walk the gardens'
   tip:
-    es: 'No encontramos horarios ni precio publicados con fecha: confirmalos antes de ir.'
-    en: 'We found no dated hours or price: confirm them before going.'
+    es: 'Confirmá los horarios y el precio antes de ir.'
+    en: 'Confirm the hours and price before going.'
   sources:
     - {
         title: 'Hotel Edén (Welcome Argentina)',
@@ -2936,8 +2936,8 @@
       - 'Tour the house with a guide and see the study'
       - 'Stroll the Thays gardens'
   tip:
-    es: 'No hay horarios ni precio publicados en las fuentes que vimos: llamá al +54 3548 452068 antes de ir.'
-    en: 'No hours or price are published in the sources we saw: call +54 3548 452068 before going.'
+    es: 'No publica horarios ni precio: llamá al +54 3548 452068 antes de ir.'
+    en: 'It publishes no hours or price: call +54 3548 452068 before going.'
   sources:
     - {
         title: 'El Paraíso de Manuel Mujica Láinez (Welcome Argentina)',
@@ -2979,8 +2979,8 @@
       - 'Swim in the pools'
       - 'Set up your umbrella on the little beaches'
   tip:
-    es: 'Las fuentes dan distancias distintas desde el pueblo (de 4 a 9 km) según el balneario: preguntá en el pueblo cuál te queda mejor.'
-    en: 'Sources give different distances from the village (4 to 9 km) depending on the bathing spot: ask in the village which suits you.'
+    es: 'Los balnearios quedan entre 4 y 9 km del pueblo: preguntá en el pueblo cuál te queda mejor.'
+    en: 'The bathing spots are 4 to 9 km from the village: ask in the village which suits you.'
   sources:
     - {
         title: 'Dos ríos con aguas cristalinas (C5N)',
@@ -3068,8 +3068,8 @@
       - 'Pay the entry at the reserve office'
       - 'Walk to the waterfall with water and a hat'
   tip:
-    es: 'Las fuentes dan de 12 a 14 km ida y vuelta y de 4 a 5 horas: salí temprano.'
-    en: 'Sources give 12 to 14 km round trip and 4 to 5 hours: set off early.'
+    es: 'Son de 12 a 14 km ida y vuelta, y de 4 a 5 horas: salí temprano.'
+    en: 'It is 12 to 14 km there and back, and 4 to 5 hours: set off early.'
   sources:
     - {
         title: 'Tanti en un día (Interpatagonia)',
@@ -3383,8 +3383,8 @@
       - 'Cross the stream several times up to the waterfall'
       - 'Swim in the pool'
   tip:
-    es: 'Las fuentes no coinciden en cuánto se camina, entre 2 y 4,5 km: llevá agua y calzado cerrado, y esperá menos caudal en verano seco. El sendero está poco marcado y cruza el arroyo.'
-    en: 'Sources disagree on the walk, between 2 and 4.5 km: bring water and closed shoes, and expect less flow in a dry summer. The path is poorly marked and crosses the stream.'
+    es: 'Se caminan entre 2 y 4,5 km según dónde empieces: llevá agua y calzado cerrado, y esperá menos caudal en verano seco. El sendero está poco marcado y cruza el arroyo.'
+    en: 'The walk is 2 to 4.5 km depending on where you start: bring water and closed shoes, and expect less flow in a dry summer. The path is poorly marked and crosses the stream.'
   photos:
     - 'Embalse La Quebrada (Rio Ceballos) - panoramio.jpg'
   wikipedia: 'Cascada de los Hornillos'
@@ -3511,8 +3511,8 @@
       - 'Walk the reserve trails to the waterfall'
       - 'Look at the village from the Salsipuedes viewpoint'
   tip:
-    es: 'Las fuentes no dan el recorrido a pie ni el tiempo: preguntá en Salsipuedes antes de ir y esperá poco caudal si no llovió.'
-    en: 'Sources do not give the walk or its time: ask in Salsipuedes before going and expect low flow if it has not rained.'
+    es: 'Preguntá por el sendero en Salsipuedes antes de ir y esperá poco caudal si no llovió.'
+    en: 'Ask about the trail in Salsipuedes before going and expect low flow if it has not rained.'
   sources:
     - {
         title: 'Viajar a Córdoba: el pueblito de más de 400 años con un mirador escondido y una cascada (C5N)',

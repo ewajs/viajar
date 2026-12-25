@@ -15,13 +15,17 @@
     en: 'A city of squares and one big park, with the wineries of Luján de Cuyo on its outskirts. The urban base for tasting wine before or after the mountains.'
   todo:
     es:
-      - 'Visitar bodegas en Luján de Cuyo'
-      - 'Subir al Cerro de la Gloria, dentro del parque General San Martín'
+      - 'Visitar bodegas en Luján de Cuyo, como [Catena Zapata](bodega-catena-zapata), o el [Museo del Vino y la Vendimia](museo-nacional-del-vino-y-la-vendimia) en Maipú'
+      - 'Subir al [Cerro de la Gloria](cerro-de-la-gloria), dentro del [parque General San Martín](parque-general-san-martin)'
+      - 'Pasar por el [Museo del Área Fundacional](museo-del-area-fundacional), en la plaza donde se fundó la ciudad'
       - 'Cenar sin apuro en Chacras de Coria, a unos 13 km'
+      - 'Ir en el día a la [reserva Telteca](reserva-telteca), en el desierto de Lavalle'
     en:
-      - 'Visit wineries in Luján de Cuyo'
-      - 'Go up Cerro de la Gloria, inside General San Martín park'
+      - 'Visit wineries in Luján de Cuyo, such as [Catena Zapata](bodega-catena-zapata), or the [Wine and Harvest Museum](museo-nacional-del-vino-y-la-vendimia) in Maipú'
+      - 'Go up [Cerro de la Gloria](cerro-de-la-gloria), inside [General San Martín park](parque-general-san-martin)'
+      - 'Stop at the [Founding Area Museum](museo-del-area-fundacional), on the square where the city was founded'
       - 'Have a long dinner in Chacras de Coria, about 13 km away'
+      - 'Make a day trip to the [Telteca reserve](reserva-telteca), in the Lavalle desert'
   occupancy:
     percent: 80
     month: 1
@@ -61,11 +65,11 @@
     en: 'A leafy village in Luján de Cuyo, about 13 km from Mendoza city, with wineries open to visitors and plenty of restaurants. A way to sleep near the city without being in it.'
   todo:
     es:
-      - 'Visitar una bodega del distrito'
+      - 'Visitar una bodega del distrito, como [Catena Zapata](bodega-catena-zapata)'
       - 'Cenar en alguno de los restaurantes del pueblo'
       - 'Caminar alrededor de la plaza'
     en:
-      - 'Visit one of the district’s wineries'
+      - 'Visit one of the district’s wineries, such as [Catena Zapata](bodega-catena-zapata)'
       - 'Have dinner at one of the village restaurants'
       - 'Stroll around the square'
   photos:
@@ -86,7 +90,16 @@
   role: visit
   pos: [-32.8798, -68.9241]
   tags: [desert, trek]
-  hours: 2
+  kind: park
+  worth: 1
+  plans:
+    - id: reserva
+      what:
+        es: 'Recorrer la reserva mirando los estratos que dejó a la vista la falla'
+        en: 'Walk the reserve looking at the strata the fault exposed'
+      hours: 2
+      effort: 1
+      best: morning
   appeal: { nature: 2, trek: 2 }
   crowd: [1, 1, 2, 2, 2, 1, 2, 1, 2, 2, 2, 1]
   access: gravel
@@ -126,14 +139,14 @@
     en: 'Tunuyán, Tupungato and San Carlos, about 100 km south-west of Mendoza on Route 40: vineyards planted between 900 and 2,000 metres, with the Andes behind. We place it in Tunuyán, the middle of the valley.'
   todo:
     es:
-      - 'Visitar bodegas de Los Chacayes, Vista Flores o Paraje Altamira'
-      - 'Hacer una cabalgata o una caminata en el pedemonte de Tunuyán'
-      - 'Ir en el día al Manzano Histórico'
+      - 'Visitar bodegas de Los Chacayes, Vista Flores o Paraje Altamira, o la [bodega Salentein](bodega-salentein)'
+      - 'Hacer una cabalgata o una caminata en el pedemonte de Tunuyán, o en el [cañón de Huayquerías](canon-de-huayquerias)'
+      - 'Ir en el día al [Manzano Histórico](manzano-historico)'
       - 'Recorrer el Corredor Productivo, 80 km que unen los tres departamentos'
     en:
-      - 'Visit wineries in Los Chacayes, Vista Flores or Paraje Altamira'
-      - 'Go riding or hiking in the Tunuyán foothills'
-      - 'Take a day trip to Manzano Histórico'
+      - 'Visit wineries in Los Chacayes, Vista Flores or Paraje Altamira, or [Salentein winery](bodega-salentein)'
+      - 'Go riding or hiking in the Tunuyán foothills, or in the [Huayquerías canyon](canon-de-huayquerias)'
+      - 'Take a day trip to [Manzano Histórico](manzano-historico)'
       - 'Drive the Corredor Productivo, 80 km linking the three districts'
   photos:
     - 'Mañanas mendocinas.JPG'
@@ -204,12 +217,14 @@
     es:
       - 'Subir la escalinata del monumento Retorno a la Patria'
       - 'Pasar el día a la orilla de los arroyos Las Pircas o Grande'
-      - 'Caminar hacia el Cajón de los Arenales, con aviso previo a los guardaparques'
+      - 'Caminar hasta la cascada [Chorro de la Vieja](chorro-de-la-vieja)'
+      - 'Caminar hacia el [Cajón de los Arenales](cajon-de-los-arenales), con aviso previo a los guardaparques'
       - 'Ver la muestra sanmartiniana del centro de visitantes'
     en:
       - 'Climb the steps of the Retorno a la Patria monument'
       - 'Spend the day by the Las Pircas or Grande streams'
-      - 'Walk towards Cajón de los Arenales, telling the rangers first'
+      - 'Hike to the [Chorro de la Vieja](chorro-de-la-vieja) waterfall'
+      - 'Walk towards [Cajón de los Arenales](cajon-de-los-arenales), telling the rangers first'
       - 'See the San Martín exhibition at the visitor centre'
   tip:
     es: 'Se llega por asfalto: ruta provincial 92 desde Tunuyán y después la 94. Lo que sigue hacia la montaña ya es camino de tierra.'
@@ -252,7 +267,18 @@
   role: visit
   pos: [-34.1657, -69.6968]
   tags: [mountain, water, wildlife]
-  hours: 10
+  kind: lake
+  worth: 3
+  plans:
+    - id: laguna
+      what:
+        es: 'Caminar por la orilla con el volcán Maipo de fondo, mejor temprano antes de que se levante el viento'
+        en: 'Walk along the shore with Maipo volcano behind, best early before the wind picks up'
+      hours: 10
+      from: valle-de-uco
+      effort: 1
+      best: morning
+      guide: true
   appeal: { nature: 5, water: 3, sky: 3, wildlife: 2 }
   crowd: [3, 3, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1]
   access: tour
@@ -275,8 +301,8 @@
     es: 'Desde Pareditas, sobre la ruta 40, son 64,6 km de tierra por la ruta provincial 98; los últimos 43, desde el puesto Alvarado, son de alta montaña y llevan casi dos horas. Piden vehículo alto y tres cuartos de tanque: con auto bajo, contratá una excursión. No hay proveeduría, no se permite bañarse ni llevar mascotas, y la altura se siente.'
     en: 'From Pareditas, on Route 40, it is 64.6 km of dirt on provincial route 98; the last 43, from the Alvarado post, are high-mountain and take nearly two hours. A high-clearance vehicle and three quarters of a tank are required: in a low car, book a tour. There is no shop, no swimming and no pets, and you will feel the altitude.'
   notes:
-    - es: 'Al 24 de diciembre de 2026 no encontramos anunciada la apertura de la temporada 2026/27, y el 12 de diciembre la ruta 98 figuraba cortada por lluvias. La temporada 2026 abrió recién el 14 de enero, después de una postergación por nieve.'
-      en: 'As of 24 December 2026 we found no opening date announced for the 2026/27 season, and on 12 December route 98 was listed as cut by rain. The 2026 season only opened on 14 January, after a delay for snow.'
+    - es: 'Al 24 de diciembre de 2026 no estaba anunciada la apertura de la temporada 2026/27, y el 12 de diciembre la ruta 98 figuraba cortada por lluvias. La temporada 2026 abrió recién el 14 de enero, después de una postergación por nieve.'
+      en: 'As of 24 December 2026 no opening date had been announced for the 2026/27 season, and on 12 December route 98 was listed as cut by rain. The 2026 season only opened on 14 January, after a delay for snow.'
       checked: '2026-12-24'
       url: https://www.minutoya.com.ar/2026/12/12/que-rutas-estan-complicadas-en-mendoza-por-las-lluvias-y-las-crecidas-de-los-rios
     - es: 'En la temporada 2026 la entrada general costó $7.000 y se sacaba antes, por el sistema de reservas en línea de Áreas Naturales Protegidas. El ingreso de día fue de 7 a 17 hasta fines de febrero y de 8 a 16 en marzo.'
@@ -318,11 +344,13 @@
   todo:
     es:
       - 'Salir al embalse en velero o en tabla de paddle surf'
-      - 'Subir a Vallecitos a caminar'
+      - 'Subir a [Vallecitos](vallecitos) a caminar'
+      - 'Caminar hasta la [cascada del Ángel](cascada-del-angel), en la ruta 7'
       - 'Conocer los caseríos vecinos de Las Vegas y El Salto'
     en:
       - 'Go out on the reservoir by sailing boat or paddle board'
-      - 'Drive up to Vallecitos for a hike'
+      - 'Drive up to [Vallecitos](vallecitos) for a hike'
+      - 'Hike to the [Cascada del Ángel](cascada-del-angel), on route 7'
       - 'See the neighbouring hamlets of Las Vegas and El Salto'
   photos:
     - 'Dique de Potrerillos en Mendoza 2019.jpg'
@@ -345,7 +373,22 @@
   role: visit
   pos: [-32.9864, -69.3515]
   tags: [mountain, trek]
-  hours: 5
+  kind: trail
+  worth: 3
+  plans:
+    - id: las-veguitas
+      what:
+        es: 'Caminar desde el viejo centro de esquí hasta Las Veguitas, a 3.215 metros'
+        en: 'Hike from the old ski centre to Las Veguitas, at 3,215 metres'
+      hours: 4
+      effort: 2
+      best: morning
+    - id: sendero-accesible
+      what:
+        es: 'Hacer el sendero accesible de 400 metros junto a la seccional de guardaparques'
+        en: 'Do the 400 m accessible trail next to the ranger station'
+      hours: 1
+      effort: 1
   appeal: { nature: 4, trek: 5 }
   crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
   access: gravel
@@ -428,13 +471,17 @@
     en: 'A village at about 2,000 metres in a valley crossed by the Mendoza river, 120 km from the capital on Route 7. It is the largest of those near Aconcagua, and the base for the high Andes.'
   todo:
     es:
-      - 'Ver los petroglifos del cerro Tunduqueral, a 7 km: más de 400 figuras en 22 rocas'
-      - 'Ir al cerro Siete Colores por la ruta provincial 13'
-      - 'Hacer en el día el parque Aconcagua y Puente del Inca'
+      - 'Ver los petroglifos del [cerro Tunduqueral](cerro-tunduqueral), a 7 km: más de 400 figuras en 22 rocas'
+      - 'Ir al [cerro Siete Colores](cerro-siete-colores) por la ruta provincial 13'
+      - 'Recorrer las ruinas de [Las Bóvedas](bovedas-de-uspallata)'
+      - 'Hacer en el día el [parque Aconcagua](aconcagua) y [Puente del Inca](puente-del-inca)'
+      - 'Subir al [Cristo Redentor de los Andes](cristo-redentor-de-los-andes), en verano'
     en:
-      - 'See the petroglyphs on Cerro Tunduqueral, 7 km away: over 400 figures on 22 rocks'
-      - 'Drive to Cerro Siete Colores on provincial route 13'
-      - 'Do Aconcagua park and Puente del Inca as a day trip'
+      - 'See the petroglyphs on [Cerro Tunduqueral](cerro-tunduqueral), 7 km away: over 400 figures on 22 rocks'
+      - 'Drive to [Cerro Siete Colores](cerro-siete-colores) on provincial route 13'
+      - 'Walk the ruins of [Las Bóvedas](bovedas-de-uspallata)'
+      - 'Do [Aconcagua park](aconcagua) and [Puente del Inca](puente-del-inca) as a day trip'
+      - 'Go up to [Christ the Redeemer of the Andes](cristo-redentor-de-los-andes), in summer'
   tip:
     es: 'El invierno es bravo: la mínima media de junio es de 2,5 grados bajo cero. Hacia Villavicencio, la ruta 52 es de ripio y tierra desde las afueras del pueblo, sin servicios ni señal.'
     en: 'Winters are harsh: June’s average low is 2.5 degrees below zero. Towards Villavicencio, route 52 is gravel and dirt from the edge of the village, with no services and no signal.'
@@ -465,7 +512,23 @@
   role: visit
   pos: [-32.8233, -69.943]
   tags: [mountain, trek, culture]
-  hours: 4
+  kind: peak
+  worth: 3
+  plans:
+    - id: horcones
+      what:
+        es: 'Recorrer el circuito de la laguna de Horcones, con vista a la pared sur del Aconcagua'
+        en: 'Walk the Laguna de Horcones circuit, with a view of the south face of Aconcagua'
+      hours: 1.5
+      effort: 1
+      best: morning
+    - id: confluencia
+      what:
+        es: 'Caminar hasta Confluencia, de unas 4 horas de ida, en el día'
+        en: 'Hike to Confluencia, about 4 hours each way, in a day'
+      hours: 8
+      effort: 3
+      best: morning
   appeal: { nature: 5, trek: 5, culture: 2 }
   crowd: [4, 4, 3, 3, 2, 2, 3, 2, 2, 3, 3, 3]
   access: paved
@@ -515,7 +578,16 @@
   role: visit
   pos: [-32.5269, -69.0186]
   tags: [mountain, culture, wildlife]
-  hours: 3
+  kind: park
+  worth: 2
+  plans:
+    - id: reserva
+      what:
+        es: 'Recorrer los jardines del hotel, hacer los senderos autoguiados y mirar desde los miradores del camino'
+        en: 'Walk the hotel gardens, do the self-guided trails and look out from the roadside viewpoints'
+      hours: 3
+      effort: 1
+  good: [kids, picnic]
   appeal: { nature: 3, culture: 3, wildlife: 2 }
   crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
   access: paved
@@ -529,10 +601,12 @@
       - 'Recorrer los jardines y las terrazas del hotel'
       - 'Hacer los senderos autoguiados, de dificultad baja'
       - 'Buscar cóndores y guanacos desde los miradores del camino'
+      - 'Seguir por los [caracoles](camino-de-los-caracoles) hacia Uspallata, si el camino está en buen estado'
     en:
       - 'Walk the hotel gardens and terraces'
       - 'Do the easy self-guided trails'
       - 'Look for condors and guanacos from the roadside viewpoints'
+      - 'Carry on along the [caracoles](camino-de-los-caracoles) towards Uspallata, if the road is in good shape'
   tip:
     es: 'Hasta el hotel es asfalto. De ahí a Uspallata, los caracoles y Paramillos son de ripio y tierra, sin servicios, señal ni agua: habilitados para todo vehículo, pero no para apurarse con un auto bajo.'
     en: 'It is paved up to the hotel. From there to Uspallata, the hairpins and Paramillos are gravel and dirt, with no services, signal or water: open to all vehicles, but not a road to rush in a low car.'
@@ -583,12 +657,14 @@
     en: 'The city of southern Mendoza, at 690 metres, surrounded by over 22,000 hectares of vines and more than 50 wineries. It is the best-served base for the Atuel canyon, Los Reyunos and Villa 25 de Mayo.'
   todo:
     es:
-      - 'Visitar Bianchi, con su cava subterránea, o una bodega chica'
-      - 'Ir al embalse Los Reyunos, a unos 35 km'
+      - 'Visitar [Bianchi](bodega-valentin-bianchi), con su cava subterránea, o una bodega chica'
+      - 'Ir al embalse [Los Reyunos](los-reyunos), a unos 35 km'
+      - 'Perderte en el [Laberinto de Borges](laberinto-de-borges)'
       - 'Pasar por la plaza San Martín, de 1925'
     en:
-      - 'Visit Bianchi, with its underground cellar, or a small winery'
-      - 'Drive to Los Reyunos reservoir, about 35 km away'
+      - 'Visit [Bianchi](bodega-valentin-bianchi), with its underground cellar, or a small winery'
+      - 'Drive to [Los Reyunos](los-reyunos) reservoir, about 35 km away'
+      - 'Get lost in the [Borges Labyrinth](laberinto-de-borges)'
       - 'Stop by Plaza San Martín, from 1925'
   tip:
     es: 'Cargá nafta en la ciudad antes de salir hacia el cañón del Atuel o El Nihuil: allá no siempre hay.'
@@ -621,7 +697,15 @@
   role: visit
   pos: [-34.5837, -68.5461]
   tags: [town, culture, water]
-  hours: 2
+  kind: heritage
+  worth: 1
+  plans:
+    - id: fuerte
+      what:
+        es: 'Ver los cimientos del fuerte San Rafael del Diamante y caminar por el pueblo'
+        en: 'See the foundations of the San Rafael del Diamante fort and walk around the village'
+      hours: 1.5
+      effort: 1
   appeal: { relax: 2, water: 3, culture: 3 }
   crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
   access: paved
@@ -714,7 +798,16 @@
   role: visit
   pos: [-35.027, -68.6718]
   tags: [water, desert]
-  hours: 3
+  kind: lake
+  worth: 2
+  plans:
+    - id: embalse
+      what:
+        es: 'Navegar a vela, en kayak o en tabla en el embalse y mirar los médanos desde afuera'
+        en: 'Sail, kayak or paddle on the reservoir and look at the dunes from outside'
+      hours: 3
+      effort: 1
+  good: [picnic]
   appeal: { relax: 2, nature: 2, water: 3 }
   crowd: [3, 3, 2, 1, 1, 1, 1, 1, 1, 1, 2, 2]
   access: paved
@@ -788,14 +881,16 @@
     en: 'A town at about 1,400 metres on Route 40, 300 km south of Mendoza: the base for caves, volcanoes, lakes and the Las Leñas valley. It has a planetarium and the Pierre Auger cosmic ray observatory.'
   todo:
     es:
-      - 'Entrar a la Caverna de las Brujas, con guía y turno'
-      - 'Ir a una función del planetario'
-      - 'Pasar la tarde en los Castillos de Pincheira'
+      - 'Entrar a la [Caverna de las Brujas](caverna-de-las-brujas), con guía y turno'
+      - 'Ir a una función del [planetario](planetario-malargue) o al [observatorio Pierre Auger](observatorio-pierre-auger)'
+      - 'Pasar la tarde en los [Castillos de Pincheira](castillos-de-pincheira)'
+      - 'Ir a la [cascada Manqui Malal](cascada-manqui-malal), a unos 30 km por la ruta 40'
       - 'Probar el chivito malargüino'
     en:
-      - 'Go into Caverna de las Brujas, guided and booked'
-      - 'Catch a show at the planetarium'
-      - 'Spend an afternoon at Castillos de Pincheira'
+      - 'Go into [Caverna de las Brujas](caverna-de-las-brujas), guided and booked'
+      - 'Catch a show at the [planetarium](planetario-malargue) or visit the [Pierre Auger observatory](observatorio-pierre-auger)'
+      - 'Spend an afternoon at [Castillos de Pincheira](castillos-de-pincheira)'
+      - 'Go to the [Manqui Malal waterfall](cascada-manqui-malal), about 30 km along route 40'
       - 'Try the local roast kid'
   tip:
     es: 'En invierno nieva fuerte y el frío es serio: la mínima registrada es de 24,6 grados bajo cero. El turno para la Caverna de las Brujas se pide en la Dirección de Turismo.'
@@ -830,7 +925,17 @@
   role: visit
   pos: [-35.5204, -69.796]
   tags: [mountain, water, trek]
-  hours: 3
+  kind: park
+  worth: 2
+  plans:
+    - id: senderos
+      what:
+        es: 'Caminar por los senderos al pie de las torres de roca y comer junto al río'
+        en: 'Walk the trails at the foot of the rock towers and eat by the river'
+      hours: 3
+      effort: 1
+      best: afternoon
+  good: [kids, picnic]
   appeal: { relax: 3, nature: 3 }
   crowd: [2, 2, 1, 1, 1, 1, 2, 1, 1, 1, 1, 2]
   access: gravel
@@ -874,7 +979,17 @@
   role: visit
   pos: [-35.8007, -69.8204]
   tags: [mountain, culture]
-  hours: 3
+  kind: cave
+  worth: 3
+  plans:
+    - id: visita-guiada
+      what:
+        es: 'Hacer la visita guiada de unos 400 metros de galerías, con casco y linterna'
+        en: 'Take the guided visit of about 400 metres of galleries, with helmet and lamp'
+      hours: 3
+      effort: 2
+      guide: true
+  good: [rain]
   appeal: { nature: 4 }
   crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
   access: gravel
@@ -923,7 +1038,16 @@
   role: visit
   pos: [-35.6474, -69.1637]
   tags: [water, wildlife, desert]
-  hours: 4
+  kind: wildlife
+  worth: 2
+  plans:
+    - id: aves
+      what:
+        es: 'Mirar aves con largavista y caminar por los senderos de la reserva'
+        en: 'Watch birds with binoculars and walk the reserve trails'
+      hours: 4
+      effort: 1
+      best: morning
   appeal: { nature: 3, wildlife: 4 }
   crowd: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
   access: gravel
@@ -1003,7 +1127,16 @@
   role: visit
   pos: [-35.1603, -69.8692]
   tags: [water, mountain]
-  hours: 1
+  kind: lake
+  worth: 2
+  plans:
+    - id: laguna
+      what:
+        es: 'Rodear la laguna por los senderos y pasarelas y bajar entre las rocas hasta la orilla'
+        en: 'Walk round the lake on the trails and boardwalks and go down between the rocks to the shore'
+      hours: 1
+      effort: 1
+  good: [kids]
   appeal: { nature: 3, water: 2 }
   crowd: [3, 3, 2, 2, 1, 1, 3, 2, 2, 1, 1, 2]
   access: paved
@@ -1038,7 +1171,16 @@
   role: visit
   pos: [-35.1897, -70.0007]
   tags: [mountain, water]
-  hours: 0.5
+  kind: viewpoint
+  worth: 2
+  plans:
+    - id: borde
+      what:
+        es: 'Asomarse a los dos pozos desde el borde y sacar la foto de la pared que los separa'
+        en: 'Look into both pits from the rim and photograph the wall between them'
+      hours: 0.5
+      effort: 1
+  good: [kids]
   appeal: { nature: 3 }
   crowd: [2, 2, 2, 1, 1, 1, 3, 2, 2, 1, 1, 2]
   access: paved
@@ -1073,7 +1215,16 @@
   role: visit
   pos: [-35.1588, -70.207]
   tags: [mountain, water, trek]
-  hours: 8
+  kind: lake
+  worth: 2
+  plans:
+    - id: valle
+      what:
+        es: 'Mirar el valle desde el mirador, remar en la laguna o pescar con mosca en los ríos'
+        en: 'Take in the valley from the viewpoint, paddle the lake or fly-fish the rivers'
+      hours: 8
+      from: malargue
+      effort: 1
   appeal: { nature: 4, trek: 2, water: 3 }
   crowd: [2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
   access: tour
@@ -1123,7 +1274,17 @@
   role: visit
   pos: [-36.42, -69.2]
   tags: [desert, mountain, wildlife]
-  hours: 11
+  kind: desert
+  worth: 3
+  plans:
+    - id: excursion
+      what:
+        es: 'Cruzar las Pampas Negras, subir al borde de un cráter y ver el Escorial de la Media Luna con un guía'
+        en: 'Cross the Pampas Negras, walk up to a crater rim and see the Escorial de la Media Luna with a guide'
+      hours: 11
+      from: malargue
+      effort: 2
+      guide: true
   appeal: { nature: 5, sky: 3, wildlife: 3 }
   crowd: [3, 2, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
   access: tour
@@ -1348,4 +1509,869 @@
     - {
         title: 'Los Molles, valle termal de la ruta 222 (Interpatagonia)',
         url: 'https://www.interpatagonia.com/laslenas/los-molles-valle-termal-de-la-ruta-222.html',
+      }
+
+- id: parque-general-san-martin
+  name: { es: 'Parque General San Martín', en: 'General San Martín Park' }
+  role: visit
+  kind: park
+  worth: 2
+  appeal: { relax: 3, nature: 2 }
+  pos: [-32.8865, -68.8615]
+  tags: [city, forest, culture]
+  plans:
+    - id: paseo
+      what:
+        es: 'Pasear por el parque: el lago, el rosedal, el anfiteatro y el museo de ciencias naturales'
+        en: 'Stroll the park: the lake, the rose garden, the amphitheatre and the natural sciences museum'
+      hours: 3
+      effort: 1
+  good: [kids, picnic]
+  crowd: [3, 4, 5, 4, 3, 2, 3, 2, 3, 4, 4, 3]
+  access: paved
+  car: no
+  about:
+    es: 'Parque de casi 400 hectáreas proyectado por Carlos Thays al oeste de la ciudad, con un lago, un rosedal y un jardín botánico. Es el paseo de los mendocinos: sirve para una tarde de mate o para sumar el Cerro de la Gloria.'
+    en: 'A park of nearly 400 hectares designed by Carlos Thays on the west side of the city, with a lake, a rose garden and a botanical garden. It is where locals go for a stroll: good for an afternoon of mate or as the way up to Cerro de la Gloria.'
+  todo:
+    es:
+      - 'Entrar por los portones de hierro y caminar hasta el lago'
+      - 'Recorrer el rosedal y la Fuente de los Continentes'
+      - 'Subir al [cerro de la Gloria](cerro-de-la-gloria), que está dentro del parque'
+    en:
+      - 'Come in through the iron gates and walk to the lake'
+      - 'Walk the rose garden and the Fuente de los Continentes'
+      - 'Go up [Cerro de la Gloria](cerro-de-la-gloria), inside the park'
+  tip:
+    es: 'Es enorme: ubicá de antemano a qué sector vas y movete en auto o en bici. El viejo zoológico ya no se visita.'
+    en: 'It is huge: decide in advance which part you want and get around by car or bike. The old zoo is no longer open.'
+  wikipedia: 'Parque General San Martín (Mendoza)'
+  sources:
+    - {
+        title: 'Wikipedia: Parque General San Martín (Mendoza)',
+        url: 'https://es.wikipedia.org/wiki/Parque_General_San_Mart%C3%ADn_(Mendoza)',
+      }
+
+- id: cerro-de-la-gloria
+  name: { es: 'Cerro de la Gloria', en: 'Cerro de la Gloria' }
+  role: visit
+  kind: viewpoint
+  worth: 2
+  appeal: { culture: 3, nature: 1 }
+  pos: [-32.8889, -68.8912]
+  tags: [city, culture, sky]
+  plans:
+    - id: monumento
+      what:
+        es: 'Subir al monumento al Ejército de los Andes y mirar la ciudad desde los miradores del camino'
+        en: 'Go up to the Army of the Andes monument and look over the city from the viewpoints on the way'
+      hours: 1
+      effort: 1
+      best: afternoon
+  good: [kids]
+  crowd: [3, 4, 5, 4, 3, 2, 3, 2, 3, 4, 4, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Cerro de unos 980 metros dentro del parque General San Martín, con un monumento de 16 metros inaugurado en 1914 por el centenario del cruce de los Andes. Sirve para ver la ciudad y los barrios arbolados desde arriba.'
+    en: 'A hill of about 980 metres inside General San Martín park, topped by a 16-metre monument opened in 1914 for the centenary of the crossing of the Andes. It gives you the city and its tree-lined streets from above.'
+  todo:
+    es:
+      - 'Mirar el monumento, con el San Martín a caballo y los relieves de la campaña'
+      - 'Hacer el camino en auto o a pie, con paradas en los miradores'
+    en:
+      - 'Look at the monument, with the equestrian San Martín and the campaign reliefs'
+      - 'Go up by car or on foot, stopping at the viewpoints'
+  tip:
+    es: 'Hay estacionamiento arriba, para unos 40 autos: en días de feriado puede estar lleno y conviene subir a pie por los senderos.'
+    en: 'There is parking at the top, for about 40 cars: on public holidays it can be full and it is better to walk up the paths.'
+  wikipedia: 'Cerro de la Gloria'
+  sources:
+    - {
+        title: 'Wikipedia: Cerro de la Gloria',
+        url: 'https://es.wikipedia.org/wiki/Cerro_de_la_Gloria',
+      }
+
+- id: museo-del-area-fundacional
+  name: { es: 'Museo del Área Fundacional', en: 'Founding Area Museum' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-32.8798, -68.828]
+  tags: [city, culture]
+  plans:
+    - id: visita
+      what:
+        es: 'Recorrer las salas y bajar al nivel subterráneo con los restos de la fuente y de la calle colonial'
+        en: 'Walk the rooms and go down to the underground level with the remains of the fountain and the colonial road'
+      hours: 1
+      effort: 1
+  good: [rain, kids]
+  crowd: [3, 4, 5, 4, 3, 2, 3, 2, 3, 4, 4, 3]
+  access: paved
+  car: no
+  openDays: [0, 2, 3, 4, 5, 6]
+  about:
+    es: 'Museo de 1993 en la plaza Pedro del Castillo, donde se fundó la ciudad en 1561 y estuvo el Cabildo que derribó el terremoto de 1861. Cuenta cómo creció Mendoza, con vitrinas y un piso bajo tierra que deja ver lo que quedó de la ciudad vieja.'
+    en: 'A museum from 1993 on Plaza Pedro del Castillo, where the city was founded in 1561 and the Cabildo stood until the 1861 earthquake brought it down. It tells how Mendoza grew, with display cases and an underground floor showing what is left of the old city.'
+  todo:
+    es:
+      - 'Bajar al subsuelo a ver la fuente y el empedrado colonial'
+      - 'Ver las marcas en la pared norte del fusilamiento de los hermanos Carrera'
+    en:
+      - 'Go down to see the fountain and the colonial paving'
+      - 'See the marks on the north wall from the Carrera brothers’ execution'
+  tip:
+    es: 'Suele abrir de martes a sábado de 8 a 20 y los domingos desde las 14: confirmalo antes de ir.'
+    en: 'It usually opens Tuesday to Saturday from 8:00 to 20:00 and Sundays from 14:00: confirm before going.'
+  wikipedia: 'Museo del Área Fundacional'
+  sources:
+    - {
+        title: 'Wikipedia: Museo del Área Fundacional',
+        url: 'https://es.wikipedia.org/wiki/Museo_del_%C3%81rea_Fundacional',
+      }
+
+- id: museo-nacional-del-vino-y-la-vendimia
+  name: { es: 'Museo Nacional del Vino y la Vendimia', en: 'National Wine and Harvest Museum' }
+  role: visit
+  kind: museum
+  worth: 1
+  appeal: { wine: 2, culture: 2 }
+  pos: [-32.9735, -68.7881]
+  tags: [wine, culture]
+  plans:
+    - id: visita
+      what:
+        es: 'Ver las máquinas, las herramientas y las primeras botellas en la casona Gargantini Giol'
+        en: 'See the machines, tools and first bottles in the Gargantini Giol house'
+      hours: 1.5
+      effort: 1
+  good: [rain]
+  crowd: [3, 3, 4, 3, 2, 2, 3, 2, 2, 3, 3, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Museo en Maipú, a unos 20 km de la ciudad de Mendoza, dentro de una casona de principios del siglo XX. Muestra cómo nació la vitivinicultura mendocina, con maquinaria vieja y etiquetas de las primeras botellas.'
+    en: 'A museum in Maipú, about 20 km from Mendoza city, inside an early 20th-century house. It shows how Mendoza’s winemaking began, with old machinery and the labels of the first bottles.'
+  todo:
+    es:
+      - 'Recorrer las salas de la casona y sus ambientes originales'
+      - 'Combinarlo con una bodega de Maipú en la misma tarde'
+    en:
+      - 'Walk the rooms of the house and its original spaces'
+      - 'Pair it with a Maipú winery the same afternoon'
+  tip:
+    es: 'La dirección es Ozamis 914, en Maipú. Confirmá los horarios y la entrada antes de ir.'
+    en: 'The address is Ozamis 914, in Maipú. Check hours and price before going.'
+  sources:
+    - {
+        title: 'Museo Nacional del Vino y la Vendimia (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/mendoza/museo-nacional-del-vino-y-la-vendimia-maipu.html',
+      }
+
+- id: bodega-catena-zapata
+  name: { es: 'Bodega Catena Zapata', en: 'Catena Zapata winery' }
+  role: visit
+  kind: winery
+  worth: 3
+  appeal: { wine: 5 }
+  pos: [-33.1679, -68.9041]
+  tags: [wine, culture]
+  plans:
+    - id: visita
+      what:
+        es: 'Hacer la visita a la pirámide, la cava secreta y la degustación'
+        en: 'Take the tour of the pyramid, the secret cellar and the tasting'
+      hours: 2
+      effort: 1
+      best: morning
+  crowd: [3, 3, 4, 3, 2, 2, 3, 2, 2, 3, 3, 3]
+  access: paved
+  car: needed
+  about:
+    es: 'Bodega de Luján de Cuyo cuyo edificio es una pirámide de estilo maya, el emblema de la casa. La visita lleva a la cava secreta y termina con una degustación de sus etiquetas más altas.'
+    en: 'A winery in Luján de Cuyo whose building is a Maya-style pyramid, the house emblem. The tour goes down to the secret cellar and ends with a tasting of its top labels.'
+  todo:
+    es:
+      - 'Recorrer la pirámide y bajar a la cava secreta'
+      - 'Almorzar en el restaurante de la bodega, con reserva'
+    en:
+      - 'Walk the pyramid and go down to the secret cellar'
+      - 'Have lunch at the winery restaurant, by reservation'
+  tip:
+    es: 'Solo se entra con reserva y los cupos son chicos: pedí turno con días de anticipación. La visita dura entre una hora y una hora y media.'
+    en: 'You only get in with a reservation and places are few: book days ahead. The tour lasts one to one and a half hours.'
+  sources:
+    - {
+        title: 'Bodega Catena Zapata (Argentina.travel)',
+        url: 'https://www.argentina.travel/enoturismo/bodega-catena-zapata',
+      }
+
+- id: bodega-salentein
+  name: { es: 'Bodega Salentein', en: 'Salentein winery' }
+  role: visit
+  kind: winery
+  worth: 3
+  appeal: { wine: 4, culture: 3 }
+  pos: [-33.4984, -69.2521]
+  tags: [wine, culture]
+  plans:
+    - id: visita
+      what:
+        es: 'Hacer la visita guiada con el centro de arte Killka y la capilla, y probar sus vinos'
+        en: 'Take the guided tour with the Killka art centre and the chapel, and taste the wines'
+      hours: 2.5
+      effort: 1
+  good: [rain]
+  crowd: [3, 3, 4, 3, 2, 2, 3, 2, 2, 3, 3, 3]
+  access: paved
+  car: needed
+  about:
+    es: 'Bodega de Valle de Uco, sobre la ruta 89, rodeada de viñedos a más de 1.200 metros. Además de la bodega tiene una galería de arte, jardines y una capilla de piedra abierta al público.'
+    en: 'A winery in the Uco Valley, on route 89, surrounded by vineyards at over 1,200 metres. Besides the cellar it has an art gallery, gardens and a stone chapel open to the public.'
+  todo:
+    es:
+      - 'Ver la galería del centro Killka'
+      - 'Entrar a la capilla de la Gratitud'
+      - 'Almorzar en el restaurante Killka'
+    en:
+      - 'See the Killka gallery'
+      - 'Step into the Capilla de la Gratitud'
+      - 'Have lunch at the Killka restaurant'
+  tip:
+    es: 'Queda en la ruta 89, km 14. Reservá la visita y el almuerzo: las degustaciones especiales piden turno previo.'
+    en: 'It is on route 89, km 14. Book the tour and lunch: the special tastings need a slot in advance.'
+  sources:
+    - {
+        title: 'Bodega Salentein (Argentina.travel)',
+        url: 'https://www.argentina.travel/enoturismo/bodega-salentein',
+      }
+
+- id: bodega-valentin-bianchi
+  name: { es: 'Bodega Valentín Bianchi', en: 'Valentín Bianchi winery' }
+  role: visit
+  kind: winery
+  worth: 2
+  appeal: { wine: 3 }
+  pos: [-34.58297, -68.42459]
+  tags: [wine]
+  plans:
+    - id: visita
+      what:
+        es: 'Hacer la degustación guiada y, si hay cupo, el paseo en bicicleta por los viñedos'
+        en: 'Take the guided tasting and, if there is room, the bike ride through the vineyards'
+      hours: 1.5
+      effort: 1
+      best: morning
+  crowd: [4, 4, 3, 3, 2, 1, 3, 2, 2, 2, 2, 3]
+  access: paved
+  car: helps
+  openDays: [1, 2, 3, 4, 5, 6]
+  about:
+    es: 'Bodega de San Rafael, en Alto Las Paredes sobre la ruta 143, con degustaciones guiadas y tablas con picada en los jardines. Es la visita enológica más fácil de combinar con el día en la ciudad.'
+    en: 'A winery in San Rafael, in Alto Las Paredes on route 143, with guided tastings and snack platters in the gardens. The easiest wine visit to fit into a day in town.'
+  todo:
+    es:
+      - 'Probar sus vinos en una degustación guiada'
+      - 'Comer una picada en los jardines, frente a los viñedos'
+      - 'Recorrer los viñedos en bicicleta, por la mañana'
+    en:
+      - 'Taste its wines on a guided tasting'
+      - 'Have a snack platter in the gardens, facing the vines'
+      - 'Ride through the vineyards by bike, in the morning'
+  tip:
+    es: 'Reservá, sobre todo en temporada alta y en fines de semana largos. Hay que ser mayor de 18 para las degustaciones.'
+    en: 'Book ahead, especially in high season and on long weekends. Tastings are for those over 18.'
+  notes:
+    - es: 'En diciembre de 2026 abría de lunes a sábado de 10 a 17 y cerraba los domingos.'
+      en: 'In December 2026 it opened Monday to Saturday from 10:00 to 17:00 and closed on Sundays.'
+      checked: '2026-12-25'
+      url: 'https://www.argentina.travel/en/enotourism/bodega-valentin-bianchi'
+  sources:
+    - {
+        title: 'Bodega Valentín Bianchi (Argentina.travel)',
+        url: 'https://www.argentina.travel/en/enotourism/bodega-valentin-bianchi',
+      }
+
+- id: camino-de-los-caracoles
+  name: { es: 'Camino de los Caracoles', en: 'Caracoles road' }
+  role: visit
+  kind: road
+  worth: 3
+  appeal: { nature: 4 }
+  pos: [-32.5325, -69.023]
+  tags: [mountain, desert]
+  plans:
+    - id: ruta-52
+      what:
+        es: 'Manejar la ruta 52 por los caracoles, la zona de más de 250 curvas, entre Villavicencio y Uspallata'
+        en: 'Drive route 52 through the caracoles, the stretch of over 250 bends between Villavicencio and Uspallata'
+      hours: 2
+      effort: 1
+      best: morning
+  crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Tramo de la ruta provincial 52 que sube en zigzag desde el hotel de Villavicencio hacia la precordillera. Fue el camino que unía Buenos Aires con Valparaíso hasta que la ruta 7 lo reemplazó.'
+    en: 'A stretch of provincial route 52 that climbs in zigzags from the Villavicencio hotel into the foothills. It was the road linking Buenos Aires with Valparaíso until route 7 replaced it.'
+  todo:
+    es:
+      - 'Parar en el mirador de los Caracoles'
+      - 'Hacerlo en un solo sentido y seguir a Uspallata, o volver por donde viniste'
+    en:
+      - 'Stop at the Caracoles viewpoint'
+      - 'Drive it one way and carry on to Uspallata, or go back the way you came'
+  tip:
+    es: 'Es un camino angosto de suelo natural: las lluvias y las nevadas abren socavones. Preguntá en Villavicencio o a Vialidad cómo está antes de salir, y no lo encares de noche.'
+    en: 'It is a narrow road on natural ground: rain and snow cut gullies in it. Ask at Villavicencio or the roads authority how it is before you set off, and do not drive it at night.'
+  sources:
+    - {
+        title: 'Reacondicionan la ruta provincial 52 (Gobierno de Mendoza, 2021)',
+        url: 'https://www.mendoza.gov.ar/prensa/reacondicionan-el-circuito-de-la-ruta-provincial-52/',
+      }
+    - {
+        title: 'Reserva Natural Villavicencio (Cadena 3)',
+        url: 'https://www.cadena3.com/noticia/argentina/reserva-natural-villavicencio-el-paraiso-de-mendoza_280870',
+      }
+
+- id: cristo-redentor-de-los-andes
+  name: { es: 'Cristo Redentor de los Andes', en: 'Christ the Redeemer of the Andes' }
+  role: visit
+  kind: heritage
+  worth: 3
+  appeal: { nature: 4, culture: 3 }
+  pos: [-32.8253, -70.0708]
+  tags: [mountain, culture]
+  plans:
+    - id: monumento
+      what:
+        es: 'Subir por el camino de montaña desde Las Cuevas hasta el monumento, en el límite con Chile'
+        en: 'Go up the mountain road from Las Cuevas to the monument, on the border with Chile'
+      hours: 2
+      effort: 1
+      best: morning
+  crowd: [4, 4, 3, 2, 1, 1, 1, 1, 1, 2, 3, 4]
+  access: rough
+  car: needed
+  closedMonths: [4, 5, 6, 7, 8, 9, 10, 11]
+  about:
+    es: 'Estatua inaugurada en 1904 en el paso de la Cumbre, a unos 3.800 metros, justo en el límite con Chile. Se sube por un camino de unos 9 km desde Las Cuevas, tallado en la roca.'
+    en: 'A statue unveiled in 1904 on the Cumbre pass, at about 3,800 metres, right on the border with Chile. A road of about 9 km cut into the rock climbs to it from Las Cuevas.'
+  todo:
+    es:
+      - 'Subir hasta el monumento y mirar el paso'
+      - 'Caminar el último tramo si el camino lo permite'
+    en:
+      - 'Go up to the monument and look over the pass'
+      - 'Walk the last stretch if the road allows'
+  tip:
+    es: 'Solo se puede en verano, cuando no hay nieve, y cerca del paso puede hacer mucho frío. Llevá documento: es zona de frontera. Preguntá en Uspallata o en Las Cuevas si el camino está habilitado para tu auto.'
+    en: 'It is only possible in summer, when there is no snow, and it can be very cold near the pass. Bring ID: it is a border area. Ask in Uspallata or Las Cuevas whether the road is open for your car.'
+  wikipedia: 'Cristo Redentor de los Andes'
+  sources:
+    - {
+        title: 'Wikipedia: Cristo Redentor de los Andes',
+        url: 'https://es.wikipedia.org/wiki/Cristo_Redentor_de_los_Andes',
+      }
+
+- id: cerro-tunduqueral
+  name: { es: 'Cerro Tunduqueral', en: 'Cerro Tunduqueral' }
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { culture: 3, nature: 2 }
+  pos: [-32.5288, -69.3076]
+  tags: [culture, mountain]
+  plans:
+    - id: petroglifos
+      what:
+        es: 'Seguir el sendero de piedras y subir por la escalera de madera hasta las rocas con petroglifos'
+        en: 'Follow the stone-marked path and climb the wooden stairs to the rocks with petroglyphs'
+      hours: 1.5
+      effort: 1
+      best: morning
+  good: [kids]
+  crowd: [3, 3, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Cerro a unos 7 km de Uspallata con más de 400 figuras grabadas en 22 rocas, que los huarpes usaron como lugar de ceremonias. Es patrimonio cultural de la provincia y está ligado al Camino del Inca.'
+    en: 'A hill about 7 km from Uspallata with over 400 figures engraved on 22 rocks, which the Huarpe used for ceremonies. It is provincial cultural heritage and part of the Inca road system.'
+  todo:
+    es:
+      - 'Buscar las figuras humanas, los animales y las máscaras grabadas'
+      - 'Mirar el valle de Uspallata desde la ladera'
+    en:
+      - 'Look for the engraved human figures, animals and masks'
+      - 'Look over the Uspallata valley from the hillside'
+  tip:
+    es: 'Se llega por un camino de ripio, a 1,5 km de la ruta 52. No se tocan ni se pisan las rocas: son frágiles. Confirmá los días y horarios de visita antes de ir.'
+    en: 'You get there on a gravel road, 1.5 km off route 52. Do not touch or step on the rocks: they are fragile. Confirm visiting days and hours before going.'
+  wikipedia: 'Cerro Tunduqueral'
+  sources:
+    - {
+        title: 'Wikipedia: Cerro Tunduqueral',
+        url: 'https://es.wikipedia.org/wiki/Cerro_Tunduqueral',
+      }
+    - {
+        title: 'Puesta en valor del cerro Tunduqueral (Gobierno de Mendoza, 2022)',
+        url: 'https://www.mendoza.gov.ar/prensa/mendoza-participa-en-la-puesta-en-valor-y-resguardo-del-cerro-tunduqueral/',
+      }
+
+- id: bovedas-de-uspallata
+  name: { es: 'Las Bóvedas de Uspallata', en: 'Las Bóvedas of Uspallata' }
+  role: visit
+  kind: heritage
+  worth: 1
+  appeal: { culture: 2 }
+  pos: [-32.5697, -69.3405]
+  tags: [culture]
+  plans:
+    - id: ruinas
+      what:
+        es: 'Recorrer las ruinas de las bóvedas y el museo del sitio'
+        en: 'Walk the ruins of the vaults and the site museum'
+      hours: 1
+      effort: 1
+  good: [rain, kids]
+  crowd: [3, 3, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Construcciones blancas de fines del siglo XVIII, hechas para fundir los minerales de las minas de San Lorenzo. En 1816 fueron punto de abastecimiento del Ejército de los Andes y hoy están en el Pasaporte Nacional Sanmartiniano.'
+    en: 'White buildings from the late 18th century, made to smelt ore from the San Lorenzo mines. In 1816 they were a supply point for the Army of the Andes and today are part of the San Martín national passport.'
+  todo:
+    es:
+      - 'Ver las bóvedas y las ruinas'
+      - 'Entrar al museo del sitio'
+    en:
+      - 'See the vaults and the ruins'
+      - 'Go into the site museum'
+  tip:
+    es: 'Queda unos kilómetros al norte de la bifurcación de Uspallata, por un desvío señalizado. Confirmá los horarios antes de ir.'
+    en: 'It is a few kilometres north of the Uspallata junction, down a signposted turn-off. Confirm the hours before going.'
+  sources:
+    - {
+        title: 'Uspallata, bóvedas y valle de alta montaña (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/mendoza/uspallata-bovedas-valle-alta-montana.html',
+      }
+
+- id: cerro-siete-colores
+  name: { es: 'Cerro Siete Colores', en: 'Cerro Siete Colores' }
+  role: visit
+  kind: peak
+  worth: 2
+  appeal: { nature: 3, trek: 1 }
+  pos: [-32.6193, -69.2666]
+  tags: [mountain, desert, trek]
+  plans:
+    - id: caminata
+      what:
+        es: 'Caminar por el lecho seco del río hasta las laderas de colores'
+        en: 'Walk up the dry riverbed to the coloured slopes'
+      hours: 1.5
+      effort: 1
+      best: afternoon
+  good: [kids, dogs]
+  crowd: [3, 3, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Cerro de laderas rojas, ocres y verdosas a unos 10 km de Uspallata por la ruta provincial 13. Se camina por el cauce seco de un río, con poca pendiente.'
+    en: 'A hill with red, ochre and greenish slopes about 10 km from Uspallata on provincial route 13. You walk up a dry riverbed, on a gentle slope.'
+  todo:
+    es:
+      - 'Caminar el lecho del río hacia las laderas'
+      - 'Sacar fotos al amanecer o al atardecer, cuando los colores se ven más'
+    en:
+      - 'Walk the riverbed towards the slopes'
+      - 'Take photos at sunrise or sunset, when the colours show most'
+  tip:
+    es: 'No hay baños, paradores ni sombra: llevá agua, gorra y protector. El camino es de tierra consolidada; para seguir más allá del cerro hace falta 4x4.'
+    en: 'There are no toilets, stands or shade: bring water, a cap and sunscreen. The road is packed dirt; to go beyond the hill you need a 4x4.'
+  sources:
+    - {
+        title: 'Cerro Siete Colores en Mendoza (Diario Uno)',
+        url: 'https://www.diariouno.com.ar/sociedad/no-hace-falta-viajar-jujuy-el-cerro-7-colores-que-podes-caminar-dentro-mendoza-n1566996',
+      }
+    - {
+        title: 'Cómo llegar al cerro Siete Colores (Memo)',
+        url: 'https://www.memo.com.ar/economia/como-llegar-cerro-siete-colores-mendoza-viajeros-comunes-memo/',
+      }
+
+- id: cascada-del-angel
+  name: { es: 'Cascada del Ángel', en: 'Cascada del Ángel' }
+  role: visit
+  kind: waterfall
+  worth: 2
+  appeal: { nature: 3, trek: 2, water: 2 }
+  pos: [-32.928, -69.244]
+  tags: [water, trek]
+  plans:
+    - id: caminata
+      what:
+        es: 'Caminar por la quebrada hasta la cascada de unos 10 metros y bañarte en verano'
+        en: 'Walk up the gully to the waterfall of about 10 metres and swim in summer'
+      hours: 2
+      effort: 1
+      km: 3.7
+      climb: 167
+  good: [kids, swim]
+  crowd: [4, 3, 2, 3, 1, 1, 3, 2, 2, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Salto de unos 10 metros en la quebrada del 55, a unos 10 km de Potrerillos por la ruta 7. El sendero sale de la Estación Aforadora y termina en una pequeña cueva junto a la caída.'
+    en: 'A waterfall of about 10 metres in the Quebrada del 55, about 10 km from Potrerillos on route 7. The path starts at the Estación Aforadora and ends at a small cave beside the fall.'
+  todo:
+    es:
+      - 'Caminar el sendero entre cerros con vista al río Mendoza'
+      - 'Refrescarte bajo la cascada en verano'
+    en:
+      - 'Walk the path between hills with a view of the Mendoza river'
+      - 'Cool off under the fall in summer'
+  tip:
+    es: 'Cruza un campo privado y se paga entrada. Salí temprano, sobre todo en fin de semana, y llevá calzado con agarre: no hay señal de celular.'
+    en: 'It crosses private land and there is an entrance fee. Start early, especially at weekends, and wear shoes with grip: there is no phone signal.'
+  sources:
+    - {
+        title: 'El camino cerca de Potrerillos que lleva a una cascada (Mendoza Post)',
+        url: 'https://www.mendozapost.com/turismo-mendoza/cascada-potrerillos-camino-como-llegar-angel-turismo-mendoza/',
+      }
+
+- id: chorro-de-la-vieja
+  name: { es: 'Chorro de la Vieja', en: 'Chorro de la Vieja' }
+  role: visit
+  kind: waterfall
+  worth: 2
+  appeal: { nature: 3, trek: 3, water: 1 }
+  pos: [-33.6224, -69.4919]
+  tags: [water, mountain, trek]
+  plans:
+    - id: caminata
+      what:
+        es: 'Caminar por la quebrada, cruzando el arroyo, hasta la cascada de unos 40 metros'
+        en: 'Walk up the gully, crossing the stream, to the waterfall of about 40 metres'
+      hours: 3
+      effort: 2
+      best: morning
+      km: 6
+  crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Cascada de unos 40 metros en el Arroyo Grande, en Los Chacayes, a unos 12 km del Manzano Histórico. La caminata de unos 3 km desde el camino sigue el arroyo, que hay que cruzar más de una vez.'
+    en: 'A waterfall of about 40 metres on the Arroyo Grande, in Los Chacayes, about 12 km from Manzano Histórico. The walk of about 3 km from the road follows the stream, which you cross more than once.'
+  todo:
+    es:
+      - 'Caminar hasta la cascada, ida y vuelta en unas 2 o 3 horas'
+      - 'Ir con el agua alta de deshielo, en primavera y verano'
+    en:
+      - 'Walk to the waterfall, there and back in about 2 or 3 hours'
+      - 'Go when the snowmelt water is high, in spring and summer'
+  tip:
+    es: 'Se necesita estado físico razonable y calzado que pueda mojarse. Hay que salir temprano para volver con luz, y averiguá antes cómo está el camino de tierra desde el Manzano Histórico.'
+    en: 'You need a reasonable level of fitness and shoes that can get wet. Start early to get back in daylight, and ask first about the dirt road from Manzano Histórico.'
+  sources:
+    - {
+        title: 'Chorro de la Vieja (Billiken)',
+        url: 'https://billiken.lat/interesante/chorro-de-la-vieja-una-interesante-cascada-que-se-esconde-en-mendoza/',
+      }
+
+- id: cajon-de-los-arenales
+  name: { es: 'Cajón de los Arenales', en: 'Cajón de los Arenales' }
+  role: visit
+  kind: trail
+  worth: 3
+  appeal: { nature: 4, trek: 4 }
+  pos: [-33.6453, -69.5313]
+  tags: [mountain, trek, water]
+  plans:
+    - id: laguna
+      what:
+        es: 'Caminar por el cajón entre paredes de granito hasta una laguna de deshielo a unos 3.150 metros'
+        en: 'Walk up the valley between granite walls to a meltwater lake at about 3,150 metres'
+      hours: 6
+      effort: 2
+      best: morning
+      km: 9
+      climb: 450
+  crowd: [3, 3, 2, 2, 1, 1, 1, 1, 1, 2, 2, 2]
+  access: rough
+  car: needed
+  about:
+    es: 'Valle de montaña de la reserva Manzano Histórico–Portillo de Piuquenes, en Tunuyán, con paredes de granito muy usadas para escalar. La caminata de día termina en una laguna glaciar escondida entre los picos.'
+    en: 'A mountain valley in the Manzano Histórico–Portillo de Piuquenes reserve, in Tunuyán, with granite walls much used for climbing. The day hike ends at a glacial lake hidden among the peaks.'
+  todo:
+    es:
+      - 'Caminar hasta la laguna, unos 9 km ida y vuelta'
+      - 'Mirar a los escaladores en las paredes de granito'
+    en:
+      - 'Hike to the lake, about 9 km there and back'
+      - 'Watch the climbers on the granite walls'
+  tip:
+    es: 'El camino es de tierra y pasa por un puesto de Gendarmería: llevá documento. La ruta cruza un río sin puente y a esa altura el frío aprieta aun en verano; avisá a los guardaparques del Manzano antes de subir.'
+    en: 'The road is dirt and passes a Gendarmería checkpoint: bring ID. The route crosses a river without a bridge and it gets cold at that altitude even in summer; tell the Manzano rangers before going up.'
+  sources:
+    - {
+        title: 'Hiking Cajón de los Arenales (Destino Montaña)',
+        url: 'https://destinomontana.com.ar/trekking-cajon-de-arenales-en/',
+      }
+
+- id: canon-de-huayquerias
+  name: { es: 'Cañón de Huayquerías', en: 'Huayquerías canyon' }
+  role: visit
+  kind: desert
+  worth: 2
+  appeal: { nature: 4, trek: 2 }
+  pos: [-33.7993, -68.9364]
+  tags: [desert, trek]
+  plans:
+    - id: recorrido
+      what:
+        es: 'Recorrer el cañadón entre barrancas de arcilla, a pie, a caballo o en bici'
+        en: 'Explore the gully among clay cliffs, on foot, horseback or by bike'
+      hours: 4
+      effort: 2
+      best: morning
+  crowd: [2, 2, 2, 2, 1, 1, 1, 1, 1, 2, 2, 2]
+  access: rough
+  car: needed
+  about:
+    es: 'Desierto de cañadones de arcilla en San Carlos, a menos de 120 km de la ciudad de Mendoza. Las lluvias fueron tallando barrancas, pozos y laberintos entre lagunitas.'
+    en: 'A desert of clay gullies in San Carlos, less than 120 km from Mendoza city. Rain carved cliffs, holes and mazes among small ponds.'
+  todo:
+    es:
+      - 'Entrar al cañadón desde la boca, a caballo o en bici'
+      - 'Contratar un guía local que lo conozca'
+    en:
+      - 'Enter the gully from its mouth, on horseback or by bike'
+      - 'Hire a local guide who knows it'
+  tip:
+    es: 'Conviene ir con guía o baquiano: es fácil desorientarse, no hay sombra ni agua. Llevá bastante agua y no vayas con lluvia, porque la arcilla se vuelve intransitable.'
+    en: 'Better to go with a guide who knows it: it is easy to lose your bearings, with no shade or water. Take plenty of water and do not go in rain, as clay turns impassable.'
+  sources:
+    - {
+        title: 'El deslumbrante cañón de Huayquerías (Cadena 3)',
+        url: 'https://www.cadena3.com/noticia/argentina/el-deslumbrante-canon-de-huayquerias-en-mendoza_282886',
+      }
+
+- id: laberinto-de-borges
+  name: { es: 'Laberinto de Borges', en: 'Borges Labyrinth' }
+  role: visit
+  kind: park
+  worth: 2
+  appeal: { culture: 3, relax: 2 }
+  pos: [-34.6562, -68.2382]
+  tags: [culture]
+  plans:
+    - id: visita
+      what:
+        es: 'Recorrer el laberinto de arbustos, subir a la torre y pasear por la hacienda'
+        en: 'Walk the hedge maze, climb the tower and stroll the estate'
+      hours: 2
+      effort: 1
+  good: [kids, picnic]
+  crowd: [4, 4, 3, 3, 2, 1, 3, 2, 2, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Laberinto de unos 9.000 arbustos en la hacienda Los Álamos, a unos 7 km del centro de San Rafael, hecho en homenaje a Jorge Luis Borges. Desde la torre de 22 metros se ve el dibujo, con su nombre, sus iniciales y un libro abierto.'
+    en: 'A maze of about 9,000 shrubs on the Los Álamos estate, about 7 km from central San Rafael, built as a tribute to Jorge Luis Borges. From the 22-metre tower you see the design, with his name, her initials and an open book.'
+  todo:
+    es:
+      - 'Subir a la torre y ver el dibujo desde arriba'
+      - 'Recorrer los senderos del museo con códigos QR'
+      - 'Hacer un picnic en la hacienda'
+    en:
+      - 'Climb the tower and see the design from above'
+      - 'Follow the museum path with QR codes'
+      - 'Have a picnic on the estate'
+  tip:
+    es: 'En verano conviene ir de noche, cuando abre con luces, o temprano para evitar el calor.'
+    en: 'In summer it is better to go at night, when it opens with lighting, or early to avoid the heat.'
+  notes:
+    - es: 'En febrero de 2022 abría todos los días desde las 9 y había visitas nocturnas con luces; las entradas se podían comprar por internet.'
+      en: 'In February 2022 it opened daily from 9:00 and had night visits with lighting; tickets could be bought online.'
+      checked: '2026-12-25'
+      url: 'https://www.lanacion.com.ar/sabado/la-hacienda-del-laberinto-cargado-de-simbologia-para-descifrar-un-destino-ideal-para-los-fanaticos-nid15022022/'
+  sources:
+    - {
+        title: 'La hacienda del laberinto (La Nación, 2022)',
+        url: 'https://www.lanacion.com.ar/sabado/la-hacienda-del-laberinto-cargado-de-simbologia-para-descifrar-un-destino-ideal-para-los-fanaticos-nid15022022/',
+      }
+
+- id: reserva-telteca
+  name: { es: 'Reserva Bosques Telteca', en: 'Telteca Forest Reserve' }
+  role: visit
+  kind: wildlife
+  worth: 2
+  appeal: { nature: 3, wildlife: 3, sky: 2 }
+  pos: [-32.3858, -68.0199]
+  tags: [desert, wildlife, forest]
+  plans:
+    - id: recorrido
+      what:
+        es: 'Recorrer el sendero entre algarrobos y caminar hasta los médanos de Altos Limpios'
+        en: 'Walk the path among carob trees and on to the Altos Limpios dunes'
+      hours: 3
+      effort: 1
+      best: morning
+  crowd: [2, 2, 2, 2, 1, 1, 1, 1, 1, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Reserva de unas 20.000 hectáreas en Lavalle, con monte de algarrobos, jarillas y chañares, médanos y mucha fauna del desierto. Es área de importancia para las aves y se ven pumas, zorros y rapaces, entre ellas el águila coronada.'
+    en: 'A reserve of about 20,000 hectares in Lavalle, with carob, jarilla and chañar scrub, dunes and plenty of desert wildlife. It is an important bird area, with pumas, foxes and raptors, among them the crowned eagle.'
+  todo:
+    es:
+      - 'Mirar aves con largavista, sobre todo rapaces'
+      - 'Caminar por el sendero interpretativo cultural'
+    en:
+      - 'Watch birds with binoculars, especially raptors'
+      - 'Walk the cultural interpretive trail'
+  tip:
+    es: 'Se llega por las rutas 40 y 142, a unos 170 km de la ciudad de Mendoza. No hay colectivo, el sol es fuerte y no hay sombra: llevá agua y salí temprano. Consultá antes con el Centro de Visitantes de Áreas Naturales Protegidas.'
+    en: 'You get there on routes 40 and 142, about 170 km from Mendoza city. There is no bus, the sun is strong and there is no shade: take water and go early. Check first with the Protected Natural Areas visitor centre.'
+  notes:
+    - es: 'Una nota de octubre de 2024 decía que las visitas eran de marzo a noviembre y que evitaban los días más calurosos; confirmá las fechas.'
+      en: 'An article from October 2024 said visits ran from March to November and avoided the hottest days; confirm the dates.'
+      checked: '2026-12-25'
+      url: 'https://www.sitioandino.com.ar/turismo/escapada-imperdible-una-hora-la-ciudad-mendoza-un-rincon-natural-descubrir-n5686814'
+  wikipedia: 'Reserva natural Bosques Telteca'
+  sources:
+    - {
+        title: 'Wikipedia: Reserva natural Bosques Telteca',
+        url: 'https://es.wikipedia.org/wiki/Reserva_natural_Bosques_Telteca',
+      }
+    - {
+        title: 'Escapada a un rincón natural de Mendoza (Sitio Andino)',
+        url: 'https://www.sitioandino.com.ar/turismo/escapada-imperdible-una-hora-la-ciudad-mendoza-un-rincon-natural-descubrir-n5686814',
+      }
+
+- id: planetario-malargue
+  name: { es: 'Planetario de Malargüe', en: 'Malargüe Planetarium' }
+  role: visit
+  kind: museum
+  worth: 1
+  appeal: { sky: 2, culture: 2 }
+  pos: [-35.4707, -69.5891]
+  tags: [sky, culture]
+  plans:
+    - id: funcion
+      what:
+        es: 'Recorrer las salas y ver una función en la cúpula'
+        en: 'Walk the rooms and see a show under the dome'
+      hours: 1.5
+      effort: 1
+      best: evening
+  good: [kids, rain]
+  crowd: [3, 3, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  about:
+    es: 'Planetario del pueblo, con relojes de sol, un museo interactivo y una muestra de la Agencia Espacial Europea con realidad virtual. Malargüe tiene cielos muy oscuros y este es un buen primer paso.'
+    en: 'The town’s planetarium, with sundials, an interactive museum and a European Space Agency exhibit with virtual reality. Malargüe has very dark skies and this is a good first step.'
+  todo:
+    es:
+      - 'Recorrer la visita autoguiada'
+      - 'Ver una película en la cúpula'
+    en:
+      - 'Do the self-guided visit'
+      - 'See a film under the dome'
+  tip:
+    es: 'La función de cúpula es a las 18 y las visitas guiadas arrancan a las 17: confirmá la cartelera.'
+    en: 'The dome show is at 18:00 and the guided visits start at 17:00: confirm the listings.'
+  notes:
+    - es: 'En marzo de 2025 la visita era gratis y la función de cúpula costaba $ 3.000 para mayores de 12 años; las escuelas necesitaban reserva.'
+      en: 'In March 2025 the visit was free and the dome show cost ARS 3,000 for ages 12 and up; school groups needed to book.'
+      checked: '2026-12-25'
+      url: 'https://www.sitioandino.com.ar/turismo-cientifico-y-familiar-malargue-un-viaje-al-universo-n5695789'
+  sources:
+    - {
+        title: 'Turismo científico y familiar en Malargüe (Sitio Andino, 2025)',
+        url: 'https://www.sitioandino.com.ar/turismo-cientifico-y-familiar-malargue-un-viaje-al-universo-n5695789',
+      }
+
+- id: observatorio-pierre-auger
+  name: { es: 'Observatorio Pierre Auger', en: 'Pierre Auger Observatory' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 3, sky: 1 }
+  pos: [-35.4633, -69.5848]
+  tags: [sky, culture]
+  plans:
+    - id: centro-de-visitantes
+      what:
+        es: 'Recorrer la muestra interactiva del centro de visitantes con un guía'
+        en: 'Walk the interactive exhibit at the visitor centre with a guide'
+      hours: 1
+      effort: 1
+  good: [kids, rain]
+  crowd: [3, 3, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  about:
+    es: 'Observatorio de rayos cósmicos en la pampa Amarilla, con 1.600 tanques de agua repartidos en unos 3.000 km², donde trabajan científicos de 17 países. El centro de visitantes está en la entrada norte de Malargüe y explica el experimento con maquetas.'
+    en: 'A cosmic ray observatory on the Pampa Amarilla, with 1,600 water tanks spread over about 3,000 km², where scientists from 17 countries work. The visitor centre is at the north entrance to Malargüe and explains the experiment with models.'
+  todo:
+    es:
+      - 'Recorrer la muestra con un guía'
+      - 'Preguntar por la visita a los tanques'
+    en:
+      - 'Walk the exhibit with a guide'
+      - 'Ask about a visit to the tanks'
+  tip:
+    es: 'La visita es gratis pero pide turno, que se solicita en el formulario del portal del observatorio. Los horarios cambian: confirmalos al pedirlo.'
+    en: 'The visit is free but needs a slot, requested through the form on the observatory portal. Hours change: confirm them when you book.'
+  wikipedia: 'Observatorio Pierre Auger'
+  sources:
+    - {
+        title: 'Wikipedia: Observatorio Pierre Auger',
+        url: 'https://es.wikipedia.org/wiki/Observatorio_Pierre_Auger',
+      }
+    - {
+        title: 'Turismo científico y familiar en Malargüe (Sitio Andino, 2025)',
+        url: 'https://www.sitioandino.com.ar/turismo-cientifico-y-familiar-malargue-un-viaje-al-universo-n5695789',
+      }
+
+- id: cascada-manqui-malal
+  name: { es: 'Cascada Manqui Malal', en: 'Manqui Malal waterfall' }
+  role: visit
+  kind: waterfall
+  worth: 2
+  appeal: { nature: 3, trek: 2 }
+  pos: [-35.756, -69.5665]
+  tags: [water, mountain, trek]
+  plans:
+    - id: sendero
+      what:
+        es: 'Hacer el sendero interpretativo con fósiles marinos hasta la cascada de unos 30 metros'
+        en: 'Do the interpretive path with marine fossils up to the waterfall of about 30 metres'
+      hours: 4
+      effort: 2
+  good: [kids]
+  crowd: [3, 3, 2, 2, 1, 1, 2, 2, 2, 2, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Reserva al pie de la cordillera, en la cuesta del Chihuido, a unos 30 km al sur de Malargüe por la ruta 40. Tiene una cascada de unos 30 metros y un sendero con conchillas y amonites de cuando la zona estaba bajo el mar.'
+    en: 'A reserve at the foot of the Andes, on the Cuesta del Chihuido, about 30 km south of Malargüe on route 40. It has a waterfall of about 30 metres and a path with shells and ammonites from when the area was under the sea.'
+  todo:
+    es:
+      - 'Seguir el sendero hasta la cascada'
+      - 'Probar la pared de escalada, de unos 50 metros'
+    en:
+      - 'Follow the path to the waterfall'
+      - 'Try the climbing wall, about 50 metres'
+  tip:
+    es: 'Se puede ir por cuenta propia o con un operador de Malargüe. Preguntá antes si está abierta, sobre todo en invierno.'
+    en: 'You can go on your own or with a Malargüe operator. Ask first whether it is open, above all in winter.'
+  sources:
+    - {
+        title: 'Turismo aventura en Manqui Malal (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/malargue/cascada-manqui-malal.html',
       }

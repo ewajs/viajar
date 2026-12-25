@@ -15,15 +15,19 @@
     en: 'The big city of the lakes, on the south shore of Nahuel Huapi and inside the national park. It has everything and plenty of people, yet a few kilometres out you are among forest, peaks and pebble beaches.'
   todo:
     es:
-      - 'Dar la vuelta al Circuito Chico y subir al cerro Campanario'
-      - 'Ir a Pampa Linda, al pie del Tronador'
-      - 'Navegar desde Puerto Pañuelo a la isla Victoria'
-      - 'Esquiar o caminar en el cerro Catedral'
+      - 'Dar la vuelta al [Circuito Chico](circuito-chico) y subir al [cerro Campanario](cerro-campanario)'
+      - 'Ir a Pampa Linda, al pie del [Tronador](tronador)'
+      - 'Navegar desde Puerto Pañuelo a la isla Victoria o a [Puerto Blest](puerto-blest)'
+      - 'Esquiar o caminar en el [cerro Catedral](cerro-catedral)'
+      - 'Subir en teleférico al [cerro Otto](cerro-otto)'
+      - 'Caminar hasta el [refugio Frey](refugio-frey) o ver el [Museo de la Patagonia](museo-de-la-patagonia)'
     en:
-      - 'Drive the Circuito Chico and go up Cerro Campanario'
-      - 'Go to Pampa Linda, at the foot of Tronador'
-      - 'Sail from Puerto Pañuelo to Isla Victoria'
-      - 'Ski or hike on Cerro Catedral'
+      - 'Drive the [Circuito Chico](circuito-chico) and go up [Cerro Campanario](cerro-campanario)'
+      - 'Go to Pampa Linda, at the foot of [Tronador](tronador)'
+      - 'Sail from Puerto Pañuelo to Isla Victoria or to [Puerto Blest](puerto-blest)'
+      - 'Ski or hike on [Cerro Catedral](cerro-catedral)'
+      - 'Ride the cable car up [Cerro Otto](cerro-otto)'
+      - 'Walk to the [Frey hut](refugio-frey) or see the [Museo de la Patagonia](museo-de-la-patagonia)'
   tip:
     es: 'Dormir sobre la avenida Bustillo, hacia el oeste, te deja más cerca del lago y de los senderos que el centro.'
     en: 'Sleeping along Avenida Bustillo, to the west, puts you closer to the lake and the trails than the centre does.'
@@ -48,7 +52,16 @@
   role: visit
   pos: [-41.0717, -71.5224]
   tags: [water, forest, mountain, trek]
-  hours: 5
+  kind: road
+  worth: 3
+  plans:
+    - id: vuelta
+      what:
+        es: 'Dar la vuelta asfaltada con paradas en el Campanario, la península Llao Llao y los miradores del Moreno'
+        en: 'Drive the paved loop with stops at Campanario, the Llao Llao peninsula and the Lake Moreno lookouts'
+      hours: 5
+      effort: 1
+  good: [kids]
   appeal: { nature: 5, relax: 2, trek: 2, water: 3 }
   crowd: [5, 5, 3, 2, 2, 2, 4, 3, 3, 3, 3, 3]
   access: paved
@@ -58,15 +71,15 @@
     en: 'A 60 km paved loop from the centre of Bariloche, along Nahuel Huapi to the Llao Llao peninsula and back by Lake Moreno. It packs the city’s best-known lookouts into half a day.'
   todo:
     es:
-      - Subir en aerosilla al cerro Campanario, en el km 17
-      - Ver la capilla San Eduardo y el hotel Llao Llao, en la península, y caminar en el [parque Llao Llao](llao-llao)
-      - Parar en Bahía López y en el Punto Panorámico
-      - Desviarte a Colonia Suiza por el camino consolidado
+      - 'Subir en aerosilla al [cerro Campanario](cerro-campanario), en el km 17'
+      - 'Ver la capilla San Eduardo y el hotel Llao Llao, en la península, y caminar en el [parque Llao Llao](llao-llao) o subir al [cerro Llao Llao](cerro-llao-llao)'
+      - 'Parar en Bahía López y en el Punto Panorámico'
+      - 'Desviarte a [Colonia Suiza](colonia-suiza) por el camino consolidado'
     en:
-      - Take the chairlift up Cerro Campanario, at km 17
-      - See the San Eduardo chapel and the Llao Llao hotel on the peninsula, and walk in the [Llao Llao park](llao-llao)
-      - Stop at Bahía López and the Punto Panorámico
-      - Detour to Colonia Suiza on the compacted side road
+      - 'Take the chairlift up [Cerro Campanario](cerro-campanario), at km 17'
+      - 'See the San Eduardo chapel and the Llao Llao hotel on the peninsula, and walk in the [Llao Llao park](llao-llao) or climb [Cerro Llao Llao](cerro-llao-llao)'
+      - 'Stop at Bahía López and the Punto Panorámico'
+      - 'Detour to [Colonia Suiza](colonia-suiza) on the compacted side road'
   tip:
     es: 'Contá medio día y llegá al Campanario con tiempo: la aerosilla cierra temprano.'
     en: 'Allow half a day and reach Campanario in good time: the chairlift closes early.'
@@ -84,7 +97,7 @@
         url: 'https://es.wikipedia.org/wiki/Pen%C3%ADnsula_Llao_Llao',
       }
   notes:
-    - es: 'La aerosilla del Campanario cierra a las 18 en invierno y a las 19:30 en verano, según una nota actualizada en 2020: confirmalo antes de ir.'
+    - es: 'La aerosilla del Campanario cierra a las 18 en invierno y a las 19:30 en verano: confirmalo antes de ir.'
       en: 'The Campanario chairlift closes at 18:00 in winter and 19:30 in summer, according to a piece updated in 2020: confirm before you go.'
       checked: 2026-12-24
       url: https://lanacion.com.ar/turismo/bariloche-circuito-chico-nid1963120
@@ -96,7 +109,16 @@
   role: visit
   pos: [-41.2306, -71.7732]
   tags: [mountain, forest, trek, water]
-  hours: 8
+  kind: peak
+  worth: 3
+  plans:
+    - id: pampa-linda
+      what:
+        es: 'Ir por el camino de ripio a Pampa Linda, mirar el Tronador de cerca y seguir al Ventisquero Negro'
+        en: 'Take the gravel road to Pampa Linda, see Tronador up close and go on to the Ventisquero Negro'
+      hours: 7
+      effort: 1
+  good: [picnic]
   appeal: { nature: 5, trek: 4, water: 2 }
   crowd: [4, 4, 3, 2, 1, 1, 2, 1, 2, 2, 3, 3]
   access: gravel
@@ -106,13 +128,15 @@
     en: Tronador is a snow-capped peak with glaciers running down its walls, and you see it up close from Pampa Linda, at the end of a gravel road inside Nahuel Huapi National Park. Further on is the Ventisquero Negro, a dark glacier at the foot of the wall.
   todo:
     es:
-      - Seguir hasta el Ventisquero Negro y la base del cerro
+      - 'Seguir hasta el Ventisquero Negro y la base del cerro'
       - 'Mirar el glaciar desde los miradores: está prohibido bajar a su lago'
-      - Caminar alguno de los senderos que salen de Pampa Linda
+      - 'Caminar al [refugio Otto Meiling](refugio-otto-meiling) o por alguno de los senderos que salen de Pampa Linda'
+      - 'Parar en la [cascada Los Césares](cascada-los-cesares), de camino'
     en:
-      - Carry on to the Ventisquero Negro and the base of the mountain
+      - 'Carry on to the Ventisquero Negro and the base of the mountain'
       - 'Look at the glacier from the lookouts: going down to its lake is forbidden'
-      - Hike one of the trails that start at Pampa Linda
+      - 'Hike to the [Otto Meiling hut](refugio-otto-meiling) or one of the trails that start at Pampa Linda'
+      - 'Stop at [Los Césares waterfall](cascada-los-cesares) on the way'
   tip:
     es: 'El camino tiene horarios de mano única que te arman el día: entrás a la mañana y no podés volver hasta la tarde. Llevá comida y abrigo.'
     en: 'The road runs one-way by timetable, which shapes your day: you go in during the morning and cannot return until the afternoon. Bring food and warm clothes.'
@@ -157,15 +181,19 @@
     en: 'A town in a deep valley at the foot of Cerro Piltriquitrón, ringed by hop and berry farms. People come for the craft fair, the beer and, above all, the trails that climb to the mountain huts.'
   todo:
     es:
-      - 'Caminar al Cajón del Azul o a otro refugio del río Azul'
+      - 'Caminar al [Cajón del Azul](cajon-del-azul) o a otro refugio del río Azul'
       - 'Recorrer la feria regional en la plaza Pagano'
-      - 'Subir al Piltriquitrón hasta el Bosque Tallado'
-      - 'Bajar a pasar la tarde al lago Puelo'
+      - 'Subir al [Piltriquitrón](cerro-piltriquitron) hasta el [Bosque Tallado](bosque-tallado)'
+      - 'Bajar a pasar la tarde al [lago Puelo](lago-puelo)'
+      - 'Ir a las cascadas [Escondida](cascada-escondida-el-bolson) y de [Mallín Ahogado](cascada-mallin-ahogado)'
+      - 'Mirar el valle desde la [Cabeza del Indio](cabeza-del-indio)'
     en:
-      - 'Hike to Cajón del Azul or another hut on the Azul river'
+      - 'Hike to [Cajón del Azul](cajon-del-azul) or another hut on the Azul river'
       - 'Browse the regional fair on Plaza Pagano'
-      - 'Go up Piltriquitrón to the Bosque Tallado carved forest'
-      - 'Spend an afternoon down at Lake Puelo'
+      - 'Go up [Piltriquitrón](cerro-piltriquitron) to the [Bosque Tallado](bosque-tallado) carved forest'
+      - 'Spend an afternoon down at [Lake Puelo](lago-puelo)'
+      - 'Visit the [Escondida](cascada-escondida-el-bolson) and [Mallín Ahogado](cascada-mallin-ahogado) waterfalls'
+      - 'Look over the valley from the [Cabeza del Indio](cabeza-del-indio)'
   tip:
     es: 'Los refugios no funcionan todos igual: algunos se reservan antes y otros son por orden de llegada, así que averiguá antes de subir.'
     en: 'Refuges do not all work the same: some must be booked ahead and others are first come, first served, so check before you climb.'
@@ -192,7 +220,17 @@
   role: visit
   pos: [-41.8581, -71.5549]
   tags: [trek, water, forest, mountain]
-  hours: 9
+  kind: trail
+  worth: 3
+  plans:
+    - id: cajon
+      what:
+        es: 'Caminar por el bosque junto al río Azul hasta la garganta del cajón, y volver'
+        en: 'Walk through the forest beside the Azul river to the gorge, and back'
+      hours: 9
+      effort: 3
+      best: morning
+  good: [dogs]
   appeal: { nature: 4, trek: 5, water: 3 }
   crowd: [5, 5, 3, 2, 1, 1, 1, 1, 1, 2, 2, 3]
   access: gravel
@@ -248,14 +286,16 @@
   todo:
     es:
       - 'Bajar a la playa con la tabla de mareas en la mano'
-      - 'Caminar hacia el sur hasta las playas más vacías'
-      - 'Ir a pasar el día a Punta Perdices'
+      - 'Caminar hacia el sur hasta las playas más vacías, como [Piedras Coloradas](piedras-coloradas)'
+      - 'Ir a pasar el día a [Punta Perdices](punta-perdices)'
       - 'Hacer un bautismo de buceo o una salida de pesca'
+      - 'Salir en excursión a [El Sótano](el-sotano), al [Fuerte Argentino](fuerte-argentino) o a las [Salinas del Gualicho](salinas-del-gualicho)'
     en:
       - 'Go down to the beach with the tide table in hand'
-      - 'Walk south to the emptier beaches'
-      - 'Take a day trip to Punta Perdices'
+      - 'Walk south to the emptier beaches, such as [Piedras Coloradas](piedras-coloradas)'
+      - 'Take a day trip to [Punta Perdices](punta-perdices)'
       - 'Try a first dive or a fishing trip'
+      - 'Join an excursion to [El Sótano](el-sotano), [Fuerte Argentino](fuerte-argentino) or the [Salinas del Gualicho](salinas-del-gualicho)'
   tip:
     es: 'El agua es templada porque el sol calienta el fondo que la marea deja al descubierto dos veces por día: el mejor baño es cuando vuelve a subir.'
     en: 'The water is warm because the sun heats the seabed the tide uncovers twice a day: the best swim is as it comes back in.'
@@ -277,7 +317,17 @@
   role: visit
   pos: [-40.7889, -64.8555]
   tags: [beach, water]
-  hours: 4
+  kind: beach
+  worth: 3
+  plans:
+    - id: playa
+      what:
+        es: 'Bañarte con marea alta y caminar la costa de conchillas hacia la punta'
+        en: 'Swim at high tide and walk the shell shore towards the point'
+      hours: 4
+      effort: 1
+      best: afternoon
+  good: [swim, kids]
   appeal: { beach: 4, water: 4, relax: 4, nature: 2 }
   crowd: [5, 5, 3, 1, 1, 1, 1, 1, 1, 1, 2, 3]
   access: gravel
@@ -369,11 +419,13 @@
     es:
       - 'Ver el ir y venir de los loros en los acantilados'
       - 'Caminar hasta el faro Río Negro, en servicio desde 1887'
-      - 'Seguir por el Camino de la Costa hasta la lobería de Punta Bermeja'
+      - 'Seguir por el Camino de la Costa hasta la lobería de [Punta Bermeja](punta-bermeja)'
+      - 'Seguir hasta la [Caleta de los Loros](caleta-de-los-loros)'
     en:
       - 'Watch the parrots come and go at the cliffs'
       - 'Walk to the Río Negro lighthouse, working since 1887'
-      - 'Carry on along the coast road to the sea lion colony at Punta Bermeja'
+      - 'Carry on along the coast road to the sea lion colony at [Punta Bermeja](punta-bermeja)'
+      - 'Go on to [Caleta de los Loros](caleta-de-los-loros)'
   tip:
     es: 'Los loros anidan en primavera: es cuando más movimiento hay en la barranca.'
     en: 'The parrots nest in spring: that is when the cliff is busiest.'
@@ -403,7 +455,16 @@
   role: visit
   pos: [-41.1564, -63.1566]
   tags: [wildlife, beach]
-  hours: 2
+  kind: wildlife
+  worth: 3
+  plans:
+    - id: loberia
+      what:
+        es: 'Mirar la colonia de lobos marinos desde los miradores del acantilado'
+        en: 'Watch the sea lion colony from the cliff-top lookouts'
+      hours: 2
+      effort: 1
+  good: [kids]
   appeal: { wildlife: 4, nature: 3, beach: 2 }
   crowd: [3, 3, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2]
   access: gravel
@@ -450,7 +511,17 @@
   role: visit
   pos: [-40.9605, -66.6422]
   tags: [desert, wildlife, sky]
-  hours: 10
+  kind: desert
+  worth: 2
+  plans:
+    - id: meseta
+      what:
+        es: 'Subir con guía desde Valcheta a recorrer la meseta: manantiales, conos volcánicos y el cerro Corona'
+        en: 'Go up with a guide from Valcheta to see the plateau: springs, volcanic cones and Cerro Corona'
+      hours: 10
+      effort: 2
+      from: valcheta
+      guide: true
   appeal: { nature: 5, sky: 4, wildlife: 3, trek: 2 }
   crowd: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
   access: tour
@@ -503,6 +574,13 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
+  todo:
+    es:
+      - 'Caminar la costanera del río Negro'
+      - 'Salir por el Camino de la Costa a [El Cóndor](balneario-el-condor) y a [Punta Bermeja](punta-bermeja)'
+    en:
+      - 'Stroll the Río Negro waterfront'
+      - 'Take the Camino de la Costa to [El Cóndor](balneario-el-condor) and [Punta Bermeja](punta-bermeja)'
   wikipedia: 'Viedma'
 
 - id: rio-colorado
@@ -536,6 +614,13 @@
   crowd: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
   access: paved
   car: no
+  todo:
+    es:
+      - 'Ir al [Bosque Petrificado](bosque-petrificado-de-valcheta), a 5 km del pueblo'
+      - 'Subir con guía a la [meseta de Somuncurá](meseta-de-somuncura)'
+    en:
+      - 'Go to the [Petrified Forest](bosque-petrificado-de-valcheta), 5 km from town'
+      - 'Go up the [Somuncurá plateau](meseta-de-somuncura) with a guide'
   wikipedia: 'Valcheta'
 
 - id: los-menucos
@@ -613,4 +698,1170 @@
     - {
         title: 'Wikipedia: Península Llao Llao',
         url: 'https://es.wikipedia.org/wiki/Pen%C3%ADnsula_Llao_Llao',
+      }
+
+- id: cerro-campanario
+  name: { es: 'Cerro Campanario', en: 'Cerro Campanario' }
+  role: visit
+  kind: viewpoint
+  worth: 3
+  appeal: { nature: 5 }
+  pos: [-41.0707, -71.4749]
+  tags: [mountain, water]
+  plans:
+    - id: aerosilla
+      what:
+        {
+          es: 'Subir en aerosilla y mirar los lagos Nahuel Huapi y Moreno desde la confitería de la cima',
+          en: 'Ride the chairlift up and look over lakes Nahuel Huapi and Moreno from the summit cafe',
+        }
+      hours: 2
+      effort: 1
+      best: morning
+    - id: caminata
+      what:
+        {
+          es: 'Subir a pie por el sendero empinado que sale al lado de la aerosilla',
+          en: 'Walk up the steep trail that starts beside the chairlift',
+        }
+      hours: 2
+      effort: 2
+      km: 2
+      climb: 240
+  good: [kids]
+  crowd: [5, 5, 3, 2, 2, 3, 5, 4, 4, 3, 3, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Un cerro de 1.050 metros sobre el Circuito Chico, en el km 17,5 de la avenida Bustillo. Desde arriba se ven al mismo tiempo el Nahuel Huapi, el Moreno y los cerros de alrededor.'
+    en: 'A 1,050-metre hill on the Circuito Chico, at km 17.5 of Avenida Bustillo. From the top you see Nahuel Huapi, Lake Moreno and the surrounding peaks at once.'
+  todo:
+    es:
+      - 'Tomar la aerosilla o subir caminando'
+      - 'Mirar los dos lagos desde los balcones de la cima'
+    en:
+      - 'Take the chairlift or walk up'
+      - 'Look at both lakes from the summit decks'
+  tip:
+    es: 'La aerosilla cierra temprano y la bajada a pie tiene tramos empinados: llevá calzado con agarre. Hay estacionamiento gratis al pie.'
+    en: 'The chairlift closes early and the walk down has steep sections: wear shoes with grip. There is free parking at the foot.'
+  notes:
+    - es: 'El sendero está abierto todo el año. Preguntá en el parque nacional si hace falta inscribirse antes de subir a pie.'
+      en: 'The trail is open all year. Ask the national park whether you need to register before walking up.'
+      checked: '2026-12-25'
+      url: 'https://barilochetrekking.com/en/sendero-mb6/'
+  sources:
+    - {
+        title: 'Campanario peak, Circuito Chico (Bariloche Trekking)',
+        url: 'https://barilochetrekking.com/en/sendero-mb6/',
+      }
+    - {
+        title: 'Circuito Chico (La Nación, 2009, actualizado en 2020)',
+        url: 'https://lanacion.com.ar/turismo/bariloche-circuito-chico-nid1963120',
+      }
+
+- id: cerro-otto
+  name: { es: 'Cerro Otto', en: 'Cerro Otto' }
+  role: visit
+  kind: peak
+  worth: 2
+  appeal: { nature: 3, relax: 2 }
+  pos: [-41.1295, -71.3692]
+  tags: [mountain, forest, trek]
+  plans:
+    - id: teleferico
+      what:
+        {
+          es: 'Subir en teleférico a la confitería giratoria y a la galería de la cima, con vista a la ciudad y a la estepa',
+          en: 'Ride the cable car to the revolving cafe and the gallery at the top, with views of the town and the steppe',
+        }
+      hours: 3
+      effort: 1
+    - id: habsburgo
+      what:
+        {
+          es: 'Desde la cima, caminar por el bosque hasta la Piedra de Habsburgo',
+          en: 'From the summit, walk through the forest to the Piedra de Habsburgo',
+        }
+      hours: 2
+      effort: 2
+      km: 8
+      climb: 85
+  good: [kids]
+  crowd: [5, 5, 3, 2, 2, 3, 5, 4, 3, 3, 3, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Un cerro de 1.405 metros sobre el oeste de Bariloche, con un teleférico que sale de la avenida de los Pioneros, en el km 5. Arriba hay una confitería giratoria, una galería de arte y senderos por el bosque.'
+    en: 'A 1,405-metre hill on the west side of Bariloche, with a cable car leaving from Avenida de los Pioneros at km 5. At the top there is a revolving cafe, an art gallery and forest trails.'
+  todo:
+    es:
+      - 'Subir en teleférico y tomar algo en la confitería giratoria'
+      - 'Caminar a la Piedra de Habsburgo, cuatro kilómetros desde la cima'
+    en:
+      - 'Take the cable car up and have something at the revolving cafe'
+      - 'Walk to the Piedra de Habsburgo, four kilometres from the summit'
+  tip:
+    es: 'En el sendero hay muchas bifurcaciones y es fácil perderse: seguí las marcas. El teleférico no anda con viento fuerte.'
+    en: 'The trail has many forks and it is easy to get lost: follow the markers. The cable car does not run in strong wind.'
+  notes:
+    - es: 'En junio de 2025 abría a las 10 y la última subida era a las 16:30, según el clima. El pasaje incluye un micro gratis desde el centro hasta la base. Los horarios cambian por temporada: confirmalos.'
+      en: 'In June 2025 it opened at 10:00 with the last ascent at 16:30, weather allowing. The ticket includes a free shuttle from the centre to the base. Hours change with the season: confirm them.'
+      checked: '2026-12-25'
+      url: 'https://rionegro.gov.ar/articulo/54225/con-tarifas-congeladas-abre-el-cerro-otto-y-su-emblematico-teleferico'
+  wikipedia: 'Cerro Otto'
+  sources:
+    - {
+        title: 'Cerro Otto y su teleférico (Gobierno de Río Negro, 2025)',
+        url: 'https://rionegro.gov.ar/articulo/54225/con-tarifas-congeladas-abre-el-cerro-otto-y-su-emblematico-teleferico',
+      }
+    - {
+        title: 'Piedra de Habsburgo, Cerro Otto (Bariloche Trekking)',
+        url: 'https://barilochetrekking.com/en/sendero-mb7/',
+      }
+    - {
+        title: 'Complejo turístico Teleférico Cerro Otto (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/bariloche/confiteria-giratoria-cerro-otto.html',
+      }
+
+- id: cerro-catedral
+  name: { es: 'Cerro Catedral', en: 'Cerro Catedral' }
+  role: visit
+  kind: peak
+  worth: 3
+  appeal: { nature: 4, trek: 3 }
+  pos: [-41.1652, -71.4395]
+  tags: [mountain, sky]
+  plans:
+    - id: aerosillas
+      what:
+        {
+          es: 'Subir en aerosilla hasta cerca de los 2.000 metros y comer en el refugio Lynch',
+          en: 'Ride the chairlifts to almost 2,000 metres and eat at the Lynch hut',
+        }
+      hours: 4
+      effort: 1
+      best: morning
+  crowd: [4, 4, 3, 2, 2, 3, 5, 5, 3, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'El centro de esquí de Bariloche, en Villa Catedral. En verano las aerosillas suben hasta cerca de los 2.000 metros y desde ahí salen caminatas y bicicleta.'
+    en: 'Bariloche ski area, at Villa Catedral. In summer the chairlifts go up to almost 2,000 metres and walks and bike rides start from there.'
+  todo:
+    es:
+      - 'Subir en aerosilla hasta la cima y comer en el refugio Lynch'
+      - 'Caminar al [refugio Frey](refugio-frey) desde la base'
+      - 'Esquiar en invierno'
+    en:
+      - 'Ride the chairlift to the top and eat at the Lynch hut'
+      - 'Walk to the [Frey hut](refugio-frey) from the base'
+      - 'Ski in winter'
+  tip:
+    es: 'Arriba hace frío incluso en pleno verano: llevá abrigo, protector solar y algo para la lluvia.'
+    en: 'It is cold at the top even in midsummer: bring warm clothes, sun cream and rain gear.'
+  notes:
+    - es: 'Las aerosillas de verano suelen funcionar desde enero: confirmá fechas, horarios y precios con el centro de esquí.'
+      en: 'The summer lifts usually run from January: confirm dates, hours and prices with the ski area.'
+      checked: '2026-12-25'
+      url: 'https://www.interpatagonia.com/bariloche/cerro-catedral-in-summer-the-peaks-without-skis.html'
+  wikipedia: 'Cerro Catedral (Argentina)'
+  sources:
+    - {
+        title: 'Cerro Catedral en verano (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/bariloche/cerro-catedral-in-summer-the-peaks-without-skis.html',
+      }
+    - {
+        title: 'Catedral base to Emilio Frey Hut (Bariloche Trekking)',
+        url: 'https://barilochetrekking.com/en/sendero-63/',
+      }
+
+- id: refugio-frey
+  name: { es: 'Refugio Frey', en: 'Frey Hut' }
+  role: visit
+  kind: trail
+  worth: 3
+  appeal: { nature: 4, trek: 5 }
+  pos: [-41.1697, -71.4415]
+  tags: [mountain, trek, water]
+  plans:
+    - id: dia
+      what:
+        {
+          es: 'Caminar desde la base del Catedral hasta el refugio Frey, junto a la laguna, y volver por el mismo camino',
+          en: 'Walk from the Catedral base to the Frey hut, beside its lake, and back the same way',
+        }
+      hours: 9
+      effort: 3
+      best: morning
+      km: 20
+      climb: 700
+  crowd: [5, 5, 3, 2, 1, 1, 2, 1, 2, 2, 3, 4]
+  access: paved
+  car: helps
+  about:
+    es: 'Un refugio de montaña entre agujas de granito sobre una laguna, al que se llega desde Villa Catedral por un sendero de 10 km. Es una de las caminatas de refugio más conocidas de Bariloche.'
+    en: 'A mountain hut among granite spires above a small lake, reached from Villa Catedral by a 10 km trail. It is one of the best-known hut walks around Bariloche.'
+  todo:
+    es:
+      - 'Caminar al refugio y quedarte a comer o a dormir si reservaste'
+      - 'Seguir hasta la laguna Jakob y el refugio San Martín, si tenés más días'
+    en:
+      - 'Walk to the hut and stay for a meal or a night if you booked'
+      - 'Go on to Laguna Jakob and the San Martín hut if you have more days'
+  tip:
+    es: 'La inscripción en el parque es gratuita y obligatoria, una por grupo. Para dormir o acampar en el refugio hace falta reserva confirmada. Con nieve o hielo puede hacer falta grampones, y de mayo a octubre el sendero es de dificultad alta.'
+    en: 'Registering with the park is free and compulsory, one per group. To sleep or camp at the hut you need a confirmed booking. With snow or ice you may need crampons, and from May to October the trail is rated hard.'
+  notes:
+    - es: 'El refugio abre todo el año, y la reserva es obligatoria para dormir o acampar. Está prohibido dormir junto al refugio de Piedritas.'
+      en: 'The hut is open all year according to the trekking page, and booking is compulsory to sleep or camp. Sleeping beside the Piedritas shelter is not allowed.'
+      checked: '2026-12-25'
+      url: 'https://barilochetrekking.com/en/sendero-63/'
+  sources:
+    - {
+        title: 'Catedral base to Emilio Frey Hut (Bariloche Trekking)',
+        url: 'https://barilochetrekking.com/en/sendero-63/',
+      }
+    - {
+        title: 'Cómo llegar al Nahuel Huapi (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/regionpatagonia/parque-nacional-nahuel-huapi/horarios-como-llegar',
+      }
+
+- id: refugio-lopez
+  name: { es: 'Refugio López', en: 'López Hut' }
+  role: visit
+  kind: trail
+  worth: 2
+  appeal: { nature: 4, trek: 4 }
+  pos: [-41.0743, -71.5679]
+  tags: [mountain, trek]
+  plans:
+    - id: travesia
+      what:
+        {
+          es: 'Subir desde bahía López hasta el refugio López, en una caminata larga con tramos de trepada que se hace en un solo sentido',
+          en: 'Climb from Bahía López to the López hut, a long walk with scrambling sections done in one direction only',
+        }
+      hours: 9
+      effort: 3
+      best: morning
+      km: 11
+      climb: 1300
+  crowd: [4, 4, 3, 1, 1, 1, 1, 1, 1, 2, 2, 3]
+  closedMonths: [6, 7, 8, 9, 10]
+  access: paved
+  car: helps
+  about:
+    es: 'Un refugio en lo alto del cerro López, a unos 2.000 metros, al que se sube desde la bahía López, sobre el Circuito Chico. Es una caminata dura de un día entero, con vistas a los lagos de la zona.'
+    en: 'A hut high on Cerro López, at about 2,000 metres, reached from Bahía López on the Circuito Chico. It is a hard full-day walk with views over the area lakes.'
+  todo:
+    es:
+      - 'Subir por el sendero de bahía López hasta el refugio'
+      - 'Arreglar que alguien te busque al final del sendero, sobre el Circuito Chico, a 3 km del comienzo'
+    en:
+      - 'Climb the Bahía López trail to the hut'
+      - 'Arrange for someone to pick you up where the trail ends on the Circuito Chico, 3 km from the start'
+  tip:
+    es: 'Después de las primeras dos horas ya no se puede volver: hay que seguir hasta el refugio. Hay trepadas expuestas, poca sombra y el recorrido es difícil de seguir: conviene ir con guía.'
+    en: 'After the first two hours you cannot turn back: you must go on to the hut. There are exposed scrambles, little shade and the route is hard to follow: better with a guide.'
+  notes:
+    - es: 'La inscripción en el parque es obligatoria y gratuita, una por grupo. De mayo a octubre, con nieve, el sendero es de dificultad muy alta.'
+      en: 'Registering with the park is compulsory and free, one per group. From May to October, with snow, the trail is rated very hard.'
+      checked: '2026-12-25'
+      url: 'https://barilochetrekking.com/en/sendero-113/'
+  sources:
+    - {
+        title: 'López bay to López Hut (Bariloche Trekking)',
+        url: 'https://barilochetrekking.com/en/sendero-113/',
+      }
+
+- id: refugio-otto-meiling
+  name: { es: 'Refugio Otto Meiling', en: 'Otto Meiling Hut' }
+  role: visit
+  kind: trail
+  worth: 3
+  appeal: { nature: 5, trek: 5 }
+  pos: [-41.2306, -71.7732]
+  tags: [mountain, trek]
+  plans:
+    - id: refugio
+      what:
+        {
+          es: 'Subir desde Pampa Linda al refugio Otto Meiling, a casi 2.000 metros y al pie del glaciar del Tronador, y dormir ahí',
+          en: 'Climb from Pampa Linda to the Otto Meiling hut, at almost 2,000 metres below the Tronador glacier, and sleep there',
+        }
+      hours: 6
+      days: 2
+      effort: 2
+      best: morning
+      climb: 1050
+  crowd: [4, 4, 3, 1, 1, 1, 1, 1, 1, 1, 2, 3]
+  closedMonths: [6, 7, 8, 9, 10]
+  access: gravel
+  car: needed
+  about:
+    es: 'Un refugio a casi 2.000 metros en el flanco del Tronador, a 13 km de caminata desde Pampa Linda. Desde ahí se mira de cerca el glaciar y la pared del cerro.'
+    en: 'A hut at almost 2,000 metres on the flank of Tronador, a 13 km walk from Pampa Linda. From there you look straight at the glacier and the wall of the mountain.'
+  todo:
+    es:
+      - 'Subir desde Pampa Linda con reserva en el refugio'
+      - 'Mirar el glaciar Castaño Overa desde el refugio'
+    en:
+      - 'Climb from Pampa Linda with a booking at the hut'
+      - 'Look at the Castaño Overa glacier from the hut'
+  tip:
+    es: 'La nieve puede quedar hasta fines de diciembre: de octubre a noviembre llevá raquetas o grampones. La inscripción en el parque es obligatoria y gratuita, y para dormir o acampar hace falta reserva. El camino a Pampa Linda tiene horarios de mano única: planificá la subida del día anterior.'
+    en: 'Snow can last until late December: in October and November carry snowshoes or crampons. Registering with the park is compulsory and free, and a booking is needed to sleep or camp. The road to Pampa Linda has one-way hours: plan the drive in the day before.'
+  notes:
+    - es: 'El sendero se camina de noviembre a abril y el refugio abre de noviembre a mayo. Hacia Pampa Linda se sube de 10:30 a 14 y se baja de 16 a 18.'
+      en: 'The trail season is November to April and the hut opens from November to May. Traffic goes up to Pampa Linda from 10:30 to 14:00 and down from 16:00 to 18:00.'
+      checked: '2026-12-25'
+      url: 'https://barilochetrekking.com/en/sendero-124/'
+  sources:
+    - {
+        title: 'Pampa Linda to Otto Meiling Hut (Bariloche Trekking)',
+        url: 'https://barilochetrekking.com/en/sendero-124/',
+      }
+    - {
+        title: 'Cómo llegar al Nahuel Huapi (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/regionpatagonia/parque-nacional-nahuel-huapi/horarios-como-llegar',
+      }
+
+- id: cerro-llao-llao
+  name: { es: 'Cerro Llao Llao', en: 'Cerro Llao Llao' }
+  role: visit
+  kind: peak
+  worth: 2
+  appeal: { nature: 4, trek: 3 }
+  pos: [-41.0395, -71.5594]
+  tags: [mountain, forest, water]
+  plans:
+    - id: mirador
+      what:
+        {
+          es: 'Subir por el bosque al mirador del cerro Llao Llao, con vista a los lagos y a la península',
+          en: 'Climb through the forest to the Cerro Llao Llao lookout, with views of the lakes and the peninsula',
+        }
+      hours: 3
+      effort: 2
+      km: 6
+      climb: 230
+  crowd: [4, 4, 3, 2, 2, 2, 4, 3, 2, 3, 3, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Un mirador sobre la península Llao Llao, al que se sube desde el parque municipal por un sendero de unos 3 km. Desde arriba se ven el Nahuel Huapi, el Moreno y el lago Escondido.'
+    en: 'A lookout over the Llao Llao peninsula, reached from the municipal park by a trail of about 3 km. From the top you see Nahuel Huapi, Lake Moreno and Lago Escondido.'
+  todo:
+    es:
+      - 'Caminar al mirador desde el parque municipal'
+      - 'Combinarlo con el [parque Llao Llao](llao-llao)'
+    en:
+      - 'Walk to the lookout from the municipal park'
+      - 'Combine it with the [Llao Llao park](llao-llao)'
+  tip:
+    es: 'En el mirador hay acantilados: cuidá a los chicos. El parque cierra los días de viento fuerte.'
+    en: 'The lookout has cliffs: keep an eye on children. The park closes on windy days.'
+  notes:
+    - es: 'Hay que pagar la entrada al parque municipal antes de pasar, en línea o con el QR de la entrada: residentes, jubilados y menores de 12 años no pagan. También se pide la inscripción del parque nacional. No se permiten bicis ni fuego.'
+      en: 'You must pay the municipal park entrance before entering, online or with the QR code at the gate: residents, retirees and children under 12 enter free. National park registration is also required. Bikes and fires are not allowed.'
+      checked: '2026-12-25'
+      url: 'https://barilochetrekking.com/en/sendero-mb2/'
+  sources:
+    - {
+        title: 'Llao Llao peak, Municipal Park Llao Llao (Bariloche Trekking)',
+        url: 'https://barilochetrekking.com/en/sendero-mb2/',
+      }
+
+- id: colonia-suiza
+  name: { es: 'Colonia Suiza', en: 'Colonia Suiza' }
+  role: visit
+  kind: town
+  worth: 2
+  appeal: { culture: 3, relax: 3 }
+  pos: [-41.0954, -71.5098]
+  tags: [town, culture, forest]
+  plans:
+    - id: feria
+      what:
+        {
+          es: 'Recorrer la feria regional, comer el curanto de los domingos y caminar por el pueblito',
+          en: 'Browse the regional fair, eat the Sunday curanto and stroll the little village',
+        }
+      hours: 3
+      effort: 1
+      best: afternoon
+  good: [picnic]
+  crowd: [5, 5, 3, 2, 2, 2, 4, 3, 3, 3, 3, 3]
+  access: gravel
+  car: helps
+  about:
+    es: 'Un pueblito de chacras y casas de madera a unos 25 km del centro de Bariloche, al pie del cerro López. Se viene por la feria regional y por el curanto, la comida hecha sobre piedras calientes.'
+    en: 'A small village of farms and timber houses about 25 km from the centre of Bariloche, at the foot of Cerro López. People come for the regional fair and the curanto, a meal cooked on hot stones.'
+  todo:
+    es:
+      - 'Ir en día de feria y probar el curanto, que se hace los domingos'
+      - 'Bajar a la playa de Colonia Suiza'
+    en:
+      - 'Go on a fair day and try the curanto, made on Sundays'
+      - 'Go down to Colonia Suiza beach'
+  tip:
+    es: 'La feria funciona los miércoles y domingos todo el año, y en verano también viernes y sábados. Los días pueden cambiar: confirmalos antes de ir.'
+    en: 'The fair runs on Wednesdays and Sundays all year, and on Fridays and Saturdays in summer too. Days can change: confirm before you go.'
+  sources:
+    - {
+        title: 'La feria regional en Colonia Suiza (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/bariloche/feria-colonia-suiza.html',
+      }
+    - {
+        title: 'Circuito Chico (La Nación, 2009, actualizado en 2020)',
+        url: 'https://lanacion.com.ar/turismo/bariloche-circuito-chico-nid1963120',
+      }
+
+- id: cascada-de-los-duendes
+  name: { es: 'Cascada de los Duendes', en: 'Cascada de los Duendes' }
+  role: visit
+  kind: waterfall
+  worth: 1
+  appeal: { nature: 2, water: 1 }
+  pos: [-41.181, -71.4161]
+  tags: [water, forest]
+  plans:
+    - id: caminata
+      what:
+        {
+          es: 'Caminar 600 metros por el bosque hasta la cascada, junto al lago Gutiérrez',
+          en: 'Walk 600 metres through the woods to the waterfall, beside Lake Gutiérrez',
+        }
+      hours: 1
+      effort: 1
+      km: 1
+      climb: 10
+  good: [kids]
+  crowd: [5, 5, 3, 2, 2, 2, 4, 3, 3, 3, 3, 3]
+  access: gravel
+  car: helps
+  about:
+    es: 'Una caída de agua en el bosque, a pocos pasos del lago Gutiérrez y de la oficina de guardaparques. El sendero es corto, casi plano y sirve para chicos.'
+    en: 'A waterfall in the woods, a few steps from Lake Gutiérrez and the ranger office. The trail is short, nearly flat and fine for small children.'
+  todo:
+    es:
+      - 'Caminar al salto desde el estacionamiento'
+      - 'Seguir por el otro ramal hasta el mirador, si hay tiempo'
+    en:
+      - 'Walk to the falls from the car park'
+      - 'Take the other branch to the lookout if you have time'
+  tip:
+    es: 'En la bifurcación seguí por la derecha y cruzá el puente: el ramal izquierdo va al mirador, a la playa Muñoz y al refugio Frey.'
+    en: 'At the fork go right and cross the bridge: the left branch heads to the lookout, Playa Muñoz and the Frey hut.'
+  sources:
+    - {
+        title: 'Gutiérrez lake area, Elves waterfall (Bariloche Trekking)',
+        url: 'https://barilochetrekking.com/en/sendero-08/',
+      }
+
+- id: playa-bonita
+  name: { es: 'Playa Bonita', en: 'Playa Bonita' }
+  role: visit
+  kind: beach
+  worth: 2
+  appeal: { beach: 2, water: 3, relax: 3 }
+  pos: [-41.1204, -71.3961]
+  tags: [beach, water]
+  plans:
+    - id: playa
+      what:
+        {
+          es: 'Pasar la tarde en la playa de piedras del Nahuel Huapi, con kayak o tomando algo en el muelle',
+          en: 'Spend the afternoon on the pebble beach of Nahuel Huapi, with a kayak or a drink at the jetty',
+        }
+      hours: 3
+      effort: 1
+      best: afternoon
+  good: [kids, swim]
+  crowd: [5, 5, 3, 1, 1, 1, 2, 1, 1, 2, 3, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Una bahía protegida del Nahuel Huapi con playa de canto rodado, en el km 8 de la avenida Bustillo. Hay alquiler de kayaks, escuela de windsurf y buceo, y un par de lugares para comer.'
+    en: 'A sheltered bay of Nahuel Huapi with a pebble beach, at km 8 of Avenida Bustillo. There are kayak rentals, a windsurf and diving school, and a couple of places to eat.'
+  todo:
+    es:
+      - 'Alquilar un kayak y remar hacia la isla Huemul'
+      - 'Bañarte, si aguantás el agua fría'
+    en:
+      - 'Rent a kayak and paddle towards Isla Huemul'
+      - 'Swim, if you can take the cold water'
+  tip:
+    es: 'El agua del lago es muy fría: para el kayak ponete traje de neopreno.'
+    en: 'The lake water is very cold: wear a wetsuit for the kayak.'
+  sources:
+    - {
+        title: 'Playa Bonita (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/bariloche/playa-bonita.html',
+      }
+
+- id: museo-de-la-patagonia
+  name: { es: 'Museo de la Patagonia', en: 'Museo de la Patagonia' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-41.1333, -71.3095]
+  tags: [culture, city]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Recorrer las salas de ciencias naturales, prehistoria, pueblos originarios e historia regional',
+          en: 'Tour the rooms on natural science, prehistory, native peoples and regional history',
+        }
+      hours: 2
+      effort: 1
+  good: [rain, kids]
+  crowd: [5, 5, 3, 2, 2, 3, 5, 4, 3, 3, 3, 3]
+  access: paved
+  car: no
+  about:
+    es: 'El museo del Centro Cívico de Bariloche, en el ala este del edificio. Tiene cuatro salas: naturaleza patagónica, prehistoria, pueblos originarios e historia de la región.'
+    en: 'The museum in Bariloche Civic Centre, in the east wing of the building. It has four halls: Patagonian nature, prehistory, native peoples and the history of the region.'
+  todo:
+    es:
+      - 'Ver las salas de fauna y paleontología'
+      - 'Conocer la sala de los pueblos tehuelche, mapuche y otros'
+    en:
+      - 'See the fauna and palaeontology halls'
+      - 'Visit the hall on the Tehuelche, Mapuche and other peoples'
+  tip:
+    es: 'Los horarios cambian seguido: llamá antes de ir. Es un buen plan para un día de lluvia.'
+    en: 'Hours change often: call before you go. A good plan for a rainy day.'
+  wikipedia: 'Museo de la Patagonia'
+  sources:
+    - {
+        title: 'Museo de la Patagonia Francisco P. Moreno (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/bariloche/museo-francisco-moreno.html',
+      }
+
+- id: puerto-blest
+  name: { es: 'Puerto Blest', en: 'Puerto Blest' }
+  role: visit
+  kind: lake
+  worth: 3
+  appeal: { nature: 5, water: 2 }
+  pos: [-41.0523, -71.531]
+  tags: [water, forest, mountain]
+  plans:
+    - id: excursion
+      what:
+        {
+          es: 'Navegar desde Puerto Pañuelo hasta Puerto Blest y subir por pasarelas a la cascada de los Cántaros, entre alerces',
+          en: 'Sail from Puerto Pañuelo to Puerto Blest and climb the boardwalk to Los Cántaros waterfall, among alerce trees',
+        }
+      hours: 8
+      effort: 1
+      best: morning
+      guide: true
+  good: [kids]
+  crowd: [5, 5, 3, 2, 1, 1, 2, 1, 2, 2, 3, 4]
+  access: paved
+  car: helps
+  about:
+    es: 'Un puerto al fondo del brazo Blest del Nahuel Huapi, rodeado de selva valdiviana y sin camino: se llega solo en barco desde Puerto Pañuelo. La excursión clásica suma la subida a la cascada de los Cántaros, con alerces de más de mil años.'
+    en: 'A port at the far end of the Blest arm of Nahuel Huapi, ringed by Valdivian forest and with no road: you get there only by boat from Puerto Pañuelo. The classic excursion adds the climb to Los Cántaros waterfall, among alerces over a thousand years old.'
+  todo:
+    es:
+      - 'Subir por las pasarelas a la cascada de los Cántaros, unos 150 m de desnivel'
+      - 'Seguir al lago Frías en lancha, si elegís esa variante'
+    en:
+      - 'Climb the boardwalk to Los Cántaros waterfall, about 150 m up'
+      - 'Go on to Lake Frías by boat if you pick that option'
+  tip:
+    es: 'Con lluvia, nieve o barro las pasarelas son resbaladizas y de mayo a octubre la subida es más exigente. Fijate el horario del último barco de vuelta.'
+    en: 'In rain, snow or mud the boardwalks are slippery, and from May to October the climb is harder. Check the time of the last boat back.'
+  notes:
+    - es: 'La única empresa con concesión para el servicio diario a Puerto Blest es Turisur. Hay que pagar la entrada al parque y el pasaje en el puerto antes de embarcar. Las agencias lo venden de 8 a 10 horas, saliendo de Puerto Pañuelo hacia las 9.'
+      en: 'The only company with a concession for the daily service to Puerto Blest is Turisur. You pay the park entrance and the boat fare at the port before boarding. Agencies sell it as 8 to 10 hours, leaving Puerto Pañuelo around 9:00.'
+      checked: '2026-12-25'
+      url: 'https://barilochetrekking.com/en/sendero-74/'
+  sources:
+    - {
+        title: 'Puerto Cántaros, Lago Cántaros (Bariloche Trekking)',
+        url: 'https://barilochetrekking.com/en/sendero-74/',
+      }
+
+- id: cascada-los-cesares
+  name: { es: 'Cascada Los Césares', en: 'Cascada Los Césares' }
+  role: visit
+  kind: waterfall
+  worth: 1
+  appeal: { nature: 3, trek: 1 }
+  pos: [-41.2673, -71.6556]
+  tags: [water, forest]
+  plans:
+    - id: caminata
+      what:
+        {
+          es: 'Caminar por un sendero empinado en el bosque hasta la cascada',
+          en: 'Walk a steep forest trail to the waterfall',
+        }
+      hours: 2
+      effort: 2
+      km: 2
+      climb: 160
+  crowd: [4, 4, 3, 2, 1, 1, 1, 1, 2, 2, 3, 3]
+  access: gravel
+  car: needed
+  about:
+    es: 'Una cascada a unos 25 km del puesto de guardaparques de Mascardi, sobre el camino de ripio a Pampa Linda. El sendero sale a la orilla del lago Mascardi y sube entre raíces y barro.'
+    en: 'A waterfall some 25 km past the Mascardi ranger post, on the gravel road to Pampa Linda. The trail leaves from the shore of Lake Mascardi and climbs among roots and mud.'
+  todo:
+    es:
+      - 'Caminar a la cascada desde el camino a Pampa Linda'
+      - 'Seguir hasta Pampa Linda y el [Tronador](tronador)'
+    en:
+      - 'Walk to the falls from the Pampa Linda road'
+      - 'Go on to Pampa Linda and [Tronador](tronador)'
+  tip:
+    es: 'El camino a Pampa Linda es de mano única por horarios (subida de 10:30 a 14, bajada de 16 a 18, doble mano de 19:30 a 9), y el sendero es resbaloso con lluvia.'
+    en: 'The road to Pampa Linda is one-way by timetable (up from 10:30 to 14:00, down from 16:00 to 18:00, two-way from 19:30 to 9:00), and the trail is slippery in the rain.'
+  notes:
+    - es: 'La entrada al parque se paga en el puesto de Mascardi. Preguntá ahí mismo si hace falta inscribirse para el sendero.'
+      en: 'The park entrance is paid at the Mascardi post. Ask there whether the trail needs registration.'
+      checked: '2026-12-25'
+      url: 'https://barilochetrekking.com/en/sendero-164/'
+  sources:
+    - {
+        title: 'Los Césares waterfall (Bariloche Trekking)',
+        url: 'https://barilochetrekking.com/en/sendero-164/',
+      }
+
+- id: cascada-los-alerces
+  name: { es: 'Cascada Los Alerces', en: 'Cascada Los Alerces' }
+  role: visit
+  kind: waterfall
+  worth: 2
+  appeal: { nature: 4, trek: 1 }
+  pos: [-41.3813, -71.7353]
+  tags: [water, forest]
+  plans:
+    - id: caminata
+      what:
+        {
+          es: 'Caminar por el sendero marcado hasta el primer salto del río Manso, entre alerces y coihues',
+          en: 'Walk the marked trail to the first drop of the Manso river, among alerce and coihue trees',
+        }
+      hours: 2
+      effort: 1
+  good: [kids, picnic]
+  crowd: [4, 4, 3, 2, 1, 1, 1, 1, 1, 2, 3, 3]
+  access: gravel
+  car: needed
+  about:
+    es: 'Una cascada del río Manso en un bosque de alerces, al final de un camino angosto de ripio que sale de Los Rápidos. En el camino quedan los lagos Hess y Fonck, a un paso.'
+    en: 'A waterfall on the Manso river in an alerce forest, at the end of a narrow gravel road that leaves Los Rápidos. Lakes Hess and Fonck sit right beside the road.'
+  todo:
+    es:
+      - 'Caminar al mirador de la cascada, entre alerces'
+      - 'Parar en los lagos Hess y Fonck'
+    en:
+      - 'Walk to the waterfall lookout, among alerces'
+      - 'Stop at lakes Hess and Fonck'
+  tip:
+    es: 'Hay que tomar el ramal de la izquierda antes de cruzar el puente del Manso hacia el Tronador. El camino es de mano única por horarios.'
+    en: 'Take the left branch before the bridge over the Manso towards Tronador. The road is one-way by timetable.'
+  notes:
+    - es: 'Parques Nacionales indica entrada de mano única de 14 a 17, salida de 11 a 13 y doble mano de 18 a 10. Consultá en invierno, porque puede variar.'
+      en: 'The national park gives one-way entry from 14:00 to 17:00, exit from 11:00 to 13:00 and two-way from 18:00 to 10:00. Ask in winter, as it may vary.'
+      checked: '2026-12-25'
+      url: 'https://www.argentina.gob.ar/parquesnacionales/regionpatagonia/parque-nacional-nahuel-huapi/horarios-como-llegar'
+  sources:
+    - {
+        title: 'Cascada Los Alerces (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/bariloche/cascada-los-alerces.html',
+      }
+    - {
+        title: 'Cómo llegar al Nahuel Huapi (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/regionpatagonia/parque-nacional-nahuel-huapi/horarios-como-llegar',
+      }
+
+- id: cerro-piltriquitron
+  name: { es: 'Cerro Piltriquitrón', en: 'Cerro Piltriquitrón' }
+  role: visit
+  kind: peak
+  worth: 3
+  appeal: { nature: 4, trek: 3 }
+  pos: [-41.9724, -71.4791]
+  tags: [mountain, trek, forest]
+  plans:
+    - id: refugio
+      what:
+        {
+          es: 'Caminar desde la explanada hasta el refugio y el mirador, con el valle de El Bolsón a los pies',
+          en: 'Walk from the plateau to the hut and lookout, with the El Bolsón valley below',
+        }
+      hours: 4
+      effort: 2
+      best: morning
+  crowd: [5, 4, 3, 2, 1, 1, 2, 1, 1, 2, 2, 3]
+  access: gravel
+  car: helps
+  about:
+    es: 'El cerro que domina El Bolsón, de 2.260 metros. Un camino de ripio sube a unos 1.200 metros, y desde ahí un sendero va al refugio y otro, más duro, a la cumbre.'
+    en: 'The mountain that overlooks El Bolsón, 2,260 metres high. A gravel road climbs to about 1,200 metres, and from there one trail goes to the hut and a harder one to the summit.'
+  todo:
+    es:
+      - 'Caminar al refugio y al mirador, una hora por el bosque'
+      - 'Pasar por el [Bosque Tallado](bosque-tallado)'
+      - 'Subir a la cumbre siguiendo las marcas rojas, solo con buen clima'
+    en:
+      - 'Walk to the hut and the lookout, an hour through the forest'
+      - 'Stop at the [Bosque Tallado](bosque-tallado)'
+      - 'Climb to the summit following the red marks, only in good weather'
+  tip:
+    es: 'Si cierra la niebla volvé al refugio: arriba es fácil perder el rumbo. En la explanada también está la rampa de los parapentes.'
+    en: 'If cloud comes in, return to the hut: it is easy to lose your way higher up. The paragliding launch is also on the plateau.'
+  wikipedia: 'Cerro Piltriquitrón'
+  sources:
+    - {
+        title: 'El cerro Piltriquitrón (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/elbolson/cerro-piltriquitron.html',
+      }
+    - {
+        title: 'Cordillera rionegrina: caminatas y paseos (Gobierno de Río Negro)',
+        url: 'https://rionegro.gov.ar/articulo/40349/cordillera-rionegrina-caminatas-y-paseos-al-aire-libre-para-disfrutar-un-verano-epico-en-las-montanas',
+      }
+
+- id: bosque-tallado
+  name: { es: 'Bosque Tallado', en: 'Bosque Tallado' }
+  role: visit
+  kind: trail
+  worth: 3
+  appeal: { culture: 3, nature: 3 }
+  pos: [-41.9673, -71.4723]
+  tags: [forest, culture, mountain]
+  plans:
+    - id: esculturas
+      what:
+        {
+          es: 'Caminar entre las esculturas de troncos del bosque, en la falda del Piltriquitrón',
+          en: 'Walk among the log sculptures of the forest on the slope of Piltriquitrón',
+        }
+      hours: 2
+      effort: 1
+  good: [kids]
+  crowd: [5, 4, 3, 2, 1, 1, 2, 1, 1, 2, 2, 3]
+  access: gravel
+  car: helps
+  about:
+    es: 'Un bosque de troncos esculpidos por artistas en la falda del Piltriquitrón, a unos 11 km del centro de El Bolsón. Se camina entre las obras por un sendero que sale de la explanada donde termina el ripio.'
+    en: 'A forest of tree trunks carved by artists on the slope of Piltriquitrón, some 11 km from the centre of El Bolsón. You walk among the works on a trail that leaves the plateau where the gravel ends.'
+  todo:
+    es:
+      - 'Caminar entre las esculturas'
+      - 'Seguir al refugio del [Piltriquitrón](cerro-piltriquitron)'
+    en:
+      - 'Walk among the sculptures'
+      - 'Go on to the hut on [Piltriquitrón](cerro-piltriquitron)'
+  tip:
+    es: 'Confirmá el horario y la entrada en la oficina de turismo antes de subir.'
+    en: 'Confirm the hours and the fee at the tourist office before you go up.'
+  sources:
+    - {
+        title: 'El cerro Piltriquitrón (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/elbolson/cerro-piltriquitron.html',
+      }
+    - {
+        title: 'Cordillera rionegrina: caminatas y paseos (Gobierno de Río Negro)',
+        url: 'https://rionegro.gov.ar/articulo/40349/cordillera-rionegrina-caminatas-y-paseos-al-aire-libre-para-disfrutar-un-verano-epico-en-las-montanas',
+      }
+
+- id: cascada-escondida-el-bolson
+  name: { es: 'Cascada Escondida', en: 'Cascada Escondida' }
+  role: visit
+  kind: waterfall
+  worth: 2
+  appeal: { nature: 3, water: 1 }
+  pos: [-41.9296, -71.5424]
+  tags: [water, forest]
+  plans:
+    - id: caminata
+      what:
+        {
+          es: 'Caminar por el bosque, con barandas de madera junto al arroyo, hasta la caída de agua',
+          en: 'Walk through the woods, with wooden railings beside the stream, to the waterfall',
+        }
+      hours: 2
+      effort: 1
+  good: [kids]
+  crowd: [5, 4, 3, 2, 1, 1, 2, 1, 1, 2, 2, 3]
+  access: gravel
+  car: helps
+  about:
+    es: 'Una cascada del arroyo del Medio, a pocos kilómetros al norte del centro de El Bolsón. Cae vertical al fondo de una olla donde se puede entrar, aunque el agua es muy fría.'
+    en: 'A waterfall on the Arroyo del Medio, a few kilometres north of the centre of El Bolsón. It drops straight into a pool where you can get in, though the water is very cold.'
+  todo:
+    es:
+      - 'Caminar por el sendero de barandas hasta la cascada'
+      - 'Combinarla con la [cascada de Mallín Ahogado](cascada-mallin-ahogado)'
+    en:
+      - 'Walk the railed trail to the waterfall'
+      - 'Combine it with the [Mallín Ahogado waterfall](cascada-mallin-ahogado)'
+  tip:
+    es: 'Confirmá el horario y la entrada en la Secretaría de Turismo de El Bolsón (avenida San Martín y General Roca) antes de ir.'
+    en: 'Confirm hours and fee at the El Bolsón tourism office (Avenida San Martín and General Roca) before going.'
+  sources:
+    - {
+        title: 'Circuito Las Cascadas (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/elbolson/cascada-mallin.html',
+      }
+
+- id: cascada-mallin-ahogado
+  name: { es: 'Cascada de Mallín Ahogado', en: 'Mallín Ahogado waterfall' }
+  role: visit
+  kind: waterfall
+  worth: 1
+  appeal: { nature: 3 }
+  pos: [-41.8851, -71.5324]
+  tags: [water, forest]
+  plans:
+    - id: caminata
+      what:
+        {
+          es: 'Caminar por las chacras de lúpulo y fruta fina hasta la cascada de dos saltos',
+          en: 'Walk past the hop and berry farms to the two-drop waterfall',
+        }
+      hours: 2
+      effort: 1
+  good: [kids]
+  crowd: [5, 4, 3, 2, 1, 1, 2, 1, 1, 2, 2, 3]
+  access: gravel
+  car: helps
+  about:
+    es: 'Una cascada de unos 20 metros en dos saltos sobre roca, en el paraje Mallín Ahogado, al norte de El Bolsón. El camino pasa por chacras de lúpulo, frutas finas, quesos y dulces.'
+    en: 'A waterfall of about 20 metres in two drops over rock, in the Mallín Ahogado district north of El Bolsón. The way passes farms of hops, berries, cheese and jam.'
+  todo:
+    es:
+      - 'Caminar a la cascada por las chacras'
+      - 'Parar a comprar dulces, quesos o fruta fina'
+    en:
+      - 'Walk to the waterfall through the farms'
+      - 'Stop to buy jam, cheese or berries'
+  tip:
+    es: 'Hay colectivo hacia Mallín Ahogado: pedí los horarios en turismo.'
+    en: 'A bus runs towards Mallín Ahogado: ask for the timetable at the tourist office.'
+  sources:
+    - {
+        title: 'Circuito Las Cascadas (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/elbolson/cascada-mallin.html',
+      }
+    - {
+        title: 'Los 15 refugios de montaña de El Bolsón (Diario Río Negro)',
+        url: 'https://www.rionegro.com.ar/?p=3340100',
+      }
+
+- id: cabeza-del-indio
+  name: { es: 'Cabeza del Indio', en: 'Cabeza del Indio' }
+  role: visit
+  kind: viewpoint
+  worth: 2
+  appeal: { nature: 3 }
+  pos: [-41.9466, -71.5523]
+  tags: [mountain, forest, culture]
+  plans:
+    - id: mirador
+      what:
+        {
+          es: 'Subir al mirador y caminar el último tramo por la cornisa hasta la roca con forma de rostro',
+          en: 'Go up to the lookout and walk the last stretch along the ledge to the face-shaped rock',
+        }
+      hours: 2
+      effort: 2
+  crowd: [5, 4, 3, 2, 1, 1, 2, 1, 1, 2, 2, 3]
+  access: gravel
+  car: helps
+  about:
+    es: 'Una roca de unos 20 metros que el viento y el agua tallaron con forma de rostro, en los cerros al oeste de El Bolsón. Desde el mirador se ve el valle del río Azul bajando hacia el lago Puelo.'
+    en: 'A rock about 20 metres across that wind and water carved into the shape of a face, in the hills west of El Bolsón. The lookout shows the Azul river valley running down to Lake Puelo.'
+  todo:
+    es:
+      - 'Subir al mirador del valle'
+      - 'Caminar la cornisa hasta la roca'
+    en:
+      - 'Go up to the valley lookout'
+      - 'Walk the ledge to the rock'
+  tip:
+    es: 'El último tramo se hace a pie por un borde angosto: no es para quien le tenga miedo a la altura. Preguntá en turismo por el camino antes de salir.'
+    en: 'The last stretch is on foot along a narrow edge: not for anyone afraid of heights. Ask at the tourist office about the road before setting out.'
+  sources:
+    - {
+        title: 'Cabalgando por las huellas del pasado (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/elbolson/cabalgata-el-bolson.html',
+      }
+    - {
+        title: 'Cabalgata a la Cabeza del Indio (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/elbolson/cabalgata-cabeza-de-indio.html',
+      }
+
+- id: piedras-coloradas
+  name: { es: 'Piedras Coloradas', en: 'Piedras Coloradas' }
+  role: visit
+  kind: beach
+  worth: 2
+  appeal: { beach: 4, relax: 3 }
+  pos: [-40.8401, -65.1184]
+  tags: [beach, water]
+  plans:
+    - id: playa
+      what:
+        {
+          es: 'Pasar la tarde en la playa con parador, dunas y la biblioteca de adobe frente al mar',
+          en: 'Spend the afternoon on the beach with its snack bar, dunes and the adobe library by the sea',
+        }
+      hours: 3
+      effort: 1
+      best: afternoon
+  good: [kids, swim, picnic]
+  crowd: [5, 5, 3, 1, 1, 1, 1, 1, 1, 1, 2, 3]
+  access: gravel
+  car: helps
+  about:
+    es: 'Una playa a unos 5 km de Las Grutas, hacia el sur, y la única de esa costa con servicios: paradores, un sector de dunas y una biblioteca chica de adobe. Con marea baja sigue quedando algo de playa.'
+    en: 'A beach about 5 km south of Las Grutas, and the only one on that coast with services: snack bars, a dune area and a small adobe library. At low tide some beach always remains.'
+  todo:
+    es:
+      - 'Comer algo en los paradores'
+      - 'Caminar hacia las dunas'
+    en:
+      - 'Eat something at the snack bars'
+      - 'Walk to the dunes'
+  tip:
+    es: 'No hay guardavidas en la mayoría de estas playas: cuidá a los chicos. El camino de arena y ripio no siempre está en buen estado.'
+    en: 'There are no lifeguards on most of these beaches: watch the children. The sand and gravel road is not always in good shape.'
+  sources:
+    - {
+        title: 'Cinco playas tranquilas hacia el sur (Diario Río Negro, 2024)',
+        url: 'https://www.rionegro.com.ar/?p=3940540',
+      }
+    - {
+        title: 'Excursiones en Las Grutas (Gobierno de Río Negro)',
+        url: 'https://rionegro.gov.ar/articulo/48160/si-vacacionas-en-las-grutas-conoce-las-excursiones-que-no-te-podes-perder',
+      }
+
+- id: el-sotano
+  name: { es: 'El Sótano', en: 'El Sótano' }
+  role: visit
+  kind: cave
+  worth: 2
+  appeal: { nature: 3, beach: 1 }
+  pos: [-40.8884, -65.1326]
+  tags: [beach, water]
+  plans:
+    - id: excursion
+      what:
+        {
+          es: 'Ir en 4x4 con guía a las cuevas que el mar cavó en los acantilados, con parada en el cañadón de las Ostras',
+          en: 'Go by 4x4 with a guide to the caves the sea has carved in the cliffs, with a stop at the Cañadón de las Ostras',
+        }
+      hours: 4
+      effort: 1
+      from: las-grutas
+      guide: true
+  good: [picnic]
+  crowd: [4, 4, 3, 2, 1, 1, 1, 1, 1, 1, 2, 3]
+  access: tour
+  tour: { from: las-grutas, hours: 4 }
+  car: no
+  about:
+    es: 'Cuevas cavadas por el mar en los acantilados, a unos 20 km del centro de Las Grutas, que dan sombra y fresco. Los pescadores de la zona las usaban para guardar su pesca.'
+    en: 'Caves cut by the sea into the cliffs, about 20 km from the centre of Las Grutas, giving shade and a cool spot. Local fishermen used them to store their catch.'
+  todo:
+    es:
+      - 'Entrar a las cuevas con marea baja'
+      - 'Buscar fósiles marinos en el cañadón de las Ostras'
+    en:
+      - 'Go into the caves at low tide'
+      - 'Look for marine fossils in the Cañadón de las Ostras'
+  tip:
+    es: 'No hay servicios: llevá agua, comida y protector, y volvete con tu basura. Se llega con excursiones guiadas en 4x4.'
+    en: 'There are no services: bring water, food and sun cream, and take your rubbish back. You get there on guided 4x4 excursions.'
+  sources:
+    - {
+        title: 'Cinco playas tranquilas hacia el sur (Diario Río Negro, 2024)',
+        url: 'https://www.rionegro.com.ar/?p=3940540',
+      }
+    - {
+        title: 'Excursiones en Las Grutas (Gobierno de Río Negro)',
+        url: 'https://rionegro.gov.ar/articulo/48160/si-vacacionas-en-las-grutas-conoce-las-excursiones-que-no-te-podes-perder',
+      }
+
+- id: fuerte-argentino
+  name: { es: 'Fuerte Argentino', en: 'Fuerte Argentino' }
+  role: visit
+  kind: viewpoint
+  worth: 2
+  appeal: { nature: 4, water: 2 }
+  pos: [-41.1059, -65.173]
+  tags: [beach, desert, wildlife]
+  plans:
+    - id: excursion
+      what:
+        {
+          es: 'Ir con excursión en 4x4 a la meseta, y nadar o hacer snorkel en la laguna de Loma Blanca, al pie',
+          en: 'Go on a 4x4 excursion to the mesa, and swim or snorkel in the Loma Blanca lagoon at its foot',
+        }
+      hours: 5
+      effort: 2
+      from: las-grutas
+      guide: true
+  crowd: [4, 4, 3, 2, 1, 1, 1, 1, 1, 1, 2, 3]
+  access: tour
+  tour: { from: las-grutas, hours: 5 }
+  car: no
+  about:
+    es: 'Una meseta de unos cien metros sobre el mar, a 40 o 50 km al sur de Las Grutas. A su pie hay una laguna salada de agua tranquila donde se nada y se hace snorkel, y las leyendas la ligan a los templarios.'
+    en: 'A mesa about a hundred metres above the sea, 40 to 50 km south of Las Grutas. At its foot lies a calm salt lagoon where people swim and snorkel, and legend ties it to the Templars.'
+  todo:
+    es:
+      - 'Subir a la meseta y ver las cavidades y cimientos que alimentan la leyenda'
+      - 'Nadar o hacer snorkel en la laguna de Loma Blanca'
+    en:
+      - 'Climb the mesa and see the cavities and foundations behind the legend'
+      - 'Swim or snorkel in the Loma Blanca lagoon'
+  tip:
+    es: 'Se llega en excursiones 4x4 y no hay servicios: llevá agua, comida y abrigo para el viento.'
+    en: 'You get there on 4x4 excursions and there are no services: take water, food and something for the wind.'
+  sources:
+    - {
+        title: 'Fuerte Argentino (Diario Río Negro)',
+        url: 'https://www.rionegro.com.ar/?p=3920509',
+      }
+    - {
+        title: 'Cinco playas tranquilas hacia el sur (Diario Río Negro, 2024)',
+        url: 'https://www.rionegro.com.ar/?p=3940540',
+      }
+
+- id: salinas-del-gualicho
+  name: { es: 'Salinas del Gualicho', en: 'Salinas del Gualicho' }
+  role: visit
+  kind: desert
+  worth: 2
+  appeal: { nature: 4, sky: 3 }
+  pos: [-40.3909, -65.1939]
+  tags: [desert, sky]
+  plans:
+    - id: atardecer
+      what:
+        {
+          es: 'Ir con excursión a la salina para ver el atardecer sobre la sal y el museo de la sal',
+          en: 'Go on an excursion to the salt flat to see sunset over the salt and the salt museum',
+        }
+      hours: 5
+      effort: 1
+      best: evening
+      from: las-grutas
+      guide: true
+  crowd: [4, 4, 3, 2, 1, 1, 1, 1, 1, 1, 2, 3]
+  access: tour
+  tour: { from: las-grutas, hours: 5 }
+  car: no
+  about:
+    es: 'Una de las salinas más grandes de Sudamérica, a unos 50 o 60 km de Las Grutas. Se visita al atardecer, cuando la sal refleja tonos rosados, con un museo de la sal en el lugar.'
+    en: 'One of the largest salt flats in South America, some 50 to 60 km from Las Grutas. It is visited at sunset, when the salt reflects pink tones, with a salt museum on site.'
+  todo:
+    es:
+      - 'Ver el atardecer sobre la salina'
+      - 'Quedarte a mirar las estrellas, si la excursión lo incluye'
+    en:
+      - 'Watch the sunset over the salt flat'
+      - 'Stay for the stars if the excursion includes it'
+  tip:
+    es: 'El acceso particular está restringido: solo se entra con una agencia habilitada.'
+    en: 'Private access is restricted: you can only go with an authorised agency.'
+  sources:
+    - {
+        title: 'Salinas del Gualicho (Gobierno de Río Negro)',
+        url: 'https://rionegro.gov.ar/articulo/51343/atardeceres-increibles-mitos-y-leyendas-conoce-las-salinas-el-gualicho',
+      }
+    - {
+        title: 'Excursiones en Las Grutas (Gobierno de Río Negro)',
+        url: 'https://rionegro.gov.ar/articulo/48160/si-vacacionas-en-las-grutas-conoce-las-excursiones-que-no-te-podes-perder',
+      }
+
+- id: caleta-de-los-loros
+  name: { es: 'Caleta de los Loros', en: 'Caleta de los Loros' }
+  role: visit
+  kind: wildlife
+  worth: 2
+  appeal: { wildlife: 4, beach: 2 }
+  pos: [-41.0049, -64.1086]
+  tags: [wildlife, beach]
+  plans:
+    - id: costa
+      what:
+        {
+          es: 'Caminar la costa de playas anchas y pozas de barro mirando aves, y ver los loros en la barranca',
+          en: 'Walk the coast of wide beaches and mud flats watching birds, and see the parrots on the cliff',
+        }
+      hours: 3
+      effort: 1
+  crowd: [3, 3, 2, 1, 1, 1, 1, 1, 1, 2, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Un área protegida de la costa norte de Río Negro, con playas anchas, dunas y una de las colonias de loros barranqueros más grandes del mundo. Hay también flamencos y aves playeras.'
+    en: 'A protected area on the north coast of Río Negro, with wide beaches, dunes and one of the largest burrowing-parrot colonies in the world. Flamingos and shorebirds also live there.'
+  todo:
+    es:
+      - 'Ver los loros en la barranca, sobre todo de octubre a marzo'
+      - 'Caminar la playa mirando flamencos y aves playeras'
+    en:
+      - 'Watch the parrots on the cliff, mostly from October to March'
+      - 'Walk the beach watching flamingos and shorebirds'
+  tip:
+    es: 'Desde Viedma son unos 132 km por la ruta 3 y la ruta provincial 52, que es de ripio, o unos 145 por el Camino de la Costa. La colonia de lobos marinos a 4 km de Punta Mejillón es zona intangible: no te podés acercar.'
+    en: 'From Viedma it is about 132 km by Route 3 and gravel Provincial Route 52, or about 145 km by the Camino de la Costa. The sea lion colony 4 km from Punta Mejillón is an off-limits zone: do not approach it.'
+  wikipedia: 'Reserva Caleta de Los Loros'
+  sources:
+    - {
+        title: 'Caleta de los Loros, Pozo Salado y Punta Mejillón (Gobierno de Río Negro)',
+        url: 'https://rionegro.gov.ar/programa/416/caleta-de-los-loros-pozo-salado---punta-mejillon',
+      }
+
+- id: bosque-petrificado-de-valcheta
+  name: { es: 'Bosque Petrificado de Valcheta', en: 'Valcheta Petrified Forest' }
+  role: visit
+  kind: park
+  worth: 2
+  appeal: { nature: 3, culture: 2 }
+  pos: [-40.6792, -66.1546]
+  tags: [desert, culture]
+  plans:
+    - id: senderos
+      what:
+        {
+          es: 'Recorrer los senderos entre troncos fósiles de coníferas de unos 62 millones de años',
+          en: 'Walk the trails among fossil conifer trunks about 62 million years old',
+        }
+      hours: 2
+      effort: 1
+  crowd: [2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Un monumento natural de 625 hectáreas, a unos 5 km de Valcheta, con troncos petrificados de hasta 30 metros. Se conservan hasta ramas, frutos y semillas.'
+    en: 'A 625-hectare natural monument some 5 km from Valcheta, with petrified trunks up to 30 metres long. Even branches, fruits and seeds survive.'
+  todo:
+    es:
+      - 'Caminar entre los troncos petrificados'
+      - 'Pasar por el museo del pueblo, en Valcheta'
+    en:
+      - 'Walk among the petrified trunks'
+      - 'Call at the town museum in Valcheta'
+  tip:
+    es: 'Confirmá el horario y la entrada en Valcheta antes de ir. Sombra casi no hay: llevá agua.'
+    en: 'Confirm the hours and the fee in Valcheta before you go. There is hardly any shade: bring water.'
+  sources:
+    - {
+        title: 'Bosque Petrificado de Valcheta (Gobierno de Río Negro)',
+        url: 'https://rionegro.gov.ar/programa/415/bosque-petrificado-de-valcheta',
       }

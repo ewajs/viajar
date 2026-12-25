@@ -8,21 +8,24 @@ all and names every problem. The reference for each field is `Place` in
 
 - **`stay`**: worth sleeping in. Has `nights` (what we'd suggest). It's a base for day trips.
 - **`visit`**: seen for some `hours` on a day trip or on the way: a park, a canyon, a road.
-- **`stopover`**: a town that only breaks a long drive. Needs no texts or sources.
+- **`stopover`**: a town that only breaks a long drive. Needs no texts or sources; a `todo` if there's
+  something around it.
 
 `pos` is where the car ends up: the town square, the park's entrance or car park, never the
 middle of a park. Travel times start and end there.
 
 A town one sleeps in can be visited too: the role only says whether one sleeps there.
 
-One entry is one place, with one pin. Two that go together are two entries.
+One entry is one place, with one pin. Two that go together are two entries: never "X and Y" in a name.
 
 ## What to do there
 
 `plans` says it: a line (`what`), the `hours` it takes, `effort` (1 anyone, 2 some, 3 only for who's used
-to it), and the part of the day it's `best`. One is enough; two or three when they're really different days,
+to it), the part of the day it's `best`, and the `months`
+it's worth it if what one goes to see isn't always there (whales). One is enough; two or three when they're really different days,
 like Champaquí in a 4x4 or on foot. `from` is where the car stays when it isn't there. A trek of several
-`days` is told and never put in a day.
+`days` is told and never put in a day. Nothing that's only for the ski season: the app could suggest it in
+January, so it goes in `todo`.
 
 `kind` is the one thing it is, for its icon. `worth` is what the map shows first: 3 is what one would
 regret missing, 2 is worth going to, 1 is for who's already near. Few are a 3.
@@ -49,6 +52,8 @@ the proposals with its share of the catalogue.
   adjectives ("mágico", "imperdible", "breathtaking").
 - `todo`: two to four things to do, starting with a verb in Spanish's infinitive.
 - `tip`: what a friend who has been there would warn you about, and that doesn't expire.
+- None of them talks about our research ("we found no hours", "sources disagree"): say what to do about it,
+  "check the hours before going".
 - `notes`: what does expire (opening season, price, state of a road), with the day it was
   `checked` and its `url`.
 - Spanish is Argentine, with voseo. Every text is ours: facts can come from anywhere, sentences
@@ -58,8 +63,9 @@ the proposals with its share of the catalogue.
 
 `paved` (all the way), `gravel` (a last stretch a low car can take with care), `rough` (it asks for
 a high vehicle; those who avoid gravel aren't offered it) or `tour` (you
-can't or shouldn't drive there: a guide or a 4x4 is needed). For `tour`, `tour.from` is the
-place it leaves from. `car` says whether you need your own.
+can't or shouldn't drive there: a boat, a guide or a 4x4 is needed). For `tour`, `tour.from` is the
+place it leaves from, and its hours count the whole outing. If it closes for the winter, `closedMonths` lists
+every month it can't be counted on. `car` says whether you need your own.
 
 ## Photos
 

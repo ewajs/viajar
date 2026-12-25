@@ -14,13 +14,21 @@
     en: 'A town on Lago Argentino, 80 km from the Perito Moreno glacier and 220 km from El Chaltén. It has an international airport 23 km from the centre and is the base for the south of Los Glaciares National Park.'
   todo:
     es:
-      - 'Pasar el día en las pasarelas del glaciar Perito Moreno'
-      - 'Navegar por el lago Argentino desde Puerto Bandera'
-      - 'Manejar los 220 km de asfalto hasta El Chaltén para caminar al pie del Fitz Roy'
+      - 'Pasar el día en las pasarelas del [glaciar Perito Moreno](glaciar-perito-moreno)'
+      - 'Navegar por el lago Argentino desde Puerto Bandera hasta el [glaciar Upsala](glaciar-upsala), el [Spegazzini](glaciar-spegazzini) o [Estancia Cristina](estancia-cristina)'
+      - 'Ir al [Lago Roca](lago-roca-santa-cruz), a unos 50 km, para pinturas rupestres y un día sin multitudes'
+      - 'Mirar aves en la [Laguna Nimez](laguna-nimez), a diez minutos a pie del centro'
+      - 'Conocer las pinturas de [Punta Walichu](punta-walichu), a 8 km'
+      - 'Entender los glaciares en el [Glaciarium](glaciarium) un día de lluvia'
+      - 'Manejar los 220 km de asfalto hasta [El Chaltén](el-chalten) para caminar al pie del Fitz Roy'
     en:
-      - 'Spend the day on the Perito Moreno glacier walkways'
-      - 'Sail on Lago Argentino from Puerto Bandera'
-      - 'Drive the 220 km of paved road to El Chaltén to hike at the foot of Fitz Roy'
+      - 'Spend the day on the [Perito Moreno glacier](glaciar-perito-moreno) walkways'
+      - 'Sail on Lago Argentino from Puerto Bandera to the [Upsala glacier](glaciar-upsala), the [Spegazzini](glaciar-spegazzini) or [Estancia Cristina](estancia-cristina)'
+      - 'Go to [Lago Roca](lago-roca-santa-cruz), about 50 km away, for rock art and a day without crowds'
+      - 'Watch birds at [Laguna Nimez](laguna-nimez), ten minutes on foot from the centre'
+      - 'See the paintings at [Punta Walichu](punta-walichu), 8 km away'
+      - 'Make sense of glaciers at the [Glaciarium](glaciarium) on a rainy day'
+      - 'Drive the 220 km of paved road to [El Chaltén](el-chalten) to hike at the foot of Fitz Roy'
   tip:
     es: 'Casi todo lo que hay para ver queda a más de una hora del pueblo: el glaciar a 80 km y El Chaltén a 220. Pensá las noches con eso.'
     en: 'Almost everything worth seeing is over an hour from town: the glacier at 80 km and El Chaltén at 220. Plan your nights around that.'
@@ -41,7 +49,23 @@
   role: visit
   pos: [-50.4695, -73.0291]
   tags: [mountain, water, forest]
-  hours: 5
+  kind: viewpoint
+  worth: 3
+  plans:
+    - id: pasarelas
+      what:
+        es: 'Recorrer las pasarelas y los miradores frente a la pared del glaciar y esperar un derrumbe de hielo'
+        en: 'Walk the boardwalks and viewpoints facing the glacier wall and wait for ice to collapse'
+      hours: 4
+      effort: 1
+    - id: navegacion
+      what:
+        es: 'Navegar frente a la pared de hielo en catamarán, solo o combinado con las pasarelas'
+        en: 'Sail along the ice wall on a catamaran, alone or combined with the boardwalks'
+      hours: 3
+      effort: 1
+      guide: true
+  good: [kids]
   appeal: { nature: 5, water: 3, trek: 2, relax: 2 }
   crowd: [5, 5, 4, 3, 2, 1, 2, 2, 2, 3, 4, 5]
   access: paved
@@ -100,15 +124,21 @@
     en: 'A village at the foot of Fitz Roy, inside Los Glaciares National Park, known as the trekking capital. It is 220 km from El Calafate on a paved road and the main trails start from the village itself.'
   todo:
     es:
-      - 'Caminar a la Laguna de los Tres: unos 25 km ida y vuelta, 8 a 9 horas'
-      - 'Ir a la Laguna Torre: 18 km ida y vuelta, 7 a 8 horas'
-      - 'Hacer la Laguna Capri, un trekking fácil de 4 a 5 horas'
-      - 'Manejar hasta el Lago del Desierto'
+      - 'Caminar a la [Laguna de los Tres](laguna-de-los-tres): unos 25 km ida y vuelta, 8 a 9 horas'
+      - 'Ir a la [Laguna Torre](laguna-torre): 18 km ida y vuelta, 7 a 8 horas'
+      - 'Hacer la [Laguna Capri](laguna-capri), un trekking fácil de 4 a 5 horas'
+      - 'Subir a la [Loma del Pliegue Tumbado](loma-del-pliegue-tumbado), el mirador más amplio del pueblo'
+      - 'Manejar hasta el [Lago del Desierto](lago-del-desierto)'
+      - 'Ver el atardecer desde el [mirador de los Cóndores](mirador-de-los-condores), una hora ida y vuelta'
+      - 'Llegar a pie al [Chorrillo del Salto](chorrillo-del-salto) el día de llegada'
     en:
-      - 'Hike to Laguna de los Tres: about 25 km return, 8 to 9 hours'
-      - 'Walk to Laguna Torre: 18 km return, 7 to 8 hours'
-      - 'Do Laguna Capri, an easy 4 to 5 hour trek'
-      - 'Drive to Lago del Desierto'
+      - 'Hike to [Laguna de los Tres](laguna-de-los-tres): about 25 km return, 8 to 9 hours'
+      - 'Walk to [Laguna Torre](laguna-torre): 18 km return, 7 to 8 hours'
+      - 'Do [Laguna Capri](laguna-capri), an easy 4 to 5 hour trek'
+      - 'Climb [Loma del Pliegue Tumbado](loma-del-pliegue-tumbado), the widest viewpoint near the village'
+      - 'Drive to [Lago del Desierto](lago-del-desierto)'
+      - 'Watch the sunset from [Los Cóndores viewpoint](mirador-de-los-condores), an hour there and back'
+      - 'Walk to [Chorrillo del Salto](chorrillo-del-salto) on arrival day'
   tip:
     es: 'Cargá nafta antes de salir hacia el Lago del Desierto: la única estación está a 1,2 km del pueblo, hacia la estepa, y no hay otra en el camino.'
     en: 'Fill up before heading to Lago del Desierto: the only petrol station is 1.2 km from the village, towards the steppe, and there is none on the road.'
@@ -149,7 +179,16 @@
   role: visit
   pos: [-49.0814, -72.8868]
   tags: [water, forest, mountain, trek]
-  hours: 4
+  kind: lake
+  worth: 3
+  plans:
+    - id: lago
+      what:
+        es: 'Manejar la ruta de ripio junto al río de las Vueltas, caminar por la costa del lago y, si querés, navegarlo en catamarán'
+        en: 'Drive the gravel road along the Río de las Vueltas, walk the lake shore and, if you like, sail it on a catamaran'
+      hours: 4
+      effort: 1
+  good: [picnic]
   appeal: { nature: 4, water: 3, trek: 3, relax: 3 }
   crowd: [3, 3, 2, 2, 1, 1, 1, 1, 1, 2, 2, 3]
   access: gravel
@@ -255,9 +294,11 @@
     es:
       - 'Visitar una chacra para probar cerezas, frutas finas y dulces caseros'
       - 'Ir a la Fiesta Nacional de la Cereza, en enero'
+      - 'Hacer el día entero hasta la [Cueva de las Manos](cueva-de-las-manos), a unos 180 km'
     en:
       - 'Visit a farm to taste cherries, soft fruit and homemade preserves'
       - 'Go to the National Cherry Festival, in January'
+      - 'Make a full day of it to the [Cueva de las Manos](cueva-de-las-manos), about 180 km away'
   tip:
     es: 'Los cerezos florecen en octubre y la cosecha va de noviembre a febrero: fuera de esos meses no hay fruta fresca.'
     en: 'The cherry trees blossom in October and the harvest runs from November to February: outside those months there is no fresh fruit.'
@@ -286,7 +327,17 @@
   role: visit
   pos: [-47.1561, -70.6575]
   tags: [culture, desert, trek]
-  hours: 2.5
+  kind: cave
+  worth: 3
+  plans:
+    - id: visita
+      what:
+        es: 'Hacer la visita guiada por la pasarela sobre el cañón del río Pinturas, frente a las paredes con manos y escenas de caza'
+        en: 'Take the guided visit along the walkway above the Río Pinturas canyon, facing the walls with hands and hunting scenes'
+      hours: 2
+      effort: 1
+      guide: true
+  good: [kids]
   appeal: { culture: 5, nature: 4, trek: 1 }
   crowd: [3, 3, 2, 2, 1, 1, 1, 1, 1, 2, 2, 3]
   access: gravel
@@ -332,7 +383,22 @@
   role: visit
   pos: [-47.029, -70.6471]
   tags: [desert, trek, wildlife, sky]
-  hours: 5
+  kind: park
+  worth: 3
+  plans:
+    - id: senderos
+      what:
+        es: 'Caminar uno de los senderos de los cañadones coloridos y visitar el centro de interpretación y planetario'
+        en: 'Walk one of the trails through the coloured canyons and visit the interpretation centre and planetarium'
+      hours: 4
+      effort: 2
+    - id: estrellas
+      what:
+        es: 'Mirar las estrellas desde el observatorio de uso libre'
+        en: 'Watch the stars from the free-access observatory'
+      hours: 1.5
+      effort: 1
+      best: evening
   appeal: { nature: 4, trek: 4, wildlife: 3, sky: 3 }
   crowd: [2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 2, 2]
   access: gravel
@@ -378,13 +444,17 @@
     en: 'A port on an estuary that opens onto the Atlantic, 126 km from route 3 along national route 281. From here you sail to the cormorant colonies and sea lion sites on the coast, and to Isla Pingüino.'
   todo:
     es:
-      - 'Navegar la ría para ver la fauna de la costa'
-      - 'Ir en barco a la isla Pingüino'
+      - 'Navegar la [ría Deseado](ria-deseado) para ver la fauna de la costa'
+      - 'Ir en barco a la [isla Pingüino](isla-pinguino)'
+      - 'Manejar hasta [Cabo Blanco](cabo-blanco) para ver la lobería y el faro'
       - 'Visitar el museo del tren, en la antigua estación'
+      - 'Salir al [bosque petrificado de Jaramillo](bosques-petrificados), a unas dos horas'
     en:
-      - 'Sail the estuary to see the coastal wildlife'
-      - 'Take the boat to Isla Pingüino'
+      - 'Sail the [Ría Deseado](ria-deseado) to see the coastal wildlife'
+      - 'Take the boat to [Isla Pingüino](isla-pinguino)'
+      - 'Drive to [Cabo Blanco](cabo-blanco) for the sea lion colony and the lighthouse'
       - 'Visit the railway museum, in the old station'
+      - 'Head out to the [Jaramillo petrified forest](bosques-petrificados), about two hours away'
   tip:
     es: 'Quedate dos noches: si el viento o el mar no dejan navegar, tenés una segunda oportunidad.'
     en: 'Stay two nights: if wind or sea stop the boats, you get a second chance.'
@@ -413,7 +483,18 @@
   role: visit
   pos: [-47.914, -65.7191]
   tags: [wildlife, water]
-  hours: 6
+  kind: wildlife
+  worth: 3
+  plans:
+    - id: excursion
+      what:
+        es: 'Navegar desde Puerto Deseado y desembarcar con un guía para caminar entre pingüinos de penacho amarillo, el faro y las ruinas'
+        en: 'Sail from Puerto Deseado and land with a guide to walk among rockhopper penguins, the lighthouse and the ruins'
+      hours: 6
+      from: puerto-deseado
+      effort: 2
+      guide: true
+  good: [kids]
   appeal: { wildlife: 5, nature: 4, water: 1 }
   crowd: [2, 2, 2, 1, 1, 1, 1, 1, 1, 2, 2, 2]
   access: tour
@@ -433,8 +514,8 @@
     es: 'El primer tramo del viaje en barco es agitado y en la isla se camina sobre piedras desparejas: llevá abrigo, campera cerrada y calzado firme.'
     en: 'The first stretch of the boat trip is rough and on the island you walk on uneven stones: bring warm clothes, a closed jacket and sturdy shoes.'
   notes:
-    - es: 'Solo se llega con las excursiones náuticas habilitadas desde Puerto Deseado, de tres prestadores. Las fuentes no coinciden en cuánto dura: una dice todo el día, otra media jornada; confirmalo con el prestador.'
-      en: 'You can only get there on the authorised boat excursions from Puerto Deseado, run by three operators. Sources disagree on how long it takes: one says all day, another half a day; confirm with the operator.'
+    - es: 'Solo se llega con las excursiones náuticas habilitadas desde Puerto Deseado, de tres prestadores. Dura entre media jornada y un día entero: confirmalo con el prestador.'
+      en: 'You can only get there on the authorised boat excursions from Puerto Deseado, run by three operators. It takes from half a day to a full one: confirm with the operator.'
       checked: '2026-12-24'
       url: https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-interjurisdiccional-marino-isla-pinguino/horarios-como
   photos:
@@ -462,7 +543,16 @@
   role: visit
   pos: [-47.6689, -67.9944]
   tags: [desert, culture]
-  hours: 2
+  kind: park
+  worth: 2
+  plans:
+    - id: sendero
+      what:
+        es: 'Caminar el sendero entre troncos fosilizados con el cerro Madre e Hija de fondo'
+        en: 'Walk the trail among fossilised trunks with Cerro Madre e Hija in the background'
+      hours: 2
+      effort: 1
+  good: [kids]
   appeal: { nature: 4, culture: 2, sky: 2, trek: 1 }
   crowd: [2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2]
   access: gravel
@@ -553,7 +643,16 @@
   role: visit
   pos: [-50.2081, -68.9377]
   tags: [wildlife, beach, desert, water]
-  hours: 5
+  kind: park
+  worth: 3
+  plans:
+    - id: pinguinera
+      what:
+        es: 'Caminar por el cañadón y la costa hasta la pingüinera y las barrancas con cormoranes'
+        en: 'Walk down the gully and along the coast to the penguin colony and the cormorant cliffs'
+      hours: 4
+      effort: 1
+  good: [kids]
   appeal: { wildlife: 4, nature: 4, beach: 2, trek: 1 }
   crowd: [2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 2, 2]
   access: gravel
@@ -607,12 +706,12 @@
   todo:
     es:
       - 'Caminar la costanera de la ría y mirar las aves'
-      - 'Ir al paisaje volcánico de la Laguna Azul, a 60 km por la ruta 3 hacia el sur'
-      - 'Dedicar un día a los pingüinos de Cabo Vírgenes'
+      - 'Ir al paisaje volcánico de la [Laguna Azul](laguna-azul-pali-aike), a 60 km por la ruta 3 hacia el sur'
+      - 'Dedicar un día a los pingüinos de [Cabo Vírgenes](cabo-virgenes)'
     en:
       - 'Walk the estuary waterfront and watch the birds'
-      - 'Drive to the volcanic landscape of Laguna Azul, 60 km south on route 3'
-      - 'Give a day to the penguins at Cabo Vírgenes'
+      - 'Drive to the volcanic landscape of [Laguna Azul](laguna-azul-pali-aike), 60 km south on route 3'
+      - 'Give a day to the penguins at [Cabo Vírgenes](cabo-virgenes)'
   tip:
     es: 'Cargá nafta y comprá lo que necesites acá: el camino a Cabo Vírgenes no tiene servicios. Y Chile exige declarar todo producto animal o vegetal que lleves.'
     en: 'Fill up and shop here: the road to Cabo Vírgenes has no services. And Chile requires you to declare every animal or plant product you carry.'
@@ -636,7 +735,16 @@
   role: visit
   pos: [-52.3331, -68.3558]
   tags: [wildlife, beach, culture]
-  hours: 3
+  kind: wildlife
+  worth: 2
+  plans:
+    - id: pinguinera
+      what:
+        es: 'Caminar entre los nidos de pingüinos, subir al faro y sacarte la foto en el km 0 de la ruta 40'
+        en: 'Walk among the penguin nests, visit the lighthouse and take the photo at km 0 of route 40'
+      hours: 3
+      effort: 1
+  good: [kids]
   appeal: { wildlife: 5, nature: 3, culture: 2 }
   crowd: [2, 2, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2]
   access: gravel
@@ -700,7 +808,13 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: 'no'
-
+  todo:
+    es:
+      - 'Cruzar a la [isla Pavón](isla-pavon) y ver la casa del comandante Piedra Buena'
+      - 'Bajar a los pingüinos del [Parque Nacional Monte León](monte-leon), a unos 35 km'
+    en:
+      - 'Cross to [Isla Pavón](isla-pavon) and see Commander Piedra Buena’s house'
+      - 'Go down to the penguins of [Monte León National Park](monte-leon), about 35 km away'
 - id: gobernador-gregores
   province: santa-cruz
   name: { es: Gobernador Gregores, en: Gobernador Gregores }
@@ -711,6 +825,13 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: 'no'
+  todo:
+    es:
+      - 'Llegar a la playa del [lago Cardiel](lago-cardiel), por la ruta provincial 29 hasta la ruta 40'
+      - 'Seguir hasta el [Parque Nacional Perito Moreno](parque-nacional-perito-moreno), a unos 220 km, con parte de ripio'
+    en:
+      - 'Reach the beach of [Lago Cardiel](lago-cardiel), along provincial route 29 to route 40'
+      - 'Continue to [Perito Moreno National Park](parque-nacional-perito-moreno), about 220 km away, partly gravel'
   notes:
     - es: 'Entre el desvío al lago Cardiel y Tres Lagos la ruta 40 tiene unos 70 km de ripio. El último parte de Vialidad Nacional que vimos es del 10 de julio de 2026: habilitada, con precaución por escarcha y huellones. Con lluvia es muy difícil para un auto bajo.'
       en: 'Between the Lago Cardiel turn-off and Tres Lagos, route 40 has about 70 km of gravel. The latest national road agency report we saw is from 10 July 2026: open, with caution for frost and ruts. In rain it is very hard for a low car.'
@@ -727,3 +848,908 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: 'no'
+  todo:
+    es:
+      - 'Visitar la [Cueva de las Manos](cueva-de-las-manos), a unos 90 km por la ruta 40 y 29 de ripio'
+      - 'Caminar los cañadones de [Parque Patagonia](parque-patagonia), a 54 km al sur'
+      - 'Seguir por la ruta 43 a [Los Antiguos](los-antiguos) a por cerezas, a 58 km'
+    en:
+      - 'Visit the [Cueva de las Manos](cueva-de-las-manos), about 90 km along route 40 and 29 km of gravel'
+      - 'Walk the canyons of [Parque Patagonia](parque-patagonia), 54 km to the south'
+      - 'Continue on route 43 to [Los Antiguos](los-antiguos) for cherries, 58 km away'
+
+- id: laguna-nimez
+  name: { es: 'Laguna Nimez', en: 'Laguna Nimez' }
+  role: visit
+  kind: wildlife
+  worth: 2
+  appeal: { wildlife: 3, nature: 2 }
+  pos: [-50.3244, -72.2675]
+  tags: [wildlife, water]
+  plans:
+    - id: aves
+      what:
+        {
+          es: 'Caminar los senderos de la reserva a orillas del lago Argentino mirando aves',
+          en: 'Walk the reserve trails on the shore of Lago Argentino, watching birds',
+        }
+      hours: 1.5
+      effort: 1
+      best: morning
+  good: [kids, picnic]
+  crowd: [5, 5, 4, 3, 2, 1, 2, 2, 2, 3, 4, 4]
+  access: paved
+  car: 'no'
+  about:
+    es: 'Reserva municipal de unas 35 hectáreas pegada al lago Argentino, a menos de un kilómetro del centro de El Calafate. Hay una laguna y humedales con aves acuáticas, un buen paseo para la primera tarde o para un día de viento.'
+    en: 'A municipal reserve of about 35 hectares next to Lago Argentino, less than a kilometre from the centre of El Calafate. It has a lagoon and wetlands with waterbirds, a good walk for the first afternoon or a windy day.'
+  todo:
+    es:
+      [
+        'Mirar las aves acuáticas desde los senderos',
+        'Caminar hasta la costa del lago al atardecer',
+      ]
+    en: ['Watch the waterbirds from the trails', 'Walk down to the lake shore at sunset']
+  tip:
+    es: 'Llevá binoculares y un buen cortaviento: casi siempre sopla viento del oeste. Confirmá horarios y si cobran entrada antes de ir.'
+    en: 'Bring binoculars and a good windbreaker: the west wind blows almost every day. Check opening hours and whether there is an entry fee before going.'
+  wikipedia: 'Laguna Nimez'
+  sources:
+    - { title: 'Wikipedia: Laguna Nimez', url: 'https://es.wikipedia.org/wiki/Laguna_Nimez' }
+
+- id: punta-walichu
+  name: { es: 'Punta Walichu', en: 'Punta Walichu' }
+  role: visit
+  kind: heritage
+  worth: 1
+  appeal: { culture: 3, nature: 2 }
+  pos: [-50.2948, -72.2026]
+  tags: [culture, water]
+  plans:
+    - id: cuevas
+      what:
+        {
+          es: 'Recorrer con audioguía los senderos y las cuevas con pinturas rupestres sobre la costa del lago Argentino',
+          en: 'Follow the audio-guided trails and the caves with rock paintings on the shore of Lago Argentino',
+        }
+      hours: 1.5
+      effort: 1
+  good: [kids]
+  crowd: [5, 5, 4, 3, 2, 1, 2, 2, 2, 3, 4, 4]
+  access: gravel
+  car: helps
+  about:
+    es: 'Promontorio de arenisca sobre el lago Argentino, a 8 km del centro de El Calafate, con paredones y cuevas pintados hace siglos. Lo describió Francisco Moreno en 1877 y es una forma más tranquila de ver arte rupestre sin salir de la zona del lago.'
+    en: 'A sandstone headland on Lago Argentino, 8 km from the centre of El Calafate, with walls and caves painted centuries ago. Francisco Moreno described it in 1877, and it is a quieter way to see rock art without leaving the lake area.'
+  todo:
+    es:
+      [
+        'Ver los paneles originales con manos, figuras y laberintos',
+        'Mirar las réplicas de pinturas de sitios que están cerrados al público',
+      ]
+    en:
+      [
+        'See the original panels with hands, figures and mazes',
+        'Look at the replicas of paintings from sites closed to the public',
+      ]
+  tip:
+    es: 'Es un sitio privado que se visita por sus senderos marcados: no te salgas de ellos. Hay visitas guiadas en español y en inglés a horarios fijos.'
+    en: 'It is a private site visited on its marked trails: do not leave them. There are guided visits in Spanish and English at set times.'
+  notes:
+    - {
+        es: 'La entrada general costaba $ 25.000 en diciembre de 2026; abre todos los días de 9 a 21 y las audioguías se entregan hasta las 20.',
+        en: 'General entry was AR$ 25,000 in December 2026; it opens daily 9 am to 9 pm and audio guides are handed out until 8 pm.',
+        checked: '2026-12-25',
+        url: 'https://puntawalichu.com/',
+      }
+  sources:
+    - { title: 'Punta Walichu', url: 'https://puntawalichu.com/' }
+
+- id: glaciarium
+  name: { es: 'Glaciarium', en: 'Glaciarium' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-50.3366, -72.3398]
+  tags: [culture, mountain]
+  plans:
+    - id: museo
+      what:
+        {
+          es: 'Recorrer la muestra sobre los glaciares y el Hielo Patagónico Sur, ver la película en 3D y pasar por el bar de hielo',
+          en: 'Go through the exhibition on glaciers and the Southern Patagonian Ice Field, see the 3D film and stop at the ice bar',
+        }
+      hours: 2
+      effort: 1
+  good: [rain, kids]
+  crowd: [5, 5, 4, 3, 2, 2, 3, 2, 2, 3, 4, 4]
+  access: paved
+  car: helps
+  about:
+    es: 'Centro de interpretación glaciológico a 6 km de El Calafate, sobre la ruta provincial 11. Explica cómo funcionan los glaciares del Campo de Hielo Patagónico Sur y sirve para una tarde de lluvia o para entender lo que vas a ver en el Perito Moreno.'
+    en: 'A glaciology interpretation centre 6 km from El Calafate on provincial route 11. It explains how the glaciers of the Southern Patagonian Ice Field work and suits a rainy afternoon, or a primer before seeing the Perito Moreno.'
+  todo:
+    es:
+      [
+        'Ver la muestra permanente y la película en 3D',
+        'Tomar algo en el bar de hielo, a -15 °C, con capas y guantes que prestan',
+      ]
+    en:
+      [
+        'See the permanent exhibition and the 3D film',
+        'Have a drink in the ice bar, at -15 °C, with capes and gloves provided',
+      ]
+  tip:
+    es: 'Hay un transfer gratuito desde el centro de El Calafate, con salidas desde el mediodía. Los horarios cambian según la temporada: confirmalos.'
+    en: 'A free shuttle runs from central El Calafate, from around noon. Hours change with the season: check them.'
+  wikipedia: 'Glaciarium'
+  sources:
+    - { title: 'Glaciarium', url: 'https://www.glaciarium.com/' }
+    - { title: 'Wikipedia: Glaciarium', url: 'https://es.wikipedia.org/wiki/Glaciarium' }
+
+- id: lago-roca-santa-cruz
+  name: { es: 'Lago Roca', en: 'Lago Roca' }
+  role: visit
+  kind: lake
+  worth: 2
+  appeal: { nature: 4, trek: 2 }
+  pos: [-50.5431, -72.8034]
+  tags: [water, mountain, forest, culture]
+  plans:
+    - id: lago
+      what:
+        {
+          es: 'Caminar al alero con pinturas rupestres, costear el lago y, si tenés ganas, subir al cerro de los Cristales para ver 360 grados',
+          en: 'Walk to the rock shelter with paintings, follow the lake shore and, if you feel like it, climb Cerro de los Cristales for a 360-degree view',
+        }
+      hours: 3
+      effort: 2
+  good: [picnic]
+  crowd: [4, 4, 3, 2, 1, 1, 1, 1, 1, 2, 3, 4]
+  access: gravel
+  car: needed
+  about:
+    es: 'Rincón del Parque Nacional Los Glaciares a unos 50 km de El Calafate, con un lago rodeado de bosque y cerros, camping y poca gente. Es la alternativa tranquila al Perito Moreno, sin pasarelas ni colectivos de excursión.'
+    en: 'A corner of Los Glaciares National Park about 50 km from El Calafate, with a forest-ringed lake, a campsite and few people. It is the quiet alternative to the Perito Moreno, with no boardwalks or tour coaches.'
+  todo:
+    es:
+      [
+        'Ver las pinturas rupestres del alero, a 200 metros del sendero',
+        'Subir al cerro de los Cristales, un tramo exigente',
+        'Hacer un picnic en la costa del lago',
+      ]
+    en:
+      [
+        'See the rock paintings in the shelter, 200 metres from the trail',
+        'Climb Cerro de los Cristales, a demanding stretch',
+        'Have a picnic on the lake shore',
+      ]
+  tip:
+    es: 'El camino es de ripio por la ruta provincial 15 o por la 60: manejá despacio y llevá auto con buena rueda de auxilio. El acceso a las pinturas es libre y gratis; el resto del parque cobra entrada.'
+    en: 'The road is gravel via provincial route 15 or 60: drive slowly and bring a good spare tyre. Access to the paintings is free; the rest of the park charges an entry fee.'
+  notes:
+    - {
+        es: 'La entrada general al Parque Nacional Los Glaciares costaba $ 50.000 desde el 1 de junio de 2026 ($ 25.000 para residentes argentinos).',
+        en: 'General entry to Los Glaciares National Park was AR$ 50,000 from 1 June 2026 (AR$ 25,000 for Argentine residents).',
+        checked: '2026-12-25',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares/tarifas',
+      }
+  sources:
+    - {
+        title: 'Actividades en Los Glaciares (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares/actividades',
+      }
+    - {
+        title: 'Horarios y cómo llegar (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares/horarios-como-llegar-0',
+      }
+
+- id: estancia-cristina
+  name: { es: 'Estancia Cristina', en: 'Estancia Cristina' }
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { nature: 4, culture: 2 }
+  pos: [-50.3117, -72.7982]
+  tags: [culture, water, mountain]
+  plans:
+    - id: dia
+      what:
+        {
+          es: 'Cruzar el lago Argentino desde Puerto Punta Bandera, pasar por el brazo Upsala y recorrer la estancia histórica',
+          en: 'Cross Lago Argentino from Puerto Punta Bandera, sail up the Upsala arm and tour the historic ranch',
+        }
+      hours: 8
+      effort: 1
+      from: el-calafate
+      guide: true
+  good: [kids]
+  crowd: [5, 5, 4, 3, 2, 1, 2, 2, 2, 3, 4, 4]
+  access: tour
+  tour: { from: el-calafate, hours: 8 }
+  car: 'no'
+  about:
+    es: 'Estancia ovejera dentro del Parque Nacional Los Glaciares a la que solo se llega en barco, desde Puerto Punta Bandera, a 47 km de El Calafate. La navegación pasa por el brazo Upsala y se puede ir por el día o quedarse a dormir.'
+    en: 'A sheep ranch inside Los Glaciares National Park that you reach only by boat from Puerto Punta Bandera, 47 km from El Calafate. The crossing goes along the Upsala arm and you can go for the day or stay overnight.'
+  todo:
+    es:
+      [
+        'Navegar el brazo Upsala con vista al glaciar',
+        'Conocer la historia de la estancia y probar el trekking o la 4x4 que ofrecen',
+      ]
+    en:
+      [
+        'Sail the Upsala arm with a view of the glacier',
+        'Learn the ranch history and try the trekking or 4x4 programmes on offer',
+      ]
+  tip:
+    es: 'Se contrata con anticipación en El Calafate y la entrada al parque se paga en Puerto Punta Bandera. Si el viento no deja navegar, la salida se suspende: no la dejes para el último día.'
+    en: 'Book ahead in El Calafate; the park fee is paid at Puerto Punta Bandera. If wind stops the boats the departure is cancelled, so do not leave it for your last day.'
+  notes:
+    - {
+        es: 'Se llega por la ruta provincial 11 y la 8, ambas asfaltadas, hasta el puerto. La entrada al parque costaba $ 50.000 en diciembre de 2026.',
+        en: 'You reach the port along provincial routes 11 and 8, both paved. Park entry was AR$ 50,000 in December 2026.',
+        checked: '2026-12-25',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares/actividades',
+      }
+  sources:
+    - {
+        title: 'Actividades en Los Glaciares (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares/actividades',
+      }
+    - {
+        title: 'Tarifas de Los Glaciares (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares/tarifas',
+      }
+
+- id: glaciar-upsala
+  name: { es: 'Glaciar Upsala', en: 'Upsala Glacier' }
+  role: visit
+  kind: viewpoint
+  worth: 3
+  appeal: { nature: 5, water: 2 }
+  pos: [-49.9037, -73.2876]
+  tags: [water, mountain]
+  plans:
+    - id: navegacion
+      what:
+        {
+          es: 'Navegar desde Puerto Punta Bandera por el brazo Norte del lago Argentino hasta mirar el frente del glaciar y los témpanos',
+          en: 'Sail from Puerto Punta Bandera along the north arm of Lago Argentino to look at the glacier front and its icebergs',
+        }
+      hours: 8
+      effort: 1
+      from: el-calafate
+      guide: true
+  crowd: [5, 5, 4, 3, 2, 1, 2, 2, 2, 3, 4, 4]
+  access: tour
+  tour: { from: el-calafate, hours: 8 }
+  car: 'no'
+  about:
+    es: 'Uno de los glaciares más largos del hemisferio sur, de unos 60 km, que termina en el brazo norte del lago Argentino. Se ve desde un barco, no se pisa: la excursión de día completo sale de Puerto Punta Bandera.'
+    en: 'One of the longest glaciers in the southern hemisphere, about 60 km, ending in the north arm of Lago Argentino. You see it from a boat, you do not walk on it: the full-day cruise leaves from Puerto Punta Bandera.'
+  todo:
+    es:
+      [
+        'Ver los témpanos que se desprenden del frente',
+        'Combinarlo con el glaciar Spegazzini en la misma navegación',
+      ]
+    en:
+      [
+        'See the icebergs breaking off the front',
+        'Combine it with the Spegazzini glacier on the same cruise',
+      ]
+  tip:
+    es: 'Las navegaciones se contratan antes en El Calafate y se pagan aparte de la entrada al parque. El viento cancela salidas: dejá un día de margen.'
+    en: 'Cruises are booked beforehand in El Calafate and cost extra on top of the park fee. Wind cancels departures: leave a spare day.'
+  notes:
+    - {
+        es: 'La excursión "Todo Glaciares" va a Upsala, Spegazzini, Heim y Peineta, con desembarco en el refugio Spegazzini. Se paga derecho de acceso al parque en el puerto.',
+        en: 'The "Todo Glaciares" excursion goes to Upsala, Spegazzini, Heim and Peineta, with a landing at the Spegazzini refuge. Park entry is paid at the port.',
+        checked: '2026-12-25',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares/actividades',
+      }
+  wikipedia: 'Glaciar Upsala'
+  sources:
+    - {
+        title: 'Actividades en Los Glaciares (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares/actividades',
+      }
+    - { title: 'Wikipedia: Glaciar Upsala', url: 'https://es.wikipedia.org/wiki/Glaciar_Upsala' }
+
+- id: glaciar-spegazzini
+  name: { es: 'Glaciar Spegazzini', en: 'Spegazzini Glacier' }
+  role: visit
+  kind: viewpoint
+  worth: 3
+  appeal: { nature: 5, water: 2 }
+  pos: [-50.2402, -73.3259]
+  tags: [water, mountain]
+  plans:
+    - id: navegacion
+      what:
+        {
+          es: 'Navegar desde Puerto Punta Bandera hasta la pared del glaciar y bajar al refugio a recorrer pasarelas y miradores',
+          en: 'Sail from Puerto Punta Bandera to the glacier wall and land at the refuge to walk its boardwalks and viewpoints',
+        }
+      hours: 8
+      effort: 1
+      from: el-calafate
+      guide: true
+  crowd: [5, 5, 4, 3, 2, 1, 2, 2, 2, 3, 4, 4]
+  access: tour
+  tour: { from: el-calafate, hours: 8 }
+  car: 'no'
+  about:
+    es: 'Glaciar de unos 25 km con un frente de 80 a 125 metros de espesor sobre el brazo Spegazzini del lago Argentino. El parque lo cuenta entre los más altos y espectaculares de la zona, y la excursión permite desembarcar en el refugio.'
+    en: 'A glacier of about 25 km with a front 80 to 125 metres thick on the Spegazzini arm of Lago Argentino. The park counts it among the tallest and most spectacular in the area, and the cruise lets you land at the refuge.'
+  todo:
+    es:
+      [
+        'Desembarcar en el refugio y caminar por las pasarelas',
+        'Comer o tomar algo en el refugio antes de volver',
+      ]
+    en:
+      [
+        'Land at the refuge and walk the boardwalks',
+        'Have lunch or a drink at the refuge before heading back',
+      ]
+  tip:
+    es: 'Se visita en la misma excursión que Upsala: elegí una sola navegación de día completo. Llevá abrigo, en cubierta hace frío aun en enero.'
+    en: 'It is visited on the same excursion as Upsala: choose a single full-day cruise. Bring warm layers, the deck is cold even in January.'
+  notes:
+    - {
+        es: 'Las salidas son desde Puerto Punta Bandera, a 47 km de El Calafate por asfalto, y se contratan con anticipación.',
+        en: 'Departures are from Puerto Punta Bandera, 47 km from El Calafate on paved roads, and are booked in advance.',
+        checked: '2026-12-25',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares/actividades',
+      }
+  wikipedia: 'Glaciar Spegazzini'
+  sources:
+    - {
+        title: 'Actividades en Los Glaciares (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares/actividades',
+      }
+    - {
+        title: 'Wikipedia: Glaciar Spegazzini',
+        url: 'https://es.wikipedia.org/wiki/Glaciar_Spegazzini',
+      }
+
+- id: laguna-de-los-tres
+  name: { es: 'Laguna de los Tres', en: 'Laguna de los Tres' }
+  role: visit
+  kind: trail
+  worth: 3
+  appeal: { nature: 5, trek: 5 }
+  pos: [-49.320801, -72.894715]
+  tags: [trek, mountain, water]
+  plans:
+    - id: fitz-roy
+      what:
+        {
+          es: 'Caminar desde el pueblo por el valle del arroyo del Salto hasta la laguna, al pie de la pared del Fitz Roy',
+          en: 'Hike from town up the Arroyo del Salto valley to the lagoon at the foot of the Fitz Roy wall',
+        }
+      hours: 9
+      effort: 3
+      best: morning
+      km: 25
+  crowd: [5, 5, 4, 3, 2, 1, 1, 1, 2, 3, 4, 5]
+  access: paved
+  car: 'no'
+  about:
+    es: 'La caminata más famosa de El Chaltén: 25 km ida y vuelta hasta una laguna glaciar justo frente al Fitz Roy. Sale del final de la avenida San Martín y el último kilómetro es una subida empinada por piedras.'
+    en: 'The most famous hike from El Chaltén: 25 km return to a glacial lagoon directly facing Fitz Roy. It starts at the end of Avenida San Martín and the last kilometre is a steep climb over rock.'
+  todo:
+    es:
+      [
+        'Salir temprano para llegar con la luz de la mañana',
+        'Seguir hasta el mirador de la laguna Sucia, a la izquierda de la morena',
+      ]
+    en:
+      [
+        'Set off early to arrive in the morning light',
+        'Carry on to the Laguna Sucia viewpoint, left of the moraine',
+      ]
+  tip:
+    es: 'Los últimos 2 km son duros, y en primavera y otoño puede haber nieve o barro y es fácil perder la huella: mirá el estado del sendero antes de salir. Entre mayo y septiembre hay que registrarse en el centro de visitantes antes de salir.'
+    en: 'The last 2 km are hard, and in spring and autumn there may be snow or mud and it is easy to lose the path: check trail conditions before leaving. From May to September you must register at the visitor centre before setting off.'
+  notes:
+    - {
+        es: 'Hay que pagar la entrada al parque, que se compra online: $ 50.000 la general y $ 25.000 para residentes argentinos desde el 1 de junio de 2026.',
+        en: 'You must pay the park fee, bought online: AR$ 50,000 general and AR$ 25,000 for Argentine residents from 1 June 2026.',
+        checked: '2026-12-25',
+        url: 'https://elchalten.com/v4/en/laguna-de-los-tres-trek-el-chalten.php',
+      }
+  sources:
+    - {
+        title: 'Laguna de los Tres (elchalten.com)',
+        url: 'https://elchalten.com/v4/en/laguna-de-los-tres-trek-el-chalten.php',
+      }
+    - {
+        title: 'Actividades en Los Glaciares (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares/actividades',
+      }
+
+- id: laguna-torre
+  name: { es: 'Laguna Torre', en: 'Laguna Torre' }
+  role: visit
+  kind: trail
+  worth: 3
+  appeal: { nature: 5, trek: 4 }
+  pos: [-49.3313, -72.8947]
+  tags: [trek, mountain, water]
+  plans:
+    - id: cerro-torre
+      what:
+        {
+          es: 'Caminar por el valle del río Fitz Roy hasta la laguna con témpanos, frente al cerro Torre',
+          en: 'Hike up the Fitz Roy river valley to the iceberg-dotted lagoon facing Cerro Torre',
+        }
+      hours: 8
+      effort: 2
+      km: 18
+  crowd: [5, 5, 4, 3, 2, 1, 1, 1, 2, 3, 4, 5]
+  access: paved
+  car: 'no'
+  about:
+    es: 'La otra gran caminata de El Chaltén: 18 km ida y vuelta, casi sin desnivel, hasta una laguna con témpanos del glaciar Grande y el cerro Torre detrás. Sale del oeste del pueblo.'
+    en: 'The other great hike from El Chaltén: 18 km return, with little climbing, to a lagoon with icebergs from Grande Glacier and Cerro Torre behind. It starts on the west side of the village.'
+  todo:
+    es:
+      [
+        'Parar en el mirador de la cascada Margarita, a 1 km, y en el mirador del Torre',
+        'Seguir 2 km por la morena hasta el mirador Maestri para ver más cerca el glaciar',
+      ]
+    en:
+      [
+        'Stop at the Margarita waterfall viewpoint, at 1 km, and at the Torre viewpoint',
+        'Go on 2 km along the moraine to the Maestri viewpoint for a closer look at the glacier',
+      ]
+  tip:
+    es: 'Si tenés poco tiempo, el mirador del Torre, a 2,5 km, es una caminata corta con buena vista. Entre mayo y septiembre es obligatorio registrarse antes de salir y en invierno el último tramo suele tener nieve.'
+    en: 'If you are short of time, the Torre viewpoint, at 2.5 km, is a short walk with a good view. From May to September registration before setting off is compulsory and the last stretch usually has snow in winter.'
+  notes:
+    - {
+        es: 'Se paga la entrada al parque, que se compra online ($ 50.000 la general en diciembre de 2026).',
+        en: 'You pay the park fee, bought online (AR$ 50,000 general in December 2026).',
+        checked: '2026-12-25',
+        url: 'https://elchalten.com/v4/en/laguna-torre-trek-el-chalten.php',
+      }
+  sources:
+    - {
+        title: 'Laguna Torre (elchalten.com)',
+        url: 'https://elchalten.com/v4/en/laguna-torre-trek-el-chalten.php',
+      }
+    - {
+        title: 'Mirador del Torre (elchalten.com)',
+        url: 'https://elchalten.com/v4/en/mirador-del-torre-trek-el-chalten.php',
+      }
+
+- id: laguna-capri
+  name: { es: 'Laguna Capri', en: 'Laguna Capri' }
+  role: visit
+  kind: trail
+  worth: 2
+  appeal: { nature: 4, trek: 3 }
+  pos: [-49.320801, -72.894715]
+  tags: [trek, mountain, water, forest]
+  plans:
+    - id: capri
+      what:
+        {
+          es: 'Subir por el bosque de lengas hasta una laguna con el Fitz Roy de fondo',
+          en: 'Climb through lenga forest to a lagoon with Fitz Roy as a backdrop',
+        }
+      hours: 4
+      effort: 2
+      km: 8
+      climb: 370
+  good: [picnic]
+  crowd: [5, 5, 4, 3, 2, 1, 1, 1, 2, 3, 4, 5]
+  access: paved
+  car: 'no'
+  about:
+    es: 'Laguna de bosque a unos 4 km del pueblo, de las caminatas más lindas y accesibles de El Chaltén. Comparte los primeros kilómetros con el sendero a la Laguna de los Tres y es buena para el primer día.'
+    en: 'A forest lagoon about 4 km from the village, one of the nicest and most accessible hikes from El Chaltén. It shares its first kilometres with the Laguna de los Tres trail and is good for a first day.'
+  todo:
+    es:
+      [
+        'Volver por el mirador del Fitz Roy para hacer un circuito',
+        'Sentarte en la orilla con vista al macizo',
+      ]
+    en:
+      ['Come back via the Fitz Roy viewpoint to make a loop', 'Sit on the shore facing the massif']
+  tip:
+    es: 'De octubre a abril es la mejor época; con nieve el último tramo se complica. Entre mayo y septiembre hay que registrarse antes de salir.'
+    en: 'October to April is the best season; with snow the last stretch gets harder. From May to September you must register before setting off.'
+  notes:
+    - {
+        es: 'Se paga la entrada al parque, que se compra online ($ 50.000 la general en diciembre de 2026).',
+        en: 'You pay the park fee, bought online (AR$ 50,000 general in December 2026).',
+        checked: '2026-12-25',
+        url: 'https://elchalten.com/v4/en/laguna-capri-trek-el-chalten.php',
+      }
+  sources:
+    - {
+        title: 'Laguna Capri (elchalten.com)',
+        url: 'https://elchalten.com/v4/en/laguna-capri-trek-el-chalten.php',
+      }
+
+- id: mirador-de-los-condores
+  name: { es: 'Mirador de los Cóndores', en: 'Los Cóndores Viewpoint' }
+  role: visit
+  kind: viewpoint
+  worth: 2
+  appeal: { nature: 4, trek: 1 }
+  pos: [-49.337538, -72.881356]
+  tags: [mountain, trek]
+  plans:
+    - id: mirador
+      what:
+        {
+          es: 'Subir desde el centro de visitantes a un mirador con todo el pueblo, el Fitz Roy y el Torre; con tiempo, seguir al mirador de las Águilas',
+          en: 'Climb from the visitor centre to a viewpoint over the whole village, Fitz Roy and Cerro Torre; with time, go on to Las Águilas viewpoint',
+        }
+      hours: 1
+      effort: 1
+      best: evening
+      km: 2.6
+      climb: 100
+  good: [kids]
+  crowd: [5, 5, 4, 3, 2, 1, 1, 1, 2, 3, 4, 5]
+  access: paved
+  car: 'no'
+  about:
+    es: 'Mirador a 1,3 km del centro de visitantes de El Chaltén, con vista del pueblo, el Fitz Roy y el Torre, donde suelen volar cóndores. Es la salida más corta y más fácil del pueblo, buena para llegar o para despedirse.'
+    en: 'A viewpoint 1.3 km from the El Chaltén visitor centre, overlooking the village, Fitz Roy and Cerro Torre, where condors often fly. It is the shortest and easiest outing from the village, good for arrival or farewell.'
+  todo:
+    es:
+      [
+        'Ir al atardecer o al amanecer, cuando se tiñen las cumbres',
+        'Sumar el mirador de las Águilas, a 2,2 km, con vista a la estepa y al lago Viedma',
+      ]
+    en:
+      [
+        'Go at sunset or sunrise, when the peaks turn red',
+        'Add Las Águilas viewpoint, 2.2 km away, facing the steppe and Lake Viedma',
+      ]
+  tip:
+    es: 'Con el viento el mirador es expuesto: llevá un buen cortaviento. Entre mayo y septiembre registrate antes de salir.'
+    en: 'The viewpoint is exposed in wind: bring a good windbreaker. From May to September register before setting off.'
+  notes:
+    - {
+        es: 'Se paga la entrada al parque, que se compra online ($ 50.000 la general en diciembre de 2026).',
+        en: 'You pay the park fee, bought online (AR$ 50,000 general in December 2026).',
+        checked: '2026-12-25',
+        url: 'https://elchalten.com/v4/en/los-condores-las-aguilas-viewpoints-el-chalten.php',
+      }
+  sources:
+    - {
+        title: 'Mirador de los Cóndores y de las Águilas (elchalten.com)',
+        url: 'https://elchalten.com/v4/en/los-condores-las-aguilas-viewpoints-el-chalten.php',
+      }
+
+- id: chorrillo-del-salto
+  name: { es: 'Chorrillo del Salto', en: 'Chorrillo del Salto' }
+  role: visit
+  kind: waterfall
+  worth: 2
+  appeal: { nature: 3, trek: 1 }
+  pos: [-49.320801, -72.894715]
+  tags: [water, forest, trek]
+  plans:
+    - id: cascada
+      what:
+        {
+          es: 'Caminar casi en llano por el bosque hasta la cascada de más de 20 metros',
+          en: 'Walk almost level through the forest to the waterfall, over 20 metres high',
+        }
+      hours: 3
+      effort: 1
+      km: 6.2
+  good: [kids, picnic]
+  crowd: [5, 5, 4, 3, 2, 1, 1, 1, 2, 3, 4, 5]
+  access: paved
+  car: 'no'
+  about:
+    es: 'Cascada de más de 20 metros entre bosques de ñire y lenga, a 3 km del final de la avenida San Martín. Es la caminata más fácil y cercana de El Chaltén, buena para el día de llegada o con chicos.'
+    en: 'A waterfall over 20 metres high among ñire and lenga forest, 3 km from the end of Avenida San Martín. It is the easiest and closest hike from El Chaltén, good for arrival day or with children.'
+  todo:
+    es: ['Llegar hasta el pie de la cascada', 'En invierno, verla congelada']
+    en: ['Reach the foot of the waterfall', 'In winter, see it frozen']
+  tip:
+    es: 'El sendero cruza dos veces la ruta provincial 41: cruzá con atención. Se puede hacer también en auto hasta cerca, pero conviene ir a pie.'
+    en: 'The trail crosses provincial route 41 twice: cross with care. You can also drive near it, but walking is better.'
+  notes:
+    - {
+        es: 'Se paga la entrada al parque, que se compra online ($ 50.000 la general en diciembre de 2026).',
+        en: 'You pay the park fee, bought online (AR$ 50,000 general in December 2026).',
+        checked: '2026-12-25',
+        url: 'https://elchalten.com/v4/en/chorrillo-del-salto-trek-el-chalten.php',
+      }
+  sources:
+    - {
+        title: 'Chorrillo del Salto (elchalten.com)',
+        url: 'https://elchalten.com/v4/en/chorrillo-del-salto-trek-el-chalten.php',
+      }
+    - {
+        title: 'Actividades en Los Glaciares (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares/actividades',
+      }
+
+- id: loma-del-pliegue-tumbado
+  name: { es: 'Loma del Pliegue Tumbado', en: 'Loma del Pliegue Tumbado' }
+  role: visit
+  kind: trail
+  worth: 2
+  appeal: { nature: 4, trek: 4 }
+  pos: [-49.337538, -72.881356]
+  tags: [trek, mountain]
+  plans:
+    - id: mirador
+      what:
+        {
+          es: 'Subir sin parar por la pampa y el bosque hasta un mirador abierto frente al Fitz Roy, el Torre y el lago Viedma',
+          en: 'Climb steadily over the pampa and forest to an open viewpoint facing Fitz Roy, Cerro Torre and Lake Viedma',
+        }
+      hours: 8
+      effort: 3
+      km: 17
+      climb: 900
+  crowd: [5, 5, 4, 3, 1, 1, 1, 1, 1, 2, 3, 4]
+  access: paved
+  car: 'no'
+  about:
+    es: 'La caminata de El Chaltén con la vista más amplia: 17 km ida y vuelta subiendo unos 900 metros hasta un mirador a 1.280 m. Sale del centro de visitantes y no entra en ningún valle: lo ves todo desde arriba.'
+    en: 'The El Chaltén hike with the widest view: 17 km return climbing about 900 metres to a viewpoint at 1,280 m. It starts at the visitor centre and enters no valley: you see everything from above.'
+  todo:
+    es:
+      [
+        'Subir con buen tiempo, de noviembre a marzo',
+        'Sumar la cumbre, 240 metros más, si te sobran fuerzas',
+      ]
+    en:
+      [
+        'Go in good weather, November to March',
+        'Add the summit, 240 metres more, if you have energy left',
+      ]
+  tip:
+    es: 'Es larga y siempre en subida, con el último tramo al viento y a veces con nieve aun en verano. Entre mayo y septiembre es obligatorio registrarse antes de salir.'
+    en: 'It is long and uphill all the way, with the last stretch in the wind and sometimes snow even in summer. From May to September registration before setting off is compulsory.'
+  notes:
+    - {
+        es: 'Se paga la entrada al parque, que se compra online ($ 50.000 la general en diciembre de 2026).',
+        en: 'You pay the park fee, bought online (AR$ 50,000 general in December 2026).',
+        checked: '2026-12-25',
+        url: 'https://elchalten.com/v4/en/pliegue-tumbado-trek-el-chalten.php',
+      }
+  sources:
+    - {
+        title: 'Loma del Pliegue Tumbado (elchalten.com)',
+        url: 'https://elchalten.com/v4/en/pliegue-tumbado-trek-el-chalten.php',
+      }
+
+- id: lago-cardiel
+  name: { es: 'Lago Cardiel', en: 'Lago Cardiel' }
+  role: visit
+  kind: lake
+  worth: 1
+  appeal: { nature: 3, water: 1 }
+  pos: [-48.9117, -71.0256]
+  tags: [water, desert, wildlife]
+  plans:
+    - id: playa
+      what:
+        {
+          es: 'Llegar a la playa del lago, caminar por la costa y mirar cisnes de cuello negro y flamencos',
+          en: 'Reach the lake beach, walk along the shore and watch black-necked swans and flamingos',
+        }
+      hours: 1.5
+      effort: 1
+  good: [picnic]
+  crowd: [2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Gran lago de aguas turquesa en la estepa del centro de Santa Cruz, a unos 70 km de Gobernador Gregores por la ruta provincial 29 hasta la ruta 40. Es célebre entre los pescadores con mosca y tiene aves en su cabecera.'
+    en: 'A large turquoise lake on the steppe of central Santa Cruz, about 70 km from Gobernador Gregores by provincial route 29 to route 40. It is famed among fly fishers and has birds at its head.'
+  todo:
+    es: ['Parar en la playa y sacar fotos del color del agua', 'Mirar aves en la cabecera del lago']
+    en:
+      [
+        'Stop at the beach and photograph the colour of the water',
+        'Watch birds at the head of the lake',
+      ]
+  tip:
+    es: 'Las aguas del lago no son aptas para beber y no hay servicios en la playa: llevá agua, comida y nafta. Para pescar hace falta permiso.'
+    en: 'The lake water is not drinkable and there are no services at the beach: bring water, food and fuel. Fishing needs a permit.'
+  wikipedia: 'Lago Cardiel'
+  sources:
+    - {
+        title: 'Lago Cardiel (InterPatagonia)',
+        url: 'https://www.interpatagonia.com/gobernadorgregores/lago-cardiel.html',
+      }
+    - { title: 'Wikipedia: Lago Cardiel', url: 'https://es.wikipedia.org/wiki/Lago_Cardiel' }
+
+- id: ria-deseado
+  name: { es: 'Ría Deseado', en: 'Ría Deseado' }
+  role: visit
+  kind: wildlife
+  worth: 3
+  appeal: { wildlife: 5, nature: 3 }
+  pos: [-47.7542, -65.9502]
+  tags: [wildlife, water]
+  plans:
+    - id: navegacion
+      what:
+        {
+          es: 'Navegar la ría en bote semirrígido o en kayak para ver toninas, lobos marinos, pingüinos y cormoranes en las barrancas',
+          en: 'Cruise the estuary by rigid inflatable or kayak to see Commerson dolphins, sea lions, penguins and cormorants on the cliffs',
+        }
+      hours: 4
+      effort: 1
+      from: puerto-deseado
+      guide: true
+  good: [kids]
+  crowd: [3, 3, 2, 1, 1, 1, 1, 1, 1, 2, 2, 3]
+  closedMonths: [5, 6, 7, 8, 9]
+  access: tour
+  tour: { from: puerto-deseado, hours: 4 }
+  car: 'no'
+  about:
+    es: 'Estuario de unos 40 a 50 km donde desemboca el río Deseado, reserva natural intangible desde 1977, con paredones rocosos y colonias de aves y lobos. Se recorre en excursión desde el puerto de Puerto Deseado.'
+    en: 'An estuary some 40 to 50 km long where the Deseado river ends, a strict nature reserve since 1977, with rock walls and colonies of birds and sea lions. You tour it on an excursion from the port of Puerto Deseado.'
+  todo:
+    es:
+      [
+        'Ver las toninas overas alrededor del bote',
+        'Pasar frente a las barrancas de cormoranes y a las loberías',
+      ]
+    en:
+      [
+        'See the Commerson dolphins around the boat',
+        'Pass the cormorant cliffs and the sea lion colonies',
+      ]
+  tip:
+    es: 'La temporada va de fines de septiembre a abril y la duración (media jornada o día entero) se arregla con el operador. Si hay viento fuerte no se sale: reservá con un día de margen.'
+    en: 'The season runs from late September to April and the length (half or full day) is agreed with the operator. In strong wind boats do not go out: book with a day to spare.'
+  wikipedia: 'Ría Deseado'
+  sources:
+    - {
+        title: 'Navegando por la ría Deseado (InterPatagonia)',
+        url: 'https://www.interpatagonia.com/puertodeseado/reserva-natural-ria-deseado.html',
+      }
+    - { title: 'Wikipedia: Ría Deseado', url: 'https://es.wikipedia.org/wiki/R%C3%ADa_Deseado' }
+
+- id: cabo-blanco
+  name: { es: 'Cabo Blanco', en: 'Cabo Blanco' }
+  role: visit
+  kind: wildlife
+  worth: 2
+  appeal: { wildlife: 3, nature: 3 }
+  pos: [-47.2066, -65.7431]
+  tags: [wildlife, beach]
+  plans:
+    - id: faro
+      what:
+        {
+          es: 'Ver desde el balcón rocoso la lobería de lobos marinos de dos pelos y subir al faro',
+          en: 'Watch the fur seal colony from the rocky balcony and climb the lighthouse',
+        }
+      hours: 1.5
+      effort: 1
+  crowd: [3, 3, 2, 1, 1, 1, 1, 1, 1, 2, 2, 3]
+  access: gravel
+  car: needed
+  about:
+    es: 'Reserva intangible de 737 hectáreas a unos 88 km de Puerto Deseado, con una de las loberías de lobos marinos de uno y dos pelos más grandes del país y un faro de ladrillo. El camino es de ripio por la meseta, con guanacos y choiques.'
+    en: 'A 737-hectare strict reserve about 88 km from Puerto Deseado, with one of the country’s largest colonies of South American and Fur sea lions and a brick lighthouse. The road is gravel across the plateau, with guanacos and rheas.'
+  todo:
+    es:
+      [
+        'Subir los cien escalones del faro para ver los islotes',
+        'Mirar cormoranes grises, imperiales y de cuello negro',
+      ]
+    en:
+      [
+        'Climb the hundred steps of the lighthouse to see the islets',
+        'Look for grey, imperial and black-necked cormorants',
+      ]
+  tip:
+    es: 'Son 24 km de asfalto por la ruta 281 y después ripio por las provinciales 14 y 91, sin servicios: llevá nafta, agua y rueda de auxilio. Respetá las distancias con los lobos.'
+    en: 'It is 24 km of paved route 281, then gravel on provincial routes 14 and 91, with no services: bring fuel, water and a spare tyre. Keep your distance from the sea lions.'
+  wikipedia: 'Reserva natural Cabo Blanco'
+  sources:
+    - {
+        title: 'Reserva natural Cabo Blanco (InterPatagonia)',
+        url: 'https://www.interpatagonia.com/puertodeseado/reserva-natural-cabo-blanco.html',
+      }
+    - {
+        title: 'Wikipedia: Reserva natural Cabo Blanco',
+        url: 'https://es.wikipedia.org/wiki/Reserva_natural_Cabo_Blanco',
+      }
+
+- id: isla-pavon
+  name: { es: 'Isla Pavón', en: 'Isla Pavón' }
+  role: visit
+  kind: heritage
+  worth: 1
+  appeal: { culture: 2, relax: 2 }
+  pos: [-50.0022, -68.9327]
+  tags: [culture, water]
+  plans:
+    - id: casa
+      what:
+        {
+          es: 'Visitar la casa del comandante Piedra Buena y el museo, y pasear por la isla entre los dos puentes del río Santa Cruz',
+          en: 'Visit Commander Piedra Buena’s house and the museum, and stroll the island between the two bridges over the Santa Cruz river',
+        }
+      hours: 1.5
+      effort: 1
+  good: [kids, picnic]
+  crowd: [2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 2, 2]
+  access: paved
+  car: 'no'
+  about:
+    es: 'Isla fluvial sobre el río Santa Cruz, pegada a Comandante Luis Piedrabuena, donde el marino se instaló en 1859 y se conserva su casa. Hay un museo con objetos de su época, camping y un minizoológico.'
+    en: 'A river island in the Santa Cruz river next to Comandante Luis Piedrabuena, where the sailor settled in 1859 and whose house is preserved. There is a museum with period objects, a campsite and a small zoo.'
+  todo:
+    es: ['Recorrer la casa y el museo del marino', 'Cruzar el puente de la ruta 3 sobre el río']
+    en: ['Tour the sailor’s house and the museum', 'Cross the route 3 bridge over the river']
+  tip:
+    es: 'Queda sobre la ruta 3, así que es una buena parada para estirar las piernas en el viaje entre Río Gallegos y el norte. Confirmá horarios del museo antes de ir.'
+    en: 'It is on route 3, so a good stop to stretch your legs on the drive between Río Gallegos and the north. Check the museum hours before going.'
+  wikipedia: 'Isla Pavón'
+  sources:
+    - {
+        title: 'Comandante Luis Piedra Buena (InterPatagonia)',
+        url: 'https://www.interpatagonia.com/piedrabuena/',
+      }
+    - { title: 'Wikipedia: Isla Pavón', url: 'https://es.wikipedia.org/wiki/Isla_Pav%C3%B3n' }
+
+- id: laguna-azul-pali-aike
+  name: { es: 'Laguna Azul', en: 'Laguna Azul' }
+  role: visit
+  kind: lake
+  worth: 1
+  appeal: { nature: 3 }
+  pos: [-52.0748, -69.5811]
+  tags: [water, desert, wildlife]
+  plans:
+    - id: crater
+      what:
+        {
+          es: 'Caminar por el borde del cráter del volcán con vista a la laguna azul oscura, 140 metros más abajo',
+          en: 'Walk the rim of the volcano crater looking down at the dark blue lagoon, 140 metres below',
+        }
+      hours: 1.5
+      effort: 1
+  good: [picnic]
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Laguna en el cráter de un volcán inactivo del campo de Pali Aike, a unos 62 km al sur de Río Gallegos. Tiene una profundidad de casi 300 metros y color muy intenso, con ibis y otras aves en los acantilados.'
+    en: 'A lagoon in the crater of an extinct volcano of the Pali Aike field, about 62 km south of Río Gallegos. It is nearly 300 metres deep and strongly coloured, with ibises and other birds on the cliffs.'
+  todo:
+    es:
+      [
+        'Caminar el borde con cuidado y mirar la laguna desde arriba',
+        'Buscar guanacos y ñandúes en los alrededores',
+      ]
+    en:
+      [
+        'Walk the rim with care and look at the lagoon from above',
+        'Look for guanacos and rheas around it',
+      ]
+  tip:
+    es: 'Los acantilados del cráter son empinados y el viento es fuerte: no te acerques al borde. Confirmá cómo está el camino y si está abierto antes de ir.'
+    en: 'The crater cliffs are steep and the wind is strong: stay away from the edge. Check the road condition and whether the site is open before going.'
+  wikipedia: 'Laguna Azul (Argentina)'
+  sources:
+    - {
+        title: 'Wikipedia: Laguna Azul (Argentina)',
+        url: 'https://es.wikipedia.org/wiki/Laguna_Azul_(Argentina)',
+      }

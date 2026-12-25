@@ -185,3 +185,11 @@ export const drivable = (place: Place, query: TripQuery): boolean =>
 /** Whether a place can be visited at all in the trip's month. */
 export const openInMonth = (place: Place, month: number): boolean =>
   !place.closedMonths?.includes(month + 1);
+
+/** Whether that month there's something to go for: what one goes to see may be away. */
+export const inSeason = (place: Place, month: number): boolean =>
+  !place.plans?.length || place.plans.some((p) => !p.months || p.months.includes(month + 1));
+
+/** Whether to offer it that month. */
+export const worthInMonth = (place: Place, month: number): boolean =>
+  openInMonth(place, month) && inSeason(place, month);

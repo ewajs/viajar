@@ -15,15 +15,21 @@
     en: 'The country’s third city, turned towards the Paraná: a string of parks along the bluff runs from the Flag Memorial to La Florida beach. Good for two days of walking, eating and watching the ships go by.'
   todo:
     es:
-      - Ver el Monumento a la Bandera y su torre de 70 m
-      - Caminar los parques de la barranca, como el de España y sus escalinatas
-      - Ir al Parque de la Independencia y al museo Castagnino
-      - Pasar una tarde de verano en el balneario La Florida
+      - 'Ver el [Monumento a la Bandera](monumento-a-la-bandera) y su torre de 70 m'
+      - 'Ir al [Parque de la Independencia](parque-de-la-independencia) y al [museo Castagnino](museo-castagnino)'
+      - 'Recorrer el [MACRO](macro-rosario), en un silo frente al río'
+      - 'Caminar los parques de la barranca, como el de España y sus escalinatas'
+      - 'Pasar una tarde de verano en el [balneario La Florida](balneario-la-florida)'
+      - 'Ver los peces del [Acuario del Río Paraná](acuario-del-rio-parana) si llueve'
+      - 'Salir a San Lorenzo, al [convento San Carlos](convento-san-carlos)'
     en:
-      - See the Flag Memorial and its 70 m tower
-      - Walk the bluff parks, such as Parque de España and its stairways
-      - Visit Parque de la Independencia and the Castagnino museum
-      - Spend a summer afternoon at La Florida beach
+      - 'See the [Flag Memorial](monumento-a-la-bandera) and its 70 m tower'
+      - 'Visit [Parque de la Independencia](parque-de-la-independencia) and the [Castagnino museum](museo-castagnino)'
+      - 'Tour the [MACRO](macro-rosario), in a silo facing the river'
+      - 'Walk the bluff parks, such as Parque de España and its stairways'
+      - 'Spend a summer afternoon at [La Florida beach](balneario-la-florida)'
+      - 'See the fish at the [Paraná River Aquarium](acuario-del-rio-parana) if it rains'
+      - 'Head to San Lorenzo, to the [San Carlos convent](convento-san-carlos)'
   tip:
     es: 'Queda a 291 km de Buenos Aires y a 404 de Córdoba: sirve como parada de ruta, pero rinde más quedándose una noche extra.'
     en: 'It is 291 km from Buenos Aires and 404 from Córdoba: it works as a stop on the road, but pays off with an extra night.'
@@ -53,13 +59,15 @@
     en: The provincial capital, where the 1853 Constitution was drafted, on the Setúbal lagoon. It has a promenade of about 12 km along the lagoon, with the Suspension Bridge, and a historic centre with Government House and the cathedral.
   todo:
     es:
-      - Caminar la costanera hasta el Puente Colgante
-      - Ver la Casa de Gobierno y la catedral
-      - Cruzar a Paraná por el túnel bajo el río
+      - 'Caminar la costanera hasta el [Puente Colgante](puente-colgante-santa-fe)'
+      - 'Ver el [convento San Francisco](convento-san-francisco-santa-fe), la Casa de Gobierno y la catedral'
+      - 'Ir a las ruinas de [Santa Fe la Vieja](cayasta), a unos 80 km'
+      - 'Cruzar a Paraná por el túnel bajo el río'
     en:
-      - Walk the promenade to the Suspension Bridge
-      - See Government House and the cathedral
-      - Cross to Paraná through the tunnel under the river
+      - 'Walk the promenade to the [Suspension Bridge](puente-colgante-santa-fe)'
+      - 'See the [San Francisco convent](convento-san-francisco-santa-fe), Government House and the cathedral'
+      - 'Go to the ruins of [Santa Fe la Vieja](cayasta), about 80 km away'
+      - 'Cross to Paraná through the tunnel under the river'
   photos:
     - Vista de la ciudad de Santa Fe desde el río - 2.jpg
   wikipedia: Santa Fe (Argentina)
@@ -70,12 +78,21 @@
       url: https://es.wikipedia.org/wiki/Paran%C3%A1_(Argentina)
 - id: cayasta
   name:
-    es: Cayastá (Santa Fe la Vieja)
-    en: Cayastá (Old Santa Fe)
+    es: Ruinas de Santa Fe la Vieja
+    en: Ruins of Old Santa Fe
   role: visit
   pos: [-31.2092, -60.1608]
   tags: [culture, water]
-  hours: 2
+  kind: heritage
+  worth: 2
+  plans:
+    - id: ruinas
+      what:
+        es: 'Visitar el museo de sitio y recorrer las ruinas de la primera Santa Fe'
+        en: 'Visit the site museum and walk the ruins of the first Santa Fe'
+      hours: 2
+      effort: 1
+  good: [kids]
   appeal: { culture: 4, relax: 2, water: 1 }
   crowd: [1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
   access: paved
@@ -139,3 +156,376 @@
   access: paved
   car: 'no'
   draft: true
+
+- id: monumento-a-la-bandera
+  name: { es: 'Monumento a la Bandera', en: 'Flag Memorial' }
+  role: visit
+  kind: heritage
+  worth: 3
+  appeal: { culture: 4 }
+  pos: [-32.9476, -60.6305]
+  tags: [culture, city]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Subir a la torre, ver la cripta y la galería de banderas, y mirar el Paraná desde la explanada',
+          en: 'Climb the tower, see the crypt and the flags gallery, and look at the Paraná from the esplanade',
+        }
+      hours: 1.5
+      effort: 1
+  good: [kids]
+  crowd: [3, 3, 2, 3, 2, 2, 3, 2, 2, 3, 3, 2]
+  access: paved
+  car: 'no'
+  about:
+    es: 'Monumento nacional sobre la barranca del Paraná, símbolo de Rosario, con una torre de 70 metros y un patio de honor. Allí Belgrano izó por primera vez la bandera en 1812.'
+    en: 'A national monument on the Paraná bluff, Rosario’s symbol, with a 70 m tower and a courtyard of honour. Belgrano first raised the flag here in 1812.'
+  todo:
+    es: ['Subir al mirador de la torre', 'Bajar a la cripta']
+    en: ['Go up to the tower lookout', 'Go down to the crypt']
+  tip:
+    es: 'Algunas partes pueden estar cerradas por obras o por horarios: confirmá antes de ir.'
+    en: 'Some parts may be closed for works or by schedule: check before going.'
+  wikipedia: 'Monumento histórico nacional a la Bandera'
+  sources:
+    - {
+        title: 'Wikipedia: Monumento histórico nacional a la Bandera',
+        url: 'https://es.wikipedia.org/wiki/Monumento_hist%C3%B3rico_nacional_a_la_Bandera',
+      }
+
+- id: museo-castagnino
+  name: { es: 'Museo Castagnino', en: 'Castagnino Museum' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-32.9539, -60.6566]
+  tags: [culture, city]
+  plans:
+    - id: museo
+      what:
+        {
+          es: 'Recorrer las salas de arte europeo y argentino del museo, junto al Parque de la Independencia',
+          en: 'Tour the European and Argentine art rooms of the museum, next to Parque de la Independencia',
+        }
+      hours: 1.5
+      effort: 1
+  good: [rain]
+  crowd: [3, 3, 2, 3, 2, 2, 3, 2, 2, 3, 3, 2]
+  access: paved
+  car: 'no'
+  about:
+    es: 'Museo municipal de bellas artes en un palacio de 1936, con más de 4.000 obras de arte europeo y argentino. Queda al borde del Parque de la Independencia.'
+    en: 'A municipal fine arts museum in a 1936 palace, with more than 4,000 works of European and Argentine art. It sits at the edge of Parque de la Independencia.'
+  todo:
+    es:
+      [
+        'Ver las salas de arte argentino del siglo XIX y XX',
+        'Seguir caminando por el parque de al lado',
+      ]
+    en: ['See the 19th and 20th century Argentine rooms', 'Keep walking in the park next door']
+  tip:
+    es: 'Confirmá los días y horarios antes de ir: los museos municipales suelen cerrar un día de la semana.'
+    en: 'Check days and hours before going: municipal museums usually close one day a week.'
+  wikipedia: 'Museo Municipal de Bellas Artes Juan B. Castagnino'
+  sources:
+    - {
+        title: 'Wikipedia: Museo Municipal de Bellas Artes Juan B. Castagnino',
+        url: 'https://es.wikipedia.org/wiki/Museo_Municipal_de_Bellas_Artes_Juan_B._Castagnino',
+      }
+
+- id: macro-rosario
+  name: { es: 'MACRO', en: 'MACRO' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-32.9301, -60.6506]
+  tags: [culture, city]
+  plans:
+    - id: museo
+      what:
+        {
+          es: 'Recorrer la colección de arte contemporáneo argentino en un viejo silo frente al río',
+          en: 'Tour the contemporary Argentine art collection in an old silo by the river',
+        }
+      hours: 1.5
+      effort: 1
+  good: [rain]
+  crowd: [3, 3, 2, 3, 2, 2, 3, 2, 2, 3, 3, 2]
+  access: paved
+  car: 'no'
+  about:
+    es: 'Museo de arte contemporáneo en el antiguo silo Davis, en la zona portuaria de Rosario. Tiene la colección de arte contemporáneo argentino más importante del país.'
+    en: 'A contemporary art museum in the old Davis silo, in Rosario’s port area. It holds the country’s most important contemporary Argentine art collection.'
+  todo:
+    es:
+      [
+        'Subir por las salas hasta la terraza con vista al río',
+        'Combinarlo con un paseo por la costanera',
+      ]
+    en:
+      [
+        'Go up through the rooms to the river-view terrace',
+        'Pair it with a walk along the riverside',
+      ]
+  tip:
+    es: 'Confirmá los horarios antes de ir y si hay exposiciones nuevas.'
+    en: 'Check hours before going, and whether there are new shows.'
+  wikipedia: 'Museo de Arte Contemporáneo de Rosario'
+  sources:
+    - {
+        title: 'Wikipedia: Museo de Arte Contemporáneo de Rosario',
+        url: 'https://es.wikipedia.org/wiki/Museo_de_Arte_Contempor%C3%A1neo_de_Rosario',
+      }
+
+- id: parque-de-la-independencia
+  name: { es: 'Parque de la Independencia', en: 'Parque de la Independencia' }
+  role: visit
+  kind: park
+  worth: 2
+  appeal: { relax: 3 }
+  pos: [-32.9591, -60.66]
+  tags: [city, water]
+  plans:
+    - id: paseo
+      what:
+        {
+          es: 'Pasear por el parque, el laguito y sus puentes, y remar o andar en pedalín',
+          en: 'Stroll the park, its little lake and bridges, and row or pedal-boat',
+        }
+      hours: 2
+      effort: 1
+  good: [kids, picnic, dogs]
+  crowd: [3, 3, 2, 3, 2, 2, 3, 2, 2, 3, 3, 2]
+  access: paved
+  car: 'no'
+  about:
+    es: 'Parque público de unos 126 hectáreas en el centro de Rosario, con un lago artificial, columnata y museos dentro. Es el pulmón verde de la ciudad.'
+    en: 'A public park of about 126 hectares in central Rosario, with an artificial lake, a colonnade and museums inside. It is the city’s green lung.'
+  todo:
+    es: ['Dar la vuelta al laguito', 'Visitar el museo Castagnino, al borde del parque']
+    en: ['Walk around the little lake', 'Visit the Castagnino museum, at the edge of the park']
+  wikipedia: 'Parque de la Independencia (Rosario)'
+  sources:
+    - {
+        title: 'Wikipedia: Parque de la Independencia (Rosario)',
+        url: 'https://es.wikipedia.org/wiki/Parque_de_la_Independencia_(Rosario)',
+      }
+
+- id: acuario-del-rio-parana
+  name: { es: 'Acuario del Río Paraná', en: 'Paraná River Aquarium' }
+  role: visit
+  kind: wildlife
+  worth: 2
+  appeal: { wildlife: 3 }
+  pos: [-32.9112, -60.675]
+  tags: [wildlife, water]
+  plans:
+    - id: acuario
+      what:
+        {
+          es: 'Recorrer los tanques con los peces del Paraná y de otros ríos',
+          en: 'Tour the tanks with fish of the Paraná and other rivers',
+        }
+      hours: 1.5
+      effort: 1
+  good: [rain, kids]
+  crowd: [3, 3, 2, 3, 2, 2, 3, 2, 2, 3, 3, 2]
+  access: paved
+  car: 'no'
+  about:
+    es: 'Acuario público en el norte de Rosario, frente al estadio de Rosario Central, centrado en los peces del Paraná. Es un plan de lluvia para ir con chicos.'
+    en: 'A public aquarium in north Rosario, opposite Rosario Central’s stadium, focused on Paraná fish. It is a rainy-day plan for families.'
+  todo:
+    es: ['Ver los peces del Paraná', 'Pasear por el parque de la ribera']
+    en: ['See the Paraná fish', 'Stroll the riverside park']
+  tip:
+    es: 'Confirmá horarios y días de cierre antes de ir.'
+    en: 'Check hours and closing days before going.'
+  wikipedia: 'Acuario del Río Paraná'
+  sources:
+    - {
+        title: 'Wikipedia: Acuario del Río Paraná',
+        url: 'https://es.wikipedia.org/wiki/Acuario_del_R%C3%ADo_Paran%C3%A1',
+      }
+
+- id: balneario-la-florida
+  name: { es: 'Balneario La Florida', en: 'La Florida beach' }
+  role: visit
+  kind: beach
+  worth: 2
+  appeal: { beach: 3, water: 2, relax: 2 }
+  pos: [-32.8826, -60.6871]
+  tags: [beach, water]
+  plans:
+    - id: playa
+      what:
+        {
+          es: 'Pasar una tarde de playa sobre el Paraná, con arena y servicios',
+          en: 'Spend a beach afternoon on the Paraná, with sand and services',
+        }
+      hours: 4
+      effort: 1
+      best: afternoon
+  good: [kids, swim]
+  crowd: [5, 5, 3, 1, 1, 1, 1, 1, 1, 2, 3, 4]
+  access: paved
+  car: helps
+  about:
+    es: 'La playa de Rosario, en el norte de la ciudad, con arena sobre el río Paraná. La temporada de verano arranca a fines de octubre o noviembre.'
+    en: 'Rosario’s beach, in the north of the city, with sand on the Paraná river. The summer season starts in late October or November.'
+  todo:
+    es: ['Tomar sol y mate en la arena', 'Caminar la costanera hacia el norte']
+    en: ['Sunbathe and sip mate on the sand', 'Walk the riverside northwards']
+  tip:
+    es: 'En temporada se cobra entrada y se llena los fines de semana de calor; fuera de temporada hay solo la playa. Confirmá precios antes de ir.'
+    en: 'In season there is an entry fee and it is packed on hot weekends; out of season there is only the beach. Check prices before going.'
+  sources:
+    - {
+        title: 'Arranca la temporada de verano en La Florida (La Capital)',
+        url: 'https://www.lacapital.com.ar/la-ciudad/arranca-la-temporada-verano-la-florida-cuales-son-los-precios-disfrutar-del-balneario-n10163318.html',
+      }
+
+- id: convento-san-carlos
+  name: { es: 'Convento San Carlos', en: 'San Carlos Convent' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-32.7458, -60.7319]
+  tags: [culture, town]
+  plans:
+    - id: museo
+      what:
+        {
+          es: 'Recorrer el convento y su complejo de museos, y caminar hasta el pino histórico',
+          en: 'Tour the convent and its museum complex, and walk to the historic pine',
+        }
+      hours: 1.5
+      effort: 1
+  good: [rain]
+  crowd: [2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Convento franciscano del siglo XVIII en San Lorenzo, donde San Martín se alojó antes del combate de 1813. Hoy es un museo con la historia de la ciudad y de ese episodio.'
+    en: 'An 18th-century Franciscan convent in San Lorenzo, where San Martín stayed before the 1813 battle. Today it is a museum on the town’s history and that episode.'
+  todo:
+    es: ['Ver los claustros y las salas', 'Caminar hasta el Pino Histórico']
+    en: ['See the cloisters and rooms', 'Walk to the Historic Pine']
+  tip:
+    es: 'Confirmá los días y horarios: algunos sectores cierran por refacciones.'
+    en: 'Check days and hours: some areas close for refurbishing.'
+  sources:
+    - {
+        title: 'San Carlos Convent (Wikipedia)',
+        url: 'https://en.wikipedia.org/wiki/San_Carlos_Convent',
+      }
+
+- id: convento-san-francisco-santa-fe
+  name: { es: 'Convento San Francisco', en: 'San Francisco Convent' }
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { culture: 4 }
+  pos: [-31.6595, -60.7099]
+  tags: [culture, city]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Entrar al templo y al convento del siglo XVII, y seguir por los museos de la Plaza de las Tres Culturas',
+          en: 'Step into the 17th-century church and convent, and go on to the Plaza de las Tres Culturas museums',
+        }
+      hours: 1.5
+      effort: 1
+  good: [rain]
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: 'no'
+  about:
+    es: 'Templo y convento franciscano terminados en 1688, en el casco histórico de Santa Fe. Quedó dentro de la Plaza de las Tres Culturas, junto a dos museos.'
+    en: 'A Franciscan church and convent finished in 1688, in the historic centre of Santa Fe. It now sits within Plaza de las Tres Culturas, next to two museums.'
+  todo:
+    es: ['Ver el templo y el claustro', 'Entrar al museo Estanislao López, al lado']
+    en: ['See the church and cloister', 'Step into the Estanislao López museum next door']
+  wikipedia: 'Convento de San Francisco (Santa Fe)'
+  sources:
+    - {
+        title: 'Wikipedia: Convento de San Francisco (Santa Fe)',
+        url: 'https://es.wikipedia.org/wiki/Convento_de_San_Francisco_(Santa_Fe)',
+      }
+
+- id: puente-colgante-santa-fe
+  name: { es: 'Puente Colgante', en: 'Puente Colgante' }
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { culture: 2, relax: 2 }
+  pos: [-31.6397, -60.6828]
+  tags: [city, water]
+  plans:
+    - id: costanera
+      what:
+        {
+          es: 'Caminar la costanera hasta el Puente Colgante y cruzarlo sobre la laguna Setúbal',
+          en: 'Walk the riverfront to the Puente Colgante and cross it over Laguna Setúbal',
+        }
+      hours: 1.5
+      effort: 1
+      best: afternoon
+  good: [kids, dogs]
+  crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+  access: paved
+  car: 'no'
+  about:
+    es: 'Puente de 1928 sobre la laguna Setúbal, hoy peatonal y de autos livianos, y monumento histórico nacional desde 2014. Cayó con la crecida de 1983 y se reconstruyó.'
+    en: 'A 1928 bridge over Laguna Setúbal, now for pedestrians and light cars, and a national historic monument since 2014. It fell in the 1983 flood and was rebuilt.'
+  todo:
+    es: ['Cruzar el puente a pie', 'Ver el atardecer sobre la laguna']
+    en: ['Cross the bridge on foot', 'Watch the sunset over the lagoon']
+  sources:
+    - {
+        title: 'Puente Colgante Ingeniero Marcial Candioti (Argentina.gob.ar)',
+        url: 'https://www.argentina.gob.ar/capital-humano/cultura/monumentos/puente-colgante-ingeniero-marcial-candioti',
+      }
+
+- id: laguna-melincue
+  name: { es: 'Laguna Melincué', en: 'Laguna Melincué' }
+  role: visit
+  kind: lake
+  worth: 1
+  appeal: { wildlife: 3, nature: 2 }
+  pos: [-33.6642, -61.4591]
+  tags: [water, wildlife]
+  plans:
+    - id: aves
+      what:
+        {
+          es: 'Mirar aves acuáticas desde la costa de la laguna, en el pueblo y la reserva',
+          en: 'Watch waterbirds from the lagoon shore, in the town and the reserve',
+        }
+      hours: 2
+      effort: 1
+      best: morning
+  good: [picnic]
+  crowd: [3, 3, 2, 2, 1, 1, 1, 1, 1, 2, 2, 3]
+  access: paved
+  car: needed
+  about:
+    es: 'Laguna de unos 120 km² en el sur de Santa Fe, con muchas aves, que cambia de tamaño con las lluvias y las sequías. Queda pegada al pueblo de Melincué, cerca de Venado Tuerto.'
+    en: 'A lagoon of about 120 km² in southern Santa Fe, with lots of birds, whose size swings with rain and drought. It lies next to the town of Melincué, near Venado Tuerto.'
+  todo:
+    es: ['Ver patos y otras aves desde la costa', 'Caminar la costanera del pueblo']
+    en: ['See ducks and other birds from the shore', 'Walk the town’s waterfront']
+  tip:
+    es: 'El nivel del agua varía mucho: en sequía la laguna se vuelve salada y se aleja de la costa. Preguntá en el pueblo cómo está antes de ir.'
+    en: 'The water level swings: in drought the lagoon turns salty and pulls back from the shore. Ask in town how it is before going.'
+  wikipedia: 'Laguna Melincué'
+  sources:
+    - {
+        title: 'Wikipedia: Laguna Melincué',
+        url: 'https://es.wikipedia.org/wiki/Laguna_Melincu%C3%A9',
+      }

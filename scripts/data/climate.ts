@@ -111,6 +111,10 @@ for (const place of places) {
   else missing.push(place);
 }
 
+// A few dozen a day: where one sleeps first, then what one would regret missing.
+const urgency = (place: Place) => (place.role === 'stay' ? 9 : (place.worth ?? 0));
+missing.sort((a, b) => urgency(b) - urgency(a));
+
 const save = () => writeFile(file, placesJson({ source: SOURCE, years: YEARS }, entries));
 const usage = (readJson(usageFile) ?? {}) as Usage;
 const failed: string[] = [];

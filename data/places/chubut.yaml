@@ -15,15 +15,17 @@
     en: 'A city on the Golfo Nuevo and the base for all the wildlife of the Chubut coast: whales, sea lions, penguins and Península Valdés. It has a town beach, a long seafront and the title of national diving capital.'
   todo:
     es:
-      - 'Ver ballenas desde la playa en El Doradillo, en temporada'
-      - 'Pasar un día entero en la Península Valdés'
+      - 'Ver ballenas desde la playa en [El Doradillo](el-doradillo), en temporada'
+      - 'Pasar un día entero en la [Península Valdés](peninsula-valdes)'
+      - 'Ver los lobos marinos en [Punta Loma](punta-loma)'
       - 'Hacer un bautismo de buceo en el golfo'
-      - 'Caminar la costanera hasta el muelle'
+      - 'Caminar la costanera hasta el muelle y pasar por el [Ecocentro](ecocentro)'
     en:
-      - 'See whales from the beach at El Doradillo, in season'
-      - 'Spend a full day on the Valdés Peninsula'
+      - 'See whales from the beach at [El Doradillo](el-doradillo), in season'
+      - 'Spend a full day on the [Valdés Peninsula](peninsula-valdes)'
+      - 'See the sea lions at [Punta Loma](punta-loma)'
       - 'Try a first dive in the gulf'
-      - 'Walk the waterfront to the pier'
+      - 'Walk the waterfront to the pier and stop at the [Ecocentro](ecocentro)'
   tip:
     es: 'La temporada alta acá es la de ballenas, no el verano: septiembre y octubre son los meses con más animales y más gente.'
     en: 'High season here is whale season, not summer: September and October have the most animals and the most people.'
@@ -45,7 +47,17 @@
   role: visit
   pos: [-42.6551, -64.987]
   tags: [wildlife, beach]
-  hours: 2
+  kind: wildlife
+  worth: 3
+  plans:
+    - id: ballenas
+      what:
+        es: 'Mirar a las ballenas francas con sus crías desde la playa, con marea alta'
+        en: 'Watch southern right whales and their calves from the beach, at high tide'
+      hours: 2
+      months: [6, 7, 8, 9, 10, 11, 12]
+      effort: 1
+  good: [kids, picnic]
   appeal: { wildlife: 5, nature: 4, beach: 2, relax: 3 }
   crowd: [1, 1, 1, 1, 1, 2, 3, 3, 4, 4, 2, 2]
   access: paved
@@ -101,12 +113,14 @@
   todo:
     es:
       - 'Embarcarse a ver ballenas, en temporada'
-      - 'Mirar la lobería y el atardecer desde Punta Pirámide'
-      - 'Salir temprano hacia Punta Norte y Caleta Valdés'
+      - 'Mirar la lobería y el atardecer desde [Punta Pirámide](punta-piramide)'
+      - 'Salir temprano hacia [Punta Norte y Caleta Valdés](peninsula-valdes)'
+      - 'Parar en el mirador de la [isla de los Pájaros](isla-de-los-pajaros), en el istmo'
     en:
       - 'Take a boat to see whales, in season'
-      - 'Watch the sea lion colony and the sunset from Punta Pirámide'
-      - 'Set out early for Punta Norte and Caleta Valdés'
+      - 'Watch the sea lion colony and the sunset from [Punta Pirámide](punta-piramide)'
+      - 'Set out early for [Punta Norte and Caleta Valdés](peninsula-valdes)'
+      - 'Stop at the [Isla de los Pájaros](isla-de-los-pajaros) viewpoint, on the isthmus'
   tip:
     es: 'Es el único lugar de la península con nafta y comida: cargá el tanque antes de salir a los caminos de ripio.'
     en: 'It is the only place on the peninsula with fuel and food: fill the tank before heading out on the gravel roads.'
@@ -125,13 +139,20 @@
       }
 
 - id: peninsula-valdes
-  name:
-    es: 'Península Valdés: Punta Norte y Caleta Valdés'
-    en: 'Península Valdés: Punta Norte & Caleta Valdés'
+  name: { es: 'Península Valdés', en: 'Península Valdés' }
   role: visit
   pos: [-42.0795, -63.7582]
   tags: [wildlife, desert, beach]
-  hours: 8
+  kind: wildlife
+  worth: 3
+  plans:
+    - id: vuelta
+      what:
+        es: 'Hacer la vuelta de ripio por Punta Norte, Caleta Valdés y Punta Cantor, parando a ver lobos, elefantes marinos y pingüinos'
+        en: 'Drive the gravel loop through Punta Norte, Caleta Valdés and Punta Cantor, stopping for sea lions, elephant seals and penguins'
+      hours: 8
+      effort: 1
+  good: [kids]
   appeal: { wildlife: 5, nature: 5, relax: 2 }
   crowd: [3, 3, 3, 2, 1, 1, 2, 2, 4, 4, 3, 3]
   access: gravel
@@ -181,11 +202,22 @@
   role: visit
   pos: [-44.0448, -65.2361]
   tags: [wildlife, beach, desert]
-  hours: 3
+  kind: wildlife
+  worth: 3
+  plans:
+    - id: pinguinera
+      what:
+        es: 'Caminar los senderos y pasarelas entre los nidos y los pingüinos que cruzan hacia el mar'
+        en: 'Walk the trails and boardwalks among the nests and the penguins crossing to the sea'
+      hours: 3
+      effort: 1
+      best: morning
+  good: [kids]
   appeal: { wildlife: 5, nature: 4 }
   crowd: [3, 3, 2, 2, 1, 1, 1, 1, 3, 4, 4, 3]
   access: gravel
   car: needed
+  closedMonths: [5, 6, 7, 8]
   about:
     es: Una lengua de piedra y arbustos sobre el mar donde anida, entre septiembre y abril, una de las colonias más grandes de pingüinos de Magallanes. Se recorre por senderos y pasarelas entre las cuevas, con pingüinos cruzando camino al agua.
     en: A tongue of rock and scrub jutting into the sea where one of the largest Magellanic penguin colonies nests between September and April. You walk trails and boardwalks among the burrows, with penguins crossing on their way to the water.
@@ -230,7 +262,17 @@
   role: visit
   pos: [-43.2915, -65.4983]
   tags: [town, culture]
-  hours: 2.5
+  kind: town
+  worth: 2
+  plans:
+    - id: te-gales
+      what:
+        es: 'Tomar el té galés en una casa de té y caminar por el pueblo hasta el viejo túnel del ferrocarril'
+        en: 'Have Welsh tea in a tea house and walk through town to the old railway tunnel'
+      hours: 2.5
+      effort: 1
+      best: afternoon
+  good: [kids]
   appeal: { culture: 4, relax: 3 }
   crowd: [2, 2, 2, 2, 1, 1, 2, 1, 2, 2, 2, 2]
   access: paved
@@ -242,9 +284,11 @@
     es:
       - 'Tomar el té galés completo'
       - 'Cruzar a pie el viejo túnel del ferrocarril, de 1914'
+      - 'Subir al [parque paleontológico Bryn Gwyn](bryn-gwyn), a 7 km al sur'
     en:
       - 'Have the full Welsh tea'
       - 'Walk through the old railway tunnel, from 1914'
+      - 'Go up to the [Bryn Gwyn palaeontological park](bryn-gwyn), 7 km south'
   tip:
     es: 'El té es una comida entera: andá con hambre y sin apuro, y no almuerces antes.'
     en: 'The tea is a full meal: go hungry and unhurried, and skip lunch.'
@@ -262,7 +306,16 @@
   role: visit
   pos: [-43.6992, -66.4723]
   tags: [water, desert, town]
-  hours: 2
+  kind: lake
+  worth: 1
+  plans:
+    - id: villa
+      what:
+        es: 'Bajar a la villa, mirar el murallón del dique y almorzar junto al río'
+        en: 'Go down to the village, look at the dam wall and have lunch by the river'
+      hours: 2
+      effort: 1
+  good: [kids, picnic]
   appeal: { nature: 3, relax: 3, water: 2 }
   crowd: [2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2]
   access: paved
@@ -299,7 +352,17 @@
   role: visit
   pos: [-43.8829, -68.4113]
   tags: [desert, culture]
-  hours: 1
+  kind: road
+  worth: 2
+  plans:
+    - id: ruta
+      what:
+        es: 'Cruzar el valle por la ruta 25 y parar a mirar los paredones de estratos de colores'
+        en: 'Drive across the valley on Route 25 and stop to look at the walls of coloured strata'
+      hours: 1
+      effort: 1
+      best: afternoon
+  good: [picnic]
   appeal: { nature: 4, culture: 1 }
   crowd: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
   access: paved
@@ -339,13 +402,13 @@
     en: A fishing village 72 km off Route 3 along Provincial Route 30, roughly halfway between Rawson and Comodoro Rivadavia. Cabo Dos Bahías, 28 km away, has penguins, sea lions and guanacos.
   todo:
     es:
-      - Ir a la pingüinera de Cabo Dos Bahías (de septiembre a abril)
-      - Visitar la Casa Rabal y el museo de la Familia Perón
-      - Salir en lancha hacia las islas Blancas a ver toninas
+      - 'Ir a la pingüinera de [Cabo Dos Bahías](cabo-dos-bahias) (de septiembre a abril)'
+      - 'Visitar la Casa Rabal y el museo de la Familia Perón'
+      - 'Salir en lancha hacia las islas Blancas a ver toninas'
     en:
-      - Visit the penguin colony at Cabo Dos Bahías (September to April)
-      - See the Casa Rabal and the Perón Family museum
-      - Take a boat towards the Islas Blancas to see dolphins
+      - 'Visit the penguin colony at [Cabo Dos Bahías](cabo-dos-bahias) (September to April)'
+      - 'See the Casa Rabal and the Perón Family museum'
+      - 'Take a boat towards the Islas Blancas to see dolphins'
   tip:
     es: 'La nafta más cercana está en Garayalde, a 83 km por la ruta 3: cargá antes de meterte. En febrero se hace la Fiesta Nacional del Salmón: esos días, reservá.'
     en: 'The nearest fuel is at Garayalde, 83 km along Route 3: fill up before turning in. The National Salmon Festival is held in February: book for those days.'
@@ -428,10 +491,10 @@
     en: 'An oasis of farms in the Senguer river valley, beside Lake Musters, in the middle of the dry plateau of southern Chubut. It was settled by Welsh and Boer families, and is the base for the petrified forest.'
   todo:
     es:
-      - 'Ir al bosque petrificado, al sur del pueblo'
+      - 'Ir al [bosque petrificado](bosque-petrificado-sarmiento), al sur del pueblo'
       - 'Salir a pescar o a remar en el lago Musters'
     en:
-      - 'Go to the petrified forest, south of town'
+      - 'Go to the [petrified forest](bosque-petrificado-sarmiento), south of town'
       - 'Fish or paddle on Lake Musters'
   tip:
     es: 'Queda a 156 km de Comodoro Rivadavia. Si vas al bosque petrificado, salí desde acá: desde Esquel o Trelew es mucho más lejos.'
@@ -453,7 +516,16 @@
   role: visit
   pos: [-45.8223, -69.0421]
   tags: [desert, culture]
-  hours: 2
+  kind: park
+  worth: 2
+  plans:
+    - id: circuito
+      what:
+        es: 'Caminar el circuito señalizado entre los troncos petrificados y subir a los miradores'
+        en: 'Walk the marked circuit among the petrified trunks and climb to the viewpoints'
+      hours: 2
+      effort: 1
+  good: [kids]
   appeal: { nature: 4, culture: 2, trek: 1 }
   crowd: [2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
   access: gravel
@@ -506,12 +578,14 @@
     en: 'The city of the Chubut Andes, ringed by hills and with every service. It is the base for Los Alerces National Park, the station of La Trochita and the La Hoya ski area.'
   todo:
     es:
-      - 'Viajar en La Trochita, el tren de trocha angosta'
-      - 'Pasar el día en el Parque Nacional Los Alerces, a unos 30 km'
+      - 'Viajar en [La Trochita](la-trochita), el tren de trocha angosta'
+      - 'Pasar el día en el [Parque Nacional Los Alerces](los-alerces), a unos 30 km'
+      - 'Pasar la tarde en la [laguna La Zeta](laguna-la-zeta)'
       - 'Esquiar en La Hoya en invierno'
     en:
-      - 'Ride La Trochita, the narrow-gauge train'
-      - 'Spend a day in Los Alerces National Park, about 30 km away'
+      - 'Ride [La Trochita](la-trochita), the narrow-gauge train'
+      - 'Spend a day in [Los Alerces National Park](los-alerces), about 30 km away'
+      - 'Spend an afternoon at [Laguna La Zeta](laguna-la-zeta)'
       - 'Ski at La Hoya in winter'
   photos:
     - 'PanoramicadeEsquel.jpg'
@@ -532,23 +606,36 @@
   role: visit
   pos: [-42.8938, -71.6179]
   tags: [forest, water, mountain, trek]
-  hours: 7
+  kind: park
+  worth: 3
+  plans:
+    - id: ruta-71
+      what:
+        es: 'Recorrer la ruta 71 parando en los lagos, la pasarela del río Arrayanes y la cascada Irigoyen'
+        en: 'Drive Route 71 stopping at the lakes, the Arrayanes footbridge and Irigoyen waterfall'
+      hours: 7
+      effort: 1
+  good: [kids, picnic]
   appeal: { nature: 5, trek: 1, water: 4, relax: 3 }
   crowd: [4, 3, 2, 1, 1, 1, 2, 1, 1, 1, 2, 2]
-  access: paved
+  access: gravel
   car: needed
   about:
     es: Un parque de nueve lagos, ríos verdes y bosque húmedo, Patrimonio Mundial desde 2017. La ruta 71 lo cruza unos 55 km entre las portadas Centro y Norte, con Villa Futalaufquen como único poblado.
     en: A park of nine lakes, green rivers and wet forest, a World Heritage site since 2017. Route 71 crosses it for about 55 km between the Centre and North gates, with Villa Futalaufquen as its only settlement.
   todo:
     es:
-      - Pasar por el centro de informes y museo de Villa Futalaufquen
-      - Cruzar la pasarela del río Arrayanes
-      - Cargar nafta en Villa Futalaufquen antes de seguir por la ruta 71
+      - 'Pasar por el centro de informes y museo de Villa Futalaufquen'
+      - 'Cruzar la [pasarela del río Arrayanes](rio-arrayanes)'
+      - 'Parar en la [cascada Irigoyen](cascada-irigoyen), sobre la ruta 71'
+      - 'Navegar al [Alerzal Milenario](alerzal-milenario), en temporada'
+      - 'Cargar nafta en Villa Futalaufquen antes de seguir por la ruta 71'
     en:
-      - Call at the information centre and museum in Villa Futalaufquen
-      - Cross the footbridge over the Arrayanes river
-      - Fill up at Villa Futalaufquen before continuing on Route 71
+      - 'Call at the information centre and museum in Villa Futalaufquen'
+      - 'Cross the [Arrayanes river footbridge](rio-arrayanes)'
+      - 'Stop at [Irigoyen waterfall](cascada-irigoyen), on Route 71'
+      - 'Sail to the [Alerzal Milenario](alerzal-milenario), in season'
+      - 'Fill up at Villa Futalaufquen before continuing on Route 71'
   tip:
     es: 'Cada sector tiene horario de entrada y de salida: si pensás cruzar el parque entero hacia Cholila, salí temprano y preguntá cómo está la ruta 71.'
     en: 'Each sector has entry and exit times: if you plan to cross the whole park towards Cholila, leave early and ask about the state of Route 71.'
@@ -584,14 +671,14 @@
     en: 'The “mill village” of the Welsh settlers, in a wide valley about 25 km from Esquel. It has a tulip field that blooms in October, Welsh tea, the Nant y Fall reserve and the world’s southernmost vineyards.'
   todo:
     es:
-      - 'Ver el campo de tulipanes en flor (octubre)'
-      - 'Caminar a las cascadas Nant y Fall'
-      - 'Visitar el molino Nant Fach'
+      - 'Ver el [campo de tulipanes](campo-de-tulipanes) en flor (octubre)'
+      - 'Caminar a las [cascadas Nant y Fall](cascadas-nant-y-fall)'
+      - 'Visitar el [molino Nant Fach](molino-nant-fach)'
       - 'Tomar el té galés'
     en:
-      - 'See the tulip field in bloom (October)'
-      - 'Walk to the Nant y Fall waterfalls'
-      - 'Visit the Nant Fach mill'
+      - 'See the [tulip field](campo-de-tulipanes) in bloom (October)'
+      - 'Walk to the [Nant y Fall waterfalls](cascadas-nant-y-fall)'
+      - 'Visit the [Nant Fach mill](molino-nant-fach)'
       - 'Have Welsh tea'
   tip:
     es: 'Queda más cerca del sur de Los Alerces que Esquel: la Portada Sur está a 10 km.'
@@ -613,13 +700,26 @@
     - { title: 'Wikipedia: Trevelin', url: 'https://es.wikipedia.org/wiki/Trevelin' }
 
 - id: piedra-parada
-  name:
-    es: 'Piedra Parada y cañadón de la Buitrera'
-    en: 'Piedra Parada & La Buitrera canyon'
+  name: { es: 'Piedra Parada', en: 'Piedra Parada' }
   role: visit
   pos: [-42.6602, -70.1017]
   tags: [desert, trek, culture]
-  hours: 4
+  kind: peak
+  worth: 3
+  plans:
+    - id: vuelta-a-la-piedra
+      what:
+        es: 'Dar la vuelta a la piedra por el sendero'
+        en: 'Walk around the rock on its trail'
+      hours: 1
+      effort: 1
+    - id: canadon
+      what:
+        es: 'Entrar al cañadón de la Buitrera por el fondo, hasta el sitio arqueológico El Alero'
+        en: 'Head into La Buitrera canyon along its floor, to the El Alero archaeological site'
+      hours: 3
+      effort: 2
+      km: 10
   appeal: { nature: 5, trek: 4, culture: 2, sky: 3 }
   crowd: [2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2]
   access: gravel
@@ -675,12 +775,14 @@
   todo:
     es:
       - 'Pasar el día en las playas del lago'
-      - 'Caminar los senderos del parque nacional'
+      - 'Caminar los senderos del [parque nacional](parque-nacional-lago-puelo)'
       - 'Salir a navegar por el lago'
+      - 'Cruzar a El Hoyo, a la [catarata Corbata Blanca](catarata-corbata-blanca) y a [Puerto Patriada](puerto-patriada)'
     en:
       - 'Spend the day on the lake beaches'
-      - 'Walk the national park’s trails'
+      - 'Walk the [national park](parque-nacional-lago-puelo) trails'
       - 'Go out on the lake by boat'
+      - 'Cross to El Hoyo for the [Corbata Blanca waterfall](catarata-corbata-blanca) and [Puerto Patriada](puerto-patriada)'
   tip:
     es: 'Está a unos 12 km de El Bolsón: podés dormir en uno y pasar el día en el otro.'
     en: 'It is about 12 km from El Bolsón: you can sleep in one and spend the day in the other.'
@@ -715,12 +817,12 @@
     en: 'A cattle town at a crossing of wide valleys, ringed by lakes: Rivadavia, Cholila, Lezana. It is the north gateway to Los Alerces National Park, and Butch Cassidy had his ranch here.'
   todo:
     es:
-      - 'Entrar a Los Alerces por el lago Rivadavia'
-      - 'Ver el rancho de Butch Cassidy'
+      - 'Entrar a [Los Alerces](los-alerces) por el lago Rivadavia'
+      - 'Ver la [cabaña de Butch Cassidy](cabana-de-butch-cassidy)'
       - 'Pasar la tarde en alguno de los lagos'
     en:
-      - 'Enter Los Alerces by Lake Rivadavia'
-      - 'See Butch Cassidy’s ranch'
+      - 'Enter [Los Alerces](los-alerces) by Lake Rivadavia'
+      - 'See [Butch Cassidy’s cabin](cabana-de-butch-cassidy)'
       - 'Spend an afternoon at one of the lakes'
   tip:
     es: 'La Portada Norte de Los Alerces está a 26 km. La Fiesta Nacional del Asado es el primer fin de semana de febrero: ese fin de semana, reservá.'
@@ -743,6 +845,15 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
+  todo:
+    es:
+      - 'Ver los dinosaurios del [museo Egidio Feruglio](museo-egidio-feruglio)'
+      - 'Tomar el té galés en [Gaiman](gaiman)'
+      - 'Ir en el día a la pingüinera de [Punta Tombo](punta-tombo), en temporada'
+    en:
+      - 'See the dinosaurs at the [Egidio Feruglio museum](museo-egidio-feruglio)'
+      - 'Have a Welsh tea in [Gaiman](gaiman)'
+      - 'Make a day trip to the [Punta Tombo](punta-tombo) penguin colony, in season'
   wikipedia: 'Trelew'
 
 - id: comodoro-rivadavia
@@ -754,6 +865,15 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
+  todo:
+    es:
+      - 'Bajar a la playa de [Rada Tilly](rada-tilly)'
+      - 'Mirar los lobos marinos en [Punta del Marqués](punta-del-marques)'
+      - 'Recorrer el [museo del Petróleo](museo-nacional-del-petroleo)'
+    en:
+      - 'Go down to the beach at [Rada Tilly](rada-tilly)'
+      - 'Watch the sea lions at [Punta del Marqués](punta-del-marques)'
+      - 'Visit the [Petroleum Museum](museo-nacional-del-petroleo)'
   wikipedia: 'Comodoro Rivadavia'
 
 - id: paso-de-indios
@@ -788,3 +908,1021 @@
   access: paved
   car: no
   wikipedia: 'Río Mayo (ciudad)'
+
+- id: punta-loma
+  name: { es: 'Punta Loma', en: 'Punta Loma' }
+  role: visit
+  kind: wildlife
+  worth: 2
+  appeal: { wildlife: 4 }
+  pos: [-42.813, -64.8999]
+  tags: [wildlife, beach]
+  plans:
+    - id: loberia
+      what:
+        {
+          es: 'Mirar la colonia de lobos marinos desde el mirador y caminar por los senderos de la reserva',
+          en: 'Watch the sea lion colony from the viewpoint and walk the reserve trails',
+        }
+      hours: 1.5
+      effort: 1
+  good: [kids]
+  crowd: [4, 3, 2, 2, 1, 1, 2, 2, 2, 2, 3, 3]
+  access: gravel
+  car: needed
+  about:
+    es: 'Reserva a unos 17 km de Puerto Madryn, sobre el golfo Nuevo, con una colonia de lobos marinos de un pelo que se ve todo el año. Es la reserva más antigua de Chubut, creada en 1967.'
+    en: 'A reserve about 17 km from Puerto Madryn, on the Golfo Nuevo, with a colony of South American sea lions that can be seen all year. It is the oldest reserve in Chubut, created in 1967.'
+  todo:
+    es:
+      [
+        'Ver los lobos marinos desde el mirador principal',
+        'Buscar cormoranes y gaviotines entre las rocas',
+      ]
+    en:
+      [
+        'Watch the sea lions from the main viewpoint',
+        'Look for cormorants and terns among the rocks',
+      ]
+  tip:
+    es: 'Los lobos no se tocan ni se molestan, y el viento sopla todo el año: llevá abrigo. Confirmá el estado del camino y el horario de la reserva antes de ir.'
+    en: 'Sea lions are not to be touched or disturbed, and the wind blows all year: bring a warm layer. Check the road and the reserve opening hours before going.'
+  wikipedia: 'Punta Loma'
+  sources:
+    - { title: 'Wikipedia: Punta Loma', url: 'https://es.wikipedia.org/wiki/Punta_Loma' }
+
+- id: ecocentro
+  name: { es: 'Ecocentro', en: 'Ecocentro' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-42.7823, -64.9958]
+  tags: [culture, water]
+  plans:
+    - id: muestras
+      what:
+        {
+          es: 'Recorrer las muestras sobre el mar y su fauna, frente a la costa de Punta Cuevas',
+          en: 'Go through the exhibits on the sea and its wildlife, on the Punta Cuevas shore',
+        }
+      hours: 1.5
+      effort: 1
+      best: afternoon
+  good: [rain, kids]
+  crowd: [3, 3, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3]
+  access: paved
+  car: no
+  about:
+    es: 'Un centro cultural frente al mar, abierto en el año 2000, con muestras, charlas y programas educativos sobre el océano y la fauna marina de la región. Sirve para un rato de lluvia o de viento fuerte en Puerto Madryn.'
+    en: 'A cultural centre facing the sea, opened in 2000, with exhibits, talks and education programmes about the ocean and the region’s marine wildlife. A good stop for a rainy or very windy hour in Puerto Madryn.'
+  todo:
+    es:
+      [
+        'Ver las muestras sobre el mar y la fauna del golfo',
+        'Aprovechar un día de lluvia o de viento',
+      ]
+    en:
+      ['See the exhibits on the sea and the wildlife of the gulf', 'Use it on a rainy or windy day']
+  tip:
+    es: 'Los días y horarios cambian según la temporada: confirmalos antes de ir.'
+    en: 'Days and hours change with the season: check them before going.'
+  wikipedia: 'Ecocentro'
+  sources:
+    - { title: 'Wikipedia: Ecocentro', url: 'https://es.wikipedia.org/wiki/Ecocentro' }
+
+- id: isla-de-los-pajaros
+  name: { es: 'Isla de los Pájaros', en: 'Isla de los Pájaros' }
+  role: visit
+  kind: wildlife
+  worth: 1
+  appeal: { wildlife: 3 }
+  pos: [-42.4286, -64.5172]
+  tags: [wildlife, water]
+  plans:
+    - id: mirador
+      what:
+        {
+          es: 'Mirar desde el mirador de la costa las aves que anidan en la isla',
+          en: 'Watch from the shore viewpoint the birds that nest on the island',
+        }
+      hours: 1
+      effort: 1
+      best: morning
+  good: [kids]
+  crowd: [3, 2, 2, 1, 1, 1, 1, 1, 2, 2, 2, 3]
+  access: gravel
+  car: needed
+  about:
+    es: 'Un islote de unos 300 por 200 metros pegado a la costa del istmo Ameghino, en el golfo San José, donde crían diez especies de aves marinas y costeras, entre ellas pingüinos de Magallanes. Se mira desde un mirador en la costa, con guardafauna que explica lo que se ve.'
+    en: 'An islet of about 300 by 200 metres next to the coast of the Ameghino isthmus, on the Golfo San José, where ten species of sea and shore birds breed, Magellanic penguins among them. You look at it from a viewpoint on the shore, with a ranger who explains what you see.'
+  todo:
+    es:
+      [
+        'Mirar las aves desde el mirador',
+        'Buscar flamencos y gaviotines en la playa cercana, según la época',
+      ]
+    en:
+      [
+        'Watch the birds from the viewpoint',
+        'Look for flamingos and terns on the nearby beach, depending on the season',
+      ]
+  tip:
+    es: 'Llevá binoculares. Queda en el istmo, la puerta de la península: sumala al día de Valdés en vez de ir aparte.'
+    en: 'Bring binoculars. It is on the isthmus, the gateway to the peninsula: add it to your Valdés day rather than making a separate trip.'
+  wikipedia: 'Isla de los Pájaros (Chubut)'
+  sources:
+    - {
+        title: 'Wikipedia: Isla de los Pájaros (Chubut)',
+        url: 'https://es.wikipedia.org/wiki/Isla_de_los_P%C3%A1jaros_(Chubut)',
+      }
+
+- id: punta-piramide
+  name: { es: 'Punta Pirámide', en: 'Punta Pirámide' }
+  role: visit
+  kind: wildlife
+  worth: 2
+  appeal: { wildlife: 4, nature: 3 }
+  pos: [-42.5847, -64.3094]
+  tags: [wildlife, beach]
+  plans:
+    - id: loberia
+      what:
+        {
+          es: 'Mirar la colonia de lobos marinos desde los acantilados y, en temporada, las ballenas desde la costa',
+          en: 'Watch the sea lion colony from the cliffs and, in season, whales from the shore',
+        }
+      hours: 1.5
+      effort: 1
+      best: afternoon
+  good: [kids]
+  crowd: [4, 3, 2, 2, 1, 1, 2, 2, 3, 3, 3, 3]
+  access: gravel
+  car: needed
+  about:
+    es: 'Una punta de acantilados a 5 km de Puerto Pirámides, reserva desde 1974 para proteger una colonia de lobos marinos de un pelo y a las aves que crían ahí. En verano suele estar concurrida.'
+    en: 'A cliff-lined point 5 km from Puerto Pirámides, a reserve since 1974 to protect a colony of South American sea lions and the birds that breed there. It is usually busy in summer.'
+  todo:
+    es: ['Mirar los lobos marinos desde los miradores', 'Quedarte hasta el atardecer']
+    en: ['Watch the sea lions from the viewpoints', 'Stay until sunset']
+  tip:
+    es: 'Los animales se miran desde los miradores: no bajes a la costa ni los toques. El camino desde el pueblo es de ripio.'
+    en: 'Watch the animals from the viewpoints: do not go down to the shore or touch them. The road from the village is gravel.'
+  notes:
+    - es: 'La entrada al área protegida se paga y la tarifa cambia de un año a otro: pedí el valor vigente a la administración.'
+      en: 'Entry to the protected area is paid and the fee changes from year to year: ask the administration for the current amount.'
+      checked: '2026-12-25'
+      url: 'https://peninsulavaldes.org.ar'
+  wikipedia: 'Punta Pirámide'
+  sources:
+    - {
+        title: 'Wikipedia: Punta Pirámide',
+        url: 'https://es.wikipedia.org/wiki/Punta_Pir%C3%A1mide',
+      }
+    - {
+        title: 'Folleto oficial del Área Natural Protegida Península Valdés (2025)',
+        url: 'https://peninsulavaldes.org.ar/wp-content/uploads/2025/02/Brochure-Peninsula-Valdes.pdf',
+      }
+
+- id: museo-egidio-feruglio
+  name:
+    { es: 'Museo Paleontológico Egidio Feruglio', en: 'Egidio Feruglio Palaeontological Museum' }
+  role: visit
+  kind: museum
+  worth: 3
+  appeal: { culture: 5 }
+  pos: [-43.2493, -65.3069]
+  tags: [culture]
+  plans:
+    - id: muestra
+      what:
+        {
+          es: 'Caminar bajo el esqueleto del Patagotitan y recorrer la exhibición de fósiles patagónicos',
+          en: 'Walk under the Patagotitan skeleton and go through the exhibition of Patagonian fossils',
+        }
+      hours: 2.5
+      effort: 1
+  good: [rain, kids]
+  crowd: [3, 3, 2, 2, 2, 3, 3, 2, 2, 2, 2, 3]
+  access: paved
+  car: no
+  about:
+    es: 'El museo de paleontología de Trelew, uno de los más importantes del país, con fósiles originales y réplicas de dinosaurios de la Patagonia. En su edificio nuevo se camina bajo el Patagotitan, presentado como el dinosaurio más grande conocido.'
+    en: 'The palaeontology museum in Trelew, one of the most important in the country, with original fossils and replicas of Patagonian dinosaurs. In its new building you walk under Patagotitan, presented as the largest known dinosaur.'
+  todo:
+    es:
+      [
+        'Pararte junto al fémur original del Patagotitan',
+        'Ver fósiles originales y réplicas de dinosaurios patagónicos',
+      ]
+    en:
+      [
+        'Stand next to the original Patagotitan femur',
+        'See original fossils and replicas of Patagonian dinosaurs',
+      ]
+  tip:
+    es: 'Comprá la entrada en línea y confirmá los horarios en la web del museo. Calculá un par de horas completas.'
+    en: 'Buy your ticket online and check the hours on the museum website. Allow a couple of full hours.'
+  wikipedia: 'Museo paleontológico Egidio Feruglio'
+  sources:
+    - { title: 'Museo Paleontológico Egidio Feruglio', url: 'https://mef.org.ar/' }
+    - {
+        title: 'Wikipedia: Museo paleontológico Egidio Feruglio',
+        url: 'https://es.wikipedia.org/wiki/Museo_paleontol%C3%B3gico_Egidio_Feruglio',
+      }
+
+- id: bryn-gwyn
+  name: { es: 'Parque Paleontológico Bryn Gwyn', en: 'Bryn Gwyn Palaeontological Park' }
+  role: visit
+  kind: park
+  worth: 1
+  appeal: { nature: 2, culture: 2 }
+  pos: [-43.3464, -65.4547]
+  tags: [desert, culture]
+  plans:
+    - id: senderos
+      what:
+        {
+          es: 'Subir a la meseta por los senderos que cruzan los estratos con fósiles',
+          en: 'Climb to the plateau on trails that cross the fossil-bearing strata',
+        }
+      hours: 2
+      effort: 1
+      best: morning
+  good: [kids]
+  crowd: [2, 2, 2, 2, 1, 1, 2, 1, 1, 1, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Un parque de fósiles a 7 km al sur de Gaiman, parte del Museo Feruglio, en la barda del valle del río Chubut. Los senderos suben a la meseta cruzando capas que cuentan unos 40 millones de años de la Patagonia.'
+    en: 'A fossil park 7 km south of Gaiman, part of the Feruglio Museum, on the edge of the Chubut river valley. Trails climb to the plateau through layers that tell some 40 million years of Patagonia.'
+  todo:
+    es:
+      [
+        'Seguir el sendero que sube a la meseta entre los estratos',
+        'Pasar por el centro de interpretación',
+      ]
+    en: ['Follow the trail up to the plateau among the strata', 'Call at the interpretation centre']
+  tip:
+    es: 'En la barda no hay sombra: llevá agua, gorro y abrigo para el viento. Averiguá los horarios de las visitas antes de ir.'
+    en: 'There is no shade on the escarpment: bring water, a hat and a windproof layer. Ask for visit hours before going.'
+  wikipedia: 'Parque paleontológico Bryn Gwyn'
+  sources:
+    - {
+        title: 'Wikipedia: Parque paleontológico Bryn Gwyn',
+        url: 'https://es.wikipedia.org/wiki/Parque_paleontol%C3%B3gico_Bryn_Gwyn',
+      }
+
+- id: cabo-dos-bahias
+  name: { es: 'Cabo Dos Bahías', en: 'Cabo Dos Bahías' }
+  role: visit
+  kind: wildlife
+  worth: 3
+  appeal: { wildlife: 5, nature: 3 }
+  pos: [-44.9325, -65.5499]
+  tags: [wildlife, beach, desert]
+  plans:
+    - id: senderos
+      what:
+        {
+          es: 'Caminar los senderos y miradores del cabo entre pingüinos, lobos marinos y guanacos',
+          en: 'Walk the cape’s trails and viewpoints among penguins, sea lions and guanacos',
+        }
+      hours: 3
+      effort: 1
+      best: morning
+  good: [kids]
+  crowd: [3, 3, 2, 1, 1, 1, 1, 1, 1, 2, 3, 3]
+  access: gravel
+  car: needed
+  closedMonths: [5, 6, 7, 8]
+  about:
+    es: 'Un cabo de piedras volcánicas entre las bahías de Camarones y Bustamante, a unos 30 km de Camarones, con colonias de pingüinos de Magallanes y de lobos marinos, y guanacos. Tiene senderos y miradores, con guardafaunas que cuidan que nadie se acerque a los animales.'
+    en: 'A cape of volcanic rock between the bays of Camarones and Bustamante, some 30 km from Camarones, with colonies of Magellanic penguins and sea lions, and guanacos. It has trails and viewpoints, with rangers making sure nobody gets too close to the animals.'
+  todo:
+    es:
+      ['Caminar hasta los miradores sobre la pingüinera', 'Buscar guanacos y ñandúes en el camino']
+    en:
+      [
+        'Walk to the viewpoints over the penguin colony',
+        'Look for guanacos and rheas along the road',
+      ]
+  tip:
+    es: 'Son unos 28 km de ripio desde Camarones y sin servicios: salí con el tanque lleno, agua y abrigo. Mantené dos metros de distancia de los animales.'
+    en: 'It is about 28 km of gravel from Camarones with no services: leave with a full tank, water and a warm layer. Keep two metres from the animals.'
+  notes:
+    - es: 'Los pingüinos están de septiembre a abril. La temporada 2024/2025 abrió el 21 de septiembre, con la reserva abierta todos los días de 8 a 18.'
+      en: 'The penguins are here from September to April. The 2024/2025 season opened on 21 September, with the reserve open daily 8:00 to 18:00.'
+      checked: '2026-12-25'
+      url: 'https://www.lmneuquen.com/pais/chubut-inaugura-la-temporada-pinguinos-magallanes-punta-tombo-y-dos-bahias-dias-y-precios-n1140570'
+  wikipedia: 'Cabo Dos Bahías'
+  sources:
+    - {
+        title: 'Wikipedia: Cabo Dos Bahías',
+        url: 'https://es.wikipedia.org/wiki/Cabo_Dos_Bah%C3%ADas',
+      }
+    - {
+        title: 'Temporada de pingüinos en Punta Tombo y Dos Bahías (LM Neuquén, 2024)',
+        url: 'https://www.lmneuquen.com/pais/chubut-inaugura-la-temporada-pinguinos-magallanes-punta-tombo-y-dos-bahias-dias-y-precios-n1140570',
+      }
+
+- id: punta-del-marques
+  name: { es: 'Punta del Marqués', en: 'Punta del Marqués' }
+  role: visit
+  kind: wildlife
+  worth: 2
+  appeal: { wildlife: 3, nature: 2 }
+  pos: [-45.9592, -67.5348]
+  tags: [wildlife, beach]
+  plans:
+    - id: loberia
+      what:
+        {
+          es: 'Mirar la colonia de lobos marinos desde los miradores de la punta',
+          en: 'Watch the sea lion colony from the viewpoints on the point',
+        }
+      hours: 1.5
+      effort: 1
+      best: afternoon
+  good: [kids]
+  crowd: [2, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Una reserva sobre el extremo de la punta, a unos 7 km de Rada Tilly, creada para cuidar y mirar una colonia de lobos marinos de un pelo. Es la salida de fauna más cercana a Comodoro Rivadavia.'
+    en: 'A reserve on the tip of the point, some 7 km from Rada Tilly, set up to protect and watch a colony of South American sea lions. It is the closest wildlife outing to Comodoro Rivadavia.'
+  todo:
+    es: ['Mirar los lobos marinos desde los miradores', 'Seguir la costa con vista al mar abierto']
+    en: ['Watch the sea lions from the viewpoints', 'Follow the coast with views over the open sea']
+  tip:
+    es: 'No hay reparo del viento ni servicios: llevá abrigo y agua. Confirmá el estado del camino y el horario con la oficina de turismo de Rada Tilly.'
+    en: 'There is no shelter from the wind and no services: bring a warm layer and water. Check the road and opening hours with the Rada Tilly tourist office.'
+  wikipedia: 'Reserva natural Punta del Marqués'
+  sources:
+    - {
+        title: 'Wikipedia: Reserva natural Punta del Marqués',
+        url: 'https://es.wikipedia.org/wiki/Reserva_natural_Punta_del_Marqu%C3%A9s',
+      }
+
+- id: rada-tilly
+  name: { es: 'Rada Tilly', en: 'Rada Tilly' }
+  role: visit
+  kind: beach
+  worth: 1
+  appeal: { beach: 2, relax: 2 }
+  pos: [-45.9307, -67.5488]
+  tags: [beach, town]
+  plans:
+    - id: playa
+      what:
+        {
+          es: 'Caminar la playa y la costanera y pasar la tarde junto al mar',
+          en: 'Walk the beach and the seafront and spend the afternoon by the sea',
+        }
+      hours: 3
+      effort: 1
+      best: afternoon
+  good: [kids]
+  crowd: [4, 3, 2, 1, 1, 1, 1, 1, 1, 1, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Un balneario sobre una bahía chica, 15 km al sur de Comodoro Rivadavia, que se presenta como el más austral de América. Tiene playa y costanera, y se llena en verano.'
+    en: 'A seaside resort on a small bay, 15 km south of Comodoro Rivadavia, which presents itself as the southernmost beach resort in the Americas. It has a beach and a seafront, and fills up in summer.'
+  todo:
+    es: ['Pasear por la costanera y la playa', 'Seguir hasta la reserva de Punta del Marqués']
+    en: ['Stroll the seafront and the beach', 'Go on to the Punta del Marqués reserve']
+  tip:
+    es: 'El mar es frío todo el año y el viento levanta arena: llevá abrigo incluso en enero.'
+    en: 'The sea is cold all year and the wind lifts sand: bring a warm layer even in January.'
+  wikipedia: 'Rada Tilly'
+  sources:
+    - { title: 'Wikipedia: Rada Tilly', url: 'https://es.wikipedia.org/wiki/Rada_Tilly' }
+
+- id: museo-nacional-del-petroleo
+  name: { es: 'Museo Nacional del Petróleo', en: 'National Oil Museum' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-45.8372, -67.481]
+  tags: [culture, city]
+  plans:
+    - id: museo
+      what:
+        {
+          es: 'Recorrer el museo de sitio levantado alrededor del Pozo N.° 2, de 1907, y probar los simuladores',
+          en: 'Go through the site museum built around Well No. 2, from 1907, and try the simulators',
+        }
+      hours: 1.5
+      effort: 1
+  good: [rain, kids]
+  crowd: [2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  about:
+    es: 'El museo de la historia del petróleo en Comodoro Rivadavia, armado sobre el pozo donde brotó en 1907 el primer petróleo estatal. Con guías, simuladores y paneles explica cómo se forma, se extrae y se usa.'
+    en: 'The museum of oil history in Comodoro Rivadavia, built around the well where the first state oil gushed in 1907. With guides, simulators and panels it explains how oil forms, is extracted and used.'
+  todo:
+    es: ['Ver el Pozo N.° 2 de 1907', 'Recorrer las salas con un guía']
+    en: ['See Well No. 2 from 1907', 'Go through the rooms with a guide']
+  tip:
+    es: 'Los horarios cambian según el día de la semana: confirmalos antes de ir.'
+    en: 'Hours vary by day of the week: check them before going.'
+  wikipedia: 'Museo Nacional del Petróleo'
+  sources:
+    - {
+        title: 'Wikipedia: Museo Nacional del Petróleo',
+        url: 'https://es.wikipedia.org/wiki/Museo_Nacional_del_Petr%C3%B3leo',
+      }
+
+- id: la-trochita
+  name: { es: 'La Trochita', en: 'La Trochita' }
+  role: visit
+  kind: heritage
+  worth: 3
+  appeal: { culture: 4, nature: 2 }
+  pos: [-42.9042, -71.3186]
+  tags: [culture]
+  plans:
+    - id: paseo
+      what:
+        {
+          es: 'Subir al tren a vapor de trocha angosta para el paseo turístico desde la estación de Esquel',
+          en: 'Ride the narrow-gauge steam train on the tourist trip from Esquel station',
+        }
+      hours: 2.5
+      effort: 1
+      guide: true
+  good: [kids]
+  crowd: [4, 3, 2, 1, 1, 2, 3, 3, 2, 2, 2, 2]
+  access: paved
+  car: no
+  about:
+    es: 'El Viejo Expreso Patagónico, un tren de trocha angosta de más de cien años con locomotoras a vapor, Monumento Histórico Nacional desde 1998. Los paseos turísticos salen de la estación de Esquel.'
+    en: 'The Old Patagonian Express, a narrow-gauge train more than a hundred years old with steam locomotives, a National Historic Monument since 1998. The tourist trips leave from Esquel station.'
+  todo:
+    es:
+      [
+        'Recorrer la estación y mirar las locomotoras',
+        'Hacer el paseo por la estepa en los vagones de madera',
+      ]
+    en:
+      [
+        'Look around the station and the locomotives',
+        'Ride across the steppe in the wooden carriages',
+      ]
+  tip:
+    es: 'Los días y horarios de salida cambian según la temporada: sacá el boleto antes en la web de La Trochita.'
+    en: 'Departure days and times change with the season: buy your ticket in advance on the La Trochita website.'
+  notes:
+    - es: 'Hay que presentarse en la estación una hora antes de la salida para el check-in. La estación de Esquel no recibe pagos en efectivo.'
+      en: 'You must be at the station one hour before departure for check-in. Esquel station does not take cash.'
+      checked: '2026-12-25'
+      url: 'https://latrochita.org.ar/'
+  wikipedia: 'La Trochita'
+  sources:
+    - { title: 'La Trochita: Viejo Expreso Patagónico', url: 'https://latrochita.org.ar/' }
+    - { title: 'Wikipedia: La Trochita', url: 'https://es.wikipedia.org/wiki/La_Trochita' }
+
+- id: laguna-la-zeta
+  name: { es: 'Laguna La Zeta', en: 'Laguna La Zeta' }
+  role: visit
+  kind: lake
+  worth: 2
+  appeal: { water: 2, relax: 3 }
+  pos: [-42.8961, -71.3498]
+  tags: [water, mountain]
+  plans:
+    - id: tarde
+      what:
+        {
+          es: 'Pasar la tarde junto a la laguna, con picnic y un chapuzón en la playita',
+          en: 'Spend the afternoon by the lake, with a picnic and a dip at the small beach',
+        }
+      hours: 3
+      effort: 1
+      best: afternoon
+  good: [kids, picnic, swim]
+  crowd: [4, 3, 2, 1, 1, 1, 2, 1, 1, 1, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Una laguna de origen glaciar en un valle suave a unos 15 minutos de Esquel, con playa. Sirve para una tarde de verano en familia, con picnic, kayak o vela.'
+    en: 'A glacial lake in a gentle valley some 15 minutes from Esquel, with a beach. It suits a family summer afternoon, with a picnic, kayaking or sailing.'
+  todo:
+    es: ['Armar un picnic en la costa', 'Probar el kayak o la vela']
+    en: ['Have a picnic on the shore', 'Try kayaking or sailing']
+  tip:
+    es: 'El acceso es de ripio, con curvas: con lluvia o nieve andá despacio.'
+    en: 'The access is gravel, with bends: drive slowly in rain or snow.'
+  sources:
+    - {
+        title: 'La laguna patagónica ideal para el verano (El Cronista)',
+        url: 'https://www.cronista.com/clase/break/la-laguna-patagonica-que-es-un-paraiso-natural-y-es-perfecta-para-disfrutar-en-verano',
+      }
+
+- id: cascadas-nant-y-fall
+  name: { es: 'Cascadas del Nant y Fall', en: 'Nant y Fall waterfalls' }
+  role: visit
+  kind: waterfall
+  worth: 2
+  appeal: { nature: 4 }
+  pos: [-43.1902, -71.4717]
+  tags: [water, forest]
+  plans:
+    - id: pasarelas
+      what:
+        {
+          es: 'Caminar los senderos y pasarelas del bosque hasta los miradores de las cascadas',
+          en: 'Walk the forest trails and boardwalks to the waterfall viewpoints',
+        }
+      hours: 2
+      effort: 1
+  good: [kids, picnic]
+  crowd: [4, 3, 2, 1, 1, 1, 2, 1, 2, 2, 2, 3]
+  access: gravel
+  car: needed
+  about:
+    es: 'Una serie de saltos del arroyo Nant y Fall, a unos 20 km de Trevelin, dentro de una reserva natural desde 1994. Entre ellos están La Petisa, Las Mellizas y el Salto Grande.'
+    en: 'A series of falls on the Nant y Fall stream, some 20 km from Trevelin, inside a nature reserve since 1994. They include La Petisa, Las Mellizas and the Salto Grande.'
+  todo:
+    es:
+      [
+        'Ver los saltos desde las pasarelas y los miradores',
+        'Mirar el cerro Trono de las Nubes desde la reserva',
+      ]
+    en:
+      [
+        'See the falls from the boardwalks and viewpoints',
+        'Look at Cerro Trono de las Nubes from the reserve',
+      ]
+  tip:
+    es: 'Con lluvia o hielo las pasarelas resbalan: llevá calzado con agarre.'
+    en: 'The boardwalks are slippery in rain or ice: wear shoes with good grip.'
+  notes:
+    - es: 'La reserva está abierta todo el año, con guardafauna, baños, proveeduría y un balneario.'
+      en: 'The reserve is open all year, with a ranger, toilets, a shop and a swimming area.'
+      checked: '2026-12-25'
+      url: 'https://es.wikipedia.org/wiki/Cascada_del_Nant_y_Fall'
+  wikipedia: 'Cascada del Nant y Fall'
+  sources:
+    - {
+        title: 'Wikipedia: Cascada del Nant y Fall',
+        url: 'https://es.wikipedia.org/wiki/Cascada_del_Nant_y_Fall',
+      }
+    - {
+        title: 'Campos de tulipanes en Trevelin (Visit Argentina, 2025)',
+        url: 'https://www.argentina.travel/novedades/campos-de-tulipanes-en-trevelin-el-espectaculo-floral-de-la-primavera-patagonica',
+      }
+
+- id: molino-nant-fach
+  name: { es: 'Molino Nant Fach', en: 'Nant Fach mill' }
+  role: visit
+  kind: museum
+  worth: 1
+  appeal: { culture: 3 }
+  pos: [-43.2029, -71.5635]
+  tags: [culture, town]
+  plans:
+    - id: molino
+      what:
+        {
+          es: 'Recorrer la réplica del molino de piedra y el museo de la familia Evans, con guía',
+          en: 'Tour the stone mill replica and the Evans family museum, with a guide',
+        }
+      hours: 1
+      effort: 1
+  good: [rain, kids]
+  crowd: [3, 3, 2, 1, 1, 1, 2, 1, 2, 4, 3, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Un museo privado en el Valle Hermoso, a unos 22 km de Trevelin, que reproduce los molinos de trigo galeses de fines del siglo XIX. Muestra la maquinaria de la harina, carruajes de época, instrumentos y utensilios de la colonia.'
+    en: 'A private museum in the Valle Hermoso, some 22 km from Trevelin, that reproduces the Welsh wheat mills of the late 19th century. It shows flour machinery, period carriages, instruments and everyday tools of the colony.'
+  todo:
+    es:
+      [
+        'Ver cómo se molía el trigo en el molino de piedra',
+        'Mirar los carruajes y los utensilios de los colonos',
+      ]
+    en:
+      [
+        'See how wheat was ground in the stone mill',
+        'Look at the carriages and the settlers’ tools',
+      ]
+  tip:
+    es: 'Con nevadas o lluvias fuertes, preguntá antes en la oficina de turismo de Trevelin si está abierto.'
+    en: 'After heavy snow or rain, ask the Trevelin tourist office first whether it is open.'
+  notes:
+    - es: 'Atiende todo el año, de 14 a 17. Confirmá el horario antes de ir.'
+      en: 'Open all year, 14:00 to 17:00. Check the hours before going.'
+      checked: '2026-12-25'
+      url: 'https://www.diariojornada.com.ar/254223/sociedad/invitan_a_visitar_el_molino_harinero_nant_fach/'
+  sources:
+    - {
+        title: 'Nant Fach, del arroyo pequeño (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/trevelin/museo-nant-fach.html',
+      }
+    - {
+        title: 'Visita al museo Nant Fach (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/trevelin/museo-regional-nant-fach.html',
+      }
+
+- id: campo-de-tulipanes
+  name: { es: 'Campo de tulipanes de Trevelin', en: 'Trevelin tulip field' }
+  role: visit
+  kind: park
+  worth: 2
+  appeal: { nature: 4 }
+  pos: [-43.1704, -71.5092]
+  tags: [town, culture]
+  plans:
+    - id: floracion
+      what:
+        {
+          es: 'Recorrer las pasarelas entre las hileras de tulipanes, con los Andes de fondo',
+          en: 'Walk the boardwalks between the rows of tulips, with the Andes behind',
+        }
+      hours: 1.5
+      effort: 1
+  good: [kids]
+  crowd: [1, 1, 1, 1, 1, 1, 1, 1, 1, 5, 3, 1]
+  access: gravel
+  car: needed
+  closedMonths: [1, 2, 3, 4, 5, 6, 7, 8, 9, 12]
+  about:
+    es: 'Un campo con más de 30 variedades de tulipanes en hileras, cerca de Trevelin, con la cordillera nevada de fondo. Solo abre unas semanas, entre octubre y noviembre.'
+    en: 'A field with over 30 varieties of tulips in rows, near Trevelin, with the snowy Andes behind. It is open only a few weeks, between October and November.'
+  todo:
+    es:
+      [
+        'Ir entre el 15 y el 30 de octubre, cuando están en su punto',
+        'Sacar fotos desde las pasarelas, al amanecer o al atardecer',
+      ]
+    en:
+      [
+        'Go between 15 and 30 October, at the peak of bloom',
+        'Take photos from the boardwalks, at sunrise or sunset',
+      ]
+  tip:
+    es: 'Las fechas de apertura cambian con el clima de cada año: confirmalas antes de armar el viaje.'
+    en: 'Opening dates change with each year’s weather: confirm them before planning the trip.'
+  notes:
+    - es: 'En 2025 abrió del 7 de octubre al 7 de noviembre, todos los días de 9 a 19, sin turno previo.'
+      en: 'In 2025 it opened from 7 October to 7 November, daily from 9:00 to 19:00, with no booking needed.'
+      checked: '2026-12-25'
+      url: 'https://www.argentina.travel/novedades/campos-de-tulipanes-en-trevelin-el-espectaculo-floral-de-la-primavera-patagonica'
+  sources:
+    - {
+        title: 'Campos de tulipanes en Trevelin (Visit Argentina, 2025)',
+        url: 'https://www.argentina.travel/novedades/campos-de-tulipanes-en-trevelin-el-espectaculo-floral-de-la-primavera-patagonica',
+      }
+
+- id: alerzal-milenario
+  name: { es: 'Alerzal Milenario', en: 'Alerzal Milenario' }
+  role: visit
+  kind: trail
+  worth: 3
+  appeal: { nature: 5, trek: 2 }
+  pos: [-42.7305, -71.7579]
+  tags: [forest, water, trek]
+  plans:
+    - id: navegacion
+      what:
+        {
+          es: 'Navegar el lago Menéndez desde Puerto Chucao y caminar entre los alerces hasta el Abuelo',
+          en: 'Sail across Lago Menéndez from Puerto Chucao and walk among the alerces to El Abuelo',
+        }
+      hours: 4
+      effort: 1
+      best: morning
+      guide: true
+  good: [kids]
+  crowd: [4, 3, 2, 1, 1, 1, 1, 1, 1, 1, 2, 2]
+  access: gravel
+  car: needed
+  closedMonths: [5, 6, 7, 8, 9]
+  about:
+    es: 'Un bosque de alerces (lahuán) del lago Menéndez, al que se llega en barco desde Puerto Chucao y por un sendero. Ahí está el Abuelo, un alerce de unos 2.620 años y 60 metros de alto.'
+    en: 'A grove of alerces (Patagonian cypress) on Lago Menéndez, reached by boat from Puerto Chucao and a trail. El Abuelo is here, an alerce about 2,620 years old and 60 metres tall.'
+  todo:
+    es: ['Navegar el lago Menéndez', 'Caminar hasta el Abuelo, el alerce más viejo']
+    en: ['Sail across Lago Menéndez', 'Walk to El Abuelo, the oldest alerce']
+  tip:
+    es: 'En Puerto Chucao no se venden pasajes: reservá la excursión antes con el prestador. La navegación depende de la época del año.'
+    en: 'Tickets are not sold at Puerto Chucao: book the excursion in advance with the operator. Sailing depends on the time of year.'
+  notes:
+    - es: 'En enero de 2026 hubo incendios forestales en la cordillera de Chubut y se cerraron sendas y caminos del Parque Nacional Los Alerces: confirmá el estado de la navegación y de los senderos antes de ir.'
+      en: 'In January 2026 there were forest fires in the Chubut Andes and trails and roads of Los Alerces National Park were closed: check the state of the boat trips and trails before going.'
+      checked: '2026-12-25'
+      url: 'https://www.interpatagonia.com/cholila/cabana-de-butch-cassidy-y-escuela-17-el-blanco.html'
+    - es: 'No hay venta de pasajes en Puerto Chucao: se sacan antes, con frecuencias que cambian según la época.'
+      en: 'No tickets are sold at Puerto Chucao: buy them beforehand, with frequencies that change through the year.'
+      checked: '2026-12-25'
+      url: 'https://www.argentina.gob.ar/node/276965'
+  sources:
+    - {
+        title: 'Servicios y prestadores, PN Los Alerces (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/node/276965',
+      }
+    - {
+        title: 'Parque Nacional Los Alerces (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/losalerces',
+      }
+    - {
+        title: 'Wikivoyage: Los Alerces National Park',
+        url: 'https://en.wikivoyage.org/wiki/Los_Alerces_National_Park',
+      }
+
+- id: rio-arrayanes
+  name: { es: 'Pasarela del río Arrayanes', en: 'Río Arrayanes footbridge' }
+  role: visit
+  kind: river
+  worth: 3
+  appeal: { nature: 4, trek: 2 }
+  pos: [-42.7261, -71.7416]
+  tags: [water, forest]
+  plans:
+    - id: lahuan-solitario
+      what:
+        {
+          es: 'Cruzar la pasarela y seguir por la orilla del río Menéndez hasta ver el lahuán solitario',
+          en: 'Cross the footbridge and follow the Menéndez river to the lone alerce',
+        }
+      hours: 1.5
+      effort: 1
+      km: 3
+  good: [kids, picnic]
+  crowd: [4, 3, 2, 1, 1, 1, 1, 1, 1, 1, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Una pasarela sobre el río Arrayanes, de aguas verdes, que une los lagos Verde y Futalaufquen. De ahí sale el sendero Lahuán Solitario, de 1,5 km hasta Puerto Chucao.'
+    en: 'A footbridge over the green Arrayanes river, which joins Lago Verde and Lago Futalaufquen. The Lahuán Solitario trail starts here, 1.5 km to Puerto Chucao.'
+  todo:
+    es: ['Cruzar la pasarela y mirar el río desde arriba', 'Caminar el sendero Lahuán Solitario']
+    en: ['Cross the footbridge and look down at the river', 'Walk the Lahuán Solitario trail']
+  tip:
+    es: 'Las playas de la zona no tienen guardavidas y el agua es profunda y fría. El estacionamiento es pago en temporada alta.'
+    en: 'The beaches here have no lifeguards and the water is deep and cold. Parking is charged in high season.'
+  notes:
+    - es: 'En enero de 2026 hubo incendios forestales en la cordillera de Chubut y se cerraron sendas y caminos del Parque Nacional Los Alerces: confirmá el estado de los senderos antes de ir.'
+      en: 'In January 2026 there were forest fires in the Chubut Andes and trails and roads of Los Alerces National Park were closed: check the state of the trails before going.'
+      checked: '2026-12-25'
+      url: 'https://www.interpatagonia.com/cholila/cabana-de-butch-cassidy-y-escuela-17-el-blanco.html'
+  sources:
+    - {
+        title: 'Servicios y prestadores, PN Los Alerces (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/node/276965',
+      }
+    - {
+        title: 'Horarios y cómo llegar, PN Los Alerces (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/node/154136',
+      }
+
+- id: cascada-irigoyen
+  name: { es: 'Cascada Irigoyen', en: 'Cascada Irigoyen' }
+  role: visit
+  kind: waterfall
+  worth: 1
+  appeal: { nature: 2 }
+  pos: [-42.8597, -71.602]
+  tags: [water, forest]
+  plans:
+    - id: miradores
+      what:
+        {
+          es: 'Caminar 150 metros hasta los miradores inferior y superior de la cascada',
+          en: 'Walk 150 metres to the lower and upper viewpoints of the waterfall',
+        }
+      hours: 1
+      effort: 1
+  good: [kids]
+  crowd: [4, 3, 2, 1, 1, 1, 2, 1, 1, 1, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Una cascada sobre la margen este del lago Futalaufquen, a 6 km de Villa Futalaufquen sobre la ruta provincial 71. Un sendero corto y bien marcado lleva a dos miradores.'
+    en: 'A waterfall on the east shore of Lago Futalaufquen, 6 km from Villa Futalaufquen on Provincial Route 71. A short, well-marked trail leads to two viewpoints.'
+  todo:
+    es:
+      [
+        'Mirar la cascada desde el mirador inferior y el superior',
+        'Seguir por la ruta 71 con paradas en el lago Futalaufquen',
+      ]
+    en:
+      [
+        'See the waterfall from the lower and upper viewpoints',
+        'Continue along Route 71 with stops at Lago Futalaufquen',
+      ]
+  tip:
+    es: 'Queda sobre la ruta del parque: sumala a la vuelta por el lago, no hace falta salir solo por ella.'
+    en: 'It is on the park road: add it to your drive along the lake, it is not worth a separate trip.'
+  sources:
+    - {
+        title: 'Servicios y prestadores, PN Los Alerces (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/node/276965',
+      }
+
+- id: parque-nacional-lago-puelo
+  name: { es: 'Parque Nacional Lago Puelo', en: 'Lago Puelo National Park' }
+  role: visit
+  kind: park
+  worth: 3
+  appeal: { nature: 4, trek: 3, water: 2 }
+  pos: [-42.0891, -71.6178]
+  tags: [forest, water, mountain]
+  plans:
+    - id: senderos-cortos
+      what:
+        {
+          es: 'Caminar los senderos cortos: el Bosque de las Sombras con pasarelas y el Pitranto Grande',
+          en: 'Walk the short trails: the Bosque de las Sombras boardwalks and Pitranto Grande',
+        }
+      hours: 2
+      effort: 1
+    - id: mirador-del-lago
+      what:
+        {
+          es: 'Subir por el bosque al mirador, una roca 130 metros sobre el lago',
+          en: 'Climb through the forest to the viewpoint, a rock 130 metres above the lake',
+        }
+      hours: 2.5
+      effort: 2
+  good: [kids, swim, picnic]
+  crowd: [5, 4, 2, 1, 1, 1, 2, 1, 1, 1, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Un parque de 27.674 hectáreas alrededor de un lago a solo 200 metros de altura, donde crecen árboles de la selva valdiviana. Tiene senderos cortos de media hora a pocas horas y playas sobre el lago.'
+    en: 'A 27,674-hectare park around a lake only 200 m above sea level, where Valdivian forest trees grow. It has short trails of half an hour to a few hours and beaches on the lake.'
+  todo:
+    es:
+      [
+        'Cruzar las pasarelas del Bosque de las Sombras',
+        'Subir al mirador del lago',
+        'Pasar la tarde en una playa',
+      ]
+    en:
+      [
+        'Cross the Bosque de las Sombras boardwalks',
+        'Climb to the lake viewpoint',
+        'Spend the afternoon on a beach',
+      ]
+  tip:
+    es: 'Con lluvia los senderos se ponen barrosos y las pasarelas resbalan. Antes de los recorridos de dificultad media o alta pasá por el puesto de la portada, porque el registro es obligatorio y gratuito.'
+    en: 'In rain the trails get muddy and boardwalks slippery. Before medium or hard routes stop at the gate post: registration is compulsory and free.'
+  notes:
+    - es: 'No se permite entrar con mascotas. Algunos senderos pueden estar cerrados o habilitados solo en parte por obras en las pasarelas.'
+      en: 'Pets are not allowed in. Some trails may be closed, or open only in part, because of boardwalk works.'
+      checked: '2026-12-25'
+      url: 'https://www.interpatagonia.com/lagopuelo/senderos-cortos-parque-nacional-lago-puelo.html'
+    - es: 'La entrada vale 72 horas para una misma persona. Al consultar la web oficial el parque no estaba cobrando el ingreso: preguntá antes de ir.'
+      en: 'The entry is valid for 72 hours for one person. When checked, the official site said the park was not charging entry: ask before going.'
+      checked: '2026-12-25'
+      url: 'https://www.argentina.gob.ar/parquesnacionales/lagopuelo'
+  wikipedia: 'Parque nacional Lago Puelo'
+  sources:
+    - {
+        title: 'Senderos cortos del Parque Nacional Lago Puelo (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/lagopuelo/senderos-cortos-parque-nacional-lago-puelo.html',
+      }
+    - {
+        title: 'Parque Nacional Lago Puelo (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/lagopuelo',
+      }
+    - {
+        title: 'Wikipedia: Parque nacional Lago Puelo',
+        url: 'https://es.wikipedia.org/wiki/Parque_nacional_Lago_Puelo',
+      }
+
+- id: catarata-corbata-blanca
+  name: { es: 'Catarata Corbata Blanca', en: 'Corbata Blanca waterfall' }
+  role: visit
+  kind: waterfall
+  worth: 1
+  appeal: { nature: 3, trek: 2 }
+  pos: [-42.0517, -71.4886]
+  tags: [water, forest]
+  plans:
+    - id: sendero
+      what:
+        {
+          es: 'Caminar por el bosque, siguiendo el arroyo, hasta la base de la catarata',
+          en: 'Walk through the forest, following the stream, to the base of the waterfall',
+        }
+      hours: 1.5
+      effort: 2
+  crowd: [4, 3, 2, 1, 1, 1, 2, 1, 1, 1, 2, 3]
+  access: gravel
+  car: needed
+  about:
+    es: 'Un salto alto y angosto en la ladera sur del Piltriquitrón, en una reserva provincial de El Hoyo. Se llega por un sendero corto de bosque andino, con ciprés, radal, coihue y ñire.'
+    en: 'A tall, narrow fall on the southern slope of Piltriquitrón, in a provincial reserve at El Hoyo. A short trail through Andean forest of cypress, radal, coihue and ñire leads to it.'
+  todo:
+    es:
+      [
+        'Caminar hasta la base de la catarata',
+        'Sumar una tarde en el lago Epuyén o en las chacras de fruta fina',
+      ]
+    en:
+      ['Walk to the foot of the waterfall', 'Add an afternoon at Lago Epuyén or at the berry farms']
+  tip:
+    es: 'Consultá en la Dirección de Turismo de El Hoyo el estado del sendero y las condiciones de ingreso. Es un área protegida: no se hace fuego y no se sale del sendero.'
+    en: 'Ask the El Hoyo tourism office about the state of the trail and entry conditions. It is a protected area: no fires and stay on the marked path.'
+  sources:
+    - {
+        title: 'Catarata Corbata Blanca (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/el-hoyo/catarata-corbata-blanca-reserva-provincial.html',
+      }
+
+- id: puerto-patriada
+  name: { es: 'Puerto Patriada', en: 'Puerto Patriada' }
+  role: visit
+  kind: beach
+  worth: 2
+  appeal: { beach: 3, water: 3, relax: 3 }
+  pos: [-42.1479, -71.5347]
+  tags: [water, beach, forest]
+  plans:
+    - id: playa
+      what:
+        {
+          es: 'Pasar el día en las playas del lago Epuyén, con kayak o paddle si querés',
+          en: 'Spend the day on the Lago Epuyén beaches, with kayaking or paddling if you like',
+        }
+      hours: 4
+      effort: 1
+  good: [kids, swim, picnic]
+  crowd: [5, 4, 2, 1, 1, 1, 1, 1, 1, 1, 2, 3]
+  access: gravel
+  car: needed
+  about:
+    es: 'Playas de arena clara y de guijarros sobre el lago Epuyén, a 13 km de El Hoyo y 26 de El Bolsón, rodeadas de bosque. El agua es calma y se ven miradores y senderos cerca.'
+    en: 'Pale-sand and pebble beaches on Lago Epuyén, 13 km from El Hoyo and 26 from El Bolsón, ringed by forest. The water is calm, with viewpoints and trails nearby.'
+  todo:
+    es: ['Bañarte y pasar el día en la playa', 'Remar en kayak o paddle por el lago']
+    en: ['Swim and spend the day on the beach', 'Paddle by kayak or stand-up board on the lake']
+  tip:
+    es: 'Llevá comida y bebida: hay despensas, pero poco. No hay acampe libre.'
+    en: 'Bring food and drinks: there are small shops, but not much. There is no free camping.'
+  notes:
+    - es: 'El acceso tiene costo de ingreso y el camping es arancelado.'
+      en: 'Entry is charged and the campsite is paid.'
+      checked: '2026-12-25'
+      url: 'https://www.rionegro.com.ar/?p=3946918'
+  sources:
+    - {
+        title: 'Cómo llegar a Puerto Patriada (Diario Río Negro, 2024)',
+        url: 'https://www.rionegro.com.ar/?p=3946918',
+      }
+    - {
+        title: 'Wikipedia: Reserva forestal Lago Epuyén',
+        url: 'https://es.wikipedia.org/wiki/Reserva_forestal_Lago_Epuy%C3%A9n',
+      }
+
+- id: cabana-de-butch-cassidy
+  name: { es: 'Cabaña de Butch Cassidy', en: 'Butch Cassidy’s cabin' }
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-42.4396, -71.4256]
+  tags: [culture]
+  plans:
+    - id: cabana
+      what:
+        {
+          es: 'Ver la cabaña donde vivieron Butch Cassidy y Sundance Kid y la Escuela 17 del valle de El Blanco',
+          en: 'See the cabin where Butch Cassidy and the Sundance Kid lived, and Escuela 17 in the El Blanco valley',
+        }
+      hours: 1
+      effort: 1
+  good: [kids]
+  crowd: [3, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Una cabaña de troncos en el valle de El Blanco, sobre la ruta provincial 71, donde vivieron entre 1902 y 1905 los bandoleros Butch Cassidy y Sundance Kid. Es patrimonio de la provincia, igual que la Escuela 17 del mismo valle.'
+    en: 'A log cabin in the El Blanco valley, on Provincial Route 71, where the outlaws Butch Cassidy and the Sundance Kid lived between 1902 and 1905. It is provincial heritage, as is Escuela 17 in the same valley.'
+  todo:
+    es:
+      [
+        'Leer la historia de la banda frente a la cabaña',
+        'Seguir al lago Lezana, que queda de camino',
+      ]
+    en: ['Read the gang’s story in front of the cabin', 'Go on to Lago Lezana, which is on the way']
+  tip:
+    es: 'Son edificios históricos protegidos: no te subas a las estructuras ni te lleves nada. Preguntá en la oficina de turismo de Cholila si se pueden ver por dentro y en qué horarios.'
+    en: 'These are protected historic buildings: do not climb on them or take anything. Ask the Cholila tourist office whether you can see inside and when.'
+  notes:
+    - es: 'En enero de 2026 hubo incendios forestales en la cordillera de Chubut, con sendas y caminos cerrados en el Parque Nacional Los Alerces: confirmá el estado de la ruta 71 antes de salir.'
+      en: 'In January 2026 there were forest fires in the Chubut Andes, with trails and roads closed in Los Alerces National Park: check the state of Route 71 before setting out.'
+      checked: '2026-12-25'
+      url: 'https://www.interpatagonia.com/cholila/cabana-de-butch-cassidy-y-escuela-17-el-blanco.html'
+  sources:
+    - {
+        title: 'La cabaña de Butch Cassidy y la Escuela 17 (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/cholila/cabana-de-butch-cassidy-y-escuela-17-el-blanco.html',
+      }

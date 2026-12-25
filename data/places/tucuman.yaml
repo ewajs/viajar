@@ -15,13 +15,21 @@
     en: 'A big, busy city, where independence was declared in 1816. Worth a night to see the Casa de la Independencia and break the drive before climbing to Tafí del Valle.'
   todo:
     es:
-      - 'Visitar la Casa de la Independencia'
-      - 'Caminar la plaza Independencia y sus alrededores'
-      - 'Subir al cerro San Javier a ver la ciudad desde arriba'
+      - 'Visitar la [Casa de la Independencia](casa-historica-de-la-independencia)'
+      - 'Caminar la plaza Independencia y sus alrededores, con el [Museo Casa Padilla](museo-casa-padilla)'
+      - 'Pasear por el [parque 9 de Julio](parque-9-de-julio)'
+      - 'Subir al [Cristo de San Javier](cristo-de-san-javier) a ver la ciudad desde arriba'
+      - 'Caminar los senderos de la [reserva Horco Molle](reserva-horco-molle)'
+      - 'Refrescarte en la [cascada del río Noque](cascada-del-rio-noque)'
+      - 'Pasar el día en el [dique El Cadillal](dique-el-cadillal)'
     en:
-      - 'Visit the Casa de la Independencia'
-      - 'Walk Plaza Independencia and the streets around it'
-      - 'Drive up Cerro San Javier to see the city from above'
+      - 'Visit the [Casa de la Independencia](casa-historica-de-la-independencia)'
+      - 'Walk Plaza Independencia and the streets around it, with the [Casa Padilla Museum](museo-casa-padilla)'
+      - 'Stroll [9 de Julio Park](parque-9-de-julio)'
+      - 'Drive up to the [San Javier Christ](cristo-de-san-javier) to see the city from above'
+      - 'Walk the trails of the [Horco Molle reserve](reserva-horco-molle)'
+      - 'Cool off at the [Río Noque waterfall](cascada-del-rio-noque)'
+      - 'Spend a day at [El Cadillal dam](dique-el-cadillal)'
   photos:
     - 'TucumanStreet2.jpg'
   wikipedia: 'San Miguel de Tucumán'
@@ -49,12 +57,20 @@
   todo:
     es:
       - 'Probar los quesos del valle'
-      - 'Ver los menhires en El Mollar, junto al lago La Angostura'
-      - 'Visitar el Museo Jesuítico de La Banda, a menos de 1 km del centro'
+      - 'Ver los [menhires](parque-de-los-menhires) en El Mollar'
+      - 'Visitar el [Museo Jesuítico de La Banda](museo-jesuitico-la-banda), a menos de 1 km del centro'
+      - 'Pasar la tarde en el [lago La Angostura](lago-la-angostura)'
+      - 'Caminar hasta la [cascada Los Alisos](cascada-los-alisos), mejor con guía'
+      - 'Subir al [abra del Infiernillo](abra-del-infiernillo), camino a Amaicha'
+      - 'Manejar la [Quebrada de los Sosa](quebrada-de-los-sosa), la entrada al valle'
     en:
       - 'Taste the valley’s cheeses'
-      - 'See the standing stones at El Mollar, by La Angostura lake'
-      - 'Visit the La Banda Jesuit museum, less than 1 km from the centre'
+      - 'See the [standing stones](parque-de-los-menhires) at El Mollar'
+      - 'Visit the [La Banda Jesuit Museum](museo-jesuitico-la-banda), less than 1 km from the centre'
+      - 'Spend the afternoon at [La Angostura lake](lago-la-angostura)'
+      - 'Hike to the [Los Alisos waterfall](cascada-los-alisos), best with a guide'
+      - 'Drive up to the [Infiernillo pass](abra-del-infiernillo), on the way to Amaicha'
+      - 'Drive the [Quebrada de los Sosa](quebrada-de-los-sosa), the way into the valley'
   tip:
     es: 'En febrero se hace el Festival Nacional del Queso y la villa se llena: reservá con tiempo.'
     en: 'The National Cheese Festival is held in February and the town fills up: book ahead.'
@@ -86,13 +102,15 @@
     en: 'The village of a Calchaquí indigenous community at 2,000 m, on the dry side of the mountains, 57 km from Tafí del Valle. It is the base for the Quilmes ruins and for carrying on along Route 40 to Cafayate.'
   todo:
     es:
-      - 'Visitar el Museo Pachamama'
-      - 'Ir a las ruinas de Quilmes a primera hora'
+      - 'Visitar el [Museo Pachamama](museo-pachamama)'
+      - 'Ir a las [ruinas de Quilmes](ruinas-de-quilmes) a primera hora'
       - 'Probar el vino casero del lugar'
+      - 'Subir al [abra del Infiernillo](abra-del-infiernillo) por la ruta 307, camino a Tafí'
     en:
-      - 'Visit the Pachamama Museum'
-      - 'Go to the Quilmes ruins first thing'
+      - 'Visit the [Pachamama Museum](museo-pachamama)'
+      - 'Go to the [Quilmes ruins](ruinas-de-quilmes) first thing'
       - 'Try the local home-made wine'
+      - 'Drive up to the [Infiernillo pass](abra-del-infiernillo) on Route 307, on the way to Tafí'
   photos:
     - 'Amaicha del Valle al atardecer.jpg'
     - 'Amaicha del Valle.JPG'
@@ -111,7 +129,16 @@
   role: visit
   pos: [-26.465, -66.0365]
   tags: [culture, desert, mountain]
-  hours: 2
+  kind: heritage
+  worth: 3
+  plans:
+    - id: recorrido
+      what:
+        es: 'Recorrer los recintos de la falda del cerro y el centro de interpretación'
+        en: 'Walk the enclosures on the hillside and the interpretation centre'
+      hours: 2
+      effort: 1
+      best: morning
   appeal: { nature: 3, trek: 2, culture: 5 }
   crowd: [3, 2, 1, 2, 1, 1, 3, 2, 1, 1, 1, 1]
   access: gravel
@@ -155,7 +182,16 @@
   role: visit
   pos: [-27.0565, -65.6707]
   tags: [forest, mountain, water]
-  hours: 1
+  kind: road
+  worth: 2
+  plans:
+    - id: ruta-307
+      what:
+        es: 'Subir por la ruta 307 entre la selva de montaña y parar en los miradores del río'
+        en: 'Drive up Route 307 through the mountain forest and stop at the river viewpoints'
+      hours: 1
+      effort: 1
+  good: [picnic]
   appeal: { nature: 4, trek: 1, water: 1 }
   crowd: [3, 2, 2, 2, 1, 1, 3, 2, 2, 2, 2, 2]
   access: paved
@@ -201,11 +237,11 @@
     en: 'A summer village 92 km from San Miguel de Tucumán, in a wooded valley at the foot of the Cumbres Calchaquíes, reached on tarmac from Trancas and Route 9. It has a river, short walks and a Lourdes grotto that fills up every 11 February.'
   todo:
     es:
-      - 'Caminar hasta la Piedra Pintada, a hora y media del pueblo'
+      - 'Caminar hasta la [Piedra Pintada](piedra-pintada-de-colalao), a hora y media del pueblo'
       - 'Visitar la Gruta de Lourdes'
       - 'Pasar la tarde en el río'
     en:
-      - 'Walk to the Piedra Pintada, an hour and a half from the village'
+      - 'Walk to the [Piedra Pintada](piedra-pintada-de-colalao), an hour and a half from the village'
       - 'Visit the Lourdes grotto'
       - 'Spend the afternoon by the river'
   photos:
@@ -226,3 +262,736 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
+  todo:
+    es:
+      - 'Ir a las [ruinas de Ibatín](ruinas-de-ibatin), donde estuvo la primera San Miguel de Tucumán'
+      - 'Subir al portal [Campo de los Alisos](campo-de-los-alisos) del parque nacional Aconquija'
+      - 'Pasar la tarde en el [dique Escaba](dique-escaba)'
+    en:
+      - 'Visit the [Ibatín ruins](ruinas-de-ibatin), where the first San Miguel de Tucumán stood'
+      - 'Go up to the [Campo de los Alisos](campo-de-los-alisos) gateway of Aconquija National Park'
+      - 'Spend the afternoon at [Escaba dam](dique-escaba)'
+
+- id: casa-historica-de-la-independencia
+  name: { es: 'Casa Histórica de la Independencia', en: 'Casa Histórica de la Independencia' }
+  role: visit
+  kind: museum
+  worth: 3
+  appeal: { culture: 4 }
+  pos: [-26.833, -65.2045]
+  tags: [culture, city]
+  plans:
+    - id: museo
+      what:
+        {
+          es: 'Visitar la casa donde se declaró la independencia, en 1816, y su museo',
+          en: 'Visit the house where independence was declared in 1816, and its museum',
+        }
+      hours: 1.5
+      effort: 1
+  good: [rain, kids]
+  crowd: [2, 2, 2, 2, 2, 2, 4, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  about:
+    es: 'Casa colonial del centro de San Miguel de Tucumán donde sesionó el Congreso de 1816. Es la sede del Museo Nacional de la Independencia.'
+    en: 'A colonial house in the centre of San Miguel de Tucumán where the 1816 Congress met. It is the home of the National Museum of Independence.'
+  todo:
+    es:
+      - 'Entrar al salón de la jura de la independencia'
+      - 'Recorrer los patios y las salas del museo'
+    en:
+      - 'Step into the hall where independence was declared'
+      - 'Walk the courtyards and the museum rooms'
+  tip:
+    es: 'Alrededor del 9 de julio hay mucha gente y actos. Confirmá los horarios antes de ir.'
+    en: 'Around 9 July it is crowded and there are ceremonies. Check the hours before you go.'
+  wikipedia: 'Casa de Tucumán'
+  sources:
+    - {
+        title: 'Wikipedia: Casa de Tucumán',
+        url: 'https://es.wikipedia.org/wiki/Casa_de_Tucum%C3%A1n',
+      }
+
+- id: museo-casa-padilla
+  name: { es: 'Museo Casa Padilla', en: 'Casa Padilla Museum' }
+  role: visit
+  kind: museum
+  worth: 1
+  appeal: { culture: 2 }
+  pos: [-26.8304, -65.2046]
+  tags: [culture, city]
+  plans:
+    - id: museo
+      what:
+        {
+          es: 'Recorrer la casona de 1860 con sus muebles y su arte decorativo europeo y oriental',
+          en: 'Tour the 1860 mansion with its furniture and European and Oriental decorative art',
+        }
+      hours: 1
+      effort: 1
+  good: [rain]
+  crowd: [2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  about:
+    es: 'Casona italianizante frente a la plaza Independencia, construida hacia 1860 por la familia Padilla. Muestra sus muebles y colecciones de arte de Europa y Oriente.'
+    en: 'An Italianate mansion facing Plaza Independencia, built around 1860 by the Padilla family. It shows its furniture and art collections from Europe and the East.'
+  todo:
+    es:
+      - 'Recorrer las salas de la casona'
+      - 'Seguir a la [Casa Histórica](casa-historica-de-la-independencia), a unas cuadras'
+    en:
+      - 'Walk through the rooms of the mansion'
+      - 'Go on to the [Casa Histórica](casa-historica-de-la-independencia), a few blocks away'
+  tip:
+    es: 'Los horarios cambian y suele cerrar los lunes: confirmá antes de ir.'
+    en: 'Hours change and it usually closes on Mondays: check before you go.'
+  notes:
+    - {
+        es: 'La ficha oficial de abril de 2026 lo da abierto de martes a viernes de 9 a 12:30, con entrada libre; una versión anterior sumaba las tardes y los sábados.',
+        en: 'The official listing of April 2026 has it open Tuesday to Friday 9 to 12:30, with free entry; an earlier version added afternoons and Saturdays.',
+        checked: '2026-12-25',
+        url: 'https://www.tucumanturismo.gob.ar/articulos/articulo/235/padilla-house-museum?lang=EN',
+      }
+  sources:
+    - {
+        title: 'Padilla House Museum (Tucumán Turismo)',
+        url: 'https://www.tucumanturismo.gob.ar/articulos/articulo/235/padilla-house-museum?lang=EN',
+      }
+
+- id: parque-9-de-julio
+  name: { es: 'Parque 9 de Julio', en: '9 de Julio Park' }
+  role: visit
+  kind: park
+  worth: 1
+  appeal: { relax: 2 }
+  pos: [-26.827, -65.1861]
+  tags: [city, forest]
+  plans:
+    - id: paseo
+      what:
+        {
+          es: 'Pasear por el parque diseñado por Thays y por la costa del lago',
+          en: 'Stroll the park Thays designed and the lake shore',
+        }
+      hours: 2
+      effort: 1
+  good: [kids, picnic, dogs]
+  crowd: [2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  about:
+    es: 'El gran parque de San Miguel de Tucumán, trazado por Charles Thays al este de la ciudad. Tiene lago, juegos para chicos y varias avenidas arboladas.'
+    en: 'The big park of San Miguel de Tucumán, laid out by Charles Thays on the east side of the city. It has a lake, playgrounds and many tree-lined avenues.'
+  todo:
+    es:
+      - 'Caminar o andar en bicicleta por las avenidas del parque'
+      - 'Pasar una tarde en la costa del lago'
+    en:
+      - 'Walk or cycle the park’s avenues'
+      - 'Spend an afternoon on the lake shore'
+  tip:
+    es: 'Por las avenidas pasan autos rápido: cruzá con cuidado. De noche conviene ir por los sectores con gente.'
+    en: 'Cars move fast along the avenues: cross with care. At night stick to the busier parts.'
+  sources:
+    - {
+        title: '9 de Julio Park (Tucumán Turismo)',
+        url: 'https://www.tucumanturismo.gob.ar/articulos/articulo/645/9-de-julio-park?lang=EN',
+      }
+    - {
+        title: 'Wikipedia: Ninth of July Park',
+        url: 'https://en.wikipedia.org/wiki/Ninth_of_July_Park',
+      }
+
+- id: cristo-de-san-javier
+  name: { es: 'Cristo de San Javier', en: 'San Javier Christ' }
+  role: visit
+  kind: viewpoint
+  worth: 2
+  appeal: { nature: 3, culture: 1 }
+  pos: [-26.7963, -65.361]
+  tags: [mountain, culture]
+  plans:
+    - id: mirador
+      what:
+        {
+          es: 'Subir al mirador del Cristo Bendicente, ver la ciudad desde arriba y pasar por el centro de interpretación',
+          en: 'Drive up to the Cristo Bendicente viewpoint, see the city from above and call at the interpretation centre',
+        }
+      hours: 1.5
+      effort: 1
+      best: afternoon
+  good: [kids, picnic]
+  crowd: [3, 3, 2, 2, 2, 2, 3, 2, 2, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Una estatua de 28 m, obra de Juan Carlos Iramain y puesta en 1942, en lo alto del cerro San Javier, a 25 km de la capital. Desde ahí se ve San Miguel de Tucumán y Yerba Buena.'
+    en: 'A 28 m statue by Juan Carlos Iramain, put up in 1942, on top of Cerro San Javier, 25 km from the capital. It looks down over San Miguel de Tucumán and Yerba Buena.'
+  todo:
+    es:
+      - 'Subir por la ruta 338 hasta el complejo del Cristo'
+      - 'Mirar la ciudad de día y de noche'
+      - 'Probar el parapente o la tirolesa en las oficinas de turismo activo'
+    en:
+      - 'Drive up Route 338 to the Cristo complex'
+      - 'Look at the city by day and by night'
+      - 'Try paragliding or the zip line at the active-tourism offices'
+  tip:
+    es: 'La ruta es de montaña y con curvas: manejala con cuidado y de día. Con niebla no se ve nada de abajo.'
+    en: 'It is a mountain road with bends: drive it carefully and in daylight. In fog you will see nothing of the city below.'
+  sources:
+    - {
+        title: 'San Javier (Tucumán Turismo)',
+        url: 'https://www.tucumanturismo.gob.ar/articulos/articulo/181/san-javier',
+      }
+    - {
+        title: 'Cristo Redentor (Argentina.gob.ar)',
+        url: 'https://www.argentina.gob.ar/cultura/monumentos/cristo-redentor-tucuman',
+      }
+
+- id: reserva-horco-molle
+  name: { es: 'Reserva Horco Molle', en: 'Horco Molle Reserve' }
+  role: visit
+  kind: park
+  worth: 2
+  appeal: { nature: 3, trek: 2, wildlife: 2 }
+  pos: [-26.793, -65.3164]
+  tags: [forest, trek, wildlife]
+  plans:
+    - id: senderos
+      what:
+        {
+          es: 'Caminar los senderos de yungas, con miradores, y mirar el jardín botánico',
+          en: 'Walk the cloud-forest trails, with viewpoints, and see the botanical garden',
+        }
+      hours: 3
+      effort: 1
+      best: morning
+  good: [kids, picnic]
+  crowd: [3, 3, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Una reserva de yungas a 15 km de la capital, con jardín botánico, senderos y zonas para picnic. Se puede ir con guía.'
+    en: 'A cloud-forest reserve 15 km from the capital, with a botanical garden, trails and picnic areas. Guided visits are available.'
+  todo:
+    es:
+      - 'Hacer una visita guiada para conocer la flora y la fauna'
+      - 'Almorzar en la zona de parrillas'
+    en:
+      - 'Take a guided visit to get to know the flora and fauna'
+      - 'Have lunch in the grill area'
+  tip:
+    es: 'Los senderos resbalan después de la lluvia: calzado con agarre. Se paga entrada; confirmá el horario antes de ir.'
+    en: 'The trails get slippery after rain: wear shoes with grip. There is an entrance fee; check the hours before you go.'
+  sources:
+    - {
+        title: 'Horco Molle Reserve and Botanical Garden (Tucumán Turismo)',
+        url: 'https://www.tucumanturismo.gob.ar/articulos/articulo/656/horco-molle-reserve-and-botanical-garden',
+      }
+
+- id: cascada-del-rio-noque
+  name: { es: 'Cascada del río Noque', en: 'Río Noque waterfall' }
+  role: visit
+  kind: waterfall
+  worth: 2
+  appeal: { nature: 3, trek: 2, water: 2 }
+  pos: [-26.7866, -65.3878]
+  tags: [water, forest, trek]
+  plans:
+    - id: sendero
+      what:
+        {
+          es: 'Caminar siguiendo el río hasta una cascada escondida y refrescarte',
+          en: 'Follow the river on foot to a hidden waterfall and cool off',
+        }
+      hours: 2
+      effort: 1
+  good: [kids, swim]
+  crowd: [4, 3, 2, 2, 1, 1, 3, 2, 2, 2, 2, 3]
+  access: gravel
+  car: needed
+  about:
+    es: 'Un sendero corto y fácil, al lado del río Noque, termina en una cascada con pileta, en las sierras de San Javier. Es un plan de medio día para la familia.'
+    en: 'A short, easy trail by the Noque river ends at a waterfall with a pool, in the San Javier hills. It is a half-day outing for the family.'
+  todo:
+    es:
+      - 'Seguir el sendero junto al río'
+      - 'Bañarte en la pileta de la cascada si hace calor'
+    en:
+      - 'Follow the trail along the river'
+      - 'Swim in the waterfall pool if it is hot'
+  tip:
+    es: 'Preguntá en San Javier por dónde se entra y cómo está el sendero. Con lluvias fuertes el río crece: no cruces.'
+    en: 'Ask in San Javier where to go in and how the trail is. After heavy rain the river rises: do not cross it.'
+  sources:
+    - {
+        title: 'Río Noque Waterfall (Tucumán Turismo)',
+        url: 'https://www.tucumanturismo.gob.ar/articulos/articulo/664/rio-noque-waterfall',
+      }
+
+- id: dique-el-cadillal
+  name: { es: 'Dique El Cadillal', en: 'El Cadillal Dam' }
+  role: visit
+  kind: lake
+  worth: 2
+  appeal: { water: 3, relax: 3 }
+  pos: [-26.6236, -65.2003]
+  tags: [water, mountain]
+  plans:
+    - id: dique
+      what:
+        {
+          es: 'Pasar el día junto al embalse: mirador, aerosilla, museo arqueológico y almuerzo',
+          en: 'Spend the day by the reservoir: viewpoint, chairlift, archaeological museum and lunch',
+        }
+      hours: 3
+      effort: 1
+  good: [kids, picnic]
+  crowd: [4, 3, 2, 2, 1, 1, 3, 2, 2, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Un embalse sobre el río Salí, unos 21 km al norte de San Miguel de Tucumán, con costa, aerosilla, un museo arqueológico y un anfiteatro. La gente de la ciudad viene a pasar el día.'
+    en: 'A reservoir on the Salí river, about 21 km north of San Miguel de Tucumán, with a shore, a chairlift, an archaeological museum and an amphitheatre. City people come for the day.'
+  todo:
+    es:
+      - 'Subir en la aerosilla para ver el embalse y las sierras'
+      - 'Pasar por el museo arqueológico'
+      - 'Pescar pejerreyes, en las épocas en que se puede'
+    en:
+      - 'Ride the chairlift for a view of the reservoir and hills'
+      - 'Call at the archaeological museum'
+      - 'Fish for pejerrey, when it is allowed'
+  tip:
+    es: 'En verano y los fines de semana se llena. La pesca tiene vedas: confirmá en el lugar.'
+    en: 'It fills up in summer and on weekends. Fishing has closed seasons: check on the spot.'
+  wikipedia: 'Embalse El Cadillal'
+  sources:
+    - {
+        title: 'Wikipedia: Embalse El Cadillal',
+        url: 'https://es.wikipedia.org/wiki/Embalse_El_Cadillal',
+      }
+
+- id: dique-escaba
+  name: { es: 'Dique Escaba', en: 'Escaba Dam' }
+  role: visit
+  kind: lake
+  worth: 1
+  appeal: { nature: 3, water: 2 }
+  pos: [-27.6673, -65.7614]
+  tags: [water, mountain, forest]
+  plans:
+    - id: dique
+      what:
+        {
+          es: 'Pasar la tarde junto al embalse de 500 hectáreas, entre cerros cubiertos de selva',
+          en: 'Spend the afternoon by the 500-hectare reservoir, among forest-covered hills',
+        }
+      hours: 3
+      effort: 1
+  good: [picnic]
+  crowd: [3, 2, 2, 2, 1, 1, 2, 1, 1, 2, 2, 3]
+  access: gravel
+  car: needed
+  about:
+    es: 'Un embalse en una quebrada del sur de Tucumán, rodeado de cerros de selva, a unos 25 km de Alberdi. Se pesca y se navega.'
+    en: 'A reservoir in a gorge in southern Tucumán, ringed by forested hills, some 25 km from Alberdi. It is used for fishing and boating.'
+  todo:
+    es:
+      - 'Manejar hasta el mirador al dique'
+      - 'Pescar o navegar, si hay servicios en temporada'
+    en:
+      - 'Drive up to the dam viewpoint'
+      - 'Fish or boat, if services run in season'
+  tip:
+    es: 'Desde Alberdi el asfalto llega hasta el llano y después hay ripio de montaña. En verano las lluvias complican el camino: preguntá antes.'
+    en: 'From Alberdi the tarmac runs across the plain and then there is mountain gravel. Summer rain complicates the road: ask before you go.'
+  wikipedia: 'Dique Escaba'
+  sources:
+    - { title: 'Wikipedia: Dique Escaba', url: 'https://es.wikipedia.org/wiki/Dique_Escaba' }
+
+- id: parque-de-los-menhires
+  name: { es: 'Parque de los Menhires', en: 'Los Menhires park' }
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-26.9399, -65.7099]
+  tags: [culture, mountain]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Recorrer el museo al aire libre de los menhires tallados, en El Mollar',
+          en: 'Tour the open-air museum of carved standing stones in El Mollar',
+        }
+      hours: 1
+      effort: 1
+  good: [kids]
+  crowd: [4, 3, 2, 3, 2, 2, 4, 2, 2, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Cerca de cincuenta piedras de hasta 3 m de altura y más de 2.000 años, muchas con caras humanas o de felinos, frente a la plaza de El Mollar. Se asocian con cultos a la fertilidad.'
+    en: 'About fifty stones up to 3 m high and over 2,000 years old, many with human or feline faces, opposite El Mollar’s square. They are linked to fertility cults.'
+  todo:
+    es:
+      - 'Ver las caras talladas de los menhires'
+      - 'Seguir hasta el [lago La Angostura](lago-la-angostura), a unos minutos'
+    en:
+      - 'See the faces carved on the stones'
+      - 'Go on to [La Angostura lake](lago-la-angostura), a few minutes away'
+  notes:
+    - {
+        es: 'Abre de martes a sábado de 9 a 19, domingos y lunes de 9 a 14, y feriados de 9 a 12 y de 15 a 18. La entrada es gratis.',
+        en: 'It opens Tuesday to Saturday 9 to 19, Sundays and Mondays 9 to 14, and holidays 9 to 12 and 15 to 18. Entry is free.',
+        checked: '2026-12-25',
+        url: 'https://www.tucumanturismo.gob.ar/articulos/articulo/854/los-menhires-open-air-archaeological-museum',
+      }
+  sources:
+    - {
+        title: 'Los Menhires open-air Archaeological Museum (Tucumán Turismo)',
+        url: 'https://www.tucumanturismo.gob.ar/articulos/articulo/854/los-menhires-open-air-archaeological-museum',
+      }
+
+- id: lago-la-angostura
+  name: { es: 'Lago La Angostura', en: 'La Angostura lake' }
+  role: visit
+  kind: lake
+  worth: 2
+  appeal: { nature: 3, water: 2, relax: 2 }
+  pos: [-26.9324, -65.6947]
+  tags: [water, mountain]
+  plans:
+    - id: costa
+      what:
+        {
+          es: 'Pasear por la costa, mirar las sierras nevadas del Aconquija y tomar algo en El Mollar',
+          en: 'Stroll the shore, look at the snowy Aconquija range and have something to eat in El Mollar',
+        }
+      hours: 2
+      effort: 1
+  good: [kids, picnic, dogs]
+  crowd: [4, 3, 2, 3, 2, 2, 4, 2, 2, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Un embalse del valle de Tafí, al pie del cerro Ñuñorco y con las sierras del Aconquija de fondo. El pueblo de El Mollar queda en su orilla sur; la costa es reserva natural.'
+    en: 'A reservoir in the Tafí valley, at the foot of Cerro Ñuñorco with the Aconquija range behind. The village of El Mollar sits on its south shore; the shore is a nature reserve.'
+  todo:
+    es:
+      - 'Parar en el mirador de El Mollar'
+      - 'Hacer un picnic en la costa'
+    en:
+      - 'Stop at the El Mollar viewpoint'
+      - 'Have a picnic on the shore'
+  tip:
+    es: 'El agua es fría y el viento sopla fuerte a la tarde: llevá abrigo.'
+    en: 'The water is cold and the wind blows hard in the afternoon: take warm clothes.'
+  wikipedia: 'Lago El Mollar'
+  sources:
+    - { title: 'Wikipedia: Lago El Mollar', url: 'https://es.wikipedia.org/wiki/Lago_El_Mollar' }
+    - {
+        title: 'Wikipedia: Reserva provincial La Angostura',
+        url: 'https://es.wikipedia.org/wiki/Reserva_provincial_La_Angostura',
+      }
+
+- id: museo-jesuitico-la-banda
+  name: { es: 'Museo Jesuítico de La Banda', en: 'La Banda Jesuit Museum' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-26.8597, -65.7172]
+  tags: [culture]
+  plans:
+    - id: museo
+      what:
+        {
+          es: 'Recorrer la estancia jesuítica de 1718, con la capilla, la quesería y salas con luces y sonidos',
+          en: 'Tour the 1718 Jesuit estancia, with its chapel, cheese dairy and rooms with lights and sound',
+        }
+      hours: 1.5
+      effort: 1
+  good: [rain, kids]
+  crowd: [4, 3, 2, 3, 2, 2, 4, 2, 2, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Una estancia que levantaron los jesuitas en 1718, a poco más de un kilómetro del centro de Tafí del Valle. Cuenta cómo se vivía y cómo se hacía el queso en el valle.'
+    en: 'An estancia the Jesuits built in 1718, a little over a kilometre from the centre of Tafí del Valle. It tells how people lived and made cheese in the valley.'
+  todo:
+    es:
+      - 'Entrar a la capilla, la sacristía y las salas de la casa'
+      - 'Ver la quesería'
+    en:
+      - 'Go into the chapel, the sacristy and the rooms of the house'
+      - 'See the cheese dairy'
+  tip:
+    es: 'A veces cierra por temporadas: confirmá antes de ir.'
+    en: 'It sometimes closes for a while: check before you go.'
+  notes:
+    - {
+        es: 'Abre de martes a domingo de 8 a 18. La entrada general costaba $ 3.000, $ 1.500 para jubilados y estudiantes, y es gratis para vecinos de Tafí del Valle.',
+        en: 'It opens Tuesday to Sunday 8 to 18. General entry was $3,000, $1,500 for seniors and students, and free for Tafí del Valle residents.',
+        checked: '2026-12-25',
+        url: 'https://www.tucumanturismo.gob.ar/articulos/articulo/865/la-banda-jesuit-museum',
+      }
+  sources:
+    - {
+        title: 'La Banda Jesuit Museum (Tucumán Turismo)',
+        url: 'https://www.tucumanturismo.gob.ar/articulos/articulo/865/la-banda-jesuit-museum',
+      }
+
+- id: cascada-los-alisos
+  name: { es: 'Cascada Los Alisos', en: 'Los Alisos waterfall' }
+  role: visit
+  kind: waterfall
+  worth: 2
+  appeal: { nature: 3, trek: 3 }
+  pos: [-26.9336, -65.8015]
+  tags: [water, mountain, trek]
+  plans:
+    - id: caminata
+      what:
+        {
+          es: 'Caminar por el valle del río del Mollar hasta la cascada escondida',
+          en: 'Walk up the río del Mollar valley to the hidden waterfall',
+        }
+      hours: 3
+      effort: 2
+      best: morning
+  good: [swim]
+  crowd: [3, 3, 2, 2, 1, 1, 3, 2, 1, 1, 2, 2]
+  access: rough
+  car: needed
+  about:
+    es: 'Una cascada escondida en las sierras al oeste de El Mollar, con una caminata de unas tres horas. A veces se ven cóndores, y se usa para rapel.'
+    en: 'A hidden waterfall in the hills west of El Mollar, with a walk of about three hours. Condors can sometimes be seen, and it is used for rappelling.'
+  todo:
+    es:
+      - 'Salir temprano con guía local'
+      - 'Mirar el cielo por los cóndores'
+    en:
+      - 'Set off early with a local guide'
+      - 'Scan the sky for condors'
+  tip:
+    es: 'El sendero casi no está señalizado y se bifurca: conviene ir con guía. Para llegar al inicio hacen falta unos kilómetros de camino de tierra, a veces en 4x4; en verano el río crece y cortan los pasos.'
+    en: 'The trail is hardly marked and forks: a guide is advisable. Getting to the start takes a few kilometres of dirt road, sometimes in a 4x4; in summer the river rises and cuts the crossings.'
+  sources:
+    - {
+        title: 'Los Alisos Waterfall (Tucumán Turismo)',
+        url: 'https://www.tucumanturismo.gob.ar/articulos/articulo/1086/los-alisos-waterfall',
+      }
+
+- id: museo-pachamama
+  name: { es: 'Museo Pachamama', en: 'Pachamama Museum' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-26.5882, -65.9205]
+  tags: [culture, mountain]
+  plans:
+    - id: museo
+      what:
+        {
+          es: 'Recorrer las salas de geología, etnología, tapices y pintura, y el patio de esculturas',
+          en: 'Tour the rooms of geology, ethnology, tapestries and painting, and the sculpture yard',
+        }
+      hours: 1.5
+      effort: 1
+  good: [rain]
+  crowd: [3, 3, 1, 2, 1, 1, 3, 2, 1, 1, 1, 1]
+  access: paved
+  car: helps
+  about:
+    es: 'La Casa de Piedra, un museo de cuatro salas que diseñó el artista Héctor Cruz en Amaicha del Valle, sobre los Valles Calchaquíes. Hay un patio con esculturas.'
+    en: 'The Casa de Piedra, a four-room museum designed by the artist Héctor Cruz in Amaicha del Valle, about the Calchaquí Valleys. It has a yard of sculptures.'
+  todo:
+    es:
+      - 'Recorrer las cuatro salas'
+      - 'Caminar el patio de esculturas'
+    en:
+      - 'Walk the four rooms'
+      - 'Wander the sculpture yard'
+  tip:
+    es: 'Ideal para cuando el sol aprieta o para un día gris. Confirmá los horarios antes de ir.'
+    en: 'Ideal for when the sun is fierce or on a grey day. Check the opening times before you go.'
+  wikipedia: 'Museo Pachamama (Amaicha del Valle)'
+  sources:
+    - {
+        title: 'Wikipedia: Museo Pachamama (Amaicha del Valle)',
+        url: 'https://es.wikipedia.org/wiki/Museo_Pachamama_(Amaicha_del_Valle)',
+      }
+
+- id: abra-del-infiernillo
+  name: { es: 'Abra del Infiernillo', en: 'Abra del Infiernillo' }
+  role: visit
+  kind: road
+  worth: 2
+  appeal: { nature: 4 }
+  pos: [-26.7403, -65.776]
+  tags: [mountain, sky]
+  plans:
+    - id: abra
+      what:
+        {
+          es: 'Subir la ruta 307 hasta el abra a más de 3.000 m, parar en el mirador y ver los puestos de artesanías',
+          en: 'Drive Route 307 up to the 3,000 m pass, stop at the viewpoint and see the craft stalls',
+        }
+      hours: 1
+      effort: 1
+  crowd: [4, 3, 2, 3, 2, 2, 4, 2, 2, 2, 2, 3]
+  access: paved
+  car: needed
+  about:
+    es: 'El punto más alto transitable de Tucumán, a unos 3.040 m, sobre la ruta 307 entre Tafí del Valle y Amaicha. Desde el mirador se abre una vista amplia del valle.'
+    en: 'The highest drivable point in Tucumán, at about 3,040 m, on Route 307 between Tafí del Valle and Amaicha. The viewpoint opens onto a wide view of the valley.'
+  todo:
+    es:
+      - 'Parar en el mirador y mirar el valle'
+      - 'Comprar artesanías en los puestos del camino'
+    en:
+      - 'Stop at the viewpoint and look over the valley'
+      - 'Buy crafts at the roadside stalls'
+  tip:
+    es: 'El asfalto está en mal estado y hay tramos angostos. Hay viento, nubes y lluvia seguido, y con niebla se maneja casi a ciegas: salí con buen tiempo.'
+    en: 'The tarmac is in poor shape and some stretches are narrow. There is often wind, cloud and rain, and in fog you drive almost blind: set out in good weather.'
+  sources:
+    - {
+        title: 'Viewpoints (Tucumán Turismo)',
+        url: 'https://www.tucumanturismo.gob.ar/articulos/articulo/226/viewpoints',
+      }
+    - {
+        title: 'Abra del Infiernillo (Dangerous Roads)',
+        url: 'https://www.dangerousroads.org/south-america/argentina/2740-abra-del-infiernillo.html',
+      }
+
+- id: piedra-pintada-de-colalao
+  name: { es: 'Piedra Pintada de Colalao', en: 'Piedra Pintada of Colalao' }
+  role: visit
+  kind: heritage
+  worth: 1
+  appeal: { culture: 2, trek: 2 }
+  pos: [-26.2769, -65.5623]
+  tags: [culture, trek, water]
+  plans:
+    - id: caminata
+      what:
+        {
+          es: 'Caminar desde San Pedro por el río Tipas hasta la roca con figuras de animales grabadas',
+          en: 'Walk from San Pedro along the Tipas river to the rock with engraved animal figures',
+        }
+      hours: 4
+      effort: 2
+      from: san-pedro-de-colalao
+  crowd: [4, 3, 2, 2, 1, 1, 3, 1, 1, 2, 2, 2]
+  access: walk
+  car: no
+  about:
+    es: 'Una roca grande con unas 45 figuras de aves y otros animales, hallada en 1877, a hora y media a pie de San Pedro de Colalao. Se cree que se vinculan con ritos de fertilidad y cosecha.'
+    en: 'A large rock with about 45 figures of birds and other animals, found in 1877, an hour and a half on foot from San Pedro de Colalao. They are thought to be tied to fertility and harvest rites.'
+  todo:
+    es:
+      - 'Cruzar el río y caminar hasta la roca'
+      - 'Mirar las figuras sin tocar ni subirse a la piedra'
+    en:
+      - 'Cross the river and walk to the rock'
+      - 'Look at the figures without touching or climbing the stone'
+  tip:
+    es: 'Hay que vadear el río Tipas, así que conviene ir con guía local. Con lluvias el cruce se complica; en verano mirá el cielo. También la llaman Piedra Tallada.'
+    en: 'You have to ford the Tipas river, so a local guide is advisable. After rain the crossing gets harder; in summer watch the sky. It is also called Piedra Tallada.'
+  sources:
+    - {
+        title: 'Carved Stone - Piedra Tallada (Tucumán Turismo)',
+        url: 'https://www.tucumanturismo.gob.ar/articulos/articulo/853/carved-stone-piedra-tallada',
+      }
+
+- id: ruinas-de-ibatin
+  name: { es: 'Ruinas de Ibatín', en: 'Ibatín ruins' }
+  role: visit
+  kind: heritage
+  worth: 1
+  appeal: { culture: 3 }
+  pos: [-27.2215, -65.5835]
+  tags: [culture, forest]
+  plans:
+    - id: sitio
+      what:
+        {
+          es: 'Recorrer el sitio de la primera San Miguel de Tucumán, fundada en 1565, y el museo a cielo abierto',
+          en: 'Walk the site of the first San Miguel de Tucumán, founded in 1565, and its open-air museum',
+        }
+      hours: 1.5
+      effort: 1
+  crowd: [2, 2, 2, 2, 1, 1, 2, 1, 1, 1, 1, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'El lugar donde estuvo la primera ciudad de San Miguel de Tucumán, a unos 70 km al sudoeste de la actual, cerca de la ruta 38. Hoy es un parque provincial con restos de la ciudad.'
+    en: 'The place where the first city of San Miguel de Tucumán stood, about 70 km south-west of today’s, near Route 38. It is now a provincial park with remains of the old city.'
+  todo:
+    es:
+      - 'Caminar el museo a cielo abierto'
+      - 'Imaginar la ciudad que después se mudó al sitio actual'
+    en:
+      - 'Walk the open-air museum'
+      - 'Picture the city that later moved to today’s site'
+  tip:
+    es: 'Es un lugar poco visitado y sin muchos servicios: llevá agua y confirmá si hay quien atienda. Con lluvia el último tramo se pone barroso.'
+    en: 'It is little visited and has few services: take water and check whether anyone is on duty. After rain the last stretch gets muddy.'
+  wikipedia: 'Parque provincial Ibatín'
+  sources:
+    - {
+        title: 'Wikipedia: Parque provincial Ibatín',
+        url: 'https://es.wikipedia.org/wiki/Parque_provincial_Ibat%C3%ADn',
+      }
+
+- id: campo-de-los-alisos
+  name: { es: 'Campo de los Alisos', en: 'Campo de los Alisos' }
+  role: visit
+  kind: park
+  worth: 2
+  appeal: { nature: 4, trek: 3 }
+  pos: [-27.202, -65.9602]
+  tags: [forest, mountain, trek]
+  plans:
+    - id: sendero
+      what:
+        {
+          es: 'Caminar el sendero Los Chorizos por la selva, hasta el puesto de guardaparques, y volver por el mismo camino',
+          en: 'Walk the Los Chorizos trail through the forest to the rangers’ hut and back the same way',
+        }
+      hours: 3
+      effort: 1
+  good: [picnic]
+  crowd: [2, 2, 1, 1, 1, 1, 2, 1, 1, 1, 1, 2]
+  access: rough
+  car: needed
+  about:
+    es: 'El portal de entrada al parque nacional Aconquija, en el sur de la provincia, con yungas y senderos cortos. Hay camping gratis cerca del puesto de informes.'
+    en: 'The gateway to Aconquija National Park, in the south of the province, with cloud forest and short trails. There is free camping near the information post.'
+  todo:
+    es:
+      - 'Pasar por el puesto de informes antes de caminar'
+      - 'Hacer el sendero Los Chorizos o el circuito corto de la Selva Misteriosa'
+    en:
+      - 'Call at the information post before walking'
+      - 'Do the Los Chorizos trail or the short Selva Misteriosa loop'
+  tip:
+    es: 'Llegá con luz de día y volvé antes de que oscurezca: el camino es de tierra y con lluvia se complica. Casi no hay servicios, así que llevá agua y comida; consultá con los guardaparques antes de ir.'
+    en: 'Arrive in daylight and leave before dark: the road is dirt and gets hard in rain. There are hardly any services, so take water and food; check with the rangers before you go.'
+  wikipedia: 'Parque nacional Campo de los Alisos'
+  sources:
+    - {
+        title: 'Aconquija National Park Trails (Tucumán Turismo)',
+        url: 'https://www.tucumanturismo.gob.ar/articulos/articulo/961/aconquija-national-park-trails',
+      }
+    - {
+        title: 'Wikipedia: Parque nacional Campo de los Alisos',
+        url: 'https://es.wikipedia.org/wiki/Parque_nacional_Campo_de_los_Alisos',
+      }

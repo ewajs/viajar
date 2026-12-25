@@ -5,7 +5,23 @@
   role: visit
   pos: [-29.7846, -67.9941]
   tags: [desert, trek, culture]
-  hours: 4
+  kind: desert
+  worth: 3
+  plans:
+    - id: excursion
+      what:
+        es: 'Hacer la excursión en vehículo al cañón de Talampaya, con guía habilitado'
+        en: 'Take the vehicle tour into Talampaya Canyon, with a licensed guide'
+      hours: 3
+      effort: 1
+      guide: true
+    - id: sendero
+      what:
+        es: 'Caminar por tu cuenta el Sendero del Triásico, junto al área de servicios'
+        en: 'Walk the Triassic Trail on your own, beside the service area'
+      hours: 1
+      effort: 1
+      best: morning
   appeal: { nature: 5, trek: 2, culture: 4 }
   crowd: [3, 2, 3, 4, 2, 2, 4, 3, 3, 3, 3, 2]
   access: paved
@@ -32,8 +48,8 @@
       en: 'Ticket prices since 1 June 2026: ARS 25,000 general, ARS 12,000 Argentine residents, ARS 8,000 La Rioja residents. It includes the short “Naturaleza y Cultura de Talampaya” tour, leaving at 9:00 and 16:00 with limited places. Every other tour is paid separately to its operator.'
       checked: '2026-12-24'
       url: https://www.argentina.gob.ar/parquesnacionales/centro/parque-nacional-talampaya/tarifas
-    - es: 'Abre todo el año. Del 21 de septiembre al 30 de abril, de 8:30 a 19:30, con última salida de excursión a las 16. No encontramos cambios anunciados para el verano 2026/27.'
-      en: 'Open all year. From 21 September to 30 April, 8:30 to 19:30, with the last tour leaving at 16:00. We found no changes announced for the 2026/27 summer.'
+    - es: 'Abre todo el año. Del 21 de septiembre al 30 de abril, de 8:30 a 19:30, con última salida de excursión a las 16.'
+      en: 'Open all year. From 21 September to 30 April, 8:30 to 19:30, with the last tour leaving at 16:00.'
       checked: '2026-12-24'
       url: https://www.argentina.gob.ar/parquesnacionales/centro/parque-nacional-talampaya/horarios-como-llegar
   photos:
@@ -78,15 +94,15 @@
     en: 'A town in the Bermejo valley, 60 km from Talampaya and the starting point for tours to Laguna Brava. It has vineyards, a small reservoir with a viewpoint and, 2 km away, the hamlet of Banda Florida.'
   todo:
     es:
-      - 'Ir a Talampaya por la ruta 76'
+      - 'Ir a [Talampaya](talampaya) por la ruta 76'
       - 'Subir los 136 escalones del mirador La Loma, en el embalse lateral, al atardecer'
-      - 'Contratar la salida en 4x4 a Laguna Brava'
-      - 'Entrar con guía al Cañón del Triásico, en Banda Florida'
+      - 'Contratar la salida en 4x4 a [Laguna Brava](laguna-brava)'
+      - 'Entrar con guía al [Cañón del Triásico](canon-del-triasico), en Banda Florida'
     en:
-      - 'Drive to Talampaya on route 76'
-      - 'Climb the 136 steps to the La Loma viewpoint, at the side reservoir, at sunset'
-      - 'Book the 4x4 outing to Laguna Brava'
-      - 'Go into the Triassic Canyon, at Banda Florida, with a guide'
+      - 'Go to [Talampaya](talampaya) on route 76'
+      - 'Climb the 136 steps of the La Loma viewpoint, at the side reservoir, at sunset'
+      - 'Book the 4x4 tour to [Laguna Brava](laguna-brava)'
+      - 'Go in with a guide to the [Triassic Canyon](canon-del-triasico), at Banda Florida'
   photos:
     - 'Bandaflorida1.JPG'
   wikipedia: 'Villa Unión (La Rioja)'
@@ -116,7 +132,17 @@
   role: visit
   pos: [-29.2873, -68.2568]
   tags: [desert, trek]
-  hours: 3
+  kind: desert
+  worth: 2
+  plans:
+    - id: salida
+      what:
+        es: 'Entrar en 4x4 con guía por los cauces secos y los desfiladeros angostos'
+        en: 'Go in by 4x4 with a guide through the dry riverbeds and narrow gorges'
+      hours: 3
+      effort: 1
+      from: villa-union
+      guide: true
   appeal: { nature: 4, trek: 2 }
   crowd: [1, 1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
   access: tour
@@ -151,7 +177,15 @@
   role: visit
   pos: [-28.7441, -68.2233]
   tags: [culture, desert]
-  hours: 1
+  kind: heritage
+  worth: 1
+  plans:
+    - id: geoglifos
+      what:
+        es: 'Caminar las pasarelas elevadas para ver los geoglifos de piedra con forma de estrella'
+        en: 'Walk the raised walkways to see the star-shaped stone geoglyphs'
+      hours: 1
+      effort: 1
   appeal: { culture: 3 }
   crowd: [1, 1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
   access: paved
@@ -198,7 +232,17 @@
   role: visit
   pos: [-28.33, -68.84]
   tags: [mountain, water, wildlife]
-  hours: 8.5
+  kind: lake
+  worth: 3
+  plans:
+    - id: excursion
+      what:
+        es: 'Hacer la excursión de todo el día en 4x4 con guía, con flamencos, vicuñas y los refugios de arrieros'
+        en: 'Take the full-day 4x4 tour with a guide, with flamingos, vicuñas and the muleteers’ stone shelters'
+      hours: 8.5
+      effort: 2
+      from: villa-union
+      guide: true
   appeal: { nature: 5, wildlife: 4, water: 2 }
   crowd: [3, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2]
   access: tour
@@ -258,7 +302,16 @@
   role: visit
   pos: [-29.3399, -67.7661]
   tags: [mountain, desert]
-  hours: 1
+  kind: road
+  worth: 3
+  plans:
+    - id: cornisa
+      what:
+        es: 'Manejar los 12 km de curvas entre cerros rojos, con parada en el mirador Bordo Atravesado'
+        en: 'Drive the 12 km of bends among red hills, stopping at the Bordo Atravesado viewpoint'
+      hours: 1
+      effort: 1
+      best: morning
   appeal: { nature: 4 }
   crowd: [2, 2, 2, 3, 2, 1, 3, 2, 2, 2, 2, 1]
   access: paved
@@ -303,15 +356,19 @@
     en: 'A small city between the Velasco and Famatina ranges, home of Riojan torrontés. The mining cableway opened in 1905 started here: 35 km and nine stations up to the La Mejicana mine, above 4,000 metres.'
   todo:
     es:
-      - 'Visitar la Estación 1 del cablecarril y su museo, con visita guiada'
-      - 'Subir los 200 escalones del Cristo del Portezuelo'
-      - 'Probar torrontés en la cooperativa La Riojana'
-      - 'Recorrer la casa y los jardines de Samay Huasi, a 2 km'
+      - 'Visitar la Estación 1 del cablecarril y su [museo](museo-cablecarril-chilecito), con visita guiada'
+      - 'Subir los 200 escalones del [Cristo del Portezuelo](cristo-del-portezuelo)'
+      - 'Probar torrontés en la cooperativa [La Riojana](bodega-la-riojana)'
+      - 'Recorrer la casa y los jardines de [Samay Huasi](samay-huasi), a 2 km'
+      - 'Ver la [Estación 2, El Durazno](cablecarril-estacion-2), con su caldera y su motor'
+      - 'Subir en 4x4 con guía a la [mina La Mejicana](mina-la-mejicana), de octubre a abril'
     en:
-      - 'Visit cableway Station 1 and its museum, on a guided tour'
-      - 'Climb the 200 steps to the Cristo del Portezuelo'
-      - 'Taste torrontés at the La Riojana cooperative'
-      - 'Walk the house and gardens of Samay Huasi, 2 km away'
+      - 'Visit cableway Station 1 and its [museum](museo-cablecarril-chilecito), on a guided tour'
+      - 'Climb the 200 steps to the [Cristo del Portezuelo](cristo-del-portezuelo)'
+      - 'Taste torrontés at the [La Riojana](bodega-la-riojana) cooperative'
+      - 'Walk the house and gardens of [Samay Huasi](samay-huasi), 2 km away'
+      - 'See [Station 2, El Durazno](cablecarril-estacion-2), with its boiler and engine'
+      - 'Go up by 4x4 with a guide to the [La Mejicana mine](mina-la-mejicana), from October to April'
   notes:
     - es: 'Las estaciones 1 y 2 del cablecarril abren todos los días de 9 a 19, con entrada y visita guiada gratuitas. Samay Huasi, todos los días de 9 a 18, también gratis.'
       en: 'Cableway stations 1 and 2 open every day from 9:00 to 19:00, with free entry and guided tours. Samay Huasi, every day from 9:00 to 18:00, also free.'
@@ -361,12 +418,14 @@
   todo:
     es:
       - 'Entrar a la iglesia San Pedro, que guarda un Cristo articulado'
-      - 'Contratar la salida al Cañón del Ocre'
+      - 'Contratar la salida al [Cañón del Ocre](canon-del-ocre)'
+      - 'Subir en 4x4 con guía a la [mina La Mejicana](mina-la-mejicana), a 54 km por ripio de montaña'
       - 'Buscar los murales de «El Famatina no se toca», de las protestas contra la minería'
     en:
-      - 'Go into San Pedro church, which keeps a jointed figure of Christ'
-      - 'Book the outing to the Ochre Canyon'
-      - 'Look for the “El Famatina no se toca” murals, from the protests against mining'
+      - 'Go into the San Pedro church, which holds an articulated Christ'
+      - 'Book the tour to the [Ocre Canyon](canon-del-ocre)'
+      - 'Go up by 4x4 with a guide to the [La Mejicana mine](mina-la-mejicana), 54 km on mountain gravel'
+      - 'Look for the “El Famatina no se toca” murals, from the anti-mining protests'
   wikipedia: 'Famatina'
   sources:
     - {
@@ -387,7 +446,17 @@
   role: visit
   pos: [-28.9022, -67.6869]
   tags: [mountain, desert]
-  hours: 6.5
+  kind: desert
+  worth: 2
+  plans:
+    - id: excursion
+      what:
+        es: 'Hacer la excursión en 4x4 con guía y caminar el cañón junto al río Amarillo'
+        en: 'Take the 4x4 tour with a guide and walk the canyon beside the Amarillo river'
+      hours: 6.5
+      effort: 2
+      from: chilecito
+      guide: true
   appeal: { nature: 4, trek: 2 }
   crowd: [2, 2, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
   access: tour
@@ -435,15 +504,21 @@
     en: 'The provincial capital, with its centre around Plaza 25 de Mayo: cathedral, Franciscan convent and museums a few blocks apart. A base for Sanagasta, the Costa Riojana and outings to the plains.'
   todo:
     es:
-      - 'Ver el Museo Inca Huasi, con más de 9.000 piezas arqueológicas'
+      - 'Ver el [Museo Inca Huasi](museo-inca-huasi), con más de 9.000 piezas arqueológicas'
       - 'Entrar a la Catedral y al convento de San Francisco, donde sigue en pie un naranjo plantado en 1592'
-      - 'Subir al atardecer por el sendero de El Calvario, en Las Padercitas'
+      - 'Subir al atardecer por el sendero de El Calvario, en [Las Padercitas](las-padercitas)'
       - 'Recorrer las salas del Paseo Cultural Castro Barros'
+      - 'Pasar por el [Museo Folklórico](museo-folklorico-la-rioja), gratuito'
+      - 'Hacer la visita guiada al [parque Saladillo](parque-saladillo), con sus ruinas jesuíticas'
+      - 'Pasar la tarde en el [dique Los Sauces](paseo-del-dique-los-sauces), a unos 15 km'
     en:
-      - 'See the Inca Huasi museum, with over 9,000 archaeological pieces'
+      - 'See the [Inca Huasi Museum](museo-inca-huasi), with over 9,000 archaeological pieces'
       - 'Go into the Cathedral and the San Francisco convent, where an orange tree planted in 1592 still stands'
-      - 'Walk up the El Calvario trail, at Las Padercitas, at sunset'
-      - 'Go through the rooms of the Paseo Cultural Castro Barros'
+      - 'Climb at sunset along the El Calvario trail, at [Las Padercitas](las-padercitas)'
+      - 'Walk the rooms of the Paseo Cultural Castro Barros'
+      - 'Drop by the [Folklore Museum](museo-folklorico-la-rioja), which is free'
+      - 'Take the guided visit of [Saladillo park](parque-saladillo), with its Jesuit ruins'
+      - 'Spend the afternoon at the [Los Sauces reservoir](paseo-del-dique-los-sauces), about 15 km away'
   tip:
     es: 'El 31 de diciembre se celebra el Tinkunaco en la Catedral: si pasás ese día, contá con el centro lleno.'
     en: 'The Tinkunaco is celebrated at the Cathedral on 31 December: if you pass through that day, expect a packed centre.'
@@ -490,13 +565,13 @@
     en: 'A hill village about 30 km from La Rioja city on route 75, 3 to 5 degrees cooler than the capital. On the outskirts there is a park with dinosaur replicas, in the area where clutches of fossil eggs were found.'
   todo:
     es:
-      - 'Recorrer con guía los senderos del Parque de Dinosaurios'
+      - 'Recorrer con guía los senderos del [Parque de Dinosaurios](parque-de-dinosaurios-sanagasta)'
       - 'Buscar los cerros colorados Los Tres Camellos y La Pollera de la Gitana'
-      - 'Volver a la capital por la quebrada y el dique Los Sauces'
+      - 'Volver a la capital por la quebrada y el [dique Los Sauces](paseo-del-dique-los-sauces)'
     en:
-      - 'Walk the Dinosaur Park trails with a guide'
+      - 'Walk the trails of the [Dinosaur Park](parque-de-dinosaurios-sanagasta) with a guide'
       - 'Look for the red hills Los Tres Camellos and La Pollera de la Gitana'
-      - 'Drive back to the capital through the gorge and the Los Sauces reservoir'
+      - 'Go back to the capital through the gorge and the [Los Sauces reservoir](paseo-del-dique-los-sauces)'
   tip:
     es: 'Llevá un abrigo liviano para la tardecita, aun en verano. El último viernes de septiembre la Virgen India sale en peregrinación hacia la capital y el pueblo se llena.'
     en: 'Bring a light layer for the evening, even in summer. On the last Friday of September the Virgen India leaves on pilgrimage to the capital and the village fills up.'
@@ -541,12 +616,16 @@
   todo:
     es:
       - 'Recorrer la [Costa Riojana](costa-riojana): bodega, museo y castillo'
+      - 'Visitar la [Bodega de Aminga](bodega-de-aminga), con reserva'
+      - 'Subir a Santa Vera Cruz, al [Castillo de Dionisio](castillo-de-dionisio)'
       - 'Parar en Chuquis, en la casa museo de Castro Barros'
-      - 'Seguir al norte hasta el Olivo Cuatricentenario, antes de Aimogasta'
+      - 'Seguir al norte hasta el [Olivo Cuatricentenario](olivo-cuatricentenario), antes de Aimogasta'
     en:
       - 'Drive the [Costa Riojana](costa-riojana): winery, museum and castle'
+      - 'Visit the [Aminga winery](bodega-de-aminga), by booking'
+      - 'Go up to Santa Vera Cruz, to the [Castillo de Dionisio](castillo-de-dionisio)'
       - 'Stop in Chuquis, at the Castro Barros house museum'
-      - 'Carry on north to the four-hundred-year-old olive tree, before Aimogasta'
+      - 'Carry on north to the [four-hundred-year-old olive tree](olivo-cuatricentenario), before Aimogasta'
   notes:
     - es: 'Castillo de Dionisio: todos los días de 10 a 19. La Bodega de Aminga recibe con reserva.'
       en: 'Castillo de Dionisio: every day, 10:00 to 19:00. The Aminga winery takes visits by booking.'
@@ -578,7 +657,15 @@
   role: visit
   pos: [-28.5857, -66.7907]
   tags: [culture]
-  hours: 0.75
+  kind: heritage
+  worth: 1
+  plans:
+    - id: visita
+      what:
+        es: 'Hacer la visita guiada al olivo histórico y a la muestra de máquinas antiguas'
+        en: 'Take the guided visit to the historic olive tree and the display of old machinery'
+      hours: 0.75
+      effort: 1
   appeal: { culture: 2 }
   crowd: [1, 1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
   access: paved
@@ -652,7 +739,16 @@
   role: visit
   pos: [-29.8944, -67.1494]
   tags: [desert, culture, trek]
-  hours: 2
+  kind: desert
+  worth: 2
+  plans:
+    - id: refugio-del-chacho
+      what:
+        es: 'Hacer con guía el circuito del Refugio del Chacho, a pie y en camión 4x4'
+        en: 'Take the Refugio del Chacho circuit with a guide, on foot and in a 4x4 truck'
+      hours: 2
+      effort: 1
+      guide: true
   appeal: { nature: 3, culture: 3 }
   crowd: [1, 1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
   access: gravel
@@ -706,7 +802,16 @@
   role: visit
   pos: [-30.208, -67.5437]
   tags: [desert, trek, culture]
-  hours: 2
+  kind: desert
+  worth: 2
+  plans:
+    - id: circuito
+      what:
+        es: 'Hacer con guía el circuito de unas 2 horas, en auto y a pie, hasta El Hongo y La Torre'
+        en: 'Do the guided circuit of about 2 hours, by car and on foot, to El Hongo and La Torre'
+      hours: 2
+      effort: 1
+      guide: true
   appeal: { nature: 4, trek: 2, culture: 2 }
   crowd: [1, 1, 1, 2, 1, 1, 2, 1, 1, 2, 1, 1]
   access: paved
@@ -766,14 +871,16 @@
     en: 'The main town of La Rioja’s Llanos, 170 km south-east of the capital, with a reservoir among hills just outside it. This is Chacho Peñaloza country: there is a house museum and a parish church that keeps records of the caudillos.'
   todo:
     es:
-      - 'Caminar los 1.500 metros del sendero al Murallón del dique, donde suelen verse cóndores'
+      - 'Caminar los 1.500 metros del sendero al Murallón del [dique de Olta](dique-de-olta), donde suelen verse cóndores'
       - 'Visitar la Casa Museo El Chacho'
       - 'Seguir el Caminito, el sendero a Loma Blanca ligado al tango'
+      - 'Subir a la [Quebrada de los Cóndores](quebrada-de-los-condores)'
       - 'Comer chivito asado'
     en:
-      - 'Walk the 1,500-metre trail to the dam wall, where condors are often seen'
-      - 'Visit the El Chacho house museum'
-      - 'Follow the Caminito, the path to Loma Blanca tied to the tango'
+      - 'Walk the 1,500 m trail to the Murallón at the [Olta reservoir](dique-de-olta), where condors are often seen'
+      - 'Visit the El Chacho House Museum'
+      - 'Follow the Caminito, the trail to Loma Blanca tied to tango'
+      - 'Go up to the [Quebrada de los Cóndores](quebrada-de-los-condores)'
       - 'Eat roast kid'
   notes:
     - es: 'Dique de Olta: todos los días de 8 a 22, entrada libre.'
@@ -803,7 +910,17 @@
   role: visit
   pos: [-30.5398, -66.3989]
   tags: [mountain, wildlife, trek]
-  hours: 13
+  kind: trail
+  worth: 2
+  plans:
+    - id: excursion
+      what:
+        es: 'Salir en excursión de todo el día a los balcones de granito y mirar los cóndores que planean'
+        en: 'Take the full-day tour to the granite balconies and watch the gliding condors'
+      hours: 13
+      effort: 2
+      from: la-rioja
+      guide: true
   appeal: { nature: 3, trek: 2, wildlife: 5 }
   crowd: [1, 1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
   access: tour
@@ -848,7 +965,13 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
-
+  todo:
+    es:
+      - 'Seguir al norte hasta Olta, a unos 80 km, y caminar al Murallón del [dique de Olta](dique-de-olta)'
+      - 'Llegar a la [Quebrada de los Cóndores](quebrada-de-los-condores), en excursión desde Olta o La Rioja'
+    en:
+      - 'Carry on north to Olta, about 80 km, and walk to the Murallón at the [Olta reservoir](dique-de-olta)'
+      - 'Reach the [Quebrada de los Cóndores](quebrada-de-los-condores), on a tour from Olta or La Rioja'
 - id: costa-riojana
   name: { es: 'Ruta de la Costa Riojana', en: 'Costa Riojana road' }
   role: visit
@@ -872,13 +995,13 @@
     en: 'A string of small villages hugging the Velasco range along provincial route 75, from Las Peñas to Santa Vera Cruz. It has churches, adobe houses, craft markets and wineries, and with the stops it fills a whole day.'
   todo:
     es:
-      - 'Visitar la Bodega de Aminga, con recorrido y degustación'
+      - 'Visitar la [Bodega de Aminga](bodega-de-aminga), con recorrido y degustación'
       - 'Parar en Chuquis, en el museo de la casa de Castro Barros'
-      - 'Subir a Santa Vera Cruz, el último pueblo, al Castillo de Dionisio'
+      - 'Subir a Santa Vera Cruz, el último pueblo, al [Castillo de Dionisio](castillo-de-dionisio)'
     en:
-      - 'Visit the Aminga winery, with a tour and tasting'
+      - 'Visit the [Aminga winery](bodega-de-aminga), with a tour and tasting'
       - 'Stop in Chuquis, at the Castro Barros house museum'
-      - 'Drive up to Santa Vera Cruz, the last village, to the Castillo de Dionisio'
+      - 'Drive up to Santa Vera Cruz, the last village, to the [Castillo de Dionisio](castillo-de-dionisio)'
   tip:
     es: 'La bodega recibe con reserva: llamá o escribí antes. Los pueblos del medio, como Pinchas y Agua Blanca, son buenos para comprar tejidos y dulces caseros.'
     en: 'The winery takes visits by booking: call or write beforehand. The villages in between, such as Pinchas and Agua Blanca, are good for buying weavings and homemade sweets.'
@@ -903,4 +1026,674 @@
     - {
         title: 'Bodega de Aminga (Turismo La Rioja)',
         url: 'https://turismo.larioja.gob.ar/actividades/bodega-de-aminga/',
+      }
+
+- id: museo-inca-huasi
+  name: { es: 'Museo Inca Huasi', en: 'Inca Huasi museum' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-29.41, -66.8578]
+  tags: [culture, city]
+  plans:
+    - id: salas
+      what:
+        es: 'Recorrer las salas de arqueología e historia, con urnas, cerámicas y la vuyuna'
+        en: 'Walk the archaeology and history rooms, with funerary urns, ceramics and the vuyuna'
+      hours: 1.5
+      effort: 1
+  good: [rain]
+  crowd: [2, 3, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  openDays: [1, 2, 3, 4, 5, 6]
+  about:
+    es: 'Museo arqueológico regional fundado en 1926 por un fraile franciscano, con más de 9.000 piezas de las culturas Aguada, Diaguita, Belén y Santa María. Es la mejor forma de entender la historia previa de La Rioja.'
+    en: 'A regional archaeological museum founded in 1926 by a Franciscan friar, with over 9,000 pieces from the Aguada, Diaguita, Belén and Santa María cultures. It is the best way to understand La Rioja’s earlier history.'
+  todo:
+    es:
+      - 'Buscar la vuyuna, de más de 2.000 años'
+      - 'Pedir la visita guiada'
+    en:
+      - 'Look for the vuyuna, over 2,000 years old'
+      - 'Ask for the guided visit'
+  tip:
+    es: 'Cierra al mediodía: de 13 a 16 no se puede entrar.'
+    en: 'It closes at midday: you cannot go in between 13:00 and 16:00.'
+  notes:
+    - es: 'Abre de lunes a sábados de 9 a 13 y de 16 a 20; los domingos cierra.'
+      en: 'Open Monday to Saturday, 9:00 to 13:00 and 16:00 to 20:00; closed Sundays.'
+      checked: '2026-12-25'
+      url: 'https://turismo.larioja.gob.ar/actividades/museo-inca-huasi/'
+  sources:
+    - {
+        title: 'Museo Inca Huasi (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/museo-inca-huasi/',
+      }
+
+- id: museo-folklorico-la-rioja
+  name: { es: 'Museo Folklórico de La Rioja', en: 'La Rioja folklore museum' }
+  role: visit
+  kind: museum
+  worth: 1
+  appeal: { culture: 2 }
+  pos: [-29.4123, -66.8597]
+  tags: [culture, city]
+  plans:
+    - id: salas
+      what:
+        es: 'Recorrer las salas con objetos, vestimentas e instrumentos de la tradición riojana'
+        en: 'Walk the rooms of objects, clothing and instruments from Riojan tradition'
+      hours: 1
+      effort: 1
+  good: [rain, kids]
+  crowd: [2, 3, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  openDays: [1, 2, 3, 4, 5, 6]
+  about:
+    es: 'Museo gratuito en el centro de La Rioja, en Pelagio B. Luna 811, con salas temáticas sobre costumbres y expresiones populares de la provincia. Es una visita corta y buena para una tarde de calor.'
+    en: 'A free museum in the centre of La Rioja, at Pelagio B. Luna 811, with themed rooms on the province’s customs and popular arts. It is a short visit and good for a hot afternoon.'
+  todo:
+    es:
+      - 'Ver los instrumentos y la vestimenta tradicional'
+      - 'Combinarlo con el Museo Inca Huasi, a unas cuadras'
+    en:
+      - 'See the traditional instruments and clothing'
+      - 'Pair it with the Inca Huasi museum, a few blocks away'
+  notes:
+    - es: 'La entrada es libre y gratuita. Abre de lunes a sábados de 9 a 13 y de 16 a 20.'
+      en: 'Entry is free. Open Monday to Saturday, 9:00 to 13:00 and 16:00 to 20:00.'
+      checked: '2026-12-25'
+      url: 'https://turismo.larioja.gob.ar/actividades/museo-folklorico/'
+  sources:
+    - {
+        title: 'Museo Folklórico (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/museo-folklorico/',
+      }
+
+- id: parque-saladillo
+  name: { es: 'Parque Saladillo', en: 'Saladillo park' }
+  role: visit
+  kind: park
+  worth: 1
+  appeal: { culture: 2, relax: 1 }
+  pos: [-29.3386, -66.8749]
+  tags: [culture]
+  plans:
+    - id: visita
+      what:
+        es: 'Hacer la visita guiada por las ruinas jesuíticas y los senderos del parque'
+        en: 'Take the guided visit of the Jesuit ruins and the park’s trails'
+      hours: 2
+      effort: 1
+      best: morning
+  good: [kids, picnic]
+  crowd: [2, 3, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Parque a minutos del centro, al norte de la ciudad, que conserva los restos de una antigua estancia jesuítica y senderos naturales. Sirve para pasar el día en familia.'
+    en: 'A park minutes from the centre, north of the city, that keeps the remains of an old Jesuit estancia and nature trails. A good place for a family day.'
+  todo:
+    es:
+      - 'Recorrer las ruinas jesuíticas con guía'
+      - 'Preguntar por las salidas de noche de luna llena'
+    en:
+      - 'Walk the Jesuit ruins with a guide'
+      - 'Ask about the full-moon night outings'
+  tip:
+    es: 'En verano la temperatura es muy alta: andá a la mañana temprano o al final de la tarde.'
+    en: 'Summer temperatures are very high: go early in the morning or late in the afternoon.'
+  notes:
+    - es: 'Abre todos los días de 8 a 19. La entrada para turistas costaba $4.000 en diciembre de 2026.'
+      en: 'Open every day, 8:00 to 19:00. The tourist ticket was ARS 4,000 in December 2026.'
+      checked: '2026-12-25'
+      url: 'https://turismo.larioja.gob.ar/actividades/parque-natural-y-arqueologico-saladillo/'
+  sources:
+    - {
+        title: 'Parque Natural y Arqueológico Saladillo (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/parque-natural-y-arqueologico-saladillo/',
+      }
+
+- id: las-padercitas
+  name: { es: 'Las Padercitas', en: 'Las Padercitas' }
+  role: visit
+  kind: heritage
+  worth: 1
+  appeal: { culture: 2, nature: 2 }
+  pos: [-29.4082, -66.9220]
+  tags: [culture, mountain, city]
+  plans:
+    - id: via-crucis
+      what:
+        es: 'Subir por el sendero del Vía Crucis hasta el templete y mirar la ciudad desde arriba'
+        en: 'Climb the Way of the Cross trail to the shrine and look over the city from above'
+      hours: 1.5
+      effort: 1
+      best: afternoon
+  crowd: [2, 3, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: helps
+  openDays: [0, 4, 5, 6]
+  about:
+    es: 'Restos de un fuerte de adobe de 1630 en la quebrada de Los Sauces, a 7 km de la ciudad, con una muralla de piedra, un templete y un pequeño templo de 1927. Es Monumento Histórico Nacional y un buen mirador al atardecer.'
+    en: 'Remains of an adobe fort from 1630 in the Los Sauces gorge, 7 km from the city, with a stone wall, a shrine and a small 1927 church. It is a National Historic Monument and a good sunset viewpoint.'
+  todo:
+    es:
+      - 'Subir al atardecer, con luz suave sobre la ciudad'
+      - 'Visitar el templo y la muralla de piedra'
+    en:
+      - 'Climb at sunset, with soft light over the city'
+      - 'Visit the church and the stone wall'
+  tip:
+    es: 'El sendero sube sin sombra: llevá agua y evitá las horas de calor.'
+    en: 'The trail climbs without shade: bring water and avoid the hot hours.'
+  notes:
+    - es: 'El predio abre de jueves a domingos de 10 a 19. Cada tercer domingo de agosto hay peregrinación.'
+      en: 'The site opens Thursday to Sunday, 10:00 to 19:00. A pilgrimage is held every third Sunday of August.'
+      checked: '2026-12-25'
+      url: 'https://turismo.larioja.gob.ar/actividades/iglesia-de-las-padercitas/'
+  sources:
+    - {
+        title: 'Iglesia de Las Padercitas (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/iglesia-de-las-padercitas/',
+      }
+    - {
+        title: 'El Calvario (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/el-calvario/',
+      }
+
+- id: paseo-del-dique-los-sauces
+  name: { es: 'Paseo del dique Los Sauces', en: 'Los Sauces reservoir outing' }
+  role: visit
+  kind: lake
+  worth: 2
+  appeal: { water: 2, relax: 3, nature: 2 }
+  pos: [-29.3873, -66.9773]
+  tags: [water, mountain]
+  plans:
+    - id: paseo
+      what:
+        es: 'Pasar la tarde entre los cerros con kayak, bicicleta o caballo, o caminar hasta el Pucará'
+        en: 'Spend the afternoon among the hills by kayak, bike or horse, or hike to the Pucará'
+      hours: 3
+      effort: 1
+      best: afternoon
+  good: [kids, picnic]
+  crowd: [2, 3, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Dique a unos 15 km de la ciudad por la ruta nacional 75, con un paseo recreativo para el día. Tiene kayak, cabalgatas, trekking, bici, juegos y servicios de comida.'
+    en: 'A dam about 15 km from the city on national route 75, with a recreation area for the day. It has kayaking, horse rides, trekking, cycling, playgrounds and food services.'
+  todo:
+    es:
+      - 'Alquilar un kayak o una bici en los prestadores habilitados'
+      - 'Hacer el trekking al Pucará'
+    en:
+      - 'Rent a kayak or bike from the licensed operators'
+      - 'Do the trek to the Pucará'
+  tip:
+    es: 'En verano el calor es fuerte: elegí la tarde. Fuera de los días y horarios del paseo, hay que reservar con los prestadores.'
+    en: 'Summer heat is strong: pick the afternoon. Outside the area’s days and hours, book with the operators.'
+  notes:
+    - es: 'El paseo abre de viernes a domingos de 15 a 20. Fuera de ese horario, reservá con una hora de anticipación. Hay descuento para riojanos.'
+      en: 'The area opens Friday to Sunday, 15:00 to 20:00. Outside those hours, book an hour ahead. La Rioja residents get a discount.'
+      checked: '2026-12-25'
+      url: 'https://turismo.larioja.gob.ar/actividades/paseo-de-los-sauces/'
+  sources:
+    - {
+        title: 'Paseo de Los Sauces (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/paseo-de-los-sauces/',
+      }
+
+- id: parque-de-dinosaurios-sanagasta
+  name: { es: 'Parque de Dinosaurios de Sanagasta', en: 'Sanagasta dinosaur park' }
+  role: visit
+  kind: park
+  worth: 2
+  appeal: { culture: 3, nature: 2 }
+  pos: [-29.264, -67.0534]
+  tags: [culture]
+  plans:
+    - id: recorrido
+      what:
+        es: 'Recorrer los senderos con réplicas de dinosaurios a escala real y el centro de interpretación'
+        en: 'Walk the trails with full-size dinosaur replicas and the interpretation centre'
+      hours: 2
+      effort: 1
+  good: [kids]
+  crowd: [3, 3, 2, 2, 1, 1, 2, 1, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Parque a 20 km de La Rioja por la ruta nacional 75, donde aparecieron sedimentos de nidos y huevos de dinosaurio de entre 65 y 95 millones de años. Tiene réplicas, caminatas fáciles y restaurante.'
+    en: 'A park 20 km from La Rioja on national route 75, where sediments of dinosaur nests and eggs between 65 and 95 million years old were found. It has replicas, easy walks and a restaurant.'
+  todo:
+    es:
+      - 'Hacer el recorrido guiado por los senderos interpretativos'
+      - 'Comer algo típico en el restaurante del parque'
+    en:
+      - 'Take the guided tour on the interpretive trails'
+      - 'Eat something typical at the park restaurant'
+  tip:
+    es: 'En verano la caminata es calurosa: andá a la mañana y llevá agua y gorra.'
+    en: 'The walk is hot in summer: go in the morning and bring water and a cap.'
+  notes:
+    - es: 'Abre de 10 a 18, con último recorrido a las 17. La entrada general costaba $8.000 (niños $5.000) en diciembre de 2026.'
+      en: 'Open 10:00 to 18:00, with the last tour at 17:00. General entry was ARS 8,000 (children ARS 5,000) in December 2026.'
+      checked: '2026-12-25'
+      url: 'https://turismo.larioja.gob.ar/actividades/parque-de-dinosaurios/'
+  sources:
+    - {
+        title: 'Parque de Dinosaurios (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/parque-de-dinosaurios/',
+      }
+
+- id: museo-cablecarril-chilecito
+  name: { es: 'Museo del Cablecarril de Chilecito', en: 'Chilecito cableway museum' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 4 }
+  pos: [-29.1816, -67.4914]
+  tags: [culture]
+  plans:
+    - id: museo
+      what:
+        es: 'Hacer la visita guiada gratuita por la estación 1, con máquinas, piezas y documentos del cablecarril'
+        en: 'Take the free guided visit of station 1, with the cableway’s machinery, pieces and documents'
+      hours: 1
+      effort: 1
+  good: [rain, kids]
+  crowd: [2, 2, 2, 3, 2, 1, 3, 2, 2, 2, 2, 1]
+  access: paved
+  car: no
+  about:
+    es: 'Estación 1 del cablecarril minero, junto a la vieja estación del Ferrocarril Belgrano y a 900 metros de la rotonda de entrada a Chilecito. Cuenta la historia del cablecarril más alto y más largo de su tiempo.'
+    en: 'Station 1 of the mining cableway, beside the old Belgrano railway station and 900 metres from the Chilecito entry roundabout. It tells the story of what was the highest and longest cableway of its time.'
+  todo:
+    es:
+      - 'Ver las máquinas y las piezas originales'
+      - 'Combinarlo con la estación 2, El Durazno'
+    en:
+      - 'See the machinery and the original pieces'
+      - 'Pair it with station 2, El Durazno'
+  notes:
+    - es: 'Abre todos los días de 9 a 19, con entrada gratuita y visitas guiadas gratuitas.'
+      en: 'Open every day, 9:00 to 19:00, with free entry and free guided visits.'
+      checked: '2026-12-25'
+      url: 'https://turismo.larioja.gob.ar/actividades/cable-carril-estacion-1/'
+  sources:
+    - {
+        title: 'Cable Carril: Estación 1 (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/cable-carril-estacion-1/',
+      }
+
+- id: cablecarril-estacion-2
+  name: { es: 'Estación 2 El Durazno del cablecarril', en: 'Cableway station 2, El Durazno' }
+  role: visit
+  kind: heritage
+  worth: 1
+  appeal: { culture: 3 }
+  pos: [-29.133, -67.5658]
+  tags: [culture, mountain]
+  plans:
+    - id: estacion
+      what:
+        es: 'Ver la estructura original con la caldera y el motor, y seguir con la vista el trazado del cable'
+        en: 'See the original structure with its boiler and engine, and follow the cable’s route with your eyes'
+      hours: 1
+      effort: 1
+  crowd: [2, 2, 2, 3, 2, 1, 3, 2, 2, 2, 2, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'Segunda estación del cablecarril minero, conservada casi como era. Desde acá se ve el trazado del cable hacia la estación 1 y hacia las estaciones de más arriba.'
+    en: 'The second station of the mining cableway, kept almost as it was. From here you can see the cable’s route down to station 1 and up to the stations above.'
+  todo:
+    es:
+      - 'Mirar la caldera, el motor y el sistema que enlazaba con los hornos de fundición'
+      - 'Hacer la visita guiada gratuita'
+    en:
+      - 'Look at the boiler, the engine and the system that linked to the smelting furnaces'
+      - 'Take the free guided visit'
+  notes:
+    - es: 'Abre todos los días de 9 a 19, con entrada gratuita.'
+      en: 'Open every day, 9:00 to 19:00, with free entry.'
+      checked: '2026-12-25'
+      url: 'https://turismo.larioja.gob.ar/actividades/cable-carril-estacion-2-el-durazno/'
+  sources:
+    - {
+        title: 'Cable Carril: Estación 2 El Durazno (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/cable-carril-estacion-2-el-durazno/',
+      }
+
+- id: mina-la-mejicana
+  name: { es: 'Mina La Mejicana', en: 'La Mejicana mine' }
+  role: visit
+  kind: heritage
+  worth: 3
+  appeal: { nature: 4, culture: 4 }
+  pos: [-29.0125, -67.775]
+  tags: [mountain, culture]
+  plans:
+    - id: excursion
+      what:
+        es: 'Subir en 4x4 con guía por el camino de montaña hasta las ruinas de la mina y del cablecarril'
+        en: 'Go up by 4x4 with a guide on the mountain road to the ruins of the mine and the cableway'
+      hours: 8
+      effort: 2
+      from: famatina
+      guide: true
+  crowd: [2, 2, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: tour
+  tour: { from: famatina, hours: 8 }
+  car: no
+  closedMonths: [5, 6, 7, 8, 9]
+  about:
+    es: 'Mina de oro del Nevado de Famatina, a más de 4.000 metros y a 54 km de Famatina por un camino de ripio de montaña. Fue el destino del cablecarril de 35 km y nueve estaciones inaugurado en 1905.'
+    en: 'A gold mine on the Famatina massif, above 4,000 metres and 54 km from Famatina on a gravel mountain road. It was the end of the 35 km, nine-station cableway opened in 1905.'
+  todo:
+    es:
+      - 'Contratar una excursión 4x4 en Famatina o Chilecito'
+      - 'Recorrer las estaciones y las ruinas de la mina'
+    en:
+      - 'Book a 4x4 tour in Famatina or Chilecito'
+      - 'Walk the stations and the mine ruins'
+  tip:
+    es: 'Se recomienda 4x4 y guía habilitado por el terreno y la altura. Hay que ingresar entre las 8 y las 11, y en invierno la nieve y el hielo complican el acceso.'
+    en: 'A 4x4 and a licensed guide are recommended because of the terrain and altitude. Enter between 8:00 and 11:00; in winter snow and ice make access hard.'
+  notes:
+    - es: 'La mejor época para ir va de octubre a abril. Fuera de esos meses, el acceso puede cortarse.'
+      en: 'The best time to go is October to April. Outside those months access can be cut.'
+      checked: '2026-12-25'
+      url: 'https://turismo.larioja.gob.ar/actividades/mina-la-mejicana/'
+  sources:
+    - {
+        title: 'Mina La Mejicana (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/mina-la-mejicana/',
+      }
+
+- id: samay-huasi
+  name: { es: 'Samay Huasi', en: 'Samay Huasi' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 3, relax: 2 }
+  pos: [-29.174, -67.4795]
+  tags: [culture, mountain]
+  plans:
+    - id: visita
+      what:
+        es: 'Recorrer con guía la casa de Joaquín V. González, el museo Mis Montañas, la pinacoteca y los jardines'
+        en: 'Tour with a guide the house of Joaquín V. González, the Mis Montañas museum, the picture gallery and the gardens'
+      hours: 2
+      effort: 1
+  good: [rain]
+  crowd: [2, 2, 2, 3, 2, 1, 3, 2, 2, 2, 2, 1]
+  access: paved
+  car: helps
+  about:
+    es: 'Casa serrana de descanso de Joaquín V. González, a 2 km de Chilecito, con museo, pinacoteca y jardines con esculturas. Es Monumento Histórico Nacional desde 2021.'
+    en: 'The mountain rest house of Joaquín V. González, 2 km from Chilecito, with a museum, picture gallery and gardens with sculptures. It has been a National Historic Monument since 2021.'
+  todo:
+    es:
+      - 'Hacer la visita guiada de unas 2 horas'
+      - 'Ver el dormitorio y la biblioteca recreados'
+    en:
+      - 'Take the guided visit of about 2 hours'
+      - 'See the recreated bedroom and library'
+  notes:
+    - es: 'Abre todos los días de 9 a 18, con entrada gratuita; hay que reservar la visita por teléfono o mail.'
+      en: 'Open every day, 9:00 to 18:00, with free entry; you have to book the visit by phone or email.'
+      checked: '2026-12-25'
+      url: 'https://turismo.larioja.gob.ar/actividades/museo-samay-huasi/'
+  sources:
+    - {
+        title: 'Museo Samay Huasi (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/museo-samay-huasi/',
+      }
+
+- id: cristo-del-portezuelo
+  name: { es: 'Cristo del Portezuelo', en: 'Cristo del Portezuelo' }
+  role: visit
+  kind: viewpoint
+  worth: 1
+  appeal: { nature: 2 }
+  pos: [-29.1666, -67.4871]
+  tags: [mountain, culture, town]
+  plans:
+    - id: escalones
+      what:
+        es: 'Subir los 200 escalones hasta el Cristo y mirar los valles y las sierras'
+        en: 'Climb the 200 steps to the Christ and look over the valleys and the hills'
+      hours: 1
+      effort: 1
+      best: afternoon
+  crowd: [2, 2, 2, 3, 2, 1, 3, 2, 2, 2, 2, 1]
+  access: paved
+  car: no
+  about:
+    es: 'Escultura de hierro y hormigón en un cerro del centro de Chilecito, a la que se llega por 200 escalones. Da vistas de 360 grados del valle y la sierra.'
+    en: 'An iron-and-concrete sculpture on a hill in central Chilecito, reached by 200 steps. It gives 360-degree views of the valley and the range.'
+  todo:
+    es:
+      - 'Subir los escalones al atardecer'
+      - 'Mirar la ciudad y las sierras desde la base de la escultura'
+    en:
+      - 'Climb the steps at sunset'
+      - 'Look over the city and the hills from the base of the sculpture'
+  tip:
+    es: 'No hay sombra en la escalera: en verano evitá la siesta.'
+    en: 'There is no shade on the stairs: in summer avoid the afternoon heat.'
+  sources:
+    - {
+        title: 'Cristo del Portezuelo (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/cristo-del-portezuelo/',
+      }
+
+- id: bodega-la-riojana
+  name: { es: 'Bodega La Riojana', en: 'La Riojana winery' }
+  role: visit
+  kind: winery
+  worth: 1
+  appeal: { wine: 3 }
+  pos: [-29.1611, -67.5031]
+  tags: [wine, town]
+  plans:
+    - id: visita
+      what:
+        es: 'Hacer la visita guiada por lagares, prensas y tanques y probar el torrontés riojano'
+        en: 'Take the guided visit through the presses, vats and tanks and taste the Riojan torrontés'
+      hours: 1.5
+      effort: 1
+  good: [rain]
+  crowd: [2, 2, 2, 3, 2, 1, 3, 2, 2, 2, 2, 1]
+  access: paved
+  car: no
+  about:
+    es: 'Cooperativa vitivinícola de Chilecito y parada principal de la Ruta del Vino Riojano, en La Plata 646. Elabora, entre otros, el torrontés riojano, el vino blanco de la provincia.'
+    en: 'A Chilecito wine cooperative and main stop on the Riojan Wine Route, at La Plata 646. Among others it makes the Riojan torrontés, the province’s white wine.'
+  todo:
+    es:
+      - 'Recorrer los lagares y las prensas con guía'
+      - 'Comprar vinos y aceite de oliva en la tienda'
+    en:
+      - 'Tour the presses and vats with a guide'
+      - 'Buy wine and olive oil in the shop'
+  tip:
+    es: 'Reservá la visita antes de ir.'
+    en: 'Book the visit before you go.'
+  sources:
+    - {
+        title: 'La Riojana (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/la-riojana-cooperativa-vitivinicola/',
+      }
+
+- id: castillo-de-dionisio
+  name: { es: 'Castillo de Dionisio', en: 'Castillo de Dionisio' }
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { culture: 3, nature: 2 }
+  pos: [-28.6774, -66.9651]
+  tags: [culture, mountain]
+  plans:
+    - id: visita
+      what:
+        es: 'Recorrer el castillo con visita guiada y caminar los senderos de la sierra de Velasco'
+        en: 'Tour the castle on a guided visit and walk the trails of the Velasco range'
+      hours: 2
+      effort: 1
+  crowd: [2, 2, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'Castillo de uso artístico y espiritual en Santa Vera Cruz, el último pueblo de la Costa Riojana, al pie de la sierra de Velasco. Se visita con guía y hay senderos para caminar de día o de noche.'
+    en: 'A castle used for art and spirituality in Santa Vera Cruz, the last village on the Costa Riojana, at the foot of the Velasco range. It is visited with a guide and there are trails to walk by day or night.'
+  todo:
+    es:
+      - 'Hacer la visita guiada'
+      - 'Caminar hacia el cerro y buscar cóndores'
+    en:
+      - 'Take the guided visit'
+      - 'Walk towards the hill and watch for condors'
+  tip:
+    es: 'Ofrece caminatas diurnas y nocturnas: preguntá por las salidas.'
+    en: 'It offers day and night walks: ask about departures.'
+  notes:
+    - es: 'Abre todos los días de 10 a 19.'
+      en: 'Open every day, 10:00 to 19:00.'
+      checked: '2026-12-25'
+      url: 'https://turismo.larioja.gob.ar/actividades/castillo-de-dionisio/'
+  sources:
+    - {
+        title: 'Castillo de Dionisio (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/castillo-de-dionisio/',
+      }
+
+- id: bodega-de-aminga
+  name: { es: 'Bodega de Aminga', en: 'Aminga winery' }
+  role: visit
+  kind: winery
+  worth: 1
+  appeal: { wine: 2 }
+  pos: [-28.8438, -66.9407]
+  tags: [wine, town]
+  plans:
+    - id: visita
+      what:
+        es: 'Hacer la visita guiada, desde la vid hasta la copa, con degustación'
+        en: 'Take the guided visit, from vine to glass, with a tasting'
+      hours: 1.5
+      effort: 1
+  crowd: [2, 2, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Bodega artesanal de la Ruta del Vino Riojano, en Aminga, sobre la avenida Castro Barros y a 80 km de la capital por la ruta 75. Hace vinos de alta gama con tecnología moderna.'
+    en: 'An artisan winery on the Riojan Wine Route, in Aminga on Avenida Castro Barros and 80 km from the capital on route 75. It makes premium wines with modern technology.'
+  todo:
+    es:
+      - 'Recorrer la bodega con guía'
+      - 'Degustar y comprar en el salón de ventas'
+    en:
+      - 'Tour the winery with a guide'
+      - 'Taste and buy in the sales room'
+  tip:
+    es: 'Se visita con reserva: llamá o escribí antes.'
+    en: 'Visits are by booking: call or write beforehand.'
+  sources:
+    - {
+        title: 'Bodega de Aminga (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/bodega-de-aminga/',
+      }
+
+- id: senor-de-la-pena
+  name: { es: 'Señor de la Peña', en: 'Señor de la Peña' }
+  role: visit
+  kind: heritage
+  worth: 1
+  appeal: { culture: 3, nature: 2 }
+  pos: [-28.8253, -66.7569]
+  tags: [culture, desert]
+  plans:
+    - id: santuario
+      what:
+        es: 'Visitar el santuario, entre la religiosidad indígena y la católica, en el paisaje árido del norte riojano'
+        en: 'Visit the shrine, where indigenous and Catholic faith meet, in the arid landscape of northern La Rioja'
+      hours: 1.5
+      effort: 1
+  crowd: [1, 1, 3, 3, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'Santuario en el paraje El Barreal, departamento Arauco, a unos 47 km de Aimogasta. En Semana Santa lo visitan entre 50.000 y 80.000 peregrinos, algunos a pie o a caballo.'
+    en: 'A shrine at El Barreal, Arauco department, about 47 km from Aimogasta. At Easter between 50,000 and 80,000 pilgrims come, some on foot or on horseback.'
+  todo:
+    es:
+      - 'Ver el santuario y su paisaje de desierto'
+      - 'Evitar Semana Santa si buscás tranquilidad'
+    en:
+      - 'See the shrine and its desert landscape'
+      - 'Avoid Easter if you want quiet'
+  tip:
+    es: 'Confirmá el estado del camino en Aimogasta antes de salir, y llevá agua y combustible: queda lejos de todo.'
+    en: 'Check the state of the road in Aimogasta before setting out, and bring water and fuel: it is far from everything.'
+  notes:
+    - es: 'Abre todos los días de 9 a 20, con entrada libre y gratuita.'
+      en: 'Open every day, 9:00 to 20:00, with free entry.'
+      checked: '2026-12-25'
+      url: 'https://turismo.larioja.gob.ar/actividades/senor-de-la-pena/'
+  sources:
+    - {
+        title: 'Señor de La Peña (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/senor-de-la-pena/',
+      }
+
+- id: dique-de-olta
+  name: { es: 'Dique de Olta', en: 'Olta reservoir' }
+  role: visit
+  kind: lake
+  worth: 2
+  appeal: { nature: 3, trek: 1 }
+  pos: [-30.6405, -66.298]
+  tags: [water, mountain, wildlife]
+  plans:
+    - id: murallon
+      what:
+        es: 'Caminar el sendero señalizado hasta el Murallón, donde suelen verse cóndores, y quedarte al atardecer'
+        en: 'Walk the signposted trail to the Murallón, where condors are often seen, and stay for sunset'
+      hours: 2
+      effort: 1
+      best: afternoon
+  good: [picnic]
+  crowd: [2, 2, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Dique enmarcado por sierras y vegetación nativa, uno de los rincones más lindos del sur riojano. Sirve para pesca, picnic y para mirar el atardecer.'
+    en: 'A reservoir framed by hills and native vegetation, one of the prettiest spots in southern La Rioja. It suits fishing, picnics and watching sunset.'
+  todo:
+    es:
+      - 'Dejar el auto en el estacionamiento y caminar los 1.500 metros al Murallón'
+      - 'Pescar o hacer un picnic junto al espejo de agua'
+    en:
+      - 'Leave the car at the car park and walk the 1,500 m to the Murallón'
+      - 'Fish or picnic beside the water'
+  tip:
+    es: 'Llevá agua y calzado cómodo: el sendero no tiene servicios.'
+    en: 'Bring water and sturdy shoes: the trail has no services.'
+  notes:
+    - es: 'Abre todos los días de 8 a 22, con entrada libre y gratuita.'
+      en: 'Open every day, 8:00 to 22:00, with free entry.'
+      checked: '2026-12-25'
+      url: 'https://turismo.larioja.gob.ar/actividades/dique-de-olta/'
+  sources:
+    - {
+        title: 'Dique de Olta (Turismo La Rioja)',
+        url: 'https://turismo.larioja.gob.ar/actividades/dique-de-olta/',
       }

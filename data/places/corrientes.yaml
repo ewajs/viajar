@@ -19,11 +19,17 @@
       - 'Bajar a la playa Arazatí, al pie del puente Belgrano'
       - 'Recorrer la plaza 25 de Mayo, el convento de San Francisco y el teatro Vera'
       - 'Buscar los murales de la ciudad'
+      - 'Ver los trenes del [Económico](santa-ana-de-los-guacaras), en Santa Ana de los Guácaras'
+      - 'Pasear en bote por la [laguna Totora](laguna-totora), en San Cosme'
+      - 'Llegar hasta la [Basílica de Itatí](basilica-de-itati), la de la Virgen patrona'
     en:
       - 'Walk the promenade at sunset'
       - 'Go down to Arazatí beach, at the foot of the Belgrano bridge'
       - 'See Plaza 25 de Mayo, the San Francisco convent and the Vera theatre'
       - 'Look for the city murals'
+      - 'See the [El Económico](santa-ana-de-los-guacaras) trains, at Santa Ana de los Guácaras'
+      - 'Take a boat on [Laguna Totora](laguna-totora), at San Cosme'
+      - 'Reach the [Itatí Basilica](basilica-de-itati), the patron Virgin’s shrine'
   tip:
     es: 'La Fiesta Nacional del Chamamé es en enero, en el anfiteatro Cocomarola: esos días la ciudad se llena, así que reservá alojamiento con tiempo.'
     en: 'The National Chamamé Festival is in January at the Cocomarola amphitheatre: the city fills up on those days, so book your lodging early.'
@@ -58,10 +64,12 @@
       - 'Pasar el día en la playa Pelícano'
       - 'Pescar dorado'
       - 'Mirar la desembocadura del Paraguay desde la costa'
+      - 'Salir en bote a la [laguna Totora](laguna-totora), a unos 9 km'
     en:
       - 'Spend the day at Pelícano beach'
       - 'Fish for dorado'
       - 'Look at the mouth of the Paraguay river from the shore'
+      - 'Go out by boat on [Laguna Totora](laguna-totora), about 9 km away'
   tip:
     es: 'Enero es el mes más concurrido: si querés las playas más tranquilas, andá fuera del verano.'
     en: 'January is the busiest month: for quieter beaches, go outside the summer.'
@@ -82,7 +90,25 @@
   role: visit
   pos: [-28.0176, -58.0278]
   tags: [wildlife, forest, water, trek]
-  hours: 4
+  kind: park
+  worth: 2
+  plans:
+    - id: yatay
+      what:
+        es: 'Caminar el sendero Yatay hasta el estero Santa Lucía, entre palmares y aves'
+        en: 'Walk the Yatay trail to the Santa Lucía marsh, among palm groves and birds'
+      hours: 3
+      effort: 2
+      best: morning
+      km: 6.6
+    - id: che-roga
+      what:
+        es: 'Hacer el sendero Che Roga y mirar aves cerca del centro de visitantes'
+        en: 'Do the Che Roga trail and watch birds near the visitor centre'
+      hours: 2
+      effort: 1
+      km: 4.4
+  good: [kids]
   appeal: { nature: 4, wildlife: 4, trek: 3, relax: 3 }
   crowd: [1, 1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
   access: gravel
@@ -141,11 +167,11 @@
     en: 'A village founded in 1796, with low houses with street galleries, 189 km from Corrientes. It is the base for the Carambola gateway to Iberá, 27 km of gravel away, where you can ride a horse-drawn canoe.'
   todo:
     es:
-      - 'Ir al portal Carambola y pasear en canoa tirada por caballos'
+      - 'Ir al [portal Carambola](portal-carambola) y pasear en canoa tirada por caballos'
       - 'Salir en kayak o en lancha con los guías del pueblo'
       - 'Visitar el centro de interpretación del Iberá y el museo histórico'
     en:
-      - 'Go to the Carambola gateway and ride a horse-drawn canoe'
+      - 'Go to the [Carambola gateway](portal-carambola) and ride a horse-drawn canoe'
       - 'Head out by kayak or boat with the village guides'
       - 'Visit the Iberá interpretation centre and the history museum'
   tip:
@@ -194,11 +220,13 @@
     en: 'A Paraná resort town with beaches, a promenade and bluffs, the Argentine seat of the Yacyretá dam, where people from Posadas spend the summer. From here you reach the Cambyretá gateway to Iberá: 15 km south on RN 12, then 29 km of gravel.'
   todo:
     es:
-      - 'Dedicar un día al portal Cambyretá'
+      - 'Dedicar un día al [portal Cambyretá](portal-cambyreta)'
+      - 'Ver ciervos y aves en la [Reserva Rincón de Santa María](reserva-rincon-santa-maria)'
       - 'Bajar a las playas y caminar la costanera'
       - 'Ver los corsos de carnaval'
     en:
-      - 'Give a day to the Cambyretá gateway'
+      - 'Give a day to the [Cambyretá gateway](portal-cambyreta)'
+      - 'See deer and birds at the [Rincón de Santa María Reserve](reserva-rincon-santa-maria)'
       - 'Go down to the beaches and walk the promenade'
       - 'See the carnival parades'
   photos:
@@ -222,7 +250,17 @@
   role: visit
   pos: [-27.8699, -56.8798]
   tags: [wildlife, water, trek]
-  hours: 5
+  kind: wildlife
+  worth: 3
+  plans:
+    - id: portal
+      what:
+        es: 'Manejar despacio el camino de acceso mirando fauna y caminar o pedalear los senderos'
+        en: 'Drive the access road slowly watching wildlife and walk or cycle the trails'
+      hours: 5
+      effort: 1
+      best: morning
+  good: [picnic]
   appeal: { nature: 4, wildlife: 5, trek: 2, relax: 3 }
   crowd: [2, 2, 1, 2, 1, 1, 3, 2, 2, 2, 1, 1]
   access: gravel
@@ -281,15 +319,17 @@
     en: 'A village of about 1,100 people on a peninsula of the Iberá lagoon, inside the provincial reserve. You go out by boat among caimans, capybaras and marsh deer, and there are over 350 bird species.'
   todo:
     es:
-      - 'Salir en lancha por la laguna'
-      - 'Hacer la caminata nocturna del portal Laguna Iberá'
+      - 'Salir en lancha por la laguna desde el [portal Laguna Iberá](portal-laguna-ibera)'
+      - 'Hacer la caminata nocturna del portal, viernes, sábados, domingos y feriados'
       - 'Caminar los senderos del monte'
       - 'Remar en kayak o salir a caballo'
+      - 'Seguir por la RP 40 hasta el [paraje Uguay](portal-uguay), a 32 km'
     en:
-      - 'Take a boat out on the lagoon'
-      - 'Join the night walk at the Laguna Iberá gateway'
+      - 'Take a boat out on the lagoon from the [Laguna Iberá gateway](portal-laguna-ibera)'
+      - 'Join the gateway’s night walk, on Fridays, Saturdays, Sundays and holidays'
       - 'Walk the woodland trails'
       - 'Paddle a kayak or go riding'
+      - 'Carry on along RP 40 to the [Uguay hamlet](portal-uguay), 32 km away'
   tip:
     es: 'Cargá combustible en Mercedes: no hay estaciones entre Mercedes y el pueblo. Después de lluvias fuertes preguntá en tu alojamiento por el camino antes de salir.'
     en: 'Fill up in Mercedes: there are no fuel stations between Mercedes and the village. After heavy rain, ask your lodging about the road before setting off.'
@@ -323,7 +363,15 @@
   role: visit
   pos: [-29.4711, -56.8173]
   tags: [town, culture, water]
-  hours: 2
+  kind: heritage
+  worth: 2
+  plans:
+    - id: pueblo
+      what:
+        es: 'Entrar al templete de la casa natal de San Martín, visitar los museos y bajar al río'
+        en: 'Step into the shrine over San Martín’s birthplace, visit the museums and go down to the river'
+      hours: 2
+      effort: 1
   appeal: { culture: 4, relax: 3, water: 1 }
   crowd: [2, 1, 1, 1, 1, 1, 2, 3, 1, 1, 1, 1]
   access: paved
@@ -359,7 +407,15 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
-
+  todo:
+    es:
+      - 'Parar en el [santuario del Gauchito Gil](santuario-del-gauchito-gil), a unos 8 km por la RN 123'
+      - 'Seguir por la RP 40 al [portal Laguna Iberá](portal-laguna-ibera), en Colonia Carlos Pellegrini'
+      - 'Ir al [portal Río Corriente](portal-rio-corriente), cerca de Chavarría'
+    en:
+      - 'Stop at the [Gauchito Gil shrine](santuario-del-gauchito-gil), about 8 km along RN 123'
+      - 'Continue on RP 40 to the [Laguna Iberá gateway](portal-laguna-ibera), at Colonia Carlos Pellegrini'
+      - 'Go to the [Río Corriente gateway](portal-rio-corriente), near Chavarría'
 - id: paso-de-los-libres
   name: { es: Paso de los Libres, en: Paso de los Libres }
   role: stopover
@@ -369,7 +425,13 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
-
+  todo:
+    es:
+      - 'Bajar por el río Uruguay hasta [Yapeyú](yapeyu), donde nació San Martín'
+      - 'Caminar los cerros de la [reserva Tres Cerros](reserva-tres-cerros), la única serranía correntina'
+    en:
+      - 'Head up the Uruguay river to [Yapeyú](yapeyu), where San Martín was born'
+      - 'Hike the hills of the [Tres Cerros Reserve](reserva-tres-cerros), the only range in Corrientes'
 - id: santo-tome-corrientes
   name: { es: Santo Tomé, en: Santo Tomé }
   role: stopover
@@ -379,7 +441,11 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
-
+  todo:
+    es:
+      - 'Seguir por la RN 14 hasta [Yapeyú](yapeyu), la cuna de San Martín'
+    en:
+      - 'Follow RN 14 to [Yapeyú](yapeyu), San Martín’s birthplace'
 - id: goya
   name: { es: Goya, en: Goya }
   role: stopover
@@ -389,3 +455,559 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
+
+- id: portal-carambola
+  name: { es: 'Iberá: portal Carambola', en: 'Iberá: Carambola gateway' }
+  role: visit
+  kind: wildlife
+  worth: 2
+  appeal: { wildlife: 4, nature: 3 }
+  pos: [-28.4284, -57.8195]
+  tags: [wildlife, water]
+  plans:
+    - id: portal
+      what:
+        {
+          es: 'Caminar los senderos junto a la laguna y salir en canoa o lancha con guía',
+          en: 'Walk the trails beside the lagoon and go out by canoe or boat with a guide',
+        }
+      hours: 4
+      effort: 1
+      best: morning
+  good: [kids, picnic]
+  crowd: [2, 2, 1, 2, 1, 1, 3, 2, 2, 2, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'Portal del Parque Nacional Iberá a 27 km de ripio y tierra de Concepción, que se puede hacer con cualquier vehículo. Tiene senderos, áreas de picnic y de acampe, y salidas en kayak.'
+    en: 'A gateway to Iberá National Park, 27 km of gravel and dirt from Concepción, doable in any vehicle. It has trails, picnic and camping areas, and kayak trips.'
+  todo:
+    es: ['Caminar los senderos y mirar aves', 'Hacer un paseo en kayak con guía']
+    en: ['Walk the trails and watch birds', 'Take a guided kayak trip']
+  tip:
+    es: 'No hay proveeduría: llevá agua, comida y repelente. Con lluvias fuertes el camino de tierra se complica; consultá antes de ir.'
+    en: 'There is no shop: bring water, food and repellent. After heavy rain the dirt road gets difficult; ask before going.'
+  notes:
+    - {
+        es: 'Abre todos los días de 6:30 a 19:30 de octubre a marzo y de 7:30 a 18 el resto del año. La entrada es gratuita, con registro al llegar.',
+        en: 'Open daily 6:30 to 19:30 from October to March and 7:30 to 18 the rest of the year. Free entry with registration on arrival.',
+        checked: '2026-12-25',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-ibera/horarios-como-llegar',
+      }
+  wikipedia: 'Parque nacional Iberá'
+  sources:
+    - {
+        title: 'Portales y horarios del Iberá (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-ibera/horarios-como-llegar',
+      }
+    - {
+        title: 'Actividades en el Iberá (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-ibera/actividades',
+      }
+
+- id: portal-san-nicolas
+  name: { es: 'Iberá: portal San Nicolás', en: 'Iberá: San Nicolás gateway' }
+  role: visit
+  kind: wildlife
+  worth: 2
+  appeal: { wildlife: 4, nature: 4 }
+  pos: [-28.1281, -57.4344]
+  tags: [wildlife, water, trek]
+  plans:
+    - id: portal
+      what:
+        {
+          es: 'Caminar o pedalear los senderos entre esteros y salir en kayak',
+          en: 'Walk or cycle the trails among the marshes and go out by kayak',
+        }
+      hours: 5
+      effort: 2
+      best: morning
+  good: [picnic]
+  crowd: [2, 2, 1, 2, 1, 1, 3, 2, 2, 2, 1, 1]
+  access: rough
+  car: needed
+  about:
+    es: 'Portal del Parque Nacional Iberá a 27 km de arena y tierra de San Miguel, con áreas de acampe y picnic. Es de los más tranquilos y con menos servicios.'
+    en: 'A gateway to Iberá National Park, 27 km of sand and dirt from San Miguel, with camping and picnic areas. One of the quietest and with fewest services.'
+  todo:
+    es: ['Caminar y mirar aves en los senderos', 'Hacer una travesía en kayak']
+    en: ['Walk and look for birds on the trails', 'Do a kayak trip']
+  tip:
+    es: 'Parques Nacionales indica 4x4 con lluvias y partes anegadas, sin señal de celular: no vayas después de varios días de lluvia. Llevá agua y comida.'
+    en: 'The national parks service points to 4x4 in rain, with flooded stretches and no phone signal: do not go after several rainy days. Bring water and food.'
+  notes:
+    - {
+        es: 'Abre todos los días de 6:30 a 19:30 de octubre a marzo y de 7:30 a 18 el resto del año. La entrada es gratuita, con registro al llegar.',
+        en: 'Open daily 6:30 to 19:30 from October to March and 7:30 to 18 the rest of the year. Free entry with registration on arrival.',
+        checked: '2026-12-25',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-ibera/horarios-como-llegar',
+      }
+  wikipedia: 'Parque nacional Iberá'
+  sources:
+    - {
+        title: 'Portales y horarios del Iberá (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-ibera/horarios-como-llegar',
+      }
+    - {
+        title: 'Actividades en el Iberá (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-ibera/actividades',
+      }
+
+- id: portal-laguna-ibera
+  name: { es: 'Iberá: portal Laguna Iberá', en: 'Iberá: Laguna Iberá gateway' }
+  role: visit
+  kind: wildlife
+  worth: 3
+  appeal: { wildlife: 5, nature: 4, water: 2 }
+  pos: [-28.5464, -57.1961]
+  tags: [wildlife, water]
+  plans:
+    - id: lancha
+      what:
+        {
+          es: 'Salir en lancha con guía por la laguna entre yacarés, carpinchos y camalotes',
+          en: 'Go out on the lagoon by guided boat among caimans, capybaras and water hyacinth',
+        }
+      hours: 2
+      effort: 1
+      best: morning
+      guide: true
+    - id: nocturna
+      what:
+        {
+          es: 'Caminar de noche por el monte y la orilla buscando fauna',
+          en: 'Walk at night through the woods and shore looking for wildlife',
+        }
+      hours: 2
+      effort: 1
+      best: evening
+  good: [kids]
+  crowd: [2, 2, 2, 3, 2, 2, 4, 3, 3, 3, 2, 2]
+  access: rough
+  car: helps
+  about:
+    es: 'Portal del Parque Nacional Iberá a la entrada de Colonia Carlos Pellegrini, el punto más usado para salir a la laguna. Hay paseos en lancha, kayak y caminatas con guía.'
+    en: 'A gateway to Iberá National Park at the entrance to Colonia Carlos Pellegrini, the most used point to get out on the lagoon. There are boat and kayak trips and guided walks.'
+  todo:
+    es: ['Salir en lancha o en kayak con guía', 'Hacer la caminata nocturna']
+    en: ['Go out by boat or kayak with a guide', 'Join the night walk']
+  tip:
+    es: 'Parques Nacionales recomienda vehículo alto o 4x4 según las lluvias para llegar. El sol en el agua pega fuerte: gorra, repelente y agua.'
+    en: 'The national parks service recommends a high-clearance car or 4x4 depending on rain. The sun on the water is strong: hat, repellent and water.'
+  notes:
+    - {
+        es: 'Abre de 8 a 19:30 de octubre a marzo y de 9 a 18 de abril a septiembre. Las caminatas nocturnas son solo viernes, sábados, domingos y feriados turísticos.',
+        en: 'Open 8 to 19:30 from October to March and 9 to 18 from April to September. Night walks run only on Fridays, Saturdays, Sundays and tourist holidays.',
+        checked: '2026-12-25',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-ibera/actividades',
+      }
+  wikipedia: 'Parque nacional Iberá'
+  sources:
+    - {
+        title: 'Portales y horarios del Iberá (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-ibera/horarios-como-llegar',
+      }
+    - {
+        title: 'Actividades en el Iberá (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-ibera/actividades',
+      }
+    - {
+        title: 'Portal Laguna Iberá (Ministerio de Turismo de Corrientes)',
+        url: 'https://corrientes.tur.ar/tour/portal-laguna-ibera-colonia-carlos-pellegrini/',
+      }
+
+- id: portal-uguay
+  name: { es: 'Iberá: paraje Uguay', en: 'Iberá: Uguay hamlet' }
+  role: visit
+  kind: lake
+  worth: 1
+  appeal: { wildlife: 3, nature: 3 }
+  pos: [-28.6549, -57.4816]
+  tags: [wildlife, water]
+  plans:
+    - id: laguna
+      what:
+        {
+          es: 'Navegar la laguna Fernández y caminar por senderos naturales o salir a caballo',
+          en: 'Boat across Laguna Fernández and walk nature trails or go riding',
+        }
+      hours: 4
+      effort: 1
+      best: morning
+  crowd: [2, 2, 2, 3, 2, 2, 4, 3, 3, 3, 2, 2]
+  access: rough
+  car: needed
+  about:
+    es: 'Paraje remoto con unas 20 familias dentro de la Reserva Iberá, a 82 km de Mercedes y 32 de Pellegrini por la RP 40. Tiene una posada con salida a la laguna Fernández.'
+    en: 'A remote hamlet of about 20 families inside the Iberá Reserve, 82 km from Mercedes and 32 from Pellegrini on RP 40. It has an inn with access to Laguna Fernández.'
+  todo:
+    es: ['Navegar la laguna', 'Caminar los senderos y visitar a los artesanos']
+    en: ['Boat on the lagoon', 'Walk the trails and visit the artisans']
+  tip:
+    es: 'Es un camino de ripio y tierra sin servicios en el tramo: cargá combustible en Mercedes y averiguá el estado de la ruta después de lluvias. Reservá antes en la posada.'
+    en: 'It is a gravel and dirt road without services along the way: fill up in Mercedes and ask about the road after rain. Book ahead at the inn.'
+  sources:
+    - {
+        title: 'Portal Uguay (Ministerio de Turismo de Corrientes)',
+        url: 'https://corrientes.tur.ar/tour/portal-uguay/',
+      }
+
+- id: portal-san-antonio
+  name: { es: 'Iberá: portal San Antonio', en: 'Iberá: San Antonio gateway' }
+  role: visit
+  kind: wildlife
+  worth: 1
+  appeal: { wildlife: 4, nature: 3 }
+  pos: [-27.8572, -57.3803]
+  tags: [wildlife, water]
+  plans:
+    - id: portal
+      what:
+        {
+          es: 'Navegar en kayak o lancha y caminar senderos interpretativos buscando aves',
+          en: 'Paddle or boat and walk interpretive trails looking for birds',
+        }
+      hours: 4
+      effort: 2
+      best: morning
+      guide: true
+  crowd: [2, 2, 1, 2, 1, 1, 3, 2, 2, 2, 1, 1]
+  access: rough
+  car: needed
+  about:
+    es: 'Portal en el norte del Iberá, cerca de Loreto, San Miguel y Caá Catí, con 16 km de ripio hasta el puerto San Antonio. Tiene área de acampe y se recomienda ir con guía.'
+    en: 'A gateway in northern Iberá, near Loreto, San Miguel and Caá Catí, with 16 km of gravel to San Antonio port. It has a camping area and going with a guide is recommended.'
+  todo:
+    es: ['Hacer una travesía en kayak o un paseo náutico', 'Caminar los senderos al amanecer']
+    en: ['Do a kayak trip or boat ride', 'Walk the trails at dawn']
+  tip:
+    es: 'No hay proveeduría y los prestadores se contratan antes de entrar: pedí los contactos en la oficina de turismo de Loreto, San Miguel o Caá Catí. Llevá todo lo que necesites.'
+    en: 'There is no shop and operators are booked before entering: ask for contacts at the tourist office in Loreto, San Miguel or Caá Catí. Bring everything you need.'
+  sources:
+    - {
+        title: 'Portal San Antonio (Ministerio de Turismo de Corrientes)',
+        url: 'https://corrientes.tur.ar/tour/portal-san-antonio/',
+      }
+
+- id: portal-rio-corriente
+  name: { es: 'Iberá: portal Río Corriente', en: 'Iberá: Río Corriente gateway' }
+  role: visit
+  kind: river
+  worth: 1
+  appeal: { nature: 3, water: 2 }
+  pos: [-28.995, -58.5582]
+  tags: [water, wildlife]
+  plans:
+    - id: rio
+      what:
+        {
+          es: 'Pasear en lancha por el río Corriente, el desagüe del Iberá, y probar la pesca con devolución',
+          en: 'Boat along the Corriente river, Iberá’s main outflow, and try catch-and-release fishing',
+        }
+      hours: 3
+      effort: 1
+  crowd: [2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Acceso al sur del Gran Parque Iberá, cerca de Chavarría, donde se ve cómo el agua de los esteros sale hacia el Paraná. Es distinto de los portales de lagunas: acá el protagonista es el río.'
+    en: 'An access to the south of Greater Iberá Park, near Chavarría, where you see how marsh water flows out towards the Paraná. Unlike the lagoon gateways, here the river is the star.'
+  todo:
+    es:
+      [
+        'Salir en lancha por el río',
+        'Seguir el circuito histórico de la campaña de Belgrano y de Caá Guazú',
+      ]
+    en:
+      [
+        'Go out by boat on the river',
+        'Follow the historical circuit of Belgrano’s campaign and Caá Guazú',
+      ]
+  tip:
+    es: 'No hay proveeduría en el portal; en Chavarría hay comedores y alojamiento. Confirmá el estado del camino antes de ir.'
+    en: 'There is no shop at the gateway; Chavarría has eateries and lodging. Confirm the state of the road before going.'
+  sources:
+    - {
+        title: 'Portal Río Corriente (Ministerio de Turismo de Corrientes)',
+        url: 'https://corrientes.tur.ar/tour/portal-rio-corriente/',
+      }
+
+- id: laguna-totora
+  name: { es: 'Laguna Totora', en: 'Laguna Totora' }
+  role: visit
+  kind: lake
+  worth: 1
+  appeal: { water: 2, nature: 2, relax: 2 }
+  pos: [-27.3705, -58.5063]
+  tags: [water, wildlife]
+  plans:
+    - id: laguna
+      what:
+        {
+          es: 'Pasear en bote por la laguna entre totorales, mirar aves y quedarse a la puesta de sol',
+          en: 'Boat around the lagoon among reed beds, watch birds and stay for the sunset',
+        }
+      hours: 3
+      effort: 1
+      best: afternoon
+  good: [kids, picnic]
+  crowd: [4, 4, 2, 2, 2, 2, 3, 2, 2, 2, 2, 3]
+  access: paved
+  car: needed
+  about:
+    es: 'Laguna rodeada de esteros y totorales en San Cosme, a unos 38 km de la ciudad de Corrientes. Tiene paseos en bote, mucha vida de aves y buenos atardeceres.'
+    en: 'A lagoon ringed by marshes and reed beds at San Cosme, about 38 km from Corrientes city. It has boat rides, plenty of birdlife and good sunsets.'
+  todo:
+    es: ['Pasear en bote', 'Mirar aves al atardecer']
+    en: ['Take a boat ride', 'Watch birds at dusk']
+  tip:
+    es: 'Hay muchos mosquitos al atardecer y el calor de verano es fuerte: llevá repelente y andá a la tarde.'
+    en: 'There are many mosquitoes at dusk and summer heat is strong: bring repellent and go in the afternoon.'
+  sources:
+    - {
+        title: 'Laguna Totora (Ministerio de Turismo de Corrientes)',
+        url: 'https://corrientes.tur.ar/tour/laguna-totora/',
+      }
+
+- id: santa-ana-de-los-guacaras
+  name: { es: 'Santa Ana de los Guácaras', en: 'Santa Ana de los Guácaras' }
+  role: visit
+  kind: heritage
+  worth: 1
+  appeal: { culture: 2 }
+  pos: [-27.4564, -58.6596]
+  tags: [culture, town]
+  plans:
+    - id: pueblo
+      what:
+        {
+          es: 'Ver las locomotoras y vagones de trocha angosta frente a la plaza y recorrer el museo histórico',
+          en: 'See the narrow-gauge locomotives and wagons facing the plaza and tour the history museum',
+        }
+      hours: 1.5
+      effort: 1
+  good: [kids]
+  crowd: [3, 3, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Pueblo a unos 17 km de la capital correntina que conserva frente a la plaza los trenes del Ferrocarril «El Económico», ligado al viejo ingenio azucarero. Funciona como una pequeña exhibición al aire libre.'
+    en: 'A village some 17 km from the provincial capital that keeps the trains of the “El Económico” railway in front of the plaza, tied to the old sugar mill. It works as a small open-air exhibition.'
+  todo:
+    es:
+      [
+        'Ver las locomotoras y los vagones originales',
+        'Pasar por el museo histórico y la casa de la cultura',
+      ]
+    en:
+      [
+        'See the original locomotives and wagons',
+        'Stop by the history museum and the cultural centre',
+      ]
+  sources:
+    - {
+        title: 'Ferrocarril Provincial El Económico (Ministerio de Turismo de Corrientes)',
+        url: 'https://corrientes.tur.ar/tour/ferrocarril-provincial-el-economico/',
+      }
+
+- id: basilica-de-itati
+  name: { es: 'Basílica de Itatí', en: 'Itatí Basilica' }
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-27.2692, -58.2439]
+  tags: [culture, town]
+  plans:
+    - id: basilica
+      what:
+        {
+          es: 'Entrar a la basílica de la Virgen de Itatí y caminar el pueblo hasta la costa del Paraná',
+          en: 'Step into the basilica of the Virgin of Itatí and walk through the village down to the Paraná shore',
+        }
+      hours: 1.5
+      effort: 1
+  good: [rain]
+  crowd: [2, 2, 2, 2, 2, 2, 4, 2, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Santuario de la patrona de la provincia, adonde miles de peregrinos llegan a pie, a caballo y en carreta cada 16 de julio. El resto del año es un pueblo tranquilo sobre el Paraná.'
+    en: 'The shrine of the province’s patron saint, where thousands of pilgrims arrive on foot, on horseback and by cart every 16 July. The rest of the year it is a quiet village on the Paraná.'
+  todo:
+    es: ['Entrar a la basílica', 'Caminar hasta la costanera']
+    en: ['Step into the basilica', 'Walk to the riverfront']
+  tip:
+    es: 'Hacia el 16 de julio el pueblo está desbordado de gente y de tránsito: evitá esos días si no vas a la peregrinación.'
+    en: 'Around 16 July the village is overrun with people and traffic: avoid those days unless you are joining the pilgrimage.'
+  sources:
+    - {
+        title: 'Basílica de Nuestra Señora de Itatí (Ministerio de Turismo de Corrientes)',
+        url: 'https://corrientes.tur.ar/tour/basilica-de-nuestra-senora-de-itati/',
+      }
+
+- id: reserva-rincon-santa-maria
+  name: { es: 'Reserva Rincón de Santa María', en: 'Rincón de Santa María Reserve' }
+  role: visit
+  kind: park
+  worth: 2
+  appeal: { wildlife: 4, nature: 2 }
+  pos: [-27.4973, -56.6069]
+  tags: [wildlife, forest]
+  plans:
+    - id: senderos
+      what:
+        {
+          es: 'Caminar los senderos y subir a los miradores buscando ciervos, carpinchos y aves',
+          en: 'Walk the trails and climb the lookouts looking for deer, capybaras and birds',
+        }
+      hours: 3
+      effort: 1
+      best: morning
+  good: [kids]
+  crowd: [4, 4, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Reserva a pocos kilómetros de Ituzaingó con pastizales, sabanas y bosque nativo, donde se ven ciervos, carpinchos y más de 250 especies de aves. Tiene senderos interpretativos y miradores.'
+    en: 'A reserve a few kilometres from Ituzaingó with grassland, savanna and native forest, where deer, capybaras and over 250 bird species live. It has interpretive trails and lookouts.'
+  todo:
+    es: ['Caminar los senderos al amanecer', 'Subir a los miradores']
+    en: ['Walk the trails at dawn', 'Climb the lookouts']
+  tip:
+    es: 'Hay poca sombra y en verano el calor es fuerte: andá temprano, con agua y repelente. Preguntá por el estado del camino después de lluvias.'
+    en: 'There is little shade and summer heat is strong: go early with water and repellent. Ask about the road after rain.'
+  notes:
+    - {
+        es: 'El centro de informes atiende de 8 a 20.',
+        en: 'The information office is open 8 to 20.',
+        checked: '2026-12-25',
+        url: 'https://corrientes.tur.ar/tour/reserva-rincon-santa-maria/',
+      }
+  sources:
+    - {
+        title: 'Reserva Rincón Santa María (Ministerio de Turismo de Corrientes)',
+        url: 'https://corrientes.tur.ar/tour/reserva-rincon-santa-maria/',
+      }
+
+- id: santuario-del-gauchito-gil
+  name: { es: 'Santuario del Gauchito Gil', en: 'Gauchito Gil shrine' }
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-29.1434, -58.1362]
+  tags: [culture]
+  plans:
+    - id: santuario
+      what:
+        {
+          es: 'Recorrer el santuario rojo de banderas y cintas y el museo de ofrendas',
+          en: 'Walk the shrine of red flags and ribbons and the museum of offerings',
+        }
+      hours: 1
+      effort: 1
+  good: [rain]
+  crowd: [5, 2, 1, 1, 1, 1, 2, 1, 1, 1, 1, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Santuario de la devoción popular al Gauchito Gil, sobre la RN 123 km 101, a unos 8 km de Mercedes. Está cubierto de banderas rojas y ofrendas de agradecimiento.'
+    en: 'The shrine of the popular devotion to Gauchito Gil, on RN 123 at km 101, some 8 km from Mercedes. It is covered in red flags and thank-you offerings.'
+  todo:
+    es: ['Ver el museo de ofrendas', 'Dejar una cinta roja si querés']
+    en: ['See the museum of offerings', 'Leave a red ribbon if you like']
+  tip:
+    es: 'Cada 8 de enero hay una peregrinación enorme y la ruta se colapsa: evitá ese día.'
+    en: 'Every 8 January there is a huge pilgrimage and the road jams: avoid that day.'
+  notes:
+    - {
+        es: 'Está abierto las 24 horas todo el año.',
+        en: 'Open 24 hours all year.',
+        checked: '2026-12-25',
+        url: 'https://corrientes.tur.ar/tour/santuario-del-gauchito-gil/',
+      }
+  sources:
+    - {
+        title: 'Santuario del Gauchito Gil (Ministerio de Turismo de Corrientes)',
+        url: 'https://corrientes.tur.ar/tour/santuario-del-gauchito-gil/',
+      }
+
+- id: reserva-tres-cerros
+  name: { es: 'Reserva Tres Cerros', en: 'Tres Cerros Reserve' }
+  role: visit
+  kind: peak
+  worth: 1
+  appeal: { nature: 3, trek: 2 }
+  pos: [-29.1097, -56.9241]
+  tags: [mountain, trek, wildlife]
+  plans:
+    - id: cerros
+      what:
+        {
+          es: 'Caminar hasta un cerro de la reserva y mirar la llanura y el embalse desde arriba',
+          en: 'Hike up one of the reserve’s hills and look over the plain and reservoir from above',
+        }
+      hours: 3
+      effort: 2
+      best: morning
+  crowd: [2, 2, 1, 1, 1, 1, 2, 2, 1, 1, 1, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Las únicas elevaciones rocosas de Corrientes, con los cerros Nazareno (179 m), Capará (158 m) y Chico (148 m), a unos 27 km de La Cruz. Desde arriba se ve el espejo de agua de los esteros y el embalse.'
+    en: 'The only rocky hills in Corrientes: Cerro Nazareno (179 m), Capará (158 m) and Chico (148 m), about 27 km from La Cruz. From the top you see the sheet of water of the marshes and reservoir.'
+  todo:
+    es: ['Hacer trekking interpretativo', 'Mirar aves y sacar fotos del paisaje']
+    en: ['Do interpretive trekking', 'Watch birds and photograph the scenery']
+  tip:
+    es: 'Se llega por la RP 114 o 119 según el circuito: pedí información en la Secretaría de Turismo de La Cruz antes de ir. Las rocas se ponen resbalosas con lluvia y en verano el calor es fuerte.'
+    en: 'It is reached by RP 114 or 119 depending on the circuit: ask for information at the La Cruz tourism office before going. The rocks get slippery in rain and summer heat is strong.'
+  wikipedia: 'Proyecto reserva natural y cultural provincial Tres Cerros'
+  sources:
+    - {
+        title: 'Reserva Natural Paraje Tres Cerros (Ministerio de Turismo de Corrientes)',
+        url: 'https://corrientes.tur.ar/tour/reserva-natural-paraje-tres-cerros/',
+      }
+    - {
+        title: 'Tres Cerros (Wikipedia)',
+        url: 'https://es.wikipedia.org/wiki/Proyecto_reserva_natural_y_cultural_provincial_Tres_Cerros',
+      }
+
+- id: barrancas-de-empedrado
+  name: { es: 'Barrancas de Empedrado', en: 'Empedrado bluffs' }
+  role: visit
+  kind: viewpoint
+  worth: 1
+  appeal: { nature: 3, beach: 2 }
+  pos: [-27.9634, -58.8197]
+  tags: [water, beach]
+  plans:
+    - id: barrancas
+      what:
+        {
+          es: 'Caminar la costa bajo las barrancas rojizas y ver el Paraná desde arriba al atardecer',
+          en: 'Walk the shore under the reddish bluffs and look over the Paraná from above at sunset',
+        }
+      hours: 1.5
+      effort: 1
+      best: afternoon
+  good: [kids, swim]
+  crowd: [4, 4, 2, 2, 1, 1, 2, 1, 1, 1, 2, 3]
+  access: paved
+  car: needed
+  about:
+    es: 'Barrancas de tierra rojiza a lo largo de la costa del Paraná en Empedrado, formadas por la erosión del río, con capas de colores y pequeñas cuevas. Por eso al pueblo le dicen la Perla del Paraná.'
+    en: 'Red-earth bluffs along the Paraná shore at Empedrado, shaped by river erosion, with coloured layers and small caves. That is why the town is called the Pearl of the Paraná.'
+  todo:
+    es: ['Caminar por la costa y mirar los estratos', 'Pasar un rato en la playa']
+    en: ['Walk the shore and look at the strata', 'Spend a while at the beach']
+  tip:
+    es: 'No te acerques al borde ni te metas debajo de las barrancas, que pueden desmoronarse. En verano la playa se llena.'
+    en: 'Stay away from the edge and do not sit under the bluffs, which can crumble. The beach fills up in summer.'
+  sources:
+    - {
+        title: 'Barrancas de Empedrado (Ministerio de Turismo de Corrientes)',
+        url: 'https://corrientes.tur.ar/tour/barrancas-de-empedrado/',
+      }

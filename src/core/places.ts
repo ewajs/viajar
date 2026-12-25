@@ -113,6 +113,8 @@ export interface Activity {
   readonly effort: 1 | 2 | 3;
   /** When it's best, if it matters. */
   readonly best?: PartOfDay;
+  /** The only months it's worth it, 1 to 12: the beach is there all year, the whales aren't. */
+  readonly months?: readonly number[];
   /** On foot, there and back, and what it climbs, in metres. */
   readonly km?: number;
   readonly climb?: number;
@@ -290,7 +292,7 @@ const isSource = (x: unknown) => isObject(x) && isText(x.title) && isUrl(x.url);
 /** Argentina's mainland, islands and the Malvinas, generously: catches swapped or mistyped coordinates. */
 const BOUNDS = { south: -55.2, north: -21.7, west: -73.7, east: -53.6 };
 
-const ACTIVITY_KEYS = 'id what hours days effort best km climb from guide'.split(' ');
+const ACTIVITY_KEYS = 'id what hours days effort best months km climb from guide'.split(' ');
 
 function problemsOfPlan(plan: unknown): string[] {
   if (!isObject(plan)) return ['plans: each is a mapping'];
@@ -306,6 +308,7 @@ function problemsOfPlan(plan: unknown): string[] {
   need(isInt(plan.effort, 1, 3), 'effort: 1 to 3');
   const moments = ['morning', 'afternoon', 'evening'];
   need(!plan.best || moments.includes(plan.best as string), `best: ${moments.join(', ')}`);
+  need(plan.months === undefined || isList(plan.months, (m) => isInt(m, 1, 12)), 'months: 1 to 12');
   need(plan.km === undefined || isNumber(plan.km, 0.1, 60), 'km: up to 60');
   need(plan.climb === undefined || isNumber(plan.climb, 0, 4000), 'climb: metres');
   need(plan.from === undefined || isText(plan.from), 'from: a place id');

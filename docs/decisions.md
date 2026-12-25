@@ -331,3 +331,18 @@ to go into the day. "Sugerime este día" fills it, what one marked first, and as
 "Qué hacer" stays for saying what one likes of the whole trip; this is for arranging it.
 
 What nobody noted (whether it suits children, say) doesn't pass a filter: better to miss a place than to promise it.
+
+## 0043. The whole country, by one measure (2026-12-25)
+
+What Córdoba got in 0036 now covers the 24 provinces: what to do around each town, with its hours, how hard it
+is and where it starts. Facts were gathered province by province, each from pages that were opened and name the
+place, with coordinates from OpenStreetMap; `worth` and `appeal` were set afterwards for all of them in one go,
+because they compare the whole country and nobody who looks at one province can.
+
+A place without a source or without a point one can trust was left out: a short list is better than a wrong pin.
+So some areas stay thin (the north of Neuquén, the Alto Valle, the Chubut plateau, the east of Salta).
+
+Towns that only break a drive can say what there is around them too (`todo`), even without other texts.
+
+The climate comes a few dozen places a day (0021), so it's asked for in order: towns to sleep in, then what one
+would regret missing.

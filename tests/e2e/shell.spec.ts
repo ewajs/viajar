@@ -143,12 +143,16 @@ test('explores without a trip, and starts one from the favourites', async ({ pag
   await page.goto('./');
   await page.getByRole('button', { name: 'Explorar el mapa' }).click();
   await page.getByPlaceholder('Buscar un lugar').fill('tilcara');
-  await expect(page.locator('places-view li')).toHaveCount(1);
-  await page.locator('places-view li .open').click();
+  // The town itself before what's around it.
+  const found = page.locator('places-view li .open');
+  await expect(found.nth(1)).toContainText('de Tilcara');
+  await expect(found.first()).toContainText(/^\s*Tilcara/);
+  const count = await found.count();
+  await found.first().click();
   await page.getByRole('button', { name: 'Favorito' }).click();
   await page.goBack();
   // The search is still there.
-  await expect(page.locator('places-view li')).toHaveCount(1);
+  await expect(found).toHaveCount(count);
   await page.getByRole('button', { name: 'Armar viaje con 1 favorito' }).click();
   await page.getByRole('button', { name: 'Ver propuestas' }).click();
   await expect(page.locator('proposals-view h2').first()).toContainText('Tilcara');
@@ -200,8 +204,8 @@ test('a trip by hand: a stop, then its days, with a search', async ({ page }) =>
   await page.getByRole('button', { name: 'Sumar Purmamarca' }).click();
   await expect(plan).toContainText('Purmamarca');
   // What goes well with it, in the same day.
-  await page.getByRole('button', { name: 'Sumar Tilcara' }).click();
-  await expect(plan).toContainText('Tilcara');
+  await page.getByRole('button', { name: 'Sumar Paseo de los Colorados' }).click();
+  await expect(plan).toContainText('Paseo de los Colorados');
   // Too far, and it says so; the day after gets suggested.
   await page.getByLabel('Buscar cualquier lugar').fill('ushuaia');
   await expect(page.getByText('Más lejos de lo que elegiste')).toBeVisible();
@@ -211,7 +215,8 @@ test('a trip by hand: a stop, then its days, with a search', async ({ page }) =>
   await expect(plan).not.toContainText('Día libre');
   await page.getByRole('button', { name: 'Listo' }).click();
   await openStop(page);
-  await expect(page.locator('itinerary-view .days')).toContainText('Purmamarca y Tilcara');
+  await expect(page.locator('itinerary-view .days')).toContainText('Purmamarca');
+  await expect(page.locator('itinerary-view .days')).toContainText('Paseo de los Colorados');
 });
 
 test('keeps bookings and adds up the costs, and shares them only when asked', async ({ page }) => {

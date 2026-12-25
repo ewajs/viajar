@@ -18,12 +18,14 @@
       - 'Caminar la costanera hasta el mirador'
       - 'Cruzar en lancha a Alberdi desde el puerto'
       - 'Sentarte en la plaza San Martín, de unas cuatro hectáreas'
-      - 'Ir a la laguna Oca, reserva de biósfera dentro de la ciudad'
+      - 'Ir a la [laguna Oca](laguna-oca), reserva de biósfera cerca de la ciudad'
+      - 'Salir al [Parque Nacional Río Pilcomayo](parque-nacional-rio-pilcomayo), a unos 145 km'
     en:
       - 'Walk the riverfront to the lookout'
       - 'Cross to Alberdi by boat from the port'
       - 'Sit in Plaza San Martín, about four hectares'
-      - 'Head to Laguna Oca, a biosphere reserve inside the city'
+      - 'Head to [Laguna Oca](laguna-oca), a biosphere reserve near the city'
+      - 'Go out to [Río Pilcomayo National Park](parque-nacional-rio-pilcomayo), about 145 km away'
   photos:
     - 'Vista Costanera - panoramio.jpg'
   wikipedia: 'Formosa (ciudad)'
@@ -40,7 +42,17 @@
   role: visit
   pos: [-25.1743, -58.1288]
   tags: [water, wildlife, forest]
-  hours: 5
+  kind: park
+  worth: 2
+  plans:
+    - id: laguna-blanca
+      what:
+        es: 'Caminar las pasarelas de la laguna Blanca, mirar aves y yacarés y remar sin motor'
+        en: 'Walk the Laguna Blanca boardwalks, watch birds and caimans and paddle without a motor'
+      hours: 5
+      effort: 1
+      best: afternoon
+  good: [kids, picnic]
   appeal: { nature: 4, wildlife: 4, water: 3, relax: 3 }
   crowd: [2, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
   access: gravel
@@ -97,10 +109,10 @@
     en: 'A town on RN 81, 297 km from Formosa, that bills itself as the hottest in the country. It is the base for Bañado La Estrella, about 45 km north on RP 28.'
   todo:
     es:
-      - 'Ir al Bañado La Estrella por la RP 28'
+      - 'Ir al [Bañado La Estrella](banado-la-estrella) por la RP 28'
       - 'Averiguar en el pueblo por las salidas a Fortín La Soledad'
     en:
-      - 'Drive to Bañado La Estrella on RP 28'
+      - 'Drive to [Bañado La Estrella](banado-la-estrella) on RP 28'
       - 'Ask in town about trips to Fortín La Soledad'
   tip:
     es: 'Evitá el verano: el récord del pueblo es de 46 °C, el 8 de noviembre de 2023. De mayo a septiembre el calor afloja.'
@@ -122,7 +134,23 @@
   role: visit
   pos: [-24.3723, -60.3592]
   tags: [water, wildlife]
-  hours: 3
+  kind: wildlife
+  worth: 3
+  plans:
+    - id: viaducto
+      what:
+        es: 'Parar en el viaducto de la RP 28 a mirar aves, yacarés y los champales'
+        en: 'Stop on the RP 28 viaduct to watch birds, caimans and the dead tree stumps'
+      hours: 3
+      effort: 1
+      best: morning
+    - id: navegar
+      what:
+        es: 'Navegar el bañado con guías desde Fortín La Soledad'
+        en: 'Boat across the wetland with guides from Fortín La Soledad'
+      hours: 4
+      effort: 1
+      guide: true
   appeal: { nature: 5, wildlife: 4, water: 2, sky: 3 }
   crowd: [1, 1, 1, 1, 2, 2, 3, 2, 2, 1, 1, 1]
   access: paved
@@ -164,3 +192,93 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
+  todo:
+    es:
+      - 'Ir a la [Reserva Natural Formosa](reserva-natural-formosa), a unos 55 km'
+      - 'Cargar combustible, agua y comida antes de salir'
+    en:
+      - 'Go to [Formosa Nature Reserve](reserva-natural-formosa), about 55 km away'
+      - 'Fill up on fuel, water and food before leaving'
+
+- id: laguna-oca
+  name: { es: 'Reserva de Biósfera Laguna Oca', en: 'Laguna Oca Biosphere Reserve' }
+  role: visit
+  kind: wildlife
+  worth: 1
+  appeal: { wildlife: 3, nature: 2 }
+  pos: [-26.3357, -58.2084]
+  tags: [water, wildlife]
+  plans:
+    - id: aves
+      what:
+        {
+          es: 'Caminar los senderos o salir en lancha por los esteros mirando aves y carpinchos',
+          en: 'Walk the trails or take a boat through the marshes watching birds and capybaras',
+        }
+      hours: 3
+      effort: 1
+      best: morning
+  good: [kids]
+  crowd: [2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Humedal del río Paraguay declarado reserva de biósfera, cerca de la ciudad de Formosa. Tiene lagunas, esteros y palmares con aves, carpinchos y yacarés.'
+    en: 'A Paraguay river wetland declared a biosphere reserve, near Formosa city. It has lagoons, marshes and palm groves with birds, capybaras and caimans.'
+  todo:
+    es: ['Hacer el paseo en lancha desde la ciudad', 'Mirar aves al amanecer']
+    en: ['Take the boat ride from the city', 'Watch birds at dawn']
+  tip:
+    es: 'Se llega por la RN 11 y un camino de tierra desde Tres Marías, que se pone intransitable con lluvia. Llevá repelente y no camines de noche.'
+    en: 'You get there on RN 11 and a dirt road from Tres Marías, which becomes impassable in rain. Bring repellent and do not walk at night.'
+  sources:
+    - {
+        title: 'Reserva de Biósfera Laguna Oca (Argentina.travel)',
+        url: 'https://www.argentina.travel/actividades/reserva-de-biosfera-laguna-oca',
+      }
+
+- id: reserva-natural-formosa
+  name: { es: 'Reserva Natural Formosa', en: 'Formosa Nature Reserve' }
+  role: visit
+  kind: wildlife
+  worth: 1
+  appeal: { wildlife: 4, nature: 3 }
+  pos: [-24.3117, -61.8122]
+  tags: [forest, wildlife]
+  plans:
+    - id: sendero
+      what:
+        {
+          es: 'Caminar el sendero Monte adentro hasta el río Teuco y mirar aves',
+          en: 'Walk the Monte adentro trail to the Teuco river and watch birds',
+        }
+      hours: 3
+      effort: 1
+      best: morning
+  good: [picnic]
+  crowd: [1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'Reserva de Parques Nacionales en el monte chaqueño del oeste formoseño, sobre el río Bermejo o Teuco. Tiene camping, sendero a pie y un recorrido en auto, con muchas aves.'
+    en: 'A national parks reserve in the dry Chaco of west Formosa, on the Bermejo or Teuco river. It has a campsite, a foot trail and a drive route, with many birds.'
+  todo:
+    es: ['Hacer el sendero Monte adentro', 'Salir temprano a mirar aves']
+    en: ['Do the Monte adentro trail', 'Go out early to watch birds']
+  tip:
+    es: 'Queda a 55 km de Ingeniero Juárez por rutas provinciales de tierra, sin servicios: cargá combustible, agua y comida, y preguntá por el estado del camino. De noviembre a marzo hace mucho calor.'
+    en: 'It is 55 km from Ingeniero Juárez on unpaved provincial roads, with no services: carry fuel, water and food, and ask about road conditions. From November to March it is very hot.'
+  notes:
+    - es: 'Se visita de 8 a 18 del 1 de mayo al 21 de septiembre y de 7 a 19 el resto del año. El acampe es las 24 horas.'
+      en: 'Visiting hours are 8 to 18 from 1 May to 21 September and 7 to 19 the rest of the year. Camping is 24 hours.'
+      checked: '2026-12-25'
+      url: https://www.argentina.gob.ar/parquesnacionales/nea/reserva-natural-formosa/horarios-como-llegar
+  sources:
+    - {
+        title: 'Horarios y cómo llegar (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/reserva-natural-formosa/horarios-como-llegar',
+      }
+    - {
+        title: 'Actividades (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/nea/reserva-natural-formosa/actividades',
+      }

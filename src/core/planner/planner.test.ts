@@ -154,6 +154,9 @@ describe('days out', () => {
     near('mine', { hours: 9 }),
     near('museum', { openDays: [3] }),
     near('far'),
+    near('whales', {
+      plans: [{ id: 'watch', what: { es: 'x', en: 'x' }, hours: 2, effort: 1, months: [6, 7] }],
+    }),
     near('tour', { access: 'tour', tour: { from: 'inn', hours: 6 } }),
   ];
   const world = {
@@ -164,6 +167,7 @@ describe('days out', () => {
       road('inn', 'mine', 1),
       road('inn', 'museum', 1),
       road('inn', 'far', 3),
+      road('inn', 'whales', 1),
     ]),
   };
   const query = { ...QUERY, origin: 'inn', pace: 'full' } as const;
@@ -178,6 +182,11 @@ describe('days out', () => {
     // The traveller's kilometres count here too: 270 there and back.
     expect(whyNot(world, { ...query, maxKm: 200 }, 'inn', 'lake')).toBe('long');
     expect(whyNot(WORLD, QUERY, 'peaks', 'glacier')).toBe('gravel');
+    // January: the beach is open, but the whales are away.
+    expect(whyNot(world, query, 'inn', 'whales')).toBe('season');
+    expect(
+      whyNot(world, { ...query, start: '2026-07-06', end: '2026-07-12' }, 'inn', 'whales'),
+    ).toBeNull();
   });
   it('joins what’s close together, in the shortest order', () => {
     const [idea] = joinIdeas(world, query, 'inn', ['falls']);

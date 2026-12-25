@@ -10,6 +10,7 @@ import {
   drivable,
   drive,
   fitOf,
+  inSeason,
   openInMonth,
   placeOf,
   tooRough,
@@ -92,7 +93,7 @@ const holds = (outing: Outing, query: TripQuery): boolean =>
 
 /** Why a place isn't offered as a day trip. */
 export type NotOffered =
-  'days' | 'no-road' | 'far' | 'tour-far' | 'long' | 'gravel' | 'rough' | 'closed';
+  'days' | 'no-road' | 'far' | 'tour-far' | 'long' | 'gravel' | 'rough' | 'closed' | 'season';
 
 /** Whether a place makes a day trip from a base, by what the traveller asked for; if not, why. */
 export function whyNot(
@@ -103,6 +104,7 @@ export function whyNot(
 ): NotOffered | null {
   const place = placeOf(world, id);
   if (!openInMonth(place, tripMonth(query))) return 'closed';
+  if (!inSeason(place, tripMonth(query))) return 'season';
   if (!visitsOf(place).length) return 'days';
   if (!drivable(place, query)) return 'rough';
   const there = drive(world, query, [base, id]);

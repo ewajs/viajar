@@ -6,7 +6,7 @@ import {
   drivable,
   drive,
   fitOf,
-  openInMonth,
+  worthInMonth,
   placeOf,
   tooLong,
   tooRough,
@@ -30,7 +30,7 @@ export function wayIdeas(world: World, query: TripQuery, plan: Plan, leg: Leg): 
   const ideas: WayIdea[] = [];
   for (const place of world.places.values()) {
     if (used.has(place.id) || place.tour || place.role === 'stopover') continue;
-    if (place.id === query.origin || !openInMonth(place, month) || !drivable(place, query))
+    if (place.id === query.origin || !worthInMonth(place, month) || !drivable(place, query))
       continue;
     const route = drive(world, query, [leg.from, ...leg.via, place.id, leg.to]);
     const last = drive(world, query, [place.id, leg.to]);
@@ -109,7 +109,7 @@ export function stopIdeas(world: World, query: TripQuery, plan: Plan): StopIdea[
         !used.has(p.id) &&
         p.id !== query.origin &&
         (!query.regions.length || query.regions.includes(PROVINCES[p.province].region)) &&
-        openInMonth(p, tripMonth(query)) &&
+        worthInMonth(p, tripMonth(query)) &&
         drivable(p, query),
     )
     .map((p) => ({

@@ -15,13 +15,19 @@
     en: 'A big city with a walkable colonial centre around Plaza 9 de Julio, and the gateway to the Calchaquí Valleys and the Puna. The MAAM museum, on the square, holds the Children of Llullaillaco: three children the Incas left as an offering 500 years ago on the volcano’s summit.'
   todo:
     es:
-      - 'Visitar el MAAM, el museo de arqueología de alta montaña'
-      - 'Subir al cerro San Bernardo en teleférico'
+      - 'Visitar el [MAAM](maam), el museo de arqueología de alta montaña'
+      - 'Subir al [cerro San Bernardo](cerro-san-bernardo) en teleférico'
       - 'Caminar la plaza 9 de Julio y las calles de alrededor'
+      - 'Entrar al [Cabildo](cabildo-de-salta), hoy Museo Histórico del Norte'
+      - 'Salir a caminar por la [quebrada de San Lorenzo](quebrada-de-san-lorenzo)'
+      - 'Pasar el día en el [dique Cabra Corral](cabra-corral)'
     en:
-      - 'Visit MAAM, the high-mountain archaeology museum'
-      - 'Ride the cable car up Cerro San Bernardo'
+      - 'Visit the [MAAM](maam), the high-mountain archaeology museum'
+      - 'Ride the cable car up [Cerro San Bernardo](cerro-san-bernardo)'
       - 'Walk Plaza 9 de Julio and the streets around it'
+      - 'Step into the [Cabildo](cabildo-de-salta), now the Museo Histórico del Norte'
+      - 'Go for a walk in the [Quebrada de San Lorenzo](quebrada-de-san-lorenzo)'
+      - 'Spend the day at the [Cabra Corral dam](cabra-corral)'
   tip:
     es: 'Cafayate queda a más de 150 km en línea recta de Salta y Cachi a más de 80, con curvas y tramos de ripio en el medio. Rinde más dormir en cada valle que hacerlos de ida y vuelta en el día.'
     en: 'Cafayate is over 150 km from Salta as the crow flies and Cachi over 80, with bends and gravel stretches in between. Sleeping in each valley pays off more than a there-and-back day trip.'
@@ -49,13 +55,19 @@
     en: 'A vineyard town on Route 40, in the south of the Calchaquí Valleys, famous for its torrontés. The wineries are in town or very close, and the Quebrada de las Conchas begins as soon as you leave on Route 68.'
   todo:
     es:
-      - 'Visitar bodegas y probar torrontés'
-      - 'Entrar al Museo de la Vid y el Vino'
-      - 'Recorrer la Quebrada de las Conchas a la tarde'
+      - 'Visitar bodegas como [El Esteco](bodega-el-esteco) o [Nanni](bodega-nanni) y probar torrontés'
+      - 'Entrar al [Museo de la Vid y el Vino](museo-de-la-vid-y-el-vino)'
+      - 'Recorrer la [Quebrada de las Conchas](quebrada-de-las-conchas) a la tarde'
+      - 'Caminar hasta las [cascadas del río Colorado](cascadas-del-rio-colorado) a la mañana'
+      - 'Ver el atardecer en [Los Médanos](los-medanos)'
+      - 'Parar en [Los Castillos](los-castillos), a unos 18 km por la ruta 68'
     en:
-      - 'Visit wineries and taste torrontés'
-      - 'See the Museum of Vine and Wine'
-      - 'Drive the Quebrada de las Conchas in the afternoon'
+      - 'Visit wineries like [El Esteco](bodega-el-esteco) or [Nanni](bodega-nanni) and taste torrontés'
+      - 'See the [Museum of Vine and Wine](museo-de-la-vid-y-el-vino)'
+      - 'Drive the [Quebrada de las Conchas](quebrada-de-las-conchas) in the afternoon'
+      - 'Walk to the [Río Colorado waterfalls](cascadas-del-rio-colorado) in the morning'
+      - 'Watch sunset at [Los Médanos](los-medanos)'
+      - 'Stop at [Los Castillos](los-castillos), about 18 km along Route 68'
   photos:
     - 'Cafayatemountains.jpg'
     - 'Bodega Michel Torino - Near Cafayate - Argentina 01.jpg'
@@ -85,12 +97,18 @@
   todo:
     es:
       - 'Caminar la plaza y entrar a la iglesia, con vigas y altar de madera de cardón'
-      - 'Ir a las ruinas de La Paya, a unos 10 km'
+      - 'Pasar por el [museo arqueológico](museo-pio-pablo-diaz) de la plaza'
+      - 'Ir a las [ruinas de La Paya](ruinas-de-la-paya), a unos 10 km'
+      - 'Subir por la cuesta a ver el [Valle Encantado](valle-encantado) y [Los Cardones](los-cardones)'
       - 'Seguir por la ruta 40 hacia Seclantás y Molinos'
+      - 'Ir al norte, hasta los [Graneros de La Poma](graneros-de-la-poma)'
     en:
       - 'Walk the square and step into the church, with beams and an altar of cardon-cactus wood'
-      - 'Visit the La Paya ruins, about 10 km away'
+      - 'Call at the [archaeological museum](museo-pio-pablo-diaz) on the square'
+      - 'Visit the [La Paya ruins](ruinas-de-la-paya), about 10 km away'
+      - 'Drive up the cuesta to see the [Valle Encantado](valle-encantado) and [Los Cardones](los-cardones)'
       - 'Carry on along Route 40 to Seclantás and Molinos'
+      - 'Head north to the [La Poma Granaries](graneros-de-la-poma)'
   tip:
     es: 'Siempre se llega con algo de ripio: la cuesta del Obispo viniendo de Salta, la ruta 40 viniendo de Cafayate. Ninguno de los dos se hace rápido.'
     en: 'You always arrive on some gravel: the Cuesta del Obispo from Salta, Route 40 from Cafayate. Neither is fast.'
@@ -130,11 +148,15 @@
   todo:
     es:
       - 'Ver la iglesia, donde está la momia del último gobernador realista de Salta'
+      - 'Ir a la [bodega Colomé](bodega-colome) y al [museo de James Turrell](museo-james-turrell), a unos 20 km'
       - 'Parar en Seclantás, a 18 km, cuna del poncho salteño'
+      - 'Hacer el cañón de las [cuevas de Acsibi](cuevas-de-acsibi), con guía, fuera de la época de lluvias'
       - 'Seguir hacia Cafayate por el ripio de la ruta 40'
     en:
       - 'See the church, which holds the mummified body of Salta’s last royalist governor'
+      - 'Go to the [Colomé winery](bodega-colome) and the [James Turrell museum](museo-james-turrell), about 20 km away'
       - 'Stop in Seclantás, 18 km away, home of the Salta poncho'
+      - 'Hike the canyon of the [Acsibi caves](cuevas-de-acsibi), with a guide, outside the rainy season'
       - 'Carry on to Cafayate on the gravel of Route 40'
   photos:
     - 'Molinos 496.JPG'
@@ -167,12 +189,12 @@
     en: 'A village hanging on the hillside at 2,780 m, with narrow lanes, at the end of a dirt road of about 54 km that leaves Route 9, 26 km north of Humahuaca, and crosses the Abra del Cóndor pass at 4,000 m. It is in Salta, but you get in through Jujuy.'
   todo:
     es:
-      - 'Caminar hasta las ruinas de Titiconte, a unos 5 km'
-      - 'Seguir el camino del río hacia San Isidro, a unos 8 km'
+      - 'Caminar hasta las ruinas de [Titiconte](titiconte), a unos 5 km'
+      - 'Seguir el camino del río hasta [San Isidro](san-isidro), a unos 8 km'
       - 'Perderte por las callejuelas del pueblo'
     en:
-      - 'Walk to the Titiconte ruins, about 5 km away'
-      - 'Follow the river road towards San Isidro, about 8 km away'
+      - 'Walk to the [Titiconte](titiconte) ruins, about 5 km away'
+      - 'Follow the river road to [San Isidro](san-isidro), about 8 km away'
       - 'Lose yourself in the village lanes'
   tip:
     es: 'El camino es angosto y de curvas cerradas: desde el abra baja 1.220 m en 19 km. De diciembre a marzo llueve más y se puede poner difícil, así que preguntá en Humahuaca antes de salir. Si no querés manejarlo, hay ómnibus diarios desde Humahuaca.'
@@ -205,12 +227,14 @@
     en: 'A town on the Puna at 3,775 m, 164 km north-west of Salta on Route 51, which climbs the Quebrada del Toro. You sleep here to visit the La Polvorilla viaduct unhurried and to acclimatise before going further across the Puna.'
   todo:
     es:
-      - 'Ir al viaducto La Polvorilla, a 17 km'
-      - 'Parar en las ruinas de Tastil a la ida o a la vuelta'
+      - 'Ir al [viaducto La Polvorilla](viaducto-la-polvorilla), a 17 km'
+      - 'Parar en las ruinas de [Tastil](santa-rosa-de-tastil) a la ida o a la vuelta'
+      - 'Seguir hasta [Tolar Grande](tolar-grande) para ver los Ojos de Mar y el Cono de Arita, si tenés días'
       - 'Caminar el pueblo despacio, para ver cómo te cae la altura'
     en:
-      - 'Go to the La Polvorilla viaduct, 17 km away'
-      - 'Stop at the Tastil ruins on the way up or back'
+      - 'Go to the [La Polvorilla viaduct](viaducto-la-polvorilla), 17 km away'
+      - 'Stop at the [Tastil](santa-rosa-de-tastil) ruins on the way up or back'
+      - 'Carry on to [Tolar Grande](tolar-grande) for the Ojos de Mar and the Cono de Arita, if you have days'
       - 'Walk the town slowly, to see how the altitude treats you'
   tip:
     es: 'Hace frío y viento todo el año, y el invierno es durísimo. Subí después de un par de días en Salta o en la Quebrada, no directo desde el llano.'
@@ -235,7 +259,17 @@
   role: visit
   pos: [-25.8491, -65.7018]
   tags: [desert, mountain]
-  hours: 3
+  kind: road
+  worth: 3
+  plans:
+    - id: ruta-68
+      what:
+        es: 'Manejar la ruta 68 entre los paredones rojos y parar en cada mirador y formación'
+        en: 'Drive Route 68 between the red walls, stopping at each lookout and rock formation'
+      hours: 3
+      effort: 1
+      best: afternoon
+  good: [kids, picnic]
   appeal: { relax: 2, nature: 5, trek: 2 }
   crowd: [4, 3, 2, 3, 2, 2, 4, 2, 2, 2, 2, 2]
   access: paved
@@ -245,13 +279,15 @@
     en: 'The stretch of Route 68 that follows the Las Conchas river into Cafayate, between reddish walls whose shapes have names of their own. The stops are right by the tarmac; the Garganta del Diablo and the Anfiteatro are the two where you have to get out.'
   todo:
     es:
-      - 'Entrar caminando a la Garganta del Diablo y al Anfiteatro'
+      - 'Entrar caminando a la [Garganta del Diablo](garganta-del-diablo) y al [Anfiteatro](anfiteatro)'
+      - 'Parar en [Los Castillos](los-castillos), la primera parada saliendo de Cafayate'
       - 'Parar en el mirador Tres Cruces'
-      - 'Buscar El Sapo y Los Castillos desde la ruta'
+      - 'Buscar El Sapo desde la ruta'
     en:
-      - 'Walk into the Garganta del Diablo and the Anfiteatro'
+      - 'Walk into the [Garganta del Diablo](garganta-del-diablo) and the [Anfiteatro](anfiteatro)'
+      - 'Stop at [Los Castillos](los-castillos), the first stop out of Cafayate'
       - 'Stop at the Tres Cruces viewpoint'
-      - 'Look out for El Sapo and Los Castillos from the road'
+      - 'Look out for El Sapo from the road'
   tip:
     es: 'Viniendo de Salta la tenés de paso. Desde Cafayate conviene ir de un tirón hasta la Garganta del Diablo, a unos 25 km en línea recta, y volver parando.'
     en: 'Coming from Salta it is on your way. From Cafayate, drive straight to the Garganta del Diablo, about 25 km as the crow flies, and make the stops on the way back.'
@@ -272,7 +308,17 @@
   role: visit
   pos: [-25.1779, -65.8526]
   tags: [mountain, desert]
-  hours: 2
+  kind: road
+  worth: 3
+  plans:
+    - id: subida
+      what:
+        es: 'Subir en zigzag hasta la Piedra del Molino, parando en los miradores'
+        en: 'Climb the zigzags to the Piedra del Molino, stopping at the lookouts'
+      hours: 2
+      effort: 1
+      best: morning
+  good: [picnic]
   appeal: { nature: 5, trek: 2 }
   crowd: [3, 2, 2, 3, 2, 2, 4, 2, 2, 2, 2, 2]
   access: gravel
@@ -283,9 +329,11 @@
   todo:
     es:
       - 'Parar en la Piedra del Molino, el punto más alto'
+      - 'Mirar el [Valle Encantado](valle-encantado) desde el mirador'
       - 'Seguir hasta [Los Cardones](los-cardones)'
     en:
       - 'Stop at the Piedra del Molino, the highest point'
+      - 'Look over the [Valle Encantado](valle-encantado) from the lookout'
       - 'Carry on to [Los Cardones](los-cardones)'
   tip:
     es: 'La cuesta es de ripio ancho y mantenido, pero con muchísimas curvas. Calculá más tiempo del que marca el mapa, salí temprano y hacela de día.'
@@ -321,7 +369,16 @@
   role: visit
   pos: [-25.7021, -66.1448]
   tags: [desert, mountain]
-  hours: 1
+  kind: road
+  worth: 3
+  plans:
+    - id: ruta-40
+      what:
+        es: 'Manejar el tramo de la ruta 40 entre las rocas paradas como flechas y parar en el mirador'
+        en: 'Drive the stretch of Route 40 between the rocks standing like arrowheads and stop at the lookout'
+      hours: 1
+      effort: 1
+  good: [picnic]
   appeal: { nature: 4, trek: 1 }
   crowd: [2, 2, 1, 2, 1, 1, 3, 1, 1, 1, 1, 1]
   access: gravel
@@ -356,7 +413,16 @@
   role: visit
   pos: [-24.2039, -66.4143]
   tags: [mountain, desert, culture]
-  hours: 1
+  kind: heritage
+  worth: 3
+  plans:
+    - id: mirador
+      what:
+        es: 'Mirar el viaducto desde la ruta y caminar despacio por los alrededores, a 4.200 m'
+        en: 'Look at the viaduct from the road and stroll slowly around it, at 4,200 m'
+      hours: 1
+      effort: 1
+  good: [picnic]
   appeal: { nature: 3, culture: 3 }
   crowd: [2, 2, 1, 2, 1, 1, 3, 2, 1, 1, 1, 1]
   access: gravel
@@ -395,7 +461,15 @@
   role: visit
   pos: [-24.4509, -65.9526]
   tags: [culture, mountain, desert]
-  hours: 1.5
+  kind: heritage
+  worth: 2
+  plans:
+    - id: ruinas
+      what:
+        es: 'Pasar por el museo y caminar hasta las ruinas de la ciudad preincaica'
+        en: 'Call at the museum and walk to the ruins of the pre-Inca town'
+      hours: 1.5
+      effort: 1
   appeal: { nature: 3, trek: 1, culture: 4 }
   crowd: [2, 2, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
   access: paved
@@ -429,7 +503,13 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
-
+  todo:
+    es:
+      - 'Darte un baño en las [termas](termas-de-rosario-de-la-frontera), de aguas de distinta temperatura'
+      - 'Parar en la [Posta de Yatasto](posta-de-yatasto), sobre la ruta hacia Metán'
+    en:
+      - 'Soak at the [hot springs](termas-de-rosario-de-la-frontera), with water at different temperatures'
+      - 'Stop at the [Posta de Yatasto](posta-de-yatasto), on the road to Metán'
 - id: tartagal
   name: { es: Tartagal, en: Tartagal }
   role: stopover
@@ -490,4 +570,1343 @@
     - {
         title: 'Parque Nacional Los Cardones (Parques Nacionales)',
         url: 'https://www.argentina.gob.ar/parquesnacionales/loscardones',
+      }
+
+- id: maam
+  name:
+    {
+      es: 'MAAM, Museo de Arqueología de Alta Montaña',
+      en: 'MAAM, High-Mountain Archaeology Museum',
+    }
+  role: visit
+  kind: museum
+  worth: 3
+  appeal: { culture: 5 }
+  pos: [-24.789, -65.4109]
+  tags: [culture, city]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Recorrer las salas con los hallazgos del Llullaillaco y ver al niño que esté expuesto',
+          en: 'Walk the rooms with the Llullaillaco finds and see the child currently on display',
+        }
+      hours: 1.5
+      effort: 1
+  good: [rain]
+  crowd: [3, 3, 2, 3, 2, 2, 4, 3, 3, 2, 2, 2]
+  access: paved
+  car: no
+  openDays: [0, 2, 3, 4, 5, 6]
+  about:
+    es: 'Museo frente a la plaza 9 de Julio que guarda lo que se encontró en la cima del volcán Llullaillaco: tres niños incas con su ajuar, dejados como ofrenda hace más de 500 años. Se muestra uno solo por vez, que se va rotando.'
+    en: 'A museum on Plaza 9 de Julio that holds what was found on the summit of Llullaillaco volcano: three Inca children with their grave goods, left as an offering over 500 years ago. Only one is shown at a time, and they rotate.'
+  todo:
+    es:
+      [
+        'Ver al niño que esté en la sala del Llullaillaco',
+        'Mirar los objetos que acompañaban a los niños, como textiles y figuras',
+        'Tomar algo en el bar del museo',
+      ]
+    en:
+      [
+        'See the child currently in the Llullaillaco room',
+        'Look at the objects buried with the children, such as textiles and figurines',
+        'Have a drink at the museum bar',
+      ]
+  tip:
+    es: 'Si querés ver a un niño en particular, preguntá antes cuál está expuesto, porque rotan. Para el pico del verano y de las vacaciones de invierno, sacá la entrada con anticipación.'
+    en: 'If you want to see one particular child, ask first which one is on display, as they rotate. For the summer and winter-holiday peaks, buy your ticket in advance.'
+  notes:
+    - {
+        es: 'Abre de martes a domingo de 11 a 19 h y cierra los lunes; en diciembre de 2026 cerraba del 24 al 27. Confirmá horarios y precio antes de ir.',
+        en: 'Open Tuesday to Sunday, 11:00 to 19:00, closed Mondays; in December 2026 it was closed from the 24th to the 27th. Confirm hours and price before going.',
+        checked: '2026-12-25',
+        url: 'http://www.maam.gob.ar/',
+      }
+  wikipedia: 'Museo de Arqueología de Alta Montaña de Salta'
+  sources:
+    - { title: 'MAAM (sitio oficial)', url: 'http://www.maam.gob.ar/' }
+    - {
+        title: 'Wikipedia: Museo de Arqueología de Alta Montaña de Salta',
+        url: 'https://es.wikipedia.org/wiki/Museo_de_Arqueolog%C3%ADa_de_Alta_Monta%C3%B1a_de_Salta',
+      }
+
+- id: cabildo-de-salta
+  name:
+    {
+      es: 'Cabildo de Salta (Museo Histórico del Norte)',
+      en: 'Salta Cabildo (Museo Histórico del Norte)',
+    }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-24.7901, -65.4106]
+  tags: [culture, city]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Recorrer las salas del museo histórico, en la planta baja, y subir a ver el arte colonial',
+          en: 'Walk the history museum rooms on the ground floor, and go upstairs for the colonial art',
+        }
+      hours: 1
+      effort: 1
+  good: [rain]
+  crowd: [3, 3, 2, 3, 2, 2, 4, 3, 3, 2, 2, 2]
+  access: paved
+  car: no
+  about:
+    es: 'El edificio colonial más completo que queda de un cabildo en el país, sobre la plaza 9 de Julio. Adentro funcionan el Museo Histórico del Norte, abajo, y el Museo Colonial y de Bellas Artes, arriba.'
+    en: 'The most complete colonial town hall left in the country, on Plaza 9 de Julio. It houses the Museo Histórico del Norte downstairs and the Colonial and Fine Arts Museum upstairs.'
+  todo:
+    es:
+      [
+        'Cruzar el patio y mirar la plaza desde la galería',
+        'Entrar al museo histórico y al de arte colonial',
+      ]
+    en:
+      [
+        'Cross the courtyard and look at the square from the gallery',
+        'Step into the history museum and the colonial art museum',
+      ]
+  tip:
+    es: 'Queda a una cuadra del MAAM: se combinan en una misma mañana. Los horarios cambian en feriados, así que confirmalos antes.'
+    en: 'It is a block from the MAAM: the two combine in one morning. Hours change on holidays, so confirm them first.'
+  wikipedia: 'Cabildo de Salta'
+  sources:
+    - {
+        title: 'Wikipedia: Cabildo de Salta',
+        url: 'https://es.wikipedia.org/wiki/Cabildo_de_Salta',
+      }
+
+- id: cerro-san-bernardo
+  name: { es: 'Cerro San Bernardo', en: 'Cerro San Bernardo' }
+  role: visit
+  kind: viewpoint
+  worth: 2
+  appeal: { nature: 3 }
+  pos: [-24.7862, -65.3977]
+  tags: [mountain, city]
+  plans:
+    - id: teleferico
+      what:
+        {
+          es: 'Subir en teleférico y mirar la ciudad y el valle de Lerma desde los miradores de la cima',
+          en: 'Ride the cable car up and look over the city and the Lerma valley from the summit lookouts',
+        }
+      hours: 2
+      effort: 1
+      best: afternoon
+    - id: escalinata
+      what:
+        {
+          es: 'Subir a pie por la escalinata de piedra que arranca detrás del monumento a Güemes',
+          en: 'Walk up the stone staircase that starts behind the Güemes monument',
+        }
+      hours: 2
+      effort: 2
+  good: [kids, picnic]
+  crowd: [3, 3, 2, 3, 2, 2, 4, 3, 3, 2, 2, 2]
+  access: paved
+  car: no
+  about:
+    es: 'El cerro que cierra la ciudad por el este, a un kilómetro de la plaza, con cima a unos 280 m sobre el centro. Arriba hay miradores, confitería, feria de artesanías y juegos para chicos.'
+    en: 'The hill that closes the city on the east, a kilometre from the square, rising some 280 m above the centre. At the top there are lookouts, a cafe, a crafts fair and a children’s play area.'
+  todo:
+    es:
+      [
+        'Subir al atardecer y ver cómo se prenden las luces de la ciudad',
+        'Tomar algo o comer en la cima',
+        'Bajar por la escalinata si tenés ganas de caminar',
+      ]
+    en:
+      [
+        'Go up at sunset and watch the city lights come on',
+        'Have a drink or a meal at the top',
+        'Walk down the staircase if you feel like stretching your legs',
+      ]
+  tip:
+    es: 'El teleférico depende del viento y del clima, y los horarios y precios cambian: miralos en su sitio antes de ir.'
+    en: 'The cable car depends on wind and weather, and hours and prices change: check its website before going.'
+  wikipedia: 'Cerro San Bernardo'
+  sources:
+    - {
+        title: 'Teleférico San Bernardo (Salta Turismo)',
+        url: 'https://visitsalta.ar/favoritos/teleferico-san-bernardo/',
+      }
+    - {
+        title: 'Wikipedia: Cerro San Bernardo',
+        url: 'https://es.wikipedia.org/wiki/Cerro_San_Bernardo',
+      }
+
+- id: quebrada-de-san-lorenzo
+  name: { es: 'Quebrada de San Lorenzo', en: 'Quebrada de San Lorenzo' }
+  role: visit
+  kind: trail
+  worth: 2
+  appeal: { nature: 3, trek: 3 }
+  pos: [-24.7216, -65.5102]
+  tags: [forest, mountain, trek]
+  plans:
+    - id: caminata
+      what:
+        {
+          es: 'Caminar entre arroyos de agua clara por el bosque de yungas, con la subida que vos elijas',
+          en: 'Walk beside clear streams through the yungas forest, going as far up as you like',
+        }
+      hours: 3
+      effort: 2
+      best: morning
+  good: [dogs, picnic]
+  crowd: [3, 3, 2, 3, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Quebrada de selva de montaña al oeste de Villa San Lorenzo, a unos 10 km del centro de Salta, cruzada por arroyos. Hay senderos de media jornada y circuitos de más días.'
+    en: 'A mountain-forest gorge west of Villa San Lorenzo, about 10 km from central Salta, crossed by streams. There are half-day trails and multi-day circuits.'
+  todo:
+    es:
+      [
+        'Caminar el sendero que sigue el arroyo',
+        'Buscar helechos y bromelias en el bosque de yungas',
+        'Almorzar en Villa San Lorenzo al volver',
+      ]
+    en:
+      [
+        'Walk the trail that follows the stream',
+        'Look for ferns and bromeliads in the yungas forest',
+        'Have lunch in Villa San Lorenzo on the way back',
+      ]
+  tip:
+    es: 'Hay tramos en fincas privadas y reservas cerradas: preguntá en Villa San Lorenzo qué senderos están abiertos y salí con un guía local si vas a subir lejos. En verano llueve fuerte a la tarde y los arroyos crecen.'
+    en: 'Some stretches cross private land and closed reserves: ask in Villa San Lorenzo which trails are open and go with a local guide if you climb far. In summer it rains hard in the afternoons and the streams swell.'
+  wikipedia: 'Quebrada de San Lorenzo'
+  sources:
+    - {
+        title: 'Wikipedia: Quebrada de San Lorenzo',
+        url: 'https://es.wikipedia.org/wiki/Quebrada_de_San_Lorenzo',
+      }
+
+- id: cabra-corral
+  name: { es: 'Dique Cabra Corral', en: 'Cabra Corral Dam' }
+  role: visit
+  kind: lake
+  worth: 2
+  appeal: { water: 4, nature: 3 }
+  pos: [-25.2826, -65.4382]
+  tags: [water, mountain]
+  plans:
+    - id: dia-en-el-dique
+      what:
+        {
+          es: 'Pasar el día junto al embalse: paseo en catamarán, pesca o deportes náuticos, y almuerzo mirando el agua',
+          en: 'Spend the day at the reservoir: a catamaran ride, fishing or water sports, and lunch by the water',
+        }
+      hours: 4
+      effort: 1
+    - id: rafting
+      what:
+        {
+          es: 'Hacer rafting en el río Juramento con una agencia, en rápidos de clase II y III',
+          en: 'Go rafting on the Juramento river with an agency, on class II and III rapids',
+        }
+      hours: 3
+      effort: 2
+      guide: true
+  good: [kids, picnic]
+  crowd: [4, 4, 3, 3, 2, 1, 2, 1, 1, 2, 3, 3]
+  access: paved
+  car: needed
+  about:
+    es: 'Embalse enorme sobre el río Juramento, con base en Coronel Moldes, a unos 85 km de Salta. Es el lugar de la provincia para el agua: paseos en barco, pesca, puenting desde el puente del dique y rafting río abajo.'
+    en: 'A huge reservoir on the Juramento river, based in Coronel Moldes, about 85 km from Salta. It is the province’s place for water: boat rides, fishing, bungee from the dam bridge and rafting downriver.'
+  todo:
+    es:
+      [
+        'Navegar en catamarán o en lancha por el embalse',
+        'Animarte al puenting o a la tirolesa en el puente del dique',
+        'Hacer rafting en el Juramento',
+      ]
+    en:
+      [
+        'Sail the reservoir on a catamaran or motorboat',
+        'Try the bungee or the zipline on the dam bridge',
+        'Go rafting on the Juramento',
+      ]
+  tip:
+    es: 'Las pinturas rupestres y la Quebrada de los Cóndores se visitan solo en barco y con guías locales habilitados, para no dañarlas. Por el río Juramento, cerca del km 35 de la ruta 47, hay una formación con huellas de dinosaurio.'
+    en: 'The rock paintings and the Quebrada de los Cóndores are visited only by boat with authorised local guides, so they are not damaged. Along the Juramento river, near km 35 of Route 47, there is a formation with dinosaur footprints.'
+  wikipedia: 'Embalse de Cabra Corral'
+  sources:
+    - {
+        title: 'Dique Cabra Corral (Salta Turismo)',
+        url: 'https://visitsalta.ar/valle-de-lerma/dique-cabra-corral/',
+      }
+    - {
+        title: 'Wikipedia: Embalse de Cabra Corral',
+        url: 'https://es.wikipedia.org/wiki/Embalse_de_Cabra_Corral',
+      }
+
+- id: garganta-del-diablo
+  name: { es: 'Garganta del Diablo', en: 'Garganta del Diablo' }
+  role: visit
+  kind: viewpoint
+  worth: 3
+  appeal: { nature: 4 }
+  pos: [-25.8486, -65.6995]
+  tags: [desert, mountain]
+  plans:
+    - id: caminata
+      what:
+        {
+          es: 'Caminar hacia adentro del cañón cerrado, de paredes rojizas rayadas, hasta donde se angosta',
+          en: 'Walk into the closed canyon of striped reddish walls, as far as it narrows',
+        }
+      hours: 1
+      effort: 1
+  good: [kids]
+  crowd: [4, 3, 2, 3, 2, 2, 4, 2, 2, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'La parada más conocida de la Quebrada de las Conchas, a unos 47 km de Cafayate sobre la ruta 68. Es un cañón cerrado de paredes rayadas, y al fondo se puede trepar.'
+    en: 'The best-known stop of the Quebrada de las Conchas, some 47 km from Cafayate on Route 68. It is a closed canyon with striped walls, and you can scramble up at the far end.'
+  todo:
+    es:
+      [
+        'Entrar al fondo y mirar para arriba',
+        'Seguir hasta el [Anfiteatro](anfiteatro), a unos pasos por la ruta',
+      ]
+    en:
+      [
+        'Go to the far end and look up',
+        'Carry on to the [Anfiteatro](anfiteatro), a few steps along the road',
+      ]
+  tip:
+    es: 'Hay poca sombra y el sol pega fuerte: llevá agua y gorra. Si viene de Salta es la primera parada; desde Cafayate conviene ir de un tirón hasta acá y parar a la vuelta.'
+    en: 'There is little shade and the sun is strong: bring water and a hat. Coming from Salta it is the first stop; from Cafayate, drive straight here and make the stops on the way back.'
+  sources:
+    - {
+        title: 'Quebrada de las Conchas (Salta Turismo)',
+        url: 'https://visitsalta.ar/valles-calchaquies/quebrada-de-las-conchas/',
+      }
+    - {
+        title: 'Quebrada de las Conchas, geología a cielo abierto (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/cafayate/quebrada-de-las-conchas-geologia-a-cielo-abierto.html',
+      }
+
+- id: anfiteatro
+  name: { es: 'Anfiteatro', en: 'El Anfiteatro' }
+  role: visit
+  kind: viewpoint
+  worth: 3
+  appeal: { nature: 4 }
+  pos: [-25.8551, -65.7023]
+  tags: [desert, mountain]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Entrar al hueco de paredes altas y curvas y probar cómo suena la voz adentro',
+          en: 'Step into the hollow of tall curved walls and try how your voice sounds inside',
+        }
+      hours: 0.75
+      effort: 1
+  good: [kids]
+  crowd: [4, 3, 2, 3, 2, 2, 4, 2, 2, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Un hueco semicircular de paredes altas que el agua del deshielo fue gastando durante cientos de miles de años. Funciona como teatro natural y es famoso por la acústica.'
+    en: 'A semicircular hollow with high walls that meltwater wore away over hundreds of thousands of years. It works as a natural theatre and is famous for its acoustics.'
+  todo:
+    es:
+      [
+        'Cantar o aplaudir adentro para oír el eco',
+        'Combinarlo con la [Garganta del Diablo](garganta-del-diablo), a metros por la ruta',
+      ]
+    en:
+      [
+        'Sing or clap inside to hear the echo',
+        'Combine it with the [Garganta del Diablo](garganta-del-diablo), a few metres along the road',
+      ]
+  tip:
+    es: 'Suele haber músicos locales que tocan adentro y piden una colaboración. A la tarde el sol de frente cansa: llevá agua.'
+    en: 'Local musicians often play inside and ask for a tip. In the afternoon the sun in your face is tiring: bring water.'
+  sources:
+    - {
+        title: 'Quebrada de las Conchas (Salta Turismo)',
+        url: 'https://visitsalta.ar/valles-calchaquies/quebrada-de-las-conchas/',
+      }
+    - {
+        title: 'Quebrada de las Conchas, geología a cielo abierto (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/cafayate/quebrada-de-las-conchas-geologia-a-cielo-abierto.html',
+      }
+
+- id: los-castillos
+  name: { es: 'Los Castillos', en: 'Los Castillos' }
+  role: visit
+  kind: viewpoint
+  worth: 2
+  appeal: { nature: 4 }
+  pos: [-26.0044, -65.8084]
+  tags: [desert, mountain]
+  plans:
+    - id: parada
+      what:
+        {
+          es: 'Parar al borde de la ruta y caminar entre las torres de roca rojiza',
+          en: 'Stop by the roadside and walk among the red rock towers',
+        }
+      hours: 0.75
+      effort: 1
+      best: afternoon
+  good: [kids, picnic]
+  crowd: [4, 3, 2, 3, 2, 2, 4, 2, 2, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Torres de roca roja a un lado de la ruta 68, cerca del km 19 saliendo de Cafayate, dentro del área protegida de la Quebrada de las Conchas. Son una de las paradas más fotografiadas del camino.'
+    en: 'Red rock towers beside Route 68, near km 19 out of Cafayate, inside the protected area of the Quebrada de las Conchas. One of the most photographed stops on the road.'
+  todo:
+    es:
+      [
+        'Caminar entre las torres y mirarlas con luz de tarde',
+        'Seguir hacia El Obelisco y Tres Cruces',
+      ]
+    en:
+      [
+        'Walk among the towers and look at them in afternoon light',
+        'Carry on to El Obelisco and Tres Cruces',
+      ]
+  tip:
+    es: 'No te subas ni te apoyes en las torres: la roca es blanda y ya se cayó una. Es la parada más cercana a Cafayate, ideal para ir al atardecer.'
+    en: 'Do not climb or lean on the towers: the rock is soft and one has already collapsed. It is the stop closest to Cafayate, ideal at sunset.'
+  sources:
+    - {
+        title: 'Quebrada de las Conchas (Salta Turismo)',
+        url: 'https://visitsalta.ar/valles-calchaquies/quebrada-de-las-conchas/',
+      }
+    - {
+        title: 'Quebrada de las Conchas, geología a cielo abierto (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/cafayate/quebrada-de-las-conchas-geologia-a-cielo-abierto.html',
+      }
+
+- id: museo-de-la-vid-y-el-vino
+  name: { es: 'Museo de la Vid y el Vino', en: 'Vine and Wine Museum' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { wine: 3, culture: 3 }
+  pos: [-26.0759, -65.9759]
+  tags: [wine, culture, town]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Recorrer las salas sobre cómo se hace el vino de altura de Cafayate, con imágenes, sonidos y simulaciones',
+          en: 'Walk the rooms on how Cafayate’s high-altitude wine is made, with images, sound and simulations',
+        }
+      hours: 1.5
+      effort: 1
+  good: [rain, kids]
+  crowd: [4, 3, 2, 3, 2, 2, 4, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  about:
+    es: 'Museo moderno en el centro de Cafayate sobre el vino de la zona y su historia, con una colección de objetos de los Valles Calchaquíes. Sirve para entender el torrontés antes de probarlo en las bodegas.'
+    en: 'A modern museum in central Cafayate about the local wine and its history, with a collection of objects from the Calchaquí Valleys. Useful for understanding torrontés before tasting it at the wineries.'
+  todo:
+    es:
+      [
+        'Seguir el recorrido guiado por la viña, la bodega y el tiempo',
+        'Mirar la imprenta antigua que guarda',
+        'Tomar un café en el patio',
+      ]
+    en:
+      [
+        'Follow the route through the vineyard, the winery and history',
+        'See the old printing press it holds',
+        'Have a coffee in the courtyard',
+      ]
+  tip:
+    es: 'Es buen plan para el mediodía, cuando el sol aprieta o si llueve. Confirmá horarios antes de ir.'
+    en: 'A good midday plan, when the sun is strong or if it rains. Confirm hours before going.'
+  wikipedia: 'Museo de la Vid y el Vino'
+  sources:
+    - {
+        title: 'Wikipedia: Museo de la Vid y el Vino',
+        url: 'https://es.wikipedia.org/wiki/Museo_de_la_Vid_y_el_Vino',
+      }
+    - {
+        title: 'Cafayate (Salta Turismo)',
+        url: 'https://visitsalta.ar/valles-calchaquies/cafayate/',
+      }
+
+- id: bodega-el-esteco
+  name: { es: 'Bodega El Esteco', en: 'El Esteco Winery' }
+  role: visit
+  kind: winery
+  worth: 2
+  appeal: { wine: 4 }
+  pos: [-26.063, -65.9655]
+  tags: [wine, culture]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Hacer la visita guiada por la bodega colonial y las viñas, y probar el torrontés y otros vinos',
+          en: 'Take the guided visit of the colonial winery and vineyards, and taste the torrontés and other wines',
+        }
+      hours: 1.5
+      effort: 1
+  crowd: [4, 3, 2, 3, 2, 2, 4, 2, 2, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Una de las bodegas más grandes de Cafayate, de 1892, a la entrada del pueblo, en el cruce de las rutas 68 y 40. Tiene hotel y spa en el mismo predio.'
+    en: 'One of Cafayate’s biggest wineries, dating from 1892, at the edge of town where Routes 68 and 40 meet. It has a hotel and spa on the same grounds.'
+  todo:
+    es:
+      [
+        'Hacer la visita guiada y la degustación',
+        'Elegir entre recorrer las viñas o la arquitectura colonial',
+      ]
+    en:
+      [
+        'Take the guided tour and tasting',
+        'Choose between touring the vines or the colonial architecture',
+      ]
+  tip:
+    es: 'Si pensás hacer varias bodegas en el día, tomá poco en cada una o andá con alguien que no pruebe. Llamá antes para confirmar los horarios.'
+    en: 'If you plan several wineries in a day, take small tastes or go with someone who does not drink. Call ahead to confirm hours.'
+  notes:
+    - {
+        es: 'La visita guiada dura una hora, se paga e incluye una degustación; abre de lunes a viernes de 10 a 12 y de 14:30 a 18:30. Llamá para confirmar.',
+        en: 'The guided visit takes an hour, is paid and includes a tasting; open Monday to Friday, 10:00-12:00 and 14:30-18:30. Call to confirm.',
+        checked: '2026-12-25',
+        url: 'https://www.welcomeargentina.com/cafayate/bodega-el-esteco-cafayate.html',
+      }
+  sources:
+    - {
+        title: 'Bodega El Esteco (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/cafayate/bodega-el-esteco-cafayate.html',
+      }
+
+- id: bodega-nanni
+  name: { es: 'Bodega Nanni', en: 'Nanni Winery' }
+  role: visit
+  kind: winery
+  worth: 1
+  appeal: { wine: 3 }
+  pos: [-26.0744, -65.9742]
+  tags: [wine, town]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Hacer la visita guiada y la cata en el patio colonial, con vinos orgánicos de torrontés y malbec',
+          en: 'Take the guided visit and tasting in the colonial courtyard, with organic torrontés and malbec',
+        }
+      hours: 1
+      effort: 1
+  crowd: [4, 3, 2, 3, 2, 2, 4, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  about:
+    es: 'Bodega chica, a una cuadra de la plaza de Cafayate, de producción orgánica certificada. Es la opción para quien tiene medio día y no quiere manejar.'
+    en: 'A small winery a block from Cafayate’s square, with certified organic production. The pick if you have half a day and do not want to drive.'
+  todo:
+    es: ['Hacer la visita y probar el torrontés', 'Comparar con un malbec o un tannat de altura']
+    en:
+      ['Take the visit and taste the torrontés', 'Compare it with a high-altitude malbec or tannat']
+  tip:
+    es: 'Reservá por teléfono, sobre todo en vacaciones y fines de semana largos.'
+    en: 'Book by phone, especially in holidays and long weekends.'
+  sources:
+    - {
+        title: 'Bodegas de Cafayate (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/cafayate/bodegas-cafayate.html',
+      }
+
+- id: cascadas-del-rio-colorado
+  name: { es: 'Cascadas del Río Colorado', en: 'Río Colorado Waterfalls' }
+  role: visit
+  kind: waterfall
+  worth: 2
+  appeal: { nature: 3, trek: 3, water: 2 }
+  pos: [-26.0903, -66.0233]
+  tags: [water, mountain, trek]
+  plans:
+    - id: trekking
+      what:
+        {
+          es: 'Caminar por la quebrada del río Colorado, entre piedras, hasta las cascadas y sus pozones',
+          en: 'Walk up the Río Colorado ravine, over stones, to the waterfalls and their pools',
+        }
+      hours: 4
+      effort: 2
+      best: morning
+  good: [swim]
+  crowd: [4, 3, 2, 3, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: gravel
+  car: helps
+  about:
+    es: 'Cascadas y pozones en la quebrada del río Colorado, a unos 6 km de Cafayate, en el paraje El Divisadero. La caminata es de piedras y cruces de agua.'
+    en: 'Waterfalls and pools in the Río Colorado ravine, about 6 km from Cafayate, at El Divisadero. The walk is over stones and water crossings.'
+  todo:
+    es: ['Salir temprano para evitar el sol fuerte', 'Bañarte en un pozón si el agua lo permite']
+    en: ['Set out early to avoid the strong sun', 'Take a dip in a pool if the water allows']
+  tip:
+    es: 'Hacelo con un guía local si no conocés el camino: es fácil perderse. Llevá calzado firme y agua. En el verano, con lluvias en la montaña, el río crece: no vayas si llovió.'
+    en: 'Go with a local guide if you do not know the way: it is easy to get lost. Bring sturdy shoes and water. In summer, with rain in the mountains, the river rises: do not go after rain.'
+  sources:
+    - {
+        title: 'Alrededores de Cafayate: Médanos, Yacochuya y río Colorado (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/cafayate/alrededores-de-cafayate-medanos-yacochuya-rio-colorado.html',
+      }
+    - {
+        title: 'Cafayate (Salta Turismo)',
+        url: 'https://visitsalta.ar/valles-calchaquies/cafayate/',
+      }
+
+- id: los-medanos
+  name: { es: 'Los Médanos', en: 'Los Médanos' }
+  role: visit
+  kind: desert
+  worth: 1
+  appeal: { nature: 3, sky: 1 }
+  pos: [-26.0634, -65.9143]
+  tags: [desert, sky]
+  plans:
+    - id: atardecer
+      what:
+        {
+          es: 'Caminar entre las dunas y quedarte hasta que el sol baje y el valle tome color',
+          en: 'Walk among the dunes and stay until the sun drops and the valley takes on colour',
+        }
+      hours: 1.5
+      effort: 1
+      best: evening
+  good: [kids, picnic]
+  crowd: [4, 3, 2, 3, 2, 2, 4, 2, 2, 2, 2, 2]
+  access: gravel
+  car: helps
+  about:
+    es: 'Dunas de hasta unos 15 m a unos 6 km de Cafayate, en una zona de monte. Se va a ver el atardecer, a pie, a caballo o en bici.'
+    en: 'Dunes up to about 15 m high some 6 km from Cafayate, in scrubland. People come to watch sunset, on foot, on horseback or by bike.'
+  todo:
+    es:
+      [
+        'Ver el atardecer desde la cima de una duna',
+        'Cabalgar al anochecer, con luna llena si coincide',
+      ]
+    en: ['Watch sunset from a dune top', 'Ride at dusk, under a full moon if timing allows']
+  tip:
+    es: 'Cuando baja el sol refresca mucho: llevá abrigo. Si no te sentís seguro con el camino de tierra, llegá en bici o con una excursión.'
+    en: 'It gets cold fast once the sun drops: bring a jacket. If the dirt road worries you, come by bike or on a tour.'
+  sources:
+    - {
+        title: 'Alrededores de Cafayate: Médanos, Yacochuya y río Colorado (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/cafayate/alrededores-de-cafayate-medanos-yacochuya-rio-colorado.html',
+      }
+    - {
+        title: 'Quebrada de las Conchas (Salta Turismo)',
+        url: 'https://visitsalta.ar/valles-calchaquies/quebrada-de-las-conchas/',
+      }
+
+- id: valle-encantado
+  name: { es: 'Valle Encantado', en: 'Valle Encantado' }
+  role: visit
+  kind: viewpoint
+  worth: 2
+  appeal: { nature: 4 }
+  pos: [-25.1906, -65.8468]
+  tags: [mountain, desert]
+  plans:
+    - id: mirador
+      what:
+        {
+          es: 'Parar en el mirador sobre el valle de cerros multicolores y caminar alrededor',
+          en: 'Stop at the lookout over the valley of multicoloured hills and stroll around',
+        }
+      hours: 1
+      effort: 1
+  good: [picnic]
+  crowd: [3, 2, 2, 3, 2, 2, 4, 2, 2, 2, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Un valle de cerros de colores con formas talladas por el viento y la lluvia, y lagunas chicas entre pastizales. Está dentro del Parque Nacional Los Cardones, sobre la cuesta del Obispo, con mirador y lugar para estacionar.'
+    en: 'A valley of coloured hills with shapes carved by wind and rain, and small ponds among the grasslands. It is inside Los Cardones National Park, on the Cuesta del Obispo, with a lookout and parking.'
+  todo:
+    es:
+      [
+        'Mirar el valle desde el mirador con buena luz de mañana',
+        'Seguir hasta la Piedra del Molino, más arriba',
+      ]
+    en:
+      [
+        'Look over the valley from the lookout in good morning light',
+        'Carry on to the Piedra del Molino, higher up',
+      ]
+  tip:
+    es: 'Se ve bien cuando el clima acompaña: con nubes bajas o niebla no hay vista. La cuesta es de ripio con muchas curvas y a más de 3.000 m: salí temprano, andá despacio y llevá abrigo incluso en verano.'
+    en: 'It looks good when the weather cooperates: with low cloud or fog there is no view. The climb is gravel with many bends and above 3,000 m: leave early, drive slowly and bring a jacket even in summer.'
+  sources:
+    - {
+        title: 'Cuesta del Obispo, Piedra del Molino y Valle Encantado (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/cachi/cuesta-del-obispo-piedra-del-molino-y-valle-encantado.html',
+      }
+
+- id: ruinas-de-la-paya
+  name: { es: 'Ruinas de La Paya', en: 'La Paya Ruins' }
+  role: visit
+  kind: heritage
+  worth: 1
+  appeal: { culture: 3 }
+  pos: [-25.192, -66.197]
+  tags: [culture, desert]
+  plans:
+    - id: recorrido
+      what:
+        {
+          es: 'Caminar entre los recintos de piedra del sitio arqueológico, sin mover ni llevarte nada',
+          en: 'Walk among the stone enclosures of the archaeological site, without moving or taking anything',
+        }
+      hours: 1.5
+      effort: 1
+      best: morning
+  crowd: [3, 2, 2, 3, 2, 2, 4, 2, 2, 2, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Ruinas de un gran asentamiento prehispánico a unos 10 km de Cachi, que se asocia con el pueblo de Chicoana antes de que lo trasladaran al valle de Lerma. Es el sitio arqueológico más visitado de los Valles Calchaquíes.'
+    en: 'The ruins of a large pre-Hispanic settlement about 10 km from Cachi, linked to the Chicoana people before they were moved to the Lerma valley. It is among the best-known archaeological sites of the Calchaquí Valleys.'
+  todo:
+    es:
+      [
+        'Pasar antes por el [museo de Cachi](museo-pio-pablo-diaz) para entender lo que ves',
+        'Recorrer el sitio con un guía, si lo conseguís',
+      ]
+    en:
+      [
+        'Stop first at the [Cachi museum](museo-pio-pablo-diaz) to understand what you see',
+        'Walk the site with a guide if you can find one',
+      ]
+  tip:
+    es: 'Hace falta agua, gorra y protector: el sol es fuerte incluso en invierno. Preguntá en Cachi cómo llegar y si conviene ir con guía.'
+    en: 'Bring water, a hat and sunscreen: the sun is strong even in winter. Ask in Cachi how to get there and whether a guide is advisable.'
+  sources:
+    - {
+        title: 'Nevado de Cachi y Puerta de La Paya (Interpatagonia)',
+        url: 'https://www.interpatagonia.com/cachi/nevado-de-cachi-y-puerta-de-la-paya.html',
+      }
+
+- id: museo-pio-pablo-diaz
+  name: { es: 'Museo Arqueológico Pío Pablo Díaz', en: 'Pío Pablo Díaz Archaeological Museum' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-25.1203, -66.1616]
+  tags: [culture, town]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Recorrer las salas con piezas de unos 10.000 años de historia de la región',
+          en: 'Walk the rooms with pieces from some 10,000 years of the region’s history',
+        }
+      hours: 1
+      effort: 1
+  good: [rain]
+  crowd: [3, 2, 2, 3, 2, 2, 4, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  about:
+    es: 'Museo en la plaza de Cachi con más de 5.000 piezas prehispánicas de los Valles Calchaquíes. Conviene verlo antes de ir a las ruinas de La Paya.'
+    en: 'A museum on Cachi’s square with over 5,000 pre-Hispanic pieces from the Calchaquí Valleys. Worth seeing before the La Paya ruins.'
+  todo:
+    es:
+      [
+        'Ver las cerámicas y los objetos de piedra de la colección',
+        'Seguir hasta las [ruinas de La Paya](ruinas-de-la-paya)',
+      ]
+    en:
+      [
+        'See the ceramics and stone objects in the collection',
+        'Carry on to the [La Paya ruins](ruinas-de-la-paya)',
+      ]
+  tip:
+    es: 'Es buen plan para la hora de más sol o si el día se pone feo. Confirmá horarios en la oficina de turismo del pueblo.'
+    en: 'A good plan for the hours of strongest sun or if the day turns bad. Confirm hours at the town’s tourist office.'
+  sources:
+    - { title: 'Cachi (Salta Turismo)', url: 'https://visitsalta.ar/valles-calchaquies/cachi/' }
+
+- id: graneros-de-la-poma
+  name: { es: 'Graneros de La Poma', en: 'La Poma Granaries' }
+  role: visit
+  kind: heritage
+  worth: 1
+  appeal: { culture: 3 }
+  pos: [-24.8094, -66.1727]
+  tags: [culture, desert, mountain]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Ver los silos de barro dentro de la cueva, de tradición inca, y recorrer La Poma',
+          en: 'See the clay silos inside the cave, of Inca tradition, and explore La Poma',
+        }
+      hours: 1.5
+      effort: 1
+  crowd: [2, 2, 1, 2, 1, 1, 3, 1, 1, 1, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'Silos circulares y rectangulares de barro, usados para guardar maíz, dentro de una gran cueva cerca de La Poma, a unos 3.000 m. Por su arquitectura se los considera incas.'
+    en: 'Circular and rectangular clay silos, used to store maize, inside a big cave near La Poma, at about 3,000 m. Their architecture is considered Inca.'
+  todo:
+    es:
+      [
+        'Ver los silos de la cueva',
+        'Seguir hasta el [Puente del Diablo](puente-del-diablo), a unos 2 km de la vieja La Poma',
+      ]
+    en:
+      [
+        'See the silos in the cave',
+        'Carry on to the [Puente del Diablo](puente-del-diablo), about 2 km past old La Poma',
+      ]
+  tip:
+    es: 'Son unos 43 km de ruta 40 de ripio desde Payogasta, y más de tres horas desde Salta: salí con el tanque lleno y consultá el estado de la ruta, que en verano se corta con las lluvias y en invierno con nieve o hielo.'
+    en: 'It is about 43 km of gravel on Route 40 from Payogasta, and over three hours from Salta: leave with a full tank and ask about the road, which is cut by summer rains and by winter snow or ice.'
+  wikipedia: 'La Poma'
+  sources:
+    - { title: 'Wikipedia: La Poma', url: 'https://es.wikipedia.org/wiki/La_Poma' }
+
+- id: puente-del-diablo
+  name: { es: 'Puente del Diablo', en: 'Puente del Diablo' }
+  role: visit
+  kind: viewpoint
+  worth: 1
+  appeal: { nature: 3 }
+  pos: [-24.767, -66.1876]
+  tags: [mountain, desert]
+  plans:
+    - id: bajada
+      what:
+        {
+          es: 'Bajar por la ladera hasta el río Calchaquí, donde se angosta entre los cerros',
+          en: 'Go down the slope to the Calchaquí river, where it narrows between the hills',
+        }
+      hours: 1
+      effort: 2
+  crowd: [2, 2, 1, 2, 1, 1, 3, 1, 1, 1, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'Una formación de roca donde el río Calchaquí se angosta entre los cerros, unos 2 km más allá de la vieja La Poma. Se llega bajando una ladera hasta el cruce del río.'
+    en: 'A rock formation where the Calchaquí river narrows between the hills, about 2 km beyond old La Poma. You reach it by going down a slope to the river crossing.'
+  todo:
+    es:
+      [
+        'Bajar al río y mirar la garganta',
+        'Combinarlo con los [Graneros de La Poma](graneros-de-la-poma)',
+      ]
+    en:
+      [
+        'Go down to the river and look at the gorge',
+        'Combine it with the [La Poma Granaries](graneros-de-la-poma)',
+      ]
+  tip:
+    es: 'La bajada es en pendiente y sin cuidado: andá con calzado firme. Con lluvias en la cabecera el río sube, así que no bajes si llovió.'
+    en: 'The descent is steep and unmaintained: wear sturdy shoes. With rain upstream the river rises, so do not go down if it has rained.'
+  sources:
+    - { title: 'Wikipedia: La Poma', url: 'https://es.wikipedia.org/wiki/La_Poma' }
+
+- id: cuevas-de-acsibi
+  name: { es: 'Cuevas de Acsibi', en: 'Acsibi Caves' }
+  role: visit
+  kind: cave
+  worth: 3
+  appeal: { nature: 4, trek: 3 }
+  pos: [-25.3412, -66.0556]
+  tags: [desert, mountain, trek]
+  plans:
+    - id: canon
+      what:
+        {
+          es: 'Entrar a pie por el cañón rojo, por túneles angostos, hasta las cuevas',
+          en: 'Walk into the red canyon, through narrow tunnels, to the caves',
+        }
+      hours: 4
+      effort: 2
+      guide: true
+      best: afternoon
+  crowd: [2, 2, 1, 2, 1, 1, 3, 1, 1, 1, 1, 1]
+  access: rough
+  car: needed
+  closedMonths: [1, 2, 3, 12]
+  about:
+    es: 'Un cañón de arenisca roja con túneles estrechos y cuevas, a unos 15 km de Seclantás. Hay pinturas rupestres, y a la tarde entran haces de luz por las grietas.'
+    en: 'A red sandstone canyon with narrow tunnels and caves, about 15 km from Seclantás. It has rock paintings, and in the afternoon beams of light slip through the cracks.'
+  todo:
+    es:
+      [
+        'Caminar unas dos horas por el cañón hasta las cuevas',
+        'Ir a la tarde para ver la luz y los colores cambiar',
+      ]
+    en:
+      [
+        'Walk about two hours up the canyon to the caves',
+        'Go in the afternoon to see the light and the colours shift',
+      ]
+  tip:
+    es: 'No hay camino marcado: se llega por el lecho seco del río Montenieva, a pie, a caballo o en un vehículo adecuado. Con lluvias el cauce y el cañón se inundan. Preguntá en Seclantás o Molinos por un guía.'
+    en: 'There is no marked road: you go along the dry bed of the Montenieva river, on foot, on horseback or in a suitable vehicle. With rain the riverbed and canyon flood. Ask in Seclantás or Molinos for a guide.'
+  wikipedia: 'Cuevas de Acsibi'
+  sources:
+    - {
+        title: 'Wikipedia: Cuevas de Acsibi',
+        url: 'https://es.wikipedia.org/wiki/Cuevas_de_Acsibi',
+      }
+
+- id: bodega-colome
+  name: { es: 'Bodega Colomé', en: 'Colomé Winery' }
+  role: visit
+  kind: winery
+  worth: 2
+  appeal: { wine: 4, nature: 2 }
+  pos: [-25.5128, -66.3922]
+  tags: [wine, mountain]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Recorrer los viñedos de altura y la bodega, y probar los vinos',
+          en: 'Tour the high-altitude vineyards and the winery, and taste the wines',
+        }
+      hours: 2
+      effort: 1
+  crowd: [2, 2, 1, 2, 1, 1, 3, 1, 1, 1, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'Bodega en el paraje de Colomé, a unos 20 km de Molinos, con viñedos entre 2.300 y 3.100 m, de los más altos del mundo. En la misma finca está el museo de James Turrell.'
+    en: 'A winery in the hamlet of Colomé, about 20 km from Molinos, with vineyards between 2,300 and 3,100 m, among the world’s highest. The James Turrell museum is on the same estate.'
+  todo:
+    es:
+      [
+        'Reservar la visita a la bodega',
+        'Seguir al [museo de James Turrell](museo-james-turrell), entre las viñas',
+      ]
+    en:
+      [
+        'Book the winery visit',
+        'Carry on to the [James Turrell museum](museo-james-turrell), among the vines',
+      ]
+  tip:
+    es: 'Se llega por la ruta provincial 53 desde Molinos, que es de ripio: calculá más tiempo y andá con el tanque lleno. Reservá antes.'
+    en: 'You arrive on Provincial Route 53 from Molinos, which is gravel: allow extra time and go with a full tank. Book ahead.'
+  wikipedia: 'Colomé'
+  sources:
+    - { title: 'Bodega Colomé', url: 'https://www.bodegacolome.com/' }
+    - { title: 'Wikipedia: Colomé', url: 'https://es.wikipedia.org/wiki/Colom%C3%A9' }
+
+- id: museo-james-turrell
+  name: { es: 'Museo James Turrell', en: 'James Turrell Museum' }
+  role: visit
+  kind: museum
+  worth: 3
+  appeal: { culture: 4, sky: 2 }
+  pos: [-25.5142, -66.3923]
+  tags: [culture, sky]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Entrar a las salas de luz del artista, hechas para mirar el cielo de altura',
+          en: 'Step into the artist’s light rooms, made for looking at the high-altitude sky',
+        }
+      hours: 1.5
+      effort: 1
+      best: afternoon
+  crowd: [2, 2, 1, 2, 1, 1, 3, 1, 1, 1, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'El único museo dedicado solo a la obra del artista estadounidense James Turrell, entre las viñas de Colomé. Son instalaciones de luz y cielo.'
+    en: 'The only museum devoted solely to the work of the American artist James Turrell, among the Colomé vines. It is made of light and sky installations.'
+  todo:
+    es:
+      [
+        'Recorrer las salas con el cielo abierto',
+        'Combinarlo con la [bodega Colomé](bodega-colome)',
+      ]
+    en: ['Walk the rooms open to the sky', 'Combine it with the [Colomé winery](bodega-colome)']
+  tip:
+    es: 'Averiguá y reservá con la bodega antes de ir: los horarios de cada sala dependen de la luz y no están en todos lados. Está lejos de todo, así que no cuentes con cambiar el plan al llegar.'
+    en: 'Ask and book with the winery before going: each room’s hours depend on the light and are not posted everywhere. It is far from everything, so do not count on changing plans on arrival.'
+  sources:
+    - { title: 'Bodega Colomé', url: 'https://www.bodegacolome.com/' }
+
+- id: titiconte
+  name: { es: 'Titiconte', en: 'Titiconte' }
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { culture: 3, trek: 3 }
+  pos: [-22.7671, -65.1898]
+  tags: [culture, mountain, trek]
+  plans:
+    - id: caminata
+      what:
+        {
+          es: 'Caminar desde Iruya hasta los restos de la fortaleza de terrazas y volver',
+          en: 'Walk from Iruya to the remains of the terraced fortress and back',
+        }
+      hours: 3
+      effort: 2
+      from: iruya
+  crowd: [3, 2, 1, 2, 1, 1, 3, 2, 2, 2, 1, 1]
+  access: walk
+  car: no
+  about:
+    es: 'Restos de un pucará prehispánico, con terrazas cuadradas y circulares, a unos 5 km al noreste de Iruya. Fue parte de uno de los primeros asentamientos fijos de la zona.'
+    en: 'The remains of a pre-Hispanic pucará, with square and round terraces, about 5 km north-east of Iruya. It was part of one of the area’s first permanent settlements.'
+  todo:
+    es: ['Subir a las terrazas y mirar el valle', 'Volver por el río hasta el pueblo']
+    en: ['Climb the terraces and look over the valley', 'Return along the river to the village']
+  tip:
+    es: 'El camino es angosto y difícil, y en verano la lluvia lo complica: preguntá en Iruya cómo está y llevá agua, que no hay nada en el camino.'
+    en: 'The way is narrow and hard going, and summer rain makes it worse: ask in Iruya how it is and bring water, as there is nothing on the way.'
+  wikipedia: 'Titiconte'
+  sources:
+    - { title: 'Wikipedia: Titiconte', url: 'https://es.wikipedia.org/wiki/Titiconte' }
+
+- id: san-isidro
+  name: { es: 'San Isidro', en: 'San Isidro' }
+  role: visit
+  kind: trail
+  worth: 3
+  appeal: { trek: 4, culture: 3, nature: 3 }
+  pos: [-22.7573, -65.2417]
+  tags: [trek, mountain, culture]
+  plans:
+    - id: caminata
+      what:
+        {
+          es: 'Caminar por el lecho del río Iruya hasta el pueblo de San Isidro, y volver',
+          en: 'Walk along the Iruya riverbed to the village of San Isidro, and back',
+        }
+      hours: 6
+      effort: 2
+      km: 16
+      from: iruya
+  crowd: [3, 2, 1, 2, 1, 1, 3, 2, 2, 2, 1, 1]
+  access: walk
+  car: no
+  about:
+    es: 'Pueblito de unos 2.900 m, a 8 km de Iruya, al que se llega por el camino del río. La caminata es la actividad más típica de Iruya: no es difícil, pero es de piedras.'
+    en: 'A small village at about 2,900 m, 8 km from Iruya, reached by the river road. The walk is Iruya’s most typical activity: not hard, but stony.'
+  todo:
+    es:
+      [
+        'Caminar el camino del río, unas dos horas y media o tres de ida',
+        'Comer algo en el pueblo antes de volver',
+      ]
+    en:
+      [
+        'Walk the river road, about two and a half to three hours each way',
+        'Eat something in the village before heading back',
+      ]
+  tip:
+    es: 'Se camina por el lecho del río: con lluvias, de diciembre a marzo, puede crecer y cortar el paso, así que no salgas si llovió. También se puede ir a mula o en 4x4.'
+    en: 'You walk along the riverbed: with rain, from December to March, it can rise and cut the way, so do not set out if it has rained. You can also go by mule or 4x4.'
+  sources:
+    - { title: 'Iruya (Salta Turismo)', url: 'https://visitsalta.ar/favoritos/iruya/' }
+    - {
+        title: 'Wikipedia: San Isidro (Salta)',
+        url: 'https://es.wikipedia.org/wiki/San_Isidro_(Salta)',
+      }
+
+- id: parque-nacional-el-rey
+  name: { es: 'Parque Nacional El Rey', en: 'El Rey National Park' }
+  role: visit
+  kind: park
+  worth: 2
+  appeal: { nature: 4, wildlife: 4, trek: 2 }
+  pos: [-24.6783, -64.6164]
+  tags: [forest, wildlife, mountain]
+  plans:
+    - id: senderos
+      what:
+        {
+          es: 'Caminar los senderos de las yungas y buscar aves y rastros de fauna',
+          en: 'Walk the yungas trails and look for birds and wildlife signs',
+        }
+      hours: 5
+      effort: 2
+      best: morning
+  good: [picnic]
+  crowd: [1, 1, 1, 2, 2, 1, 2, 1, 1, 2, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'Parque de más de 44.000 hectáreas de selva de montaña y bosque chaqueño, a unos 200 km de Salta. Hay tapires, monos caí, pumas y muchas aves.'
+    en: 'A park of over 44,000 hectares of cloud forest and Chaco woodland, about 200 km from Salta. It has tapirs, capuchin monkeys, pumas and many birds.'
+  todo:
+    es:
+      [
+        'Caminar por sendero a la mañana temprano',
+        'Mirar aves y buscar huellas junto al río Popayán',
+        'Dormir en el parque para tener más de un día',
+      ]
+    en:
+      [
+        'Walk a trail early in the morning',
+        'Watch birds and look for tracks beside the Popayán river',
+        'Camp in the park to get more than a day',
+      ]
+  tip:
+    es: 'Hay garrapatas: usá pantalón largo y repelente y revisate al salir. Con las lluvias de diciembre a marzo el camino puede ponerse difícil: consultá antes en la intendencia, que atiende de 8 a 18. Necesitás más de un día.'
+    en: 'There are ticks: wear long trousers and repellent, and check yourself afterwards. With the rains from December to March the road can get difficult: ask first at the park office, open 8:00 to 18:00. You need more than a day.'
+  notes:
+    - {
+        es: 'La entrada al parque es gratis.',
+        en: 'Entry to the park is free.',
+        checked: '2026-12-25',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/elrey',
+      }
+  wikipedia: 'Parque nacional El Rey'
+  sources:
+    - {
+        title: 'Parque Nacional El Rey (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/elrey',
+      }
+    - {
+        title: 'Parque Nacional El Rey (Salta Turismo)',
+        url: 'https://visitsalta.ar/naturaleza/parques-nacionales/parque-nacional-el-rey/',
+      }
+    - {
+        title: 'Wikipedia: Parque nacional El Rey',
+        url: 'https://es.wikipedia.org/wiki/Parque_nacional_El_Rey',
+      }
+
+- id: termas-de-rosario-de-la-frontera
+  name: { es: 'Termas de Rosario de la Frontera', en: 'Rosario de la Frontera Hot Springs' }
+  role: visit
+  kind: spa
+  worth: 2
+  appeal: { relax: 4 }
+  pos: [-25.8377, -64.9312]
+  tags: [spa, forest]
+  plans:
+    - id: termas
+      what:
+        {
+          es: 'Bañarte en piletas de aguas termales de distintas temperaturas',
+          en: 'Soak in thermal pools of different temperatures',
+        }
+      hours: 3
+      effort: 1
+  good: [kids]
+  crowd: [2, 2, 2, 3, 3, 4, 4, 3, 2, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Complejo termal de Rosario de la Frontera, que tiene nueve tipos de aguas, una de las vertientes a 90 °C. El primer establecimiento termal de Sudamérica se fundó acá, en 1880.'
+    en: 'The thermal complex at Rosario de la Frontera, which has nine kinds of water, one spring at 90 °C. South America’s first spa was founded here, in 1880.'
+  todo:
+    es:
+      [
+        'Probar las piletas con aguas de distinta temperatura',
+        'Caminar por el cerro El Salvador, al lado del hotel',
+      ]
+    en:
+      [
+        'Try the pools with water of different temperatures',
+        'Walk Cerro El Salvador, next to the hotel',
+      ]
+  tip:
+    es: 'Se disfruta más en invierno, cuando refresca. Hay balnearios termales públicos y otros dentro de hoteles: mirá antes cuál admite visitas por el día.'
+    en: 'It is best in winter, when it is cool. There are public thermal pools and others inside hotels: check beforehand which admits day visitors.'
+  wikipedia: 'Rosario de la Frontera'
+  sources:
+    - {
+        title: 'Rosario de la Frontera (Salta Turismo)',
+        url: 'https://visitsalta.ar/valle-historico-y-gaucho/rosario-de-la-frontera/',
+      }
+    - {
+        title: 'Wikipedia: Rosario de la Frontera',
+        url: 'https://es.wikipedia.org/wiki/Rosario_de_la_Frontera',
+      }
+
+- id: posta-de-yatasto
+  name: { es: 'Posta de Yatasto', en: 'Posta de Yatasto' }
+  role: visit
+  kind: heritage
+  worth: 1
+  appeal: { culture: 2 }
+  pos: [-25.5901, -64.9498]
+  tags: [culture]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Recorrer la antigua posta del Camino Real y su museo',
+          en: 'Walk the old Camino Real relay station and its museum',
+        }
+      hours: 1
+      effort: 1
+  good: [picnic, kids]
+  crowd: [2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Una posta de la época colonial, a unos 20 km de Metán, donde los viajeros entre Buenos Aires y el Alto Perú descansaban y cambiaban los caballos. Hoy es museo y monumento histórico nacional.'
+    en: 'A colonial relay station about 20 km from Metán, where travellers between Buenos Aires and Upper Peru rested and changed horses. Today it is a museum and a national historic monument.'
+  todo:
+    es: ['Recorrer los restos de la posta y la capilla', 'Ver el museo que cuenta su historia']
+    en: ['Walk the remains of the station and the chapel', 'See the museum that tells its story']
+  tip:
+    es: 'Queda sobre la ruta 9/34, entre Metán y Rosario de la Frontera, con un desvío de unos 3 km: sirve para cortar un viaje largo. Confirmá horarios antes de ir.'
+    en: 'It is on Route 9/34, between Metán and Rosario de la Frontera, with a detour of about 3 km: good for breaking a long drive. Confirm hours before going.'
+  wikipedia: 'Posta de Yatasto'
+  sources:
+    - {
+        title: 'Wikipedia: Posta de Yatasto',
+        url: 'https://es.wikipedia.org/wiki/Posta_de_Yatasto',
+      }
+
+- id: tolar-grande
+  name: { es: 'Tolar Grande', en: 'Tolar Grande' }
+  role: stay
+  kind: town
+  worth: 3
+  appeal: { nature: 5, sky: 4, culture: 2 }
+  pos: [-24.5897, -67.396]
+  tags: [town, desert, sky]
+  nights: 2
+  crowd: [1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: rough
+  car: needed
+  about:
+    es: 'Pueblo de la Puna a unos 3.500 m, a 380 km de Salta, al costado del ramal del tren a Chile. Es la base para las lagunas de Ojos de Mar, el salar de Arizaro y el Cono de Arita, con alojamiento y guías de las familias del pueblo.'
+    en: 'A Puna village at about 3,500 m, 380 km from Salta, beside the railway branch to Chile. It is the base for the Ojos de Mar lagoons, the Arizaro salt flat and the Cono de Arita, with lodging and guides from local families.'
+  todo:
+    es:
+      [
+        'Ver las lagunas de [Ojos de Mar](ojos-de-mar), a pocos kilómetros',
+        'Contratar una excursión al [Cono de Arita](cono-de-arita), en el salar de Arizaro',
+      ]
+    en:
+      [
+        'See the [Ojos de Mar](ojos-de-mar) lagoons, a few kilometres away',
+        'Book an excursion to the [Cono de Arita](cono-de-arita) in the Arizaro salt flat',
+      ]
+  tip:
+    es: 'Son unas ocho horas y media desde Salta, por ruta de ripio, y hay que aclimatarse a la altura: sumá una noche en San Antonio de los Cobres. Llevá combustible y agua, y hacé los circuitos con agencias o guías habilitados. En la época de lluvias, de diciembre a marzo, preguntá por el estado de los caminos.'
+    en: 'It is about eight and a half hours from Salta, on gravel roads, and you need to acclimatise: add a night in San Antonio de los Cobres. Bring fuel and water, and do the circuits with licensed agencies or guides. In the rainy season, December to March, ask about road conditions.'
+  wikipedia: 'Tolar Grande'
+  sources:
+    - {
+        title: 'Tolar Grande (Salta Turismo)',
+        url: 'https://visitsalta.ar/favoritos/tolar-grande/',
+      }
+    - { title: 'Wikipedia: Tolar Grande', url: 'https://es.wikipedia.org/wiki/Tolar_Grande' }
+
+- id: ojos-de-mar
+  name: { es: 'Ojos de Mar', en: 'Ojos de Mar' }
+  role: visit
+  kind: lake
+  worth: 2
+  appeal: { nature: 4 }
+  pos: [-24.6235, -67.3712]
+  tags: [water, desert, wildlife]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Mirar las lagunas de agua azul oscuro en medio de la salina, con los volcanes de fondo',
+          en: 'Look at the dark blue lagoons in the middle of the salt flat, with volcanoes behind',
+        }
+      hours: 1
+      effort: 1
+      best: morning
+  crowd: [1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: rough
+  car: needed
+  about:
+    es: 'Lagunas chicas a pocos kilómetros de Tolar Grande, al costado de la ruta, dentro de un refugio de vida silvestre. El agua llega dulce de la sierra y se vuelve salada al cruzar la costra de sal.'
+    en: 'Small lagoons a few kilometres before Tolar Grande, beside the road, inside a wildlife refuge. The water arrives fresh from the hills and turns salty crossing the salt crust.'
+  todo:
+    es: ['Ir a la mañana, con buena luz', 'Seguir al pueblo de [Tolar Grande](tolar-grande)']
+    en:
+      [
+        'Go in the morning, in good light',
+        'Carry on to the village of [Tolar Grande](tolar-grande)',
+      ]
+  tip:
+    es: 'Por su valor para la ciencia, la zona es área protegida: mirá desde donde te indiquen y no pisés los bordes. Todo cansa a esta altura y el viento es fuerte.'
+    en: 'The zone is a protected area for its scientific value: look from where you are told and do not step on the edges. Everything is tiring at this altitude and the wind is strong.'
+  sources:
+    - {
+        title: 'Tolar Grande (Salta Turismo)',
+        url: 'https://visitsalta.ar/favoritos/tolar-grande/',
+      }
+    - { title: 'Wikipedia: Tolar Grande', url: 'https://es.wikipedia.org/wiki/Tolar_Grande' }
+
+- id: cono-de-arita
+  name: { es: 'Cono de Arita', en: 'Cono de Arita' }
+  role: visit
+  kind: peak
+  worth: 3
+  appeal: { nature: 5 }
+  pos: [-25.0181, -67.7289]
+  tags: [desert, mountain, sky]
+  plans:
+    - id: excursion
+      what:
+        {
+          es: 'Ir con excursión 4x4 al salar de Arizaro y rodear el cono negro que se levanta solo en medio de la sal',
+          en: 'Go on a 4x4 excursion to the Arizaro salt flat and walk around the black cone rising alone out of the salt',
+        }
+      hours: 8
+      effort: 1
+      from: tolar-grande
+      guide: true
+  crowd: [1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: tour
+  tour: { from: tolar-grande, hours: 8 }
+  car: no
+  about:
+    es: 'Un cono casi perfecto de unos 200 m, de roca volcánica oscura, solo en medio del salar de Arizaro, uno de los más grandes del mundo, a unos 3.460 m. Su origen todavía se discute.'
+    en: 'A nearly perfect cone some 200 m high, of dark volcanic rock, alone in the middle of the Arizaro salt flat, one of the world’s largest, at about 3,460 m. Its origin is still debated.'
+  todo:
+    es:
+      [
+        'Ver el cono desde el salar con luz de la mañana',
+        'Mirar los volcanes y nevados que rodean el salar',
+      ]
+    en:
+      [
+        'See the cone from the salt flat in morning light',
+        'Look at the volcanoes and snow-capped peaks around the flat',
+      ]
+  tip:
+    es: 'Se va con agencia o guía local de Tolar Grande, en 4x4, porque es de caminos sin indicaciones. Es un día largo, a más de 3.400 m: llevá agua, abrigo y protector solar.'
+    en: 'Go with an agency or local guide from Tolar Grande, in a 4x4, since the tracks are unsigned. It is a long day above 3,400 m: bring water, warm clothes and sunscreen.'
+  wikipedia: 'Salar de Arizaro'
+  sources:
+    - {
+        title: 'Wikipedia: Salar de Arizaro',
+        url: 'https://es.wikipedia.org/wiki/Salar_de_Arizaro',
+      }
+    - {
+        title: 'Tolar Grande (Salta Turismo)',
+        url: 'https://visitsalta.ar/favoritos/tolar-grande/',
       }
