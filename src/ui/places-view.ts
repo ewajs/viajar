@@ -311,7 +311,7 @@ export class PlacesView extends ViajarElement {
     const loved = ctx.loved.includes(p.id);
     const used = ctx.trip ? usedIn(ctx.trip.plan).has(p.id) : false;
     const crowd = t(CROWD_TEXT[p.crowd[tripMonth(ctx.query)]!]).toLowerCase();
-    return html`<li>
+    return html`<li data-place=${p.id}>
       <button class="open" @click=${() => ctx.showPlace(p.id)}>
         ${thumb(ctx, p.id)}
         <span>

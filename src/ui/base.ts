@@ -24,6 +24,10 @@ export interface Photo {
 
 export type TripTab = 'today' | 'plan' | 'places' | 'costs';
 
+/** The part of the trip that's open, for the map to go to: one of its stops, drives or days. */
+export type Focus =
+  { readonly stop: number } | { readonly leg: number } | { readonly date: string };
+
 export type Screen =
   | { readonly name: 'trips' }
   /** `edit`: changing the open trip's query instead of starting another. */
@@ -89,6 +93,9 @@ export interface Context {
   go(screen: Screen): void;
   back(): void;
   showPlace(id: string | null): void;
+  /** What's open in the trip, and opening something else (`null` closes it). */
+  readonly focus: Focus | null;
+  look(focus: Focus | null): void;
   propose(query: TripQuery, edit: boolean): void;
   /** The setup for another trip, with the answers as they were left. */
   startTrip(): void;

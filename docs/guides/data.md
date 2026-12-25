@@ -13,6 +13,20 @@ all and names every problem. The reference for each field is `Place` in
 `pos` is where the car ends up: the town square, the park's entrance or car park, never the
 middle of a park. Travel times start and end there.
 
+A town one sleeps in can be visited too: the role only says whether one sleeps there.
+
+One entry is one place, with one pin. Two that go together are two entries.
+
+## What to do there
+
+`plans` says it: a line (`what`), the `hours` it takes, `effort` (1 anyone, 2 some, 3 only for who's used
+to it), and the part of the day it's `best`. One is enough; two or three when they're really different days,
+like Champaquí in a 4x4 or on foot. `from` is where the car stays when it isn't there. A trek of several
+`days` is told and never put in a day.
+
+`kind` is the one thing it is, for its icon. `worth` is what the map shows first: 3 is what one would
+regret missing, 2 is worth going to, 1 is for who's already near. Few are a 3.
+
 ## Estimates
 
 `appeal` (0 to 5) and `crowd` (1 to 5 for each month, January first) are our judgement, and the

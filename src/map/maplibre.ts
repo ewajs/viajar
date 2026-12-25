@@ -219,7 +219,7 @@ async function create(container: HTMLElementLike, events: MapEvents): Promise<Ma
     counting = showing;
     repaint(showing);
   });
-  const overlay = new Overlay(map, (id) => events.onSelect(id));
+  const overlay = new Overlay(map, events);
   const lines = new Lines(map);
   const stations = new Stations(map);
   overlay.setNames(
@@ -253,12 +253,17 @@ async function create(container: HTMLElementLike, events: MapEvents): Promise<Ma
       lines.set(next);
       overlay.setPills(
         next.flatMap((line) => {
-          const pos = line.label === undefined ? null : pointAlong(line.points, 0.5);
+          // What's faded doesn't say its hours.
+          const pos =
+            line.label === undefined || (line.faded && !line.tone)
+              ? null
+              : pointAlong(line.points, 0.5);
           return pos ? [{ id: line.id, pos, text: line.label ?? '', over: line.over }] : [];
         }),
       );
     },
     select: (id) => overlay.select(id),
+    point: (id) => overlay.point(id),
     setPadding(padding: MapPadding) {
       // Said again on every change of the page: moving the map for it would cut short a flight
       // that's under way.
@@ -294,6 +299,12 @@ async function create(container: HTMLElementLike, events: MapEvents): Promise<Ma
         maxDuration: 1600,
       });
     },
+    camera() {
+      const { lat, lng } = map.getCenter();
+      return { center: [lat, lng], zoom: map.getZoom() };
+    },
+    restore: ({ center: [lat, lng], zoom }) =>
+      void map.easeTo({ center: [lng, lat], zoom, duration: 500 }),
     setStations: (next: readonly Station[]) => stations.set(next),
     setPosition(pos: LatLng | null, accuracy = 0) {
       here?.remove();

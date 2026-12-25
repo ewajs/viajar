@@ -148,7 +148,7 @@ export class TodayView extends ViajarElement {
     );
     const day = days[index]!;
     const { date } = day;
-    const to = (i: number) => (this.date = days[i]!.date);
+    const to = (i: number) => this.#to(days[i]!.date);
     return html`
       ${ctx.today < first.date ? this.#before(trip, first.date) : nothing}
       <div class="pick">
@@ -180,6 +180,12 @@ export class TodayView extends ViajarElement {
       ${this.#rain(trip, day)} ${this.#fuel(day)} ${this.#tonight(trip, day)}
       ${this.#next(days[index + 1])}
     `;
+  }
+
+  /** Another day, here and on the map. */
+  #to(date: string) {
+    this.date = date;
+    this.ctx.look({ date });
   }
 
   #name = (id: string) => t(placeIn(this.ctx, id).name);
@@ -329,7 +335,7 @@ export class TodayView extends ViajarElement {
       }
       ${(day.trip ?? []).map(
         (id) =>
-          html`<button class="place" @click=${() => ctx.showPlace(id)}>
+          html`<button class="place" data-place=${id} @click=${() => ctx.showPlace(id)}>
             ${thumb(ctx, id)}<b class="grow"
               >${
                 day.trip!.length > 1
@@ -524,7 +530,7 @@ export class TodayView extends ViajarElement {
               ${indoors.map(
                 (id) =>
                   html`<div class="row">
-                    <button class="place" @click=${() => ctx.showPlace(id)}>
+                    <button class="place" data-place=${id} @click=${() => ctx.showPlace(id)}>
                       ${thumb(ctx, id)}<b>${this.#name(id)}</b>
                     </button>
                     <button
@@ -622,7 +628,7 @@ export class TodayView extends ViajarElement {
         : t({ es: 'día libre', en: 'a free day' });
     const fill = ctx.fuel.get(day.date)?.stops.some((s) => s.km < 8);
     return html`<section class="card">
-      <button class="place" @click=${() => (this.date = day.date)}>
+      <button class="place" @click=${() => this.#to(day.date)}>
         <span class="grow"
           ><span class="small muted">${t({ es: 'Al día siguiente', en: 'The next day' })}</span
           ><br /><b>${what}</b>${

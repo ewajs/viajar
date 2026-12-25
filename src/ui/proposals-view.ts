@@ -266,13 +266,13 @@ export class ProposalsView extends ViajarElement {
           const { reasons } = fitOf(place, query);
           const trips = stop.trips.flat().map((id) => t(placeIn(ctx, id).name));
           return stop.overnight
-            ? html`<li class="muted small">
+            ? html`<li class="muted small" data-place=${stop.id}>
                 <span class="bed">${icon('bed')}</span>${t({
                   es: `Noche de paso en ${t(place.name)}`,
                   en: `Overnight in ${t(place.name)}`,
                 })}
               </li>`
-            : html`<li>
+            : html`<li data-place=${stop.id}>
                 ${thumb(ctx, stop.id)}
                 <div>
                   <b>${t(place.name)}</b> <span class="muted">· ${nights(stop.nights)}</span><br />

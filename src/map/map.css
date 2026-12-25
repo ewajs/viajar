@@ -139,6 +139,12 @@
   scale: var(--small);
 }
 
+/* A dot is a hint, not a target as large as the rest: it mustn't cover its neighbours. */
+.vm.is-dot {
+  --hit: 22px;
+  z-index: 0 !important;
+}
+
 /* A place with no room for its photo: the photo shrinks away and a dot is left. */
 .vm-place::before {
   content: '';
@@ -182,6 +188,24 @@
     0 0 0 3px var(--color-sun),
     0 0 0 5px var(--color-surface),
     0 4px 12px rgb(10 30 55 / 0.4);
+}
+
+/* Its row in a list is under the mouse. */
+.vm.is-pointed {
+  z-index: 100001 !important;
+  opacity: 1 !important;
+}
+.vm.is-pointed .vm-body {
+  scale: 1.35;
+  opacity: 1;
+  visibility: visible;
+  box-shadow: 0 0 0 3px var(--color-sun);
+}
+.vm.is-pointed[data-label='none'] .vm-label {
+  display: block;
+  left: 50%;
+  top: calc(50% + var(--size) / 2 + 8px);
+  translate: -50% 0;
 }
 
 /* Names: letters with an edge the colour of paper, so they read on any ground. */
@@ -378,13 +402,83 @@
   }
 }
 
-/* No picture (yet): the pin says so with color instead of looking like it's loading. */
-.vm-place .vm-body:not(:has(img)) {
-  background: radial-gradient(circle, var(--color-accent-strong) 0 28%, var(--color-surface) 30%);
+/* What a place is, by its icon, and which family it's from, by its color. */
+.vm {
+  --look: var(--color-look-town);
 }
-.vm-trip .vm-body:not(:has(img)),
+.vm[data-look='water'] {
+  --look: var(--color-look-water);
+}
+.vm[data-look='land'] {
+  --look: var(--color-look-land);
+}
+.vm[data-look='culture'] {
+  --look: var(--color-look-culture);
+}
+.vm-place .vm-body,
+.vm-trip .vm-body {
+  display: grid;
+  place-items: center;
+}
+.vm-place .vm-body {
+  border-width: 1.5px;
+  border-color: var(--look);
+  background: var(--color-surface);
+  color: var(--look);
+}
+.vm-place::before {
+  background: var(--look);
+}
+/* In the trip it's filled in: chosen, not offered. */
+.vm-trip .vm-body {
+  background: var(--look);
+  color: var(--color-surface);
+}
+.vm-place .vm-body svg,
+.vm-trip .vm-body svg {
+  width: 15px;
+  height: 15px;
+  stroke-width: 2;
+}
 .vm-stop .vm-body:not(:has(img)) {
+  display: grid;
+  place-items: center;
   background: var(--color-accent);
+  color: var(--color-on-accent);
+}
+.vm-stop .vm-body svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* A stop with no room for its picture is its number, which is what one looks for. */
+.vm-stop.is-small .vm-body {
+  scale: 1;
+  width: calc(var(--whole) * var(--small));
+  height: calc(var(--whole) * var(--small));
+  margin: calc(var(--whole) * var(--small) / -2) 0 0 calc(var(--whole) * var(--small) / -2);
+  background: var(--color-sun);
+}
+.vm-stop.is-small :is(img, svg) {
+  display: none;
+}
+.vm-stop.is-small .vm-badge {
+  inset: 0;
+  display: grid;
+  place-items: center;
+  height: auto;
+  border: 0;
+  background: none;
+  font-size: 0.95rem;
+}
+
+/* Not what's being looked at: still there, out of the way. */
+.vm.is-faded:not(.is-selected) {
+  opacity: 0.4;
+}
+.vm.is-faded:hover,
+.vm.is-faded:focus-visible {
+  opacity: 1;
 }
 
 /* Where the traveller is. */

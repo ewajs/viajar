@@ -1,6 +1,5 @@
 /** Form fields that look and behave alike in the notebook and the budget. */
 import { css, html, type TemplateResult } from 'lit';
-import { live } from 'lit/directives/live.js';
 import { locale } from '../i18n/i18n.ts';
 
 /** "$ 125.000" */
@@ -15,6 +14,15 @@ export const money = (value: number): string =>
 /** Digits as they're typed, with or without separators: "125.000" and "$125000" are the same. */
 export const parseMoney = (text: string): number => Number(text.replaceAll(/\D/g, '')) || 0;
 
+/**
+ * Leaves in the field what was understood of it. The field itself never goes back to what's saved
+ * while someone writes: the app may draw again at any moment, and it would erase their text.
+ */
+export function settle(event: Event, text: string): string {
+  (event.target as HTMLInputElement).value = text;
+  return text;
+}
+
 /** A labelled text field. It saves on leaving it, not on every key. */
 export const textField = (
   label: string,
@@ -22,7 +30,7 @@ export const textField = (
   save: (text: string) => void,
   more: { placeholder?: string; long?: boolean } = {},
 ): TemplateResult => {
-  const change = (e: Event) => save((e.target as HTMLInputElement).value.trim());
+  const change = (e: Event) => save(settle(e, (e.target as HTMLInputElement).value.trim()));
   return html`<label class="field"
     >${label}
     ${
@@ -30,13 +38,13 @@ export const textField = (
         ? html`<textarea
             rows="3"
             placeholder=${more.placeholder ?? ''}
-            .value=${live(value ?? '')}
+            .value=${value ?? ''}
             @change=${change}
           ></textarea>`
         : html`<input
             type="text"
             placeholder=${more.placeholder ?? ''}
-            .value=${live(value ?? '')}
+            .value=${value ?? ''}
             @change=${change}
           />`
     }
@@ -55,8 +63,12 @@ export const moneyField = (
       type="text"
       inputmode="numeric"
       placeholder="$"
-      .value=${live(value ? money(value) : '')}
-      @change=${(e: Event) => save(parseMoney((e.target as HTMLInputElement).value))}
+      .value=${value ? money(value) : ''}
+      @change=${(e: Event) => {
+        const typed = parseMoney((e.target as HTMLInputElement).value);
+        settle(e, typed ? money(typed) : '');
+        save(typed);
+      }}
   /></label>`;
 
 export const fieldStyles = css`

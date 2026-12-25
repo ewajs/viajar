@@ -6,6 +6,8 @@ test.use({ locale: 'es-AR' });
 /** Any uncaught error fails the test that caused it. */
 test.beforeEach(({ page }) => {
   page.on('pageerror', (error) => {
+    // WebKit's way of saying that leaving the page cut a map tile's download short.
+    if (/\.webp due to access control checks/.test(error.message)) return;
     throw error;
   });
 });
@@ -214,6 +216,8 @@ test('keeps bookings and adds up the costs, and shares them only when asked', as
   await openStop(page);
   await page.getByRole('button', { name: 'Reserva', exact: true }).click();
   await page.getByLabel('Dónde me quedo').fill('Posada del Sol');
+  // The app draws again on its own, as when the weather arrives: what's being written stays.
+  await page.evaluate(() => dispatchEvent(new Event('online')));
   await page.getByLabel('Código o nombre').fill('ABC123');
   await page.getByLabel('Costo de toda la estadía').fill('120000');
   await page.getByRole('button', { name: 'Marcar como reservado' }).click();

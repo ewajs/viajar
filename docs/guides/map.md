@@ -64,6 +64,24 @@ photos if there's room and dots if not, names take the first free side, and prov
 country names take what's left. Then the map is told where they ended up (`blockers` in
 `style.ts`) so the detail writes no town name under them.
 
+## What it shows, and when
+
+The map answers one question at a time. [`src/ui/moment.ts`](../../src/ui/moment.ts) says which places
+and lines are drawn, which are faded, and what is framed:
+
+| Where one is               | Shown                                               | Framed                     |
+| -------------------------- | --------------------------------------------------- | -------------------------- |
+| Exploring, choosing        | Everything; the lesser places (`worth`) from closer | The country                |
+| The itinerary              | Only the trip                                       | Its stops, not one's home  |
+| A stop, or its days        | It, its days and what's around; the rest faded      | All of that, near          |
+| A drive, or a day in "Hoy" | It, and where to fill up                            | It                         |
+| A place                    | It and the way there from where one sleeps          | Both; closing it goes back |
+
+Stops have a photo and a number, and only the number when there's no room. Every other place is an
+icon that says what it is (`kindOf`), in the color of its family; filled in when it's in the trip.
+The layers button adds fuel stations and more places. A row that names a place carries `data-place`,
+so the mouse over it makes its marker stand out.
+
 ## Trying it
 
 ```

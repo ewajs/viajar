@@ -5,29 +5,38 @@ import { addDays, monthOf, nightsBetween, weekdayOf } from '../core/dates.ts';
 import { addStop, EMPTY_PLAN, fixPlan, makeRoom } from '../core/planner/edit.ts';
 import { consumptionOf, type CarModel } from '../core/car.ts';
 import { NEW_BUDGET } from '../core/notebook.ts';
-import { tripIdeas } from '../core/planner/days.ts';
 import { fuelPlan, type DriveFuel, type FuelStop } from '../core/planner/refuel.ts';
 import type { Station } from '../core/stations.ts';
 import { placesToWatch } from '../core/weather-advice.ts';
 import { planName, proposePlans, type Proposal } from '../core/planner/propose.ts';
 import { daysOf } from '../core/planner/read.ts';
 import type { World } from '../core/planner/world.ts';
-import { APPEALS, PROVINCES, REGIONS, type Region } from '../core/places.ts';
+import { APPEALS, REGIONS, type Region } from '../core/places.ts';
 import type { Credit, Forecast, MapPadding, WeatherProvider } from '../core/providers.ts';
 import type { SharedTrip } from '../core/share.ts';
 import { currentTrip, type Action, type State } from '../core/state.ts';
 import type { Plan, Trip, TripQuery } from '../core/trip.ts';
 import { onLanguageChange, t } from '../i18n/i18n.ts';
-import { placeIn, shared, type Context, type Photo, type Screen, type TripTab } from './base.ts';
+import {
+  placeIn,
+  shared,
+  type Context,
+  type Focus,
+  type Photo,
+  type Screen,
+  type TripTab,
+} from './base.ts';
 import type { BottomSheet, SheetSize } from './bottom-sheet.ts';
 import { count, list, monthName, range } from './format.ts';
 import { icon } from './icons.ts';
 import { BASE } from './parts.ts';
 import { googleMapsLink } from './navigation.ts';
-import { compareScene, FUEL_ID, sceneOf, type Scene } from './scene.ts';
+import { momentOf } from './moment.ts';
+import { FUEL_ID, type Scene } from './scene.ts';
 import type { SettingsDialog } from './settings-dialog.ts';
 import type { LinkDialog } from './link-dialog.ts';
 import type { Whereabouts } from './near-view.ts';
+import type { PlacePeek } from './place-peek.ts';
 import type { StationDialog } from './station-dialog.ts';
 import type { ShareDialog } from './share-dialog.ts';
 import type { SharedDialog } from './shared-dialog.ts';
@@ -38,6 +47,7 @@ import './link-dialog.ts';
 import './days-view.ts';
 import './near-view.ts';
 import './place-card.ts';
+import './place-peek.ts';
 import './places-view.ts';
 import './proposals-view.ts';
 import './settings-dialog.ts';
@@ -112,6 +122,11 @@ export class ViajarApp extends LitElement {
   @state() private working = false;
   /** What the places tab's filters let through; `null` is everything. */
   @state() private listed: readonly string[] | null = null;
+  /** What's open in the trip: the map goes there. */
+  @state() private looking: Focus | null = null;
+  /** The map frames the whole way, home included. */
+  @state() private whole = false;
+  @state() private layersOpen = false;
   #toastTimer = 0;
   /** The coming days at the open trip's places, as they arrive. */
   @state() private forecasts: ReadonlyMap<string, Forecast> = new Map();
@@ -124,6 +139,7 @@ export class ViajarApp extends LitElement {
   @query('settings-dialog') private settings!: SettingsDialog;
   @query('station-dialog') private stationDialog!: StationDialog;
   @query('link-dialog') private linkDialog!: LinkDialog;
+  @query('place-peek') private peek!: PlacePeek;
   @query('share-dialog') private shareDialog!: ShareDialog;
   @query('shared-dialog') private sharedDialog!: SharedDialog;
 
@@ -219,6 +235,46 @@ export class ViajarApp extends LitElement {
       }
       .zoom .icon-button + .icon-button {
         border-top: 1px solid var(--color-line);
+      }
+      .layers {
+        position: absolute;
+        top: 160px;
+        right: 12px;
+        z-index: 2;
+        display: grid;
+        gap: 8px;
+      }
+      .layers .icon-button {
+        border: 0;
+        border-radius: var(--radius-small);
+        box-shadow: var(--shadow);
+      }
+      .layers [aria-expanded='true'],
+      .layers [aria-pressed='true'] {
+        background: var(--color-accent-strong);
+        color: var(--color-surface);
+      }
+      .menu {
+        position: absolute;
+        top: 0;
+        right: 52px;
+        width: max-content;
+        border-radius: var(--radius);
+        padding: 4px 16px;
+        background: var(--color-surface);
+        box-shadow: var(--shadow);
+      }
+      .menu label {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        min-height: 44px;
+        font-size: 0.95rem;
+      }
+      .menu input {
+        width: 20px;
+        height: 20px;
+        accent-color: var(--color-accent-strong);
       }
       .tabs {
         display: grid;
@@ -373,6 +429,26 @@ export class ViajarApp extends LitElement {
     this.#toastTimer = window.setTimeout(() => (this.toast = null), undo ? UNDO_MS : TOAST_MS);
   }
 
+  /** The mouse is over a marker, or left it. */
+  pointed(id: string | null, at: { x: number; y: number }) {
+    if (id && !id.startsWith(FUEL_ID) && id !== this.place)
+      this.peek.show(id, { x: at.x, y: at.y });
+    else this.peek.hide();
+  }
+
+  /** A row under the mouse makes its marker stand out: every row about a place says which. */
+  #pointedRow = '';
+  #overRow = (event: PointerEvent) => {
+    if (event.pointerType !== 'mouse') return;
+    const row = event
+      .composedPath()
+      .find((el): el is HTMLElement => el instanceof HTMLElement && !!el.dataset.place);
+    const id = event.type === 'pointerleave' ? '' : (row?.dataset.place ?? '');
+    if (id === this.#pointedRow) return;
+    this.#pointedRow = id;
+    this.dispatchEvent(new CustomEvent<string | null>('point', { detail: id || null }));
+  };
+
   /** A marker was tapped, or the empty map. */
   select(id: string | null) {
     if (id?.startsWith(FUEL_ID)) {
@@ -380,6 +456,22 @@ export class ViajarApp extends LitElement {
       if (stop) this.station(stop.station);
       return;
     }
+    // In the itinerary a stop opens there first, and the map goes to it; again, and it's told whole.
+    const trip = currentTrip(this.state);
+    const { screen, looking: focus } = this;
+    if (id && trip && !this.place && screen.name === 'trip' && screen.tab === 'plan') {
+      const stop = trip.plan.stops.findIndex((s) => s.id === id && !s.overnight);
+      if (stop >= 0 && !(focus && 'stop' in focus && focus.stop === stop)) {
+        this.looking = { stop };
+        if (this.size === 'peek') this.size = 'half';
+        return;
+      }
+    }
+    // A finger can't point first, as the mouse does: its first tap says what it is.
+    const peeked = this.peek.place;
+    this.peek.hide();
+    if (id && id !== peeked && !this.place && matchMedia('(hover: none)').matches)
+      return this.peek.show(id);
     if (id) this.#show(id);
     else if (this.place) history.back();
   }
@@ -410,6 +502,9 @@ export class ViajarApp extends LitElement {
     const same = screen.name === this.screen.name && !this.place;
     const map = screen.name === 'explore';
     if (screen.name === 'trips' || map) this.#dispatch({ type: 'open-trip', id: null });
+    const tab = (s: Screen) => (s.name === 'trip' ? s.tab : s.name);
+    if (tab(screen) !== tab(this.screen)) [this.looking, this.whole] = [null, false];
+    this.peek?.hide();
     this.screen = screen;
     this.place = null;
     if (screen.name !== 'trip' || screen.tab !== 'places') this.listed = null;
@@ -426,6 +521,7 @@ export class ViajarApp extends LitElement {
     if (!id) return history.back();
     const replace = this.place !== null;
     if (!replace) this.#before = { scrolled: this.sheet.scrolled, size: this.size };
+    this.peek.hide();
     this.place = id;
     if (this.size === 'peek') this.size = 'half';
     history[replace ? 'replaceState' : 'pushState'](this.#entry(), '');
@@ -462,6 +558,8 @@ export class ViajarApp extends LitElement {
       go: (screen) => this.#go(screen),
       back: () => history.back(),
       showPlace: (id) => this.#show(id),
+      focus: this.looking,
+      look: (focus) => (this.looking = focus),
       propose: (query, edit) => void this.#propose(query, edit),
       startTrip: () => this.#go({ name: 'setup', edit: false, query: this.#newQuery() }),
       addStop: (id) => this.#addStop(id),
@@ -685,6 +783,11 @@ export class ViajarApp extends LitElement {
       <div class="area">
         <div class="map" ?inert=${this.#whole && innerWidth < WIDE}>
           <slot name="map"></slot>
+          <place-peek
+            .ctx=${ctx}
+            .bottom=${this.#covered()}
+            @open-place=${(e: CustomEvent<string>) => this.#show(e.detail)}
+          ></place-peek>
           <div class="zoom">
             ${[1, -1].map(
               (delta) =>
@@ -712,10 +815,13 @@ export class ViajarApp extends LitElement {
               ${icon('locate')}
             </button>
           </div>
+          ${this.#layers()}
         </div>
         <bottom-sheet
           .size=${this.size}
           ?locked=${this.#whole || this.working}
+          @pointerover=${this.#overRow}
+          @pointerleave=${this.#overRow}
           @resized=${(e: CustomEvent<SheetSize>) => (this.size = e.detail)}
         >
           ${this.working ? this.#busy() : this.#content(ctx)}
@@ -768,6 +874,64 @@ export class ViajarApp extends LitElement {
           this.dispatchEvent(new CustomEvent<string>('open-link', { detail: e.detail }))}
       ></link-dialog>
     `;
+  }
+
+  /** What else the map can show, and how much of the trip it frames. */
+  #layers() {
+    const { layers } = this.state.settings;
+    const trip = this.screen.name === 'trip' && currentTrip(this.state)?.plan.stops.length;
+    const toggle = (key: 'stations' | 'places', text: string) =>
+      html`<label
+        ><input
+          type="checkbox"
+          .checked=${layers[key]}
+          @change=${(e: Event) =>
+            this.#dispatch({
+              type: 'set-settings',
+              settings: { layers: { ...layers, [key]: (e.target as HTMLInputElement).checked } },
+            })}
+        />${text}</label
+      >`;
+    return html`<div class="layers">
+      <button
+        class="icon-button"
+        aria-expanded=${this.layersOpen}
+        aria-label=${t({ es: 'Qué mostrar en el mapa', en: 'What to show on the map' })}
+        @click=${() => (this.layersOpen = !this.layersOpen)}
+      >
+        ${icon('layers')}
+      </button>
+      ${
+        trip
+          ? html`<button
+              class="icon-button"
+              aria-pressed=${this.whole}
+              aria-label=${t({ es: 'Ver todo el recorrido', en: 'See the whole route' })}
+              @click=${() => {
+                [this.whole, this.looking] = [!this.whole, null];
+                if (this.place) history.back();
+              }}
+            >
+              ${icon('whole')}
+            </button>`
+          : nothing
+      }
+      ${
+        this.layersOpen
+          ? html`<div class="menu">
+              ${toggle('stations', t({ es: 'Estaciones de servicio', en: 'Fuel stations' }))}
+              ${
+                trip
+                  ? toggle(
+                      'places',
+                      t({ es: 'Más lugares para conocer', en: 'More places to see' }),
+                    )
+                  : nothing
+              }
+            </div>`
+          : nothing
+      }
+    </div>`;
   }
 
   #busy() {
@@ -1047,8 +1211,8 @@ export class ViajarApp extends LitElement {
 
   /** The stations that sell what the car takes; the same list each time, for the map. */
   #visibleStations(): readonly Station[] {
-    const { car, stations: wanted } = this.state.settings;
-    if (!wanted || !this.stations) return NO_STATIONS;
+    const { car, layers } = this.state.settings;
+    if (!layers.stations || !this.stations) return NO_STATIONS;
     if (car.fuel === 'liquid') return this.stations;
     return (this.#cng ??= this.stations.filter((s) => s.cng));
   }
@@ -1057,72 +1221,40 @@ export class ViajarApp extends LitElement {
   #fills = (): FuelStop[] =>
     [...this.#fuel(currentTrip(this.state)).values()].flatMap((day) => day.stops);
 
-  #mapState(): MapState {
-    const { screen, world } = this;
-    const trip = currentTrip(this.state);
-    const everything = [...world.places.values()]
-      .filter((p) => p.role !== 'stopover')
-      .map((p) => p.id);
-    let query: TripQuery | undefined;
-    let plan: Plan | undefined;
-    let others: readonly string[] = [];
-    let framing: string = screen.name;
-    if (screen.name === 'proposals') {
-      query = screen.query;
-      plan = screen.proposals[screen.shown]?.plan;
-      framing = `proposals ${screen.proposals.map((p) => p.plan.stops.map((s) => s.id).join()).join()}`;
-    } else if ((screen.name === 'trip' || screen.name === 'near') && trip) {
-      ({ query, plan } = trip);
-      // Around the trip's own regions, unless the places tab says otherwise.
-      const { regions } = query;
-      others =
-        this.listed ??
-        everything.filter(
-          (id) =>
-            !regions.length || regions.includes(PROVINCES[world.places.get(id)!.province].region),
-        );
-      // Framed again when the route changes, not when a tab does.
-      framing = `trip ${trip.id} ${plan.stops.map((s) => s.id).join()}`;
-    } else others = (screen.name === 'explore' ? this.listed : null) ?? everything;
-    const photos = `${BASE}photos/`;
-    // The base, its days, and everything within reach of it.
-    const base = screen.name === 'days' && trip ? trip.plan.stops[screen.stop] : undefined;
-    if (base && trip) {
-      ({ query, plan } = trip);
-      others = tripIdeas(world, query, base.id).map((i) => i.id);
-      framing = `days ${base.id}`;
-    }
-    const around = base && [base.id, ...others].map((id) => world.places.get(id)!.pos);
-    const drawn =
-      screen.name === 'proposals' && screen.proposals.length > 1
-        ? compareScene(
-            world,
-            this.photos,
-            photos,
-            screen.query,
-            screen.proposals.map((p) => p.plan),
-            screen.shown,
-          )
-        : sceneOf(
-            world,
-            this.photos,
-            photos,
-            query,
-            plan,
-            others,
-            undefined,
-            screen.name === 'proposals' ? [] : this.#fills(),
-          );
-    const scene = around ? { ...drawn, frame: around } : drawn;
-    const phone = innerWidth < WIDE;
+  /** What the sheet covers of the map, on a phone. */
+  #covered(): number {
+    if (innerWidth >= WIDE) return 0;
     const height = this.renderRoot.querySelector('.area')?.clientHeight ?? 0;
-    const covered = { peek: 118, half: height * 0.52, full: height * 0.52 }[this.size];
+    return { peek: 118, half: height * 0.52, full: height * 0.52 }[this.size];
+  }
+
+  #mapState(): MapState {
+    const trip = currentTrip(this.state);
+    const { layers } = this.state.settings;
+    const { scene, framing } = momentOf({
+      world: this.world,
+      photos: this.photos,
+      screen: this.screen,
+      place: this.place,
+      focus: this.looking,
+      trip,
+      today: this.today,
+      listed: this.listed,
+      layers,
+      whole: this.whole,
+      fuel: this.#fuel(trip),
+    });
     return {
       scene,
       framing,
       selected: this.place,
       stations: this.#visibleStations(),
-      padding: { top: 48, right: 64, bottom: (phone ? covered : 0) + 40, left: 48 },
+      padding: {
+        top: 48,
+        right: 64,
+        bottom: this.#covered() + (innerWidth < WIDE ? 40 : 72),
+        left: 48,
+      },
     };
   }
 }

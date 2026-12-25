@@ -2,7 +2,8 @@
 import type { FitLevel } from '../core/planner/world.ts';
 import type { Measure } from '../core/planner/compare.ts';
 import type { Highlight } from '../core/planner/propose.ts';
-import type { Bilingual, Level, Tag } from '../core/places.ts';
+import type { MapMarker } from '../core/providers.ts';
+import type { Bilingual, Kind, Level, Tag } from '../core/places.ts';
 import type { Interest } from '../core/trip.ts';
 import type { IconName } from './icons.ts';
 
@@ -49,6 +50,32 @@ export const TAG_TEXT: Record<Tag, Bilingual & { icon: IconName }> = {
   spa: { es: 'Termas', en: 'Hot springs', icon: 'drop' },
 };
 
+/** What a place is, with its icon and its family's color on the map. */
+export const KIND_TEXT: Record<
+  Kind,
+  Bilingual & { icon: IconName; look: NonNullable<MapMarker['look']> }
+> = {
+  town: { es: 'Pueblo', en: 'Town', icon: 'home', look: 'town' },
+  city: { es: 'Ciudad', en: 'City', icon: 'city', look: 'town' },
+  river: { es: 'Río para bañarse', en: 'River to swim in', icon: 'water', look: 'water' },
+  lake: { es: 'Lago o dique', en: 'Lake or reservoir', icon: 'water', look: 'water' },
+  waterfall: { es: 'Cascada', en: 'Waterfall', icon: 'drop', look: 'water' },
+  beach: { es: 'Playa', en: 'Beach', icon: 'beach', look: 'water' },
+  peak: { es: 'Cerro', en: 'Peak', icon: 'mountain', look: 'land' },
+  trail: { es: 'Caminata', en: 'Hike', icon: 'walk', look: 'land' },
+  viewpoint: { es: 'Mirador', en: 'Viewpoint', icon: 'view', look: 'land' },
+  park: { es: 'Reserva o parque', en: 'Reserve or park', icon: 'forest', look: 'land' },
+  cave: { es: 'Cueva o aleros', en: 'Cave or rock shelters', icon: 'mountain', look: 'land' },
+  museum: { es: 'Museo', en: 'Museum', icon: 'culture', look: 'culture' },
+  heritage: { es: 'Lugar histórico', en: 'Historic site', icon: 'castle', look: 'culture' },
+  winery: { es: 'Bodega', en: 'Winery', icon: 'wine', look: 'culture' },
+  market: { es: 'Feria', en: 'Market', icon: 'market', look: 'culture' },
+  wildlife: { es: 'Fauna', en: 'Wildlife', icon: 'bird', look: 'land' },
+  spa: { es: 'Termas', en: 'Hot springs', icon: 'spa', look: 'water' },
+  road: { es: 'Camino panorámico', en: 'Scenic road', icon: 'route', look: 'land' },
+  desert: { es: 'Desierto o salar', en: 'Desert or salt flat', icon: 'clear', look: 'land' },
+};
+
 export const CROWD_TEXT: Record<Level, Bilingual> = {
   1: { es: 'Casi nadie', en: 'Hardly anyone' },
   2: { es: 'Tranquilo', en: 'Quiet' },
@@ -93,6 +120,7 @@ export const ACCESS_TEXT = {
   gravel: { es: 'Último tramo de ripio', en: 'Last stretch is gravel' },
   rough: { es: 'Camino para vehículo alto', en: 'Needs a high-clearance vehicle' },
   tour: { es: 'Solo con excursión', en: 'Guided tour only' },
+  walk: { es: 'Se llega caminando', en: 'Reached on foot' },
 } as const satisfies Record<string, Bilingual>;
 
 export const CAR_TEXT = {

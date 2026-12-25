@@ -421,7 +421,7 @@ export class DaysView extends ViajarElement {
     const { ctx } = this;
     const { plan, query } = ctx.trip!;
     const name = t(placeIn(ctx, id).name);
-    return html`<li>
+    return html`<li data-place=${id}>
       ${thumb(ctx, id)}
       <button class="what" @click=${() => ctx.showPlace(id)}>
         <b>${name}</b><br />
