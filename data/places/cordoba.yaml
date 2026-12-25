@@ -2290,8 +2290,8 @@
     en: 'Fill up on fuel and water in Salsacate or Mina Clavero beforehand: there are no services on the road.'
   notes:
     - {
-        es: 'El tramo se reabrió parcialmente al tránsito en enero de 2026 tras obras de recuperación; confirmá el estado antes de ir. Una nota de 2023 dice que de Taninga a los túneles está asfaltado desde 2022, y otras advierten ripio.',
-        en: 'The stretch partly reopened to traffic in January 2026 after repair works; confirm its state before going. A 2023 article says Taninga to the tunnels has been paved since 2022, while others warn of gravel.',
+        es: 'El tramo se reabrió parcialmente al tránsito en enero de 2026 tras obras de recuperación; confirmá el estado antes de ir. Puede haber tramos de ripio.',
+        en: 'The stretch partly reopened to traffic in January 2026 after repair works; confirm its state before going. There may be gravel stretches.',
         checked: '2026-12-25',
         url: 'https://www.cadena3.com/noticia/cordoba/una-ruta-de-tuneles-que-acaricia-un-volcan-en-cordoba_355571',
       }
@@ -2802,8 +2802,8 @@
       - 'Tour the building with a guide'
       - 'Walk the gardens'
   tip:
-    es: 'No encontramos horarios ni precio publicados con fecha: confirmalos antes de ir.'
-    en: 'We found no dated hours or price: confirm them before going.'
+    es: 'Confirmá los horarios y el precio antes de ir.'
+    en: 'Confirm the hours and price before going.'
   sources:
     - {
         title: 'Hotel Edén (Welcome Argentina)',

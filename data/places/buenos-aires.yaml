@@ -416,8 +416,8 @@
       - 'Fish from the pebble shore'
       - 'Walk the waterfront'
   notes:
-    - es: 'Desde Carmen de Patagones son 102 km: 45 por la ruta 3 asfaltada y 57 de ripio desde el paraje La Querencia. El único parte de estado del ripio que encontramos es de 2015 y la propia página lo marca como viejo, así que preguntá antes de salir.'
-      en: "From Carmen de Patagones it is 102 km: 45 on paved Route 3 and 57 of gravel from Paraje La Querencia. The only report on the gravel's condition we found dates from 2015 and the page itself marks it as old, so ask before setting out."
+    - es: 'Desde Carmen de Patagones son 102 km: 45 por la ruta 3 asfaltada y 57 de ripio desde el paraje La Querencia. Preguntá cómo está el ripio antes de salir.'
+      en: 'From Carmen de Patagones it is 102 km: 45 on paved Route 3 and 57 of gravel from Paraje La Querencia. Ask how the gravel is before setting out.'
       checked: '2026-12-24'
       url: https://www.ruta0.com/ruta/argentina/carmen-de-patagones-a-bahia-san-blas/
   photos:

@@ -16,11 +16,17 @@
   todo:
     es:
       - 'Caminar por las alamedas con la cordillera de fondo'
-      - 'Hacer una excursión de día a El Leoncito y sus observatorios'
+      - 'Hacer una excursión de día a [El Leoncito](el-leoncito) y sus observatorios'
+      - 'Parar en el [cerro Alcázar](cerro-alcazar), a unos 22 km, y seguir al [cerro Siete Colores](cerro-siete-colores-calingasta)'
+      - 'Pasear en carrovela en la [Pampa del Leoncito](pampa-del-leoncito)'
+      - 'Ver las [ruinas de Hilario](ruinas-de-hilario), la fundición que impulsó Sarmiento'
       - 'Salir de noche a mirar estrellas lejos de las luces del pueblo'
     en:
       - 'Walk the poplar avenues with the range behind you'
-      - 'Take a day trip to El Leoncito and its observatories'
+      - 'Take a day trip to [El Leoncito](el-leoncito) and its observatories'
+      - 'Stop at [Cerro Alcázar](cerro-alcazar), about 22 km away, and go on to [Cerro Siete Colores](cerro-siete-colores-calingasta)'
+      - 'Ride a land yacht on the [Pampa del Leoncito](pampa-del-leoncito)'
+      - 'See the [Hilario ruins](ruinas-de-hilario), the smelter Sarmiento backed'
       - 'Go out at night to watch stars away from the village lights'
   notes:
     - es: 'Entre Barreal y Uspallata (Mendoza) quedan unos 37 km de ripio, todos del lado mendocino; el tramo sanjuanino ya está asfaltado. Con auto bajo, conviene llegar desde San Juan.'
@@ -52,7 +58,15 @@
   role: visit
   pos: [-31.7986, -69.3305]
   tags: [sky, desert, culture, trek]
-  hours: 4
+  kind: park
+  worth: 3
+  plans:
+    - id: visita
+      what:
+        es: 'Visitar los observatorios y caminar los 500 m hasta la cascada El Rincón'
+        en: 'Visit the observatories and walk the 500 m to El Rincón waterfall'
+      hours: 4
+      effort: 1
   appeal: { nature: 4, sky: 5, culture: 2 }
   crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 2]
   access: gravel
@@ -70,8 +84,8 @@
       - 'Walk the 500 m to El Rincón waterfall'
       - 'Look at the sky from the Cesco observatory, Thursday to Sunday'
   tip:
-    es: 'El único ingreso habilitado está sobre la ruta 149, a unos 34 km de Barreal. No pudimos confirmar el estado del camino interno hasta los observatorios: preguntá en Barreal antes de subir con auto bajo.'
-    en: 'The only open entrance is on Route 149, about 34 km from Barreal. We could not confirm the state of the internal road up to the observatories: ask in Barreal before going up in a low car.'
+    es: 'El único ingreso habilitado está sobre la ruta 149, a unos 34 km de Barreal. Preguntá en Barreal cómo está el camino interno hasta los observatorios antes de subir con auto bajo.'
+    en: 'The only open entrance is on Route 149, about 34 km from Barreal. Ask in Barreal about the internal road up to the observatories before going up in a low car.'
   notes:
     - es: 'El observatorio CASLEO abre de viernes a martes, con visitas de día a las 10:30, 11:30, 14:30, 15:30 y 16:30. El Cesco abre de jueves a domingo, de 10 a 12 y de 16 a 18. Las visitas nocturnas de ambos se reservan por la web. Los horarios cambian entre verano e invierno.'
       en: 'The CASLEO observatory is open Friday to Tuesday, with day visits at 10:30, 11:30, 14:30, 15:30 and 16:30. Cesco is open Thursday to Sunday, 10 to 12 and 16 to 18. Night visits at both are booked on their websites. Hours change between summer and winter.'
@@ -163,13 +177,21 @@
     en: 'Provincial capital around Plaza 25 de Mayo, founded in 1562 and moved to its current site in 1593. A base for the Ullum reservoir, the Zonda gorge and the province’s wine routes.'
   todo:
     es:
-      - 'Recorrer la Casa Natal de Sarmiento, una casa de adobe con biblioteca'
-      - 'Pasar una tarde en el dique de Ullum, a unos 20 km'
-      - 'Salir a las bodegas de la ruta del vino'
+      - 'Recorrer la [Casa Natal de Sarmiento](casa-natal-de-sarmiento), una casa de adobe con biblioteca'
+      - 'Pasar una tarde en el [dique de Ullum](dique-ullum), a unos 20 km'
+      - 'Visitar el [museo de la bodega Graffigna](museo-santiago-graffigna), con degustación'
+      - 'Entrar a las galerías de las [Cavas de Zonda](cavas-de-zonda), excavadas en la montaña'
+      - 'Salir a navegar al [dique Punta Negra](dique-punta-negra), donde no se puede nadar'
+      - 'Ver los animales nativos del [Parque Faunístico](parque-faunistico)'
+      - 'Pasar el día en la [quebrada de Zonda](zonda)'
     en:
-      - 'Tour Sarmiento’s birthplace, an adobe house with a library'
-      - 'Spend an afternoon at the Ullum reservoir, about 20 km away'
-      - 'Head out to the wineries on the wine route'
+      - 'Tour [Sarmiento’s birthplace](casa-natal-de-sarmiento), an adobe house with a library'
+      - 'Spend an afternoon at the [Ullum reservoir](dique-ullum), about 20 km away'
+      - 'Visit the [Graffigna winery museum](museo-santiago-graffigna), with a tasting'
+      - 'Go into the galleries of [Cavas de Zonda](cavas-de-zonda), dug into the mountain'
+      - 'Go sailing at [Punta Negra reservoir](dique-punta-negra), where swimming is not allowed'
+      - 'See the native animals at the [Parque Faunístico](parque-faunistico)'
+      - 'Spend the day in the [Zonda gorge](zonda)'
   notes:
     - es: 'La Casa Natal de Sarmiento figura abierta todos los días con horarios que varían; la propia casa pide consultar por teléfono antes de ir.'
       en: 'Sarmiento’s birthplace is listed as open every day with varying hours; the museum itself asks you to phone before going.'
@@ -216,13 +238,15 @@
     en: 'Villa San Agustín, founded in 1776, 250 km from the capital at the foot of the Valle Fértil hills and beside a reservoir. Most of its economy is lodging for people heading to Ischigualasto.'
   todo:
     es:
-      - 'Ir al dique San Agustín'
-      - 'Ver los morteros diaguitas junto al dique y seguir hasta Piedra Pintada'
-      - 'Dormir acá y salir temprano para Ischigualasto'
+      - 'Ir al [embalse San Agustín](embalse-san-agustin)'
+      - 'Ver los morteros diaguitas junto al dique y seguir hasta Piedra Pintada, en la [ruta de los ancestros](ruta-de-los-ancestros)'
+      - 'Recorrer el [museo Piedras del Mundo](museo-piedras-del-mundo), en Usno'
+      - 'Dormir acá y salir temprano para [Ischigualasto](ischigualasto)'
     en:
-      - 'Go to the San Agustín reservoir'
-      - 'See the Diaguita mortars by the reservoir and go on to Piedra Pintada'
-      - 'Sleep here and leave early for Ischigualasto'
+      - 'Go to the [San Agustín reservoir](embalse-san-agustin)'
+      - 'See the Diaguita mortars by the reservoir and go on to Piedra Pintada, on the [ancestors route](ruta-de-los-ancestros)'
+      - 'Tour the [Rocks of the World museum](museo-piedras-del-mundo), in Usno'
+      - 'Sleep here and leave early for [Ischigualasto](ischigualasto)'
   occupancy:
     percent: 89
     month: 1
@@ -256,7 +280,17 @@
   role: visit
   pos: [-30.1634, -67.8425]
   tags: [desert, culture, sky]
-  hours: 4
+  kind: desert
+  worth: 3
+  plans:
+    - id: circuito
+      what:
+        es: 'Hacer el circuito clásico de unos 40 km en tu auto, en fila detrás del guía'
+        en: 'Do the classic circuit of about 40 km in your own car, in a line behind the guide'
+      hours: 4
+      effort: 1
+      best: morning
+      guide: true
   appeal: { nature: 5, culture: 4, sky: 2 }
   crowd: [3, 2, 3, 4, 2, 2, 5, 3, 3, 3, 3, 2]
   access: paved
@@ -298,7 +332,15 @@
   role: visit
   pos: [-31.7344, -67.9827]
   tags: [culture]
-  hours: 1
+  kind: heritage
+  worth: 2
+  plans:
+    - id: santuario
+      what:
+        es: 'Recorrer las capillas de la loma y el Museo de la Fe, y dejar una botella de agua'
+        en: 'Walk the chapels on the hill and the Museo de la Fe, and leave a bottle of water'
+      hours: 1.5
+      effort: 1
   appeal: { culture: 4 }
   crowd: [2, 2, 2, 3, 2, 2, 3, 2, 2, 2, 2, 1]
   access: paved
@@ -351,10 +393,14 @@
       - 'Ver el templo de San José, monumento nacional desde 1978'
       - 'Mirar el Cristo Negro, de cuero y traído de Perú'
       - 'Pasar por el Museo Prieto, con piezas arqueológicas de la región'
+      - 'Manejar la [cuesta de Huaco](cuesta-de-huaco) hasta el pueblo de Huaco'
+      - 'Parar en el [dique Los Cauquenes](dique-los-cauquenes), al comienzo de esa ruta'
     en:
       - 'See the San José church, a national monument since 1978'
       - 'Look at the Cristo Negro, made of leather and brought from Peru'
       - 'Drop by the Prieto Museum, with archaeological pieces from the region'
+      - 'Drive the [Cuesta de Huaco](cuesta-de-huaco) to the village of Huaco'
+      - 'Stop at the [Los Cauquenes reservoir](dique-los-cauquenes), at the start of that road'
   tip:
     es: 'El clima es de semidesierto: en enero hay máximas de más de 32 °C, y en julio son frecuentes las heladas.'
     en: 'The climate is semi-desert: January highs top 32 °C, and July frosts are common.'
@@ -391,7 +437,16 @@
   role: visit
   pos: [-31.334, -69.416]
   tags: [town, culture]
-  hours: 1.5
+  kind: town
+  worth: 1
+  plans:
+    - id: pueblo
+      what:
+        es: 'Ver la capilla de Catalve y recorrer el museo arqueológico y el museo Cora Esquivel'
+        en: 'See the Catalve chapel and tour the archaeological museum and the Cora Esquivel museum'
+      hours: 1.5
+      effort: 1
+  good: [rain]
   appeal: { culture: 2, relax: 1 }
   crowd: [3, 3, 2, 2, 1, 1, 2, 1, 2, 2, 2, 2]
   access: paved
@@ -435,7 +490,17 @@
   role: visit
   pos: [-30.2778, -69.2289]
   tags: [spa, mountain]
-  hours: 3
+  kind: spa
+  worth: 2
+  plans:
+    - id: termas
+      what:
+        es: 'Pasar la tarde en las piletas termales al pie de la cordillera'
+        en: 'Spend the afternoon in the thermal pools at the foot of the Andes'
+      hours: 3
+      effort: 1
+      best: afternoon
+  good: [swim]
   appeal: { relax: 3 }
   crowd: [2, 2, 2, 2, 2, 3, 3, 2, 2, 2, 2, 2]
   access: paved
@@ -462,7 +527,17 @@
   role: visit
   pos: [-31.4667, -68.6667]
   tags: [water, mountain]
-  hours: 3
+  kind: lake
+  worth: 2
+  plans:
+    - id: lago
+      what:
+        es: 'Bañarte en las playas, salir a navegar o hacer un asado en los campings'
+        en: 'Swim at the beaches, go sailing or have a barbecue at the campsites'
+      hours: 3
+      effort: 1
+      best: afternoon
+  good: [kids, swim, picnic]
   appeal: { water: 3, relax: 2 }
   crowd: [4, 3, 2, 2, 1, 1, 1, 1, 2, 2, 3, 4]
   access: paved
@@ -493,7 +568,16 @@
   role: visit
   pos: [-31.5526, -68.7295]
   tags: [mountain, wine, town]
-  hours: 2.5
+  kind: park
+  worth: 1
+  plans:
+    - id: quebrada
+      what:
+        es: 'Pasar el día al pie de la sierra, como hacen los sanjuaninos en verano, y sumar una bodega'
+        en: 'Spend the day at the foot of the hills, as San Juan locals do in summer, and add a winery'
+      hours: 3
+      effort: 1
+  good: [picnic]
   appeal: { relax: 1, wine: 2 }
   crowd: [4, 3, 2, 2, 1, 1, 1, 1, 2, 2, 3, 4]
   access: paved
@@ -529,7 +613,15 @@
   role: visit
   pos: [-30.6346, -67.468]
   tags: [culture, trek]
-  hours: 2
+  kind: heritage
+  worth: 1
+  plans:
+    - id: sitios
+      what:
+        es: 'Ver los morteros diaguitas, caminar a Piedra Pintada y subir el sendero de Usno a los petroglifos'
+        en: 'See the Diaguita mortars, walk to Piedra Pintada and take the Usno trail to the petroglyphs'
+      hours: 2.5
+      effort: 2
   appeal: { culture: 2, nature: 1 }
   crowd: [2, 2, 2, 3, 2, 2, 3, 2, 2, 2, 2, 1]
   access: gravel
@@ -547,8 +639,8 @@
       - 'Walk about 500 m along the river to Piedra Pintada'
       - 'Take the Usno trail to the petroglyphs'
   tip:
-    es: 'No pudimos confirmar el estado de los caminos a Usno y Chucuma ni cuánto tardás en cada sitio: preguntá en San Agustín.'
-    en: 'We could not confirm the state of the roads to Usno and Chucuma, nor how long each site takes: ask in San Agustín.'
+    es: 'Preguntá en San Agustín cómo están los caminos a Usno y Chucuma antes de salir.'
+    en: 'Ask in San Agustín about the roads to Usno and Chucuma before setting out.'
   sources:
     - {
         title: 'La ruta de los ancestros (Diario de Cuyo, 2011)',
@@ -601,4 +693,549 @@
     - {
         title: 'Wingfoil en Cuesta del Viento (Diario de Cuyo, 2026)',
         url: 'https://www.diariodecuyo.com.ar/pasiondeportiva/wingfoil-en-cuesta-del-viento-el-furor-de-volar-sobre-el-agua-1827746.html',
+      }
+
+- id: casa-natal-de-sarmiento
+  name: { es: 'Casa Natal de Sarmiento', en: 'Sarmiento’s birthplace' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 4 }
+  pos: [-31.5348, -68.5289]
+  tags: [city, culture]
+  plans:
+    - id: visita
+      what:
+        es: 'Recorrer la casa de adobe, sus patios y la biblioteca, y ver las muestras del museo'
+        en: 'Walk the adobe house, its courtyards and the library, and see the museum’s exhibitions'
+      hours: 1.5
+      effort: 1
+  good: [rain, kids]
+  crowd: [2, 2, 3, 3, 2, 2, 3, 2, 3, 3, 3, 2]
+  access: paved
+  car: no
+  about:
+    es: 'Casa de adobe del siglo XVIII donde nació Domingo Faustino Sarmiento, convertida en museo y biblioteca y declarada primer Monumento Histórico Nacional. Es la visita cultural más conocida de la capital sanjuanina, con entrada gratuita.'
+    en: 'An 18th-century adobe house where Domingo Faustino Sarmiento was born, now a museum and library and declared the first National Historic Monument. It is the best-known cultural visit in San Juan city, with free entry.'
+  todo:
+    es:
+      - 'Recorrer las salas y los patios con una visita guiada'
+      - 'Mirar las muestras temporarias y el programa de actividades del museo'
+    en:
+      - 'Walk the rooms and courtyards on a guided visit'
+      - 'Look at the temporary exhibitions and the museum’s programme of activities'
+  tip:
+    es: 'La casa no abre todos los días: cierra un día de la semana y en feriados. Confirmá los horarios antes de ir.'
+    en: 'The house is not open every day: it closes one weekday and on public holidays. Confirm the hours before you go.'
+  notes:
+    - es: 'La entrada es gratuita. Está en Sarmiento 21 Sur, en el centro.'
+      en: 'Entry is free. It is at Sarmiento 21 Sur, in the centre.'
+      checked: '2026-12-25'
+      url: 'https://casanatalsarmiento.cultura.gob.ar'
+  wikipedia: 'Casa Natal de Domingo Faustino Sarmiento'
+  sources:
+    - {
+        title: 'Casa Natal de Sarmiento (sitio oficial)',
+        url: 'https://casanatalsarmiento.cultura.gob.ar',
+      }
+    - {
+        title: 'Wikipedia: Casa Natal de Domingo Faustino Sarmiento',
+        url: 'https://es.wikipedia.org/wiki/Casa_Natal_de_Sarmiento',
+      }
+
+- id: museo-santiago-graffigna
+  name: { es: 'Museo Santiago Graffigna', en: 'Santiago Graffigna museum' }
+  role: visit
+  kind: winery
+  worth: 1
+  appeal: { wine: 3, culture: 2 }
+  pos: [-31.5178, -68.5473]
+  tags: [wine, city, culture]
+  plans:
+    - id: visita
+      what:
+        es: 'Hacer la visita guiada: sala de viñas, sala de máquinas y degustación de tres vinos'
+        en: 'Take the guided visit: vineyard room, machine room and a three-wine tasting'
+      hours: 1.5
+      effort: 1
+  good: [rain]
+  crowd: [2, 2, 3, 3, 2, 2, 3, 2, 3, 3, 3, 2]
+  access: paved
+  car: no
+  openDays: [4, 5, 6]
+  about:
+    es: 'Museo de una de las bodegas históricas de San Juan, dentro de la ciudad, que cuenta cómo cambió la elaboración de vino en más de un siglo. Termina con una degustación en el wine bar.'
+    en: 'The museum of one of San Juan’s historic wineries, inside the city, telling how winemaking changed over more than a century. It ends with a tasting at the wine bar.'
+  todo:
+    es:
+      - 'Recorrer la sala de máquinas, con la evolución de la tecnología del vino'
+      - 'Probar los vinos de la casa en el wine bar'
+    en:
+      - 'Walk the machine room, showing how wine technology evolved'
+      - 'Taste the house wines at the wine bar'
+  tip:
+    es: 'Las visitas salen en pocos turnos fijos: llamá antes para asegurarte un lugar.'
+    en: 'Visits leave at a few fixed times: call ahead to be sure of a place.'
+  notes:
+    - es: 'Las visitas son de jueves a sábados a las 11, 14 y 16, con costo (pagan los mayores de 12 años). La información figuraba hasta el 31 de marzo; en la temporada siguiente pueden cambiar. Colón 1342 norte.'
+      en: 'Visits run Thursday to Saturday at 11:00, 14:00 and 16:00, for a fee (over-12s pay). The listing ran until 31 March; the next season may differ. Colón 1342 norte.'
+      checked: '2026-12-25'
+      url: 'https://sanjuan.tur.ar/atractivos/espacios-culturales/museo-bodega-santiago-graffigna'
+  sources:
+    - {
+        title: 'Museo Santiago Graffigna (San Juan Turismo)',
+        url: 'https://sanjuan.tur.ar/atractivos/espacios-culturales/museo-bodega-santiago-graffigna',
+      }
+
+- id: cavas-de-zonda
+  name: { es: 'Cavas de Zonda', en: 'Cavas de Zonda' }
+  role: visit
+  kind: winery
+  worth: 2
+  appeal: { wine: 3, culture: 2 }
+  pos: [-31.5558, -68.6978]
+  tags: [wine, mountain]
+  plans:
+    - id: visita
+      what:
+        es: 'Entrar por el túnel a las galerías excavadas en la roca y degustar espumantes'
+        en: 'Go in through the tunnel to the galleries dug into the rock and taste sparkling wine'
+      hours: 1.5
+      effort: 1
+  good: [rain]
+  crowd: [4, 3, 2, 2, 1, 1, 1, 1, 2, 2, 3, 4]
+  access: paved
+  car: needed
+  about:
+    es: 'Champañera excavada dentro de la montaña entre 1928 y 1930, a unos 16 km de la capital por la ruta provincial 12. Se entra por un túnel de 200 metros y adentro la temperatura se mantiene entre 16 y 18 °C.'
+    en: 'A sparkling-wine cellar dug into the mountain between 1928 and 1930, about 16 km from the capital on provincial route 12. You enter through a 200 m tunnel, and inside the temperature stays between 16 and 18 °C.'
+  todo:
+    es:
+      - 'Seguir al guía por los niveles de la cava y ver cómo se hace el espumante'
+      - 'Degustar y comprar en la sala de ventas, dentro de la montaña'
+    en:
+      - 'Follow the guide through the cellar levels and see how the sparkling wine is made'
+      - 'Taste and buy at the shop inside the mountain'
+  tip:
+    es: 'En pleno verano, con 40 °C afuera, es un buen refugio del calor. Llamá antes para confirmar horarios y turnos.'
+    en: 'In midsummer, with 40 °C outside, it is a good shelter from the heat. Call ahead to confirm hours and slots.'
+  sources:
+    - {
+        title: 'Champañera Cavas de Zonda (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/sanjuan/champanera_cava.html',
+      }
+    - {
+        title: 'Cavas de Zonda (San Juan Intenso)',
+        url: 'https://sanjuanintenso.com/cavas-de-zonda/',
+      }
+
+- id: dique-punta-negra
+  name: { es: 'Dique Punta Negra', en: 'Punta Negra reservoir' }
+  role: visit
+  kind: lake
+  worth: 2
+  appeal: { water: 4, nature: 3 }
+  pos: [-31.5236, -68.8338]
+  tags: [water, mountain]
+  plans:
+    - id: nautico
+      what:
+        es: 'Remar en kayak o stand up paddle, o salir en bote por el lago entre los cerros'
+        en: 'Paddle a kayak or stand-up board, or go out in a boat on the lake among the hills'
+      hours: 3
+      effort: 1
+  crowd: [4, 3, 2, 2, 1, 1, 1, 1, 2, 2, 3, 4]
+  access: paved
+  car: helps
+  about:
+    es: 'Lago encajonado entre cerros de la precordillera, río San Juan arriba del dique de Ullum y a unos 37 km de la capital. Es más tranquilo que Ullum y se usa para deportes náuticos.'
+    en: 'A lake boxed in between pre-Andean hills, upstream of the Ullum dam on the San Juan river and about 37 km from the capital. It is quieter than Ullum and used for water sports.'
+  todo:
+    es:
+      - 'Hacer una clase o alquilar equipo de kayak o stand up en los paradores'
+      - 'Probar windsurf, kitesurf o wingfoil si tenés experiencia'
+    en:
+      - 'Take a lesson or rent kayak or stand-up gear at the paradores'
+      - 'Try windsurf, kitesurf or wingfoil if you have experience'
+  tip:
+    es: 'A diferencia de Ullum, acá no se puede nadar ni meterse al agua: solo navegar. Hay colectivo (línea 162) desde Ullum.'
+    en: 'Unlike Ullum, swimming and wading are not allowed here: sailing only. There is a bus (line 162) from Ullum.'
+  notes:
+    - es: 'La pesca deportiva se hace de 8 a 16, con permiso, y está vedada del 1 de octubre al 15 de noviembre.'
+      en: 'Sport fishing is allowed from 8:00 to 16:00, with a permit, and banned from 1 October to 15 November.'
+      checked: '2026-12-25'
+      url: 'https://sanjuan.tur.ar/atractivos/naturales/dique-punta-negra'
+  sources:
+    - {
+        title: 'Dique Punta Negra (San Juan Turismo)',
+        url: 'https://sanjuan.tur.ar/atractivos/naturales/dique-punta-negra',
+      }
+
+- id: parque-faunistico
+  name: { es: 'Parque Faunístico', en: 'Faunístico wildlife centre' }
+  role: visit
+  kind: wildlife
+  worth: 1
+  appeal: { wildlife: 2 }
+  pos: [-31.5061, -68.6446]
+  tags: [wildlife]
+  plans:
+    - id: recorrido
+      what:
+        es: 'Recorrer el centro de fauna nativa, con animales rescatados, en una visita de una hora'
+        en: 'Tour the native wildlife centre, with rescued animals, on a one-hour visit'
+      hours: 1.5
+      effort: 1
+      best: morning
+  good: [kids]
+  crowd: [3, 3, 3, 3, 2, 2, 4, 2, 3, 3, 3, 3]
+  access: paved
+  car: needed
+  openDays: [0, 1, 3, 4, 5, 6]
+  about:
+    es: 'Centro de rehabilitación de fauna silvestre y educación ambiental sobre la ruta provincial 60, km 14, en Rivadavia. Alberga especies nativas de San Juan que no pueden volver a la naturaleza.'
+    en: 'A wildlife rehabilitation and environmental education centre on provincial route 60, km 14, in Rivadavia. It keeps San Juan native species that cannot be returned to the wild.'
+  todo:
+    es:
+      - 'Llegar a la apertura, cuando los animales están más activos'
+      - 'Hacer la visita guiada o seguir el recorrido por tu cuenta'
+    en:
+      - 'Arrive at opening time, when the animals are most active'
+      - 'Take the guided visit or follow the route on your own'
+  tip:
+    es: 'No dejan entrar con mascotas, reposeras ni conservadoras. En verano llevá agua, gorra y repelente.'
+    en: 'Pets, folding chairs and coolers are not allowed in. In summer bring water, a cap and repellent.'
+  notes:
+    - es: 'Abre de miércoles a lunes de 9 a 18; los martes cierra. La visita máxima es de 3 horas.'
+      en: 'Open Wednesday to Monday, 9:00 to 18:00; closed Tuesdays. The maximum stay is 3 hours.'
+      checked: '2026-12-25'
+      url: 'https://sanjuan.tur.ar/atractivos/centros-ambientales/parque-faunistico'
+  sources:
+    - {
+        title: 'Parque Faunístico (San Juan Turismo)',
+        url: 'https://sanjuan.tur.ar/atractivos/centros-ambientales/parque-faunistico',
+      }
+
+- id: cerro-alcazar
+  name: { es: 'Cerro Alcázar', en: 'Cerro Alcázar' }
+  role: visit
+  kind: desert
+  worth: 2
+  appeal: { nature: 4 }
+  pos: [-31.4777, -69.4006]
+  tags: [desert, mountain]
+  plans:
+    - id: parada
+      what:
+        es: 'Caminar por los sectores permitidos al pie del cerro y mirar sus colores con luz de tarde'
+        en: 'Walk the permitted areas at the foot of the hill and watch its colours in afternoon light'
+      hours: 1
+      effort: 1
+      best: afternoon
+  good: [picnic]
+  crowd: [3, 3, 2, 2, 1, 1, 2, 1, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Cerro de formas de castillo, con torres y paredes de colores, monumento natural provincial desde 1993 junto a la ruta 149, cerca de Tamberías y a unos 22 km de Barreal. Sus capas del Triásico son contemporáneas de las de Ischigualasto.'
+    en: 'A castle-shaped hill with towers and coloured walls, a provincial natural monument since 1993 beside route 149, near Tamberías and about 22 km from Barreal. Its Triassic layers are the same age as Ischigualasto’s.'
+  todo:
+    es:
+      - 'Parar en el acceso y caminar solo por los sectores permitidos'
+      - 'Sacar fotos cuando el sol marca los contrastes de ocres, rojos y blancos'
+      - 'Seguir hasta el cerro Siete Colores, a 2,5 km'
+    en:
+      - 'Stop at the entrance and walk only the permitted areas'
+      - 'Take photos when the sun picks out the contrast of ochres, reds and whites'
+      - 'Go on to Cerro Siete Colores, 2.5 km away'
+  tip:
+    es: 'Es frágil: no trepes las formaciones ni te lleves piedras ni sedimentos.'
+    en: 'It is fragile: do not climb the formations or take stones or sediment.'
+  wikipedia: 'Monumento natural Cerro Alcázar'
+  sources:
+    - {
+        title: 'Cerro Alcázar (Billiken, 2026)',
+        url: 'https://billiken.lat/mi-pais/cerro-alcazar-como-visitar-este-destino-que-es-monumento-natural-de-la-provincia-de-san-juan/',
+      }
+    - {
+        title: 'Wikipedia: Monumento natural Cerro Alcázar',
+        url: 'https://es.wikipedia.org/wiki/Monumento_natural_Cerro_Alc%C3%A1zar',
+      }
+
+- id: cerro-siete-colores-calingasta
+  name: { es: 'Cerro Siete Colores (Calingasta)', en: 'Cerro Siete Colores (Calingasta)' }
+  role: visit
+  kind: trail
+  worth: 2
+  appeal: { nature: 3, trek: 2 }
+  pos: [-31.5083, -69.4117]
+  tags: [desert, trek, mountain]
+  plans:
+    - id: caminata
+      what:
+        es: 'Caminar el circuito alrededor del cerro de arcillas de colores, o mirarlo desde el auto'
+        en: 'Walk the circuit around the hill of coloured clays, or view it from the car'
+      hours: 2
+      effort: 2
+      best: afternoon
+  crowd: [3, 3, 2, 2, 1, 1, 2, 1, 2, 2, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Cerro de capas de colores del Triásico, a un par de kilómetros de la ruta 149 y a unos 2,5 km del cerro Alcázar. En los últimos años se volvió uno de los favoritos de quienes caminan en Calingasta.'
+    en: 'A hill of coloured Triassic layers, a couple of kilometres off route 149 and about 2.5 km from Cerro Alcázar. In recent years it has become a favourite with walkers in Calingasta.'
+  todo:
+    es:
+      - 'Tomar el camino señalizado desde la ruta 149 y caminar el circuito'
+      - 'Combinarlo con el cerro Alcázar en la misma salida'
+    en:
+      - 'Take the signposted road from route 149 and walk the circuit'
+      - 'Combine it with Cerro Alcázar on the same outing'
+  tip:
+    es: 'No entres a las viejas minas de bentonita, que se desmoronan, y no te lleves los fósiles de plantas que encuentres. Ojo con la arcilla húmeda, que se vuelve inestable.'
+    en: 'Do not enter the old bentonite mines, which can collapse, and do not take any plant fossils you find. Watch out for wet clay, which becomes unstable.'
+  sources:
+    - {
+        title: 'El Cerro Siete Colores (Tiempo de San Juan, 2024)',
+        url: 'https://www.tiempodesanjuan.com/san-juan/el-cerro-siete-colores-un-atractivo-inigualable-que-reclama-urgente-proteccion-n368926',
+      }
+
+- id: ruinas-de-hilario
+  name: { es: 'Ruinas de Hilario', en: 'Hilario ruins' }
+  role: visit
+  kind: heritage
+  worth: 1
+  appeal: { culture: 2 }
+  pos: [-31.4694, -69.3997]
+  tags: [culture, desert]
+  plans:
+    - id: ruinas
+      what:
+        es: 'Caminar entre la chimenea, las bocas de túnel y los muros de adobe de la antigua fundición'
+        en: 'Walk among the chimney, the tunnel mouths and the adobe walls of the old smelter'
+      hours: 1
+      effort: 1
+  crowd: [3, 3, 2, 2, 1, 1, 2, 1, 2, 2, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Restos de la fundición de plata que Sarmiento impulsó en 1863 como gobernador, a unos 16 km de Calingasta y abandonada hacia 1870. Es Monumento Histórico Nacional y en los últimos años se fue despejando y recuperando.'
+    en: 'Remains of the silver smelter Sarmiento backed in 1863 as governor, about 16 km from Calingasta and abandoned around 1870. It is a National Historic Monument and has been cleared and restored in recent years.'
+  todo:
+    es:
+      - 'Buscar la chimenea y los hornos descubiertos en los trabajos de recuperación'
+      - 'Leer la historia de la primera mina de oro y plata registrada del país'
+    en:
+      - 'Look for the chimney and the furnaces uncovered during restoration'
+      - 'Read the story of the country’s first registered gold and silver mine'
+  tip:
+    es: 'Las estructuras son frágiles: mirá sin apoyarte ni trepar. Preguntá en Barreal o Calingasta cómo está el acceso, porque el sitio estuvo en obras.'
+    en: 'The structures are fragile: look without leaning or climbing. Ask in Barreal or Calingasta about access, as the site has been under works.'
+  sources:
+    - {
+        title: 'Ruinas de Hilario: avanzan los trabajos (Tiempo de San Juan, 2022)',
+        url: 'https://www.tiempodesanjuan.com/sanjuan/2022/3/12/ruinas-de-hilario-avanzan-los-trabajos-para-su-recuperacion-335276.html',
+      }
+    - {
+        title: 'Renace Hilario (Diario de Cuyo, 2022)',
+        url: 'https://diariodecuyo.com.ar/columnasdeopinion/Renace-Hilario-el-sitio-calingastino-donde-empezo-la-mineria-formal-20221218-0125.html',
+      }
+
+- id: pampa-del-leoncito
+  name: { es: 'Pampa del Leoncito', en: 'Pampa del Leoncito' }
+  role: visit
+  kind: desert
+  worth: 3
+  appeal: { nature: 4, sky: 3 }
+  pos: [-31.8179, -69.4586]
+  tags: [desert, sky]
+  plans:
+    - id: carrovela
+      what:
+        es: 'Dar un paseo en carrovela por la pampa, o tomar una clase para manejarla vos'
+        en: 'Take a land-yacht ride across the flats, or a lesson to drive one yourself'
+      hours: 2
+      effort: 1
+      best: afternoon
+  crowd: [3, 3, 2, 2, 1, 1, 2, 1, 2, 2, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Planicie de 12 km por 5, también llamada Barreal Blanco, con la cordillera de fondo y viento casi constante. Es el lugar del carrovelismo en San Juan, donde los carros llegan a unos 120 km/h.'
+    en: 'A flat of 12 km by 5, also called Barreal Blanco, with the Andes behind and almost constant wind. It is San Juan’s land-sailing spot, where the carts reach about 120 km/h.'
+  todo:
+    es:
+      - 'Reservar un paseo de 8 a 10 minutos de acompañante, apto para todas las edades'
+      - 'Tomar una clase de 60 a 90 minutos, desde los 13 años'
+      - 'Quedarte a mirar el cielo de noche'
+    en:
+      - 'Book an 8 to 10 minute ride as a passenger, suitable for all ages'
+      - 'Take a 60 to 90 minute lesson, from age 13'
+      - 'Stay to watch the night sky'
+  tip:
+    es: 'Los paseos se hacen por la tarde y con reserva previa. Con el viento, llevá abrigo y protector solar.'
+    en: 'Rides run in the afternoon and need advance booking. With the wind, bring a jacket and sun cream.'
+  sources:
+    - {
+        title: 'Pampa del Leoncito (San Juan Turismo)',
+        url: 'https://sanjuan.tur.ar/atractivos/naturales/pampa-el-leoncito',
+      }
+
+- id: cuesta-de-huaco
+  name: { es: 'Cuesta de Huaco', en: 'Cuesta de Huaco' }
+  role: visit
+  kind: road
+  worth: 2
+  appeal: { nature: 4 }
+  pos: [-30.1418, -68.5451]
+  tags: [mountain, culture, desert]
+  plans:
+    - id: ruta-491
+      what:
+        es: 'Manejar la ruta provincial 491 desde Jáchal hasta Huaco, con paradas en la Ciénaga y en el mirador de la cuesta'
+        en: 'Drive provincial route 491 from Jáchal to Huaco, stopping at La Ciénaga and at the cuesta viewpoint'
+      hours: 2.5
+      effort: 1
+  good: [picnic]
+  crowd: [2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 3, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Tramo de la ruta provincial 491 que une Jáchal con Huaco entre rocas sedimentarias moldeadas por el viento, con un mirador sobre la cuesta. Huaco es un pueblo de casas de adobe ligado a la obra del poeta Buenaventura Luna.'
+    en: 'A stretch of provincial route 491 linking Jáchal and Huaco among wind-shaped sedimentary rocks, with a viewpoint over the cuesta. Huaco is an adobe village tied to the poet Buenaventura Luna.'
+  todo:
+    es:
+      - 'Parar en el mirador de la cuesta y en la Ciénaga de Huaco, un lugar para pasar el día junto al río'
+      - 'Sumar el dique Los Cauquenes, al comienzo del camino'
+    en:
+      - 'Stop at the cuesta viewpoint and at La Ciénaga de Huaco, a place to spend the day by the river'
+      - 'Add the Los Cauquenes reservoir, at the start of the road'
+  tip:
+    es: 'Es camino de montaña con curvas y un túnel: manejá despacio y cargá combustible en Jáchal. Preguntá por el estado de la ruta antes de salir.'
+    en: 'It is a mountain road with bends and a tunnel: drive slowly and fill up in Jáchal. Ask about road conditions before setting out.'
+  sources:
+    - {
+        title: 'El camino que une Jáchal con Huaco (Tiempo de San Juan, 2026)',
+        url: 'https://www.tiempodesanjuan.com/san-juan/donde-la-naturaleza-inspira-poesia-las-imponentes-postales-que-regala-el-camino-que-une-jachal-huaco-n421156',
+      }
+    - {
+        title: 'La cuesta de Huaco (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/sanjuan/huaco-rio-jachal.html',
+      }
+
+- id: dique-los-cauquenes
+  name: { es: 'Dique Los Cauquenes', en: 'Los Cauquenes reservoir' }
+  role: visit
+  kind: lake
+  worth: 1
+  appeal: { nature: 2, relax: 2 }
+  pos: [-30.1499, -68.6329]
+  tags: [water, desert]
+  plans:
+    - id: orilla
+      what:
+        es: 'Caminar por la orilla, sacar fotos y mirar cómo la luz cambia el color del agua'
+        en: 'Walk the shore, take photos and watch the light change the colour of the water'
+      hours: 1
+      effort: 1
+      best: afternoon
+  good: [picnic]
+  crowd: [2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 3, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Embalse rodeado de cerros áridos, al comienzo del camino de Jáchal a Huaco. Familias y viajeros lo usan para caminar y parar a mirar el paisaje.'
+    en: 'A reservoir ringed by dry hills, at the start of the road from Jáchal to Huaco. Families and travellers use it for walks and a pause to look at the landscape.'
+  todo:
+    es:
+      - 'Caminar por la costa y sacar fotos'
+      - 'Seguir por la ruta 491 hasta la Cuesta de Huaco'
+    en:
+      - 'Walk along the shore and take photos'
+      - 'Carry on along route 491 to the Cuesta de Huaco'
+  tip:
+    es: 'No hay sombra: en verano, con más de 32 °C, andá a la mañana o al final de la tarde.'
+    en: 'There is little shade: in summer, with over 32 °C, go in the morning or late afternoon.'
+  sources:
+    - {
+        title: 'El camino que une Jáchal con Huaco (Tiempo de San Juan, 2026)',
+        url: 'https://www.tiempodesanjuan.com/san-juan/donde-la-naturaleza-inspira-poesia-las-imponentes-postales-que-regala-el-camino-que-une-jachal-huaco-n421156',
+      }
+
+- id: embalse-san-agustin
+  name: { es: 'Embalse San Agustín', en: 'San Agustín reservoir' }
+  role: visit
+  kind: lake
+  worth: 1
+  appeal: { nature: 2, relax: 2 }
+  pos: [-30.6361, -67.4808]
+  tags: [water, mountain]
+  plans:
+    - id: embalse
+      what:
+        es: 'Pescar pejerrey desde la costa y quedarte a ver el atardecer sobre el agua y las sierras'
+        en: 'Fish for pejerrey from the shore and stay to watch sunset over the water and the hills'
+      hours: 2
+      effort: 1
+      best: afternoon
+  good: [picnic]
+  crowd: [2, 2, 2, 3, 2, 2, 3, 2, 2, 2, 2, 1]
+  access: paved
+  car: helps
+  about:
+    es: 'Espejo de agua a las puertas de Villa San Agustín, entre sierras con bastante vegetación. Es el paseo más fácil del pueblo y el punto de partida de los sitios diaguitas.'
+    en: 'A sheet of water at the gates of Villa San Agustín, among well-wooded hills. It is the town’s easiest outing and the starting point for the Diaguita sites.'
+  todo:
+    es:
+      - 'Pescar pejerrey o caminar la costa'
+      - 'Seguir hasta los morteros indígenas y la Piedra Pintada'
+    en:
+      - 'Fish for pejerrey or walk the shore'
+      - 'Go on to the indigenous mortars and Piedra Pintada'
+  tip:
+    es: 'Si querés pescar, averiguá en el pueblo qué permiso hace falta.'
+    en: 'If you want to fish, ask in town what permit you need.'
+  wikipedia: 'Villa San Agustín'
+  sources:
+    - {
+        title: 'Wikipedia: Villa San Agustín',
+        url: 'https://es.wikipedia.org/wiki/Villa_San_Agust%C3%ADn',
+      }
+
+- id: museo-piedras-del-mundo
+  name: { es: 'Museo Piedras del Mundo', en: 'Rocks of the World museum' }
+  role: visit
+  kind: museum
+  worth: 1
+  appeal: { culture: 2 }
+  pos: [-30.5764, -67.5251]
+  tags: [culture]
+  plans:
+    - id: visita
+      what:
+        es: 'Hacer la visita guiada por las salas de minerales, fósiles, meteoritos e insectos'
+        en: 'Take the guided visit through the rooms of minerals, fossils, meteorites and insects'
+      hours: 1.5
+      effort: 1
+  good: [rain, kids]
+  crowd: [2, 2, 2, 3, 2, 2, 3, 2, 2, 2, 2, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Museo familiar de ciencias naturales en Usno, sobre la ruta provincial 510, a pocos kilómetros de Ischigualasto. Reúne minerales, fósiles, meteoritos y piezas geológicas de distintos países.'
+    en: 'A family-run natural science museum in Usno, on provincial route 510, a few kilometres from Ischigualasto. It gathers minerals, fossils, meteorites and geological pieces from different countries.'
+  todo:
+    es:
+      - 'Comparar los minerales de Valle Fértil con los del resto del mundo'
+      - 'Ver los fósiles marinos, los insectos y las piezas de pueblos originarios'
+    en:
+      - 'Compare Valle Fértil minerals with those from around the world'
+      - 'See the marine fossils, the insects and the pieces from native peoples'
+  tip:
+    es: 'Las visitas son guiadas, de más o menos una hora y media. Confirmá horarios y precio por teléfono o en el pueblo.'
+    en: 'Visits are guided and last about an hour and a half. Confirm hours and price by phone or in town.'
+  sources:
+    - {
+        title: 'El museo de las piedras (Tiempo de San Juan, 2026)',
+        url: 'https://www.tiempodesanjuan.com/san-juan/el-sorprendente-museo-de-san-juan-que-esconde-algunos-de-los-mayores-tesoros-geologicos-del-planeta_1783792883',
       }

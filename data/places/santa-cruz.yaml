@@ -490,7 +490,7 @@
       what:
         es: 'Navegar desde Puerto Deseado y desembarcar con un guía para caminar entre pingüinos de penacho amarillo, el faro y las ruinas'
         en: 'Sail from Puerto Deseado and land with a guide to walk among rockhopper penguins, the lighthouse and the ruins'
-      hours: 7
+      hours: 6
       from: puerto-deseado
       effort: 2
       guide: true

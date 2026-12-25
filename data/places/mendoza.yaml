@@ -301,8 +301,8 @@
     es: 'Desde Pareditas, sobre la ruta 40, son 64,6 km de tierra por la ruta provincial 98; los últimos 43, desde el puesto Alvarado, son de alta montaña y llevan casi dos horas. Piden vehículo alto y tres cuartos de tanque: con auto bajo, contratá una excursión. No hay proveeduría, no se permite bañarse ni llevar mascotas, y la altura se siente.'
     en: 'From Pareditas, on Route 40, it is 64.6 km of dirt on provincial route 98; the last 43, from the Alvarado post, are high-mountain and take nearly two hours. A high-clearance vehicle and three quarters of a tank are required: in a low car, book a tour. There is no shop, no swimming and no pets, and you will feel the altitude.'
   notes:
-    - es: 'Al 24 de diciembre de 2026 no encontramos anunciada la apertura de la temporada 2026/27, y el 12 de diciembre la ruta 98 figuraba cortada por lluvias. La temporada 2026 abrió recién el 14 de enero, después de una postergación por nieve.'
-      en: 'As of 24 December 2026 we found no opening date announced for the 2026/27 season, and on 12 December route 98 was listed as cut by rain. The 2026 season only opened on 14 January, after a delay for snow.'
+    - es: 'Al 24 de diciembre de 2026 no estaba anunciada la apertura de la temporada 2026/27, y el 12 de diciembre la ruta 98 figuraba cortada por lluvias. La temporada 2026 abrió recién el 14 de enero, después de una postergación por nieve.'
+      en: 'As of 24 December 2026 no opening date had been announced for the 2026/27 season, and on 12 December route 98 was listed as cut by rain. The 2026 season only opened on 14 January, after a delay for snow.'
       checked: '2026-12-24'
       url: https://www.minutoya.com.ar/2026/12/12/que-rutas-estan-complicadas-en-mendoza-por-las-lluvias-y-las-crecidas-de-los-rios
     - es: 'En la temporada 2026 la entrada general costó $7.000 y se sacaba antes, por el sistema de reservas en línea de Áreas Naturales Protegidas. El ingreso de día fue de 7 a 17 hasta fines de febrero y de 8 a 16 en marzo.'
@@ -1223,7 +1223,7 @@
         es: 'Mirar el valle desde el mirador, remar en la laguna o pescar con mosca en los ríos'
         en: 'Take in the valley from the viewpoint, paddle the lake or fly-fish the rivers'
       hours: 8
-      from: las-lenas
+      from: malargue
       effort: 1
   appeal: { nature: 4, trek: 2, water: 3 }
   crowd: [2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]

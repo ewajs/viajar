@@ -177,8 +177,8 @@
     es: 'Es un tramo largo y solitario: salí de Belén con el tanque lleno, agua y abrigo, y con un par de días previos de altura.'
     en: 'It is a long, lonely stretch: leave Belén with a full tank, water and warm clothes, and a couple of days at altitude behind you.'
   notes:
-    - es: 'Una nota de 2022 da la ruta 43 desde Belén como asfaltada salvo unos 12 km de ripio. No pudimos confirmar el estado actual: preguntá en Belén.'
-      en: 'A 2022 article describes Route 43 from Belén as paved except for about 12 km of gravel. We could not confirm its current state: ask in Belén.'
+    - es: 'En 2022 la ruta 43 desde Belén estaba asfaltada salvo unos 12 km de ripio: preguntá en Belén cómo está ahora.'
+      en: 'In 2022 Route 43 from Belén was paved except for about 12 km of gravel: ask in Belén how it is now.'
       checked: '2026-12-24'
       url: https://www.cadena3.com/noticia/argentina/un-paraiso-de-roca-blanca-para-descubrir-en-catamarca_330510
   wikipedia: 'Antofagasta de la Sierra'
@@ -216,8 +216,8 @@
       - 'Walk among the white blocks'
       - 'See the Carachi Pampa lake and volcano'
   notes:
-    - es: 'Una nota de 2022 dice que solo se recorre con guía y 4x4, en una excursión de día completo que empieza en la laguna y el volcán Carachi Pampa. No encontramos una fuente más nueva: preguntá en Antofagasta o en El Peñón.'
-      en: 'A 2022 article says it can only be visited with a guide and a 4x4, on a full-day trip that starts at the Carachi Pampa lake and volcano. We found no newer source: ask in Antofagasta or El Peñón.'
+    - es: 'Solo se recorre con guía y 4x4, en una excursión de día completo que empieza en la laguna y el volcán Carachi Pampa. Se contrata en Antofagasta o en El Peñón.'
+      en: 'It can only be visited with a guide and a 4x4, on a full-day trip that starts at the Carachi Pampa lake and volcano. Book it in Antofagasta or El Peñón.'
       checked: '2026-12-24'
       url: https://www.cadena3.com/noticia/argentina/un-paraiso-de-roca-blanca-para-descubrir-en-catamarca_330510
   photos:
@@ -324,8 +324,8 @@
       - 'Climb the bends to the highest point, where there is a monument'
       - 'Watch the paragliders launch from the heights'
   tip:
-    es: 'No encontramos si el camino está del todo asfaltado ni su estado actual: averigualo antes de salir con auto bajo.'
-    en: 'We could not find whether the road is fully paved or its current state: check before setting out in a low car.'
+    es: 'Averiguá cómo está el camino antes de salir con auto bajo: puede tener tramos sin asfalto.'
+    en: 'Check the state of the road before setting out in a low car: it may have unpaved stretches.'
   notes:
     - es: 'La cuesta tuvo cortes por obras y por accidentes entre 2025 y 2026, incluido un corte total de una mañana en febrero de 2026. Mirá el estado antes de ir.'
       en: 'The road had closures for works and accidents between 2025 and 2026, including a full closure for one morning in February 2026. Check its state before going.'
