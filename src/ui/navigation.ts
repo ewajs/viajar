@@ -1,27 +1,47 @@
 /** Links that open the trip, or part of it, in the apps people drive with. No keys, no accounts. */
 import { daysOf, legsOf } from '../core/planner/read.ts';
 import { placeOf, type World } from '../core/planner/world.ts';
+import { PROVINCES } from '../core/places.ts';
 import type { Plan, TripQuery } from '../core/trip.ts';
+import { t } from '../i18n/i18n.ts';
 
 const at = (world: World, id: string) => placeOf(world, id).pos.join(',');
 
-/** The trip in Google Maps, for driving it there. It takes nine points on the way at most. */
-export function googleMapsLink(world: World, query: TripQuery, plan: Plan): string {
+/** Phones and tablets, where a Google Maps link may open in its app or its smaller site. */
+const onPhone = () => matchMedia('(pointer: coarse)').matches;
+
+/** The trip in Google Maps. It takes nine points on the way at most. */
+export function googleMapsLink(
+  world: World,
+  query: TripQuery,
+  plan: Plan,
+  phone = onPhone(),
+): string {
   const middle = plan.stops.flatMap((s) => [...s.via, s.id]).concat(plan.homeVia);
   // Past nine, beds on the way and visits go first.
   const bases = new Set(plan.stops.filter((s) => !s.overnight).map((s) => s.id));
   const kept = middle.length > 9 ? middle.filter((id) => bases.has(id)).slice(0, 9) : middle;
-  const params = new URLSearchParams({
-    api: '1',
-    travelmode: 'driving',
-    origin: at(world, query.origin),
-    destination: at(world, query.origin),
-    ...(kept.length && { waypoints: kept.map((id) => at(world, id)).join('|') }),
-  });
-  return `https://www.google.com/maps/dir/?${params}`;
+  const ids = [query.origin, ...kept, query.origin];
+  return phone ? googleMapsLeg(world, ids) : namedLink(world, ids);
 }
 
-/** One drive in Google Maps, through `ids` in order. */
+/**
+ * The documented link takes coordinates or names. Given coordinates, Google labels each with the
+ * nearest shop; given names, it may pick another place called the same. This is the form of the
+ * links Google itself makes, which has both, but only its full site reads it (decision 0034).
+ */
+function namedLink(world: World, ids: readonly string[]): string {
+  const places = ids.map((id) => placeOf(world, id));
+  const names = places.map((p) =>
+    encodeURIComponent(`${t(p.name)}, ${PROVINCES[p.province].name}`).replaceAll('%20', '+'),
+  );
+  // Each `!Nm` says how many fields it holds, itself aside; `1d` is the longitude, `3e0` by car.
+  const points = places.map(({ pos: [lat, lng] }) => `!1m5!1m1!1s0x0:0x0!2m2!1d${lng}!2d${lat}`);
+  const fields = places.length * 6 + 1;
+  return `https://www.google.com/maps/dir/${names.join('/')}/data=!4m${fields + 1}!4m${fields}${points.join('')}!3e0`;
+}
+
+/** Through `ids` in order in Google Maps, in the form that opens anywhere. */
 export function googleMapsLeg(world: World, ids: readonly string[]): string {
   const params = new URLSearchParams({
     api: '1',

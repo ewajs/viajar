@@ -242,13 +242,13 @@ test('keeps bookings and adds up the costs, and shares them only when asked', as
   expect(withAll.length).toBeGreaterThan(without.length);
 });
 
-test('opens the trip and each drive in the navigators', async ({ page }) => {
+test('opens the trip and each drive in the navigators', async ({ page, isMobile }) => {
   await newTrip(page);
   await page.getByRole('button', { name: 'Compartir' }).click();
   const dialog = page.locator('share-dialog');
   await expect(dialog.getByRole('link', { name: 'Todo el viaje en Google Maps' })).toHaveAttribute(
     'href',
-    /google\.com\/maps\/dir\/.*waypoints=/,
+    isMobile ? /google\.com\/maps\/dir\/.*waypoints=/ : /google\.com\/maps\/dir\/.+\/data=.*!3e0$/,
   );
   await expect(dialog.getByRole('link', { name: /^Waze/ }).first()).toHaveAttribute(
     'href',

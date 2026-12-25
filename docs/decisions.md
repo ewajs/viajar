@@ -239,3 +239,13 @@ doesn't carry them: whoever opens it has another car.
 
 The range one sets also gives the consumption the costs start from. A trip's costs follow a change of
 car only until someone types their own figure.
+
+## 0034. On a computer the trip opens in Google Maps by name and point (2026-12-25)
+
+Given coordinates alone, Google Maps labels each stop with whatever is nearest, so a town showed up as
+a brewery. Names alone may land on another place called the same. The links Google Maps itself makes
+carry both, so on a computer the whole trip opens in that form (`src/ui/navigation.ts`). It isn't
+documented and could change.
+
+Its phone site ignores the points and looks the names up, and can't find a good part of our places. So
+phones, and single drives anywhere, keep the documented form with coordinates: odd labels, right places.
