@@ -213,3 +213,19 @@ but their data isn't published in a usable form.
 
 With CNG only the stations that sell it count, and stretches out of its reach are marked as driven on
 petrol, which those cars also carry. Electric cars are left out until there's good data on chargers.
+
+## 0032. "Hoy" gathers a day, and the app opens on it during a trip (2026-12-25)
+
+Planning and travelling are different moments. On the road one needs today: where to, the weather,
+when to leave, fuel, tonight's booking, and tomorrow (`src/ui/today-view.ts`). Any other day can be
+looked at the same way, and before the trip it starts with what's left to do.
+
+Forecasts are asked for the places of the trip's next sixteen days, which is as far as they go, and
+kept on the phone for four days, always with how old they are: with no signal in the mountains,
+yesterday's is still useful. Only coordinates are sent, never the trip.
+
+Warnings are few, so that they're read: storms, snow, fog, 38° or more, and gusts from 70 km/h, which
+is when a crosswind moves a car. When a day out looks wet (`src/core/weather-advice.ts`) the app
+offers to trade it with a dry day at the same stop that's free or doesn't mind rain, or for a place
+that needs the sun less. It never
+changes the plan by itself: a forecast is a guess.

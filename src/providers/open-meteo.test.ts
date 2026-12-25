@@ -12,14 +12,19 @@ function setup(answer: () => Response = () => Response.json(FORECAST_ANSWER)) {
       barreal: { pos: [-31.6436, -69.4715], high: twelve(25), low: twelve(8), wetDays: twelve(2) },
     },
   };
-  const weather = createOpenMeteo(climate, {
-    fetch: (input) => {
+  const shelf = { text: null as string | null };
+  const deps = {
+    fetch: (input: Parameters<typeof fetch>[0]) => {
       asked.push(String(input));
       return Promise.resolve(answer());
     },
     now: () => clock.now,
-  });
-  return { weather, asked, clock };
+    kept: { read: () => shelf.text, write: (text: string) => void (shelf.text = text) },
+  };
+  const weather = createOpenMeteo(climate, deps);
+  /** The app opened again, with what was kept. */
+  const reopened = () => createOpenMeteo(climate, deps);
+  return { weather, asked, clock, reopened };
 }
 
 describe('createOpenMeteo', () => {
@@ -32,7 +37,7 @@ describe('createOpenMeteo', () => {
 
   it('asks for sixteen days with the coordinates and nothing else', async () => {
     const { weather, asked } = setup();
-    const days = await weather.forecast([-31.6436, -69.4715]);
+    const { days } = await weather.forecast([-31.6436, -69.4715]);
     expect(days).toHaveLength(15);
     const url = new URL(asked[0] ?? '');
     expect(url.origin + url.pathname).toBe('https://api.open-meteo.com/v1/forecast');
@@ -66,8 +71,24 @@ describe('createOpenMeteo', () => {
     );
     await expect(weather.forecast([-31.6436, -69.4715])).rejects.toThrow(/429/);
     fail = false;
-    await expect(weather.forecast([-31.6436, -69.4715])).resolves.toHaveLength(15);
+    expect((await weather.forecast([-31.6436, -69.4715])).days).toHaveLength(15);
     expect(asked).toHaveLength(2);
+  });
+
+  it('keeps the last forecast for when there’s no signal, for four days', async () => {
+    let signal = true;
+    const { weather, clock, reopened } = setup(() => {
+      if (!signal) throw new TypeError('offline');
+      return Response.json(FORECAST_ANSWER);
+    });
+    await weather.forecast([-31.6436, -69.4715]);
+    signal = false;
+    clock.now = 20 * 60 * 60 * 1000;
+    const kept = await reopened().forecast([-31.6436, -69.4715]);
+    expect(kept.asked).toBe(0);
+    expect(kept.days).toHaveLength(15);
+    clock.now = 5 * 24 * 60 * 60 * 1000;
+    await expect(reopened().forecast([-31.6436, -69.4715])).rejects.toThrow('offline');
   });
 
   it('rejects an answer that is not a forecast', async () => {

@@ -6,7 +6,7 @@ import type { DriveFuel } from '../core/planner/refuel.ts';
 import type { Proposal } from '../core/planner/propose.ts';
 import type { World } from '../core/planner/world.ts';
 import type { Place } from '../core/places.ts';
-import type { WeatherProvider } from '../core/providers.ts';
+import type { DayForecast, WeatherProvider } from '../core/providers.ts';
 import type { Station } from '../core/stations.ts';
 import type { SharedTrip } from '../core/share.ts';
 import type { Action, State } from '../core/state.ts';
@@ -22,7 +22,7 @@ export interface Photo {
   readonly page: string;
 }
 
-export type TripTab = 'plan' | 'places' | 'costs';
+export type TripTab = 'today' | 'plan' | 'places' | 'costs';
 
 export type Screen =
   | { readonly name: 'trips' }
@@ -53,6 +53,10 @@ export interface Context {
   /** How much each place is looked up, 1 being the most. */
   readonly popularity: ReadonlyMap<string, number>;
   readonly weather: WeatherProvider;
+  /** What's expected at a place of the trip on a date, if it's known already. */
+  forecast(place: string, date: string): DayForecast | undefined;
+  /** When a place's forecast was asked, in `Date.now()` ms. */
+  forecastAsked(place: string): number | undefined;
   readonly state: State;
   /** The trip on screen. */
   readonly trip: Trip | undefined;

@@ -99,6 +99,9 @@ would, mostly summer storms in the mountains, and a deep valley or a summit can 
 its grid cell. Good for "January is hot and stormy, July is dry and freezing at night"; not
 for tenths of a degree.
 
+The coming days aren't here: the app asks for those live
+([`open-meteo.ts`](../../src/providers/open-meteo.ts)) and keeps the last answers on the phone.
+
 ## Popularity
 
 `data/places/*.yaml` (`wikipedia`) → `data/generated/popularity.json`

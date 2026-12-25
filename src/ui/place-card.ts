@@ -8,24 +8,16 @@ import { hoursBetween, drive, fitOf, tripMonth, usedIn } from '../core/planner/w
 import { PROVINCES, type Place } from '../core/places.ts';
 import type { DayForecast } from '../core/providers.ts';
 import type { Stop } from '../core/trip.ts';
+import { STRONG_GUSTS } from '../core/weather-advice.ts';
 import { language, t } from '../i18n/i18n.ts';
 import { placeIn, shared, ViajarElement } from './base.ts';
 import { count, day, hours, km, monthName, nights } from './format.ts';
-import { icon, type IconName } from './icons.ts';
+import { icon } from './icons.ts';
 import { wazeTo } from './navigation.ts';
 import './note-form.ts';
+import { SKY_ICON } from './weather-bits.ts';
 import { BASE, draftBadge, why } from './parts.ts';
 import { ACCESS_TEXT, CAR_TEXT, CROWD_TEXT } from './texts.ts';
-
-const SKY_ICON: Record<DayForecast['sky'], IconName> = {
-  clear: 'clear',
-  partly: 'partly',
-  cloudy: 'cloudy',
-  fog: 'fog',
-  rain: 'rain',
-  snow: 'snow',
-  storm: 'storm',
-};
 
 /**
  * @component All about one place: pictures, why it fits, what to do, how it is that month, how
@@ -179,6 +171,12 @@ export class PlaceCard extends ViajarElement {
         font-size: 0.78rem;
         text-align: center;
       }
+      .gusts {
+        display: inline-flex;
+        gap: 2px;
+        color: var(--color-warn);
+        font-weight: 600;
+      }
       .forecast .on {
         border-color: var(--color-accent-strong);
         background: var(--color-accent-soft);
@@ -206,7 +204,7 @@ export class PlaceCard extends ViajarElement {
     this.forecast = 'loading';
     let next: readonly DayForecast[] | 'failed';
     try {
-      next = await this.ctx.weather.forecast(placeIn(this.ctx, id).pos);
+      next = (await this.ctx.weather.forecast(placeIn(this.ctx, id).pos)).days;
     } catch {
       next = 'failed';
     }
@@ -442,6 +440,11 @@ export class PlaceCard extends ViajarElement {
               ${day(d.date).split(' ').slice(0, 2).join(' ')} ${icon(SKY_ICON[d.sky], 22)}
               <b>${Math.round(d.high)}° <span class="muted">${Math.round(d.low)}°</span></b>
               <span class="muted">${Math.round(d.rainChance)} %</span>
+              ${
+                d.gusts >= STRONG_GUSTS
+                  ? html`<span class="gusts">${icon('wind', 13)}${Math.round(d.gusts)}</span>`
+                  : nothing
+              }
             </li>`,
         )}
       </ul>

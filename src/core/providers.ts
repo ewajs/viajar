@@ -68,13 +68,23 @@ export interface DayForecast {
   readonly sky: 'clear' | 'partly' | 'cloudy' | 'fog' | 'rain' | 'snow' | 'storm';
 }
 
+/** The coming days, and when they were asked: the last ones known may be a few hours old. */
+export interface Forecast {
+  readonly days: readonly DayForecast[];
+  /** `Date.now()` milliseconds. */
+  readonly asked: number;
+}
+
 export interface WeatherProvider {
   readonly id: string;
   readonly credit: Credit;
   /** Twelve months, January first; `null` for a place it doesn't know. Works offline. */
   climate(placeId: string): readonly MonthClimate[] | null;
-  /** The coming days, as far as it can see. Rejects when there's no signal. */
-  forecast(pos: LatLng): Promise<readonly DayForecast[]>;
+  /**
+   * The coming days, as far as it can see. Without signal, the last ones it kept; it rejects
+   * when it has none, or they're too old to trust.
+   */
+  forecast(pos: LatLng): Promise<Forecast>;
 }
 
 // ---- Map
