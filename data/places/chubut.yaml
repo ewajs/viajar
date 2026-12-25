@@ -699,9 +699,7 @@
     - { title: 'Wikipedia: Trevelin', url: 'https://es.wikipedia.org/wiki/Trevelin' }
 
 - id: piedra-parada
-  name:
-    es: 'Piedra Parada y cañadón de la Buitrera'
-    en: 'Piedra Parada & La Buitrera canyon'
+  name: { es: 'Piedra Parada', en: 'Piedra Parada' }
   role: visit
   pos: [-42.6602, -70.1017]
   tags: [desert, trek, culture]

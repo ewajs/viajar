@@ -514,8 +514,8 @@
     es: 'El primer tramo del viaje en barco es agitado y en la isla se camina sobre piedras desparejas: llevá abrigo, campera cerrada y calzado firme.'
     en: 'The first stretch of the boat trip is rough and on the island you walk on uneven stones: bring warm clothes, a closed jacket and sturdy shoes.'
   notes:
-    - es: 'Solo se llega con las excursiones náuticas habilitadas desde Puerto Deseado, de tres prestadores. Las fuentes no coinciden en cuánto dura: una dice todo el día, otra media jornada; confirmalo con el prestador.'
-      en: 'You can only get there on the authorised boat excursions from Puerto Deseado, run by three operators. Sources disagree on how long it takes: one says all day, another half a day; confirm with the operator.'
+    - es: 'Solo se llega con las excursiones náuticas habilitadas desde Puerto Deseado, de tres prestadores. Dura entre media jornada y un día entero: confirmalo con el prestador.'
+      en: 'You can only get there on the authorised boat excursions from Puerto Deseado, run by three operators. It takes from half a day to a full one: confirm with the operator.'
       checked: '2026-12-24'
       url: https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-interjurisdiccional-marino-isla-pinguino/horarios-como
   photos:
