@@ -759,12 +759,21 @@
       url: https://www.welcomeargentina.com/chascomus/escaparse_chascomus.html
 - id: tigre
   name:
-    es: Tigre y el Delta
-    en: Tigre & the Delta
+    es: Delta del Tigre
+    en: Tigre Delta
   role: visit
   pos: [-34.4227, -58.5809]
   tags: [water, town, culture]
-  hours: 5
+  kind: river
+  worth: 3
+  plans:
+    - id: delta
+      what:
+        es: 'Tomar una lancha colectiva o un catamarán por los ríos y arroyos del Delta y caminar la costanera'
+        en: "Take a shared launch or a catamaran along the Delta's rivers and streams and walk the waterfront"
+      hours: 4
+      effort: 1
+  good: [kids]
   appeal: { water: 4, nature: 3, relax: 3, culture: 3 }
   crowd: [3, 3, 3, 3, 2, 2, 3, 2, 3, 3, 3, 3]
   access: paved
@@ -774,15 +783,15 @@
     en: The gateway to the Paraná delta, north of Buenos Aires and reached by direct train from Retiro in a little over an hour. Shared boats and catamarans leave from the river station to cruise the rivers and creeks of the islands.
   todo:
     es:
-      - Tomar una lancha colectiva o un catamarán por el delta
-      - Recorrer el Puerto de Frutos, el mercado a cielo abierto
-      - Visitar el Museo de Arte Tigre
-      - Caminar el Paseo Victorica, junto al río
+      - 'Tomar una lancha colectiva o un catamarán por el delta'
+      - 'Recorrer el [Puerto de Frutos](puerto-de-frutos), el mercado a cielo abierto'
+      - 'Visitar el [Museo de Arte Tigre](museo-de-arte-tigre)'
+      - 'Caminar el Paseo Victorica, junto al río'
     en:
-      - Take a shared boat or a catamaran around the delta
-      - Wander through the Puerto de Frutos open-air market
-      - Visit the Museo de Arte Tigre
-      - Walk the Paseo Victorica along the river
+      - 'Take a shared launch or a catamaran through the delta'
+      - 'Walk around the [Puerto de Frutos](puerto-de-frutos), the open-air market'
+      - 'Visit the [Museo de Arte Tigre](museo-de-arte-tigre)'
+      - 'Walk the Paseo Victorica, beside the river'
   tip:
     es: 'Los fines de semana y feriados se llena, sobre todo el Puerto de Frutos: andá en tren y, si podés, un día de semana.'
     en: 'Weekends and holidays are packed, the Puerto de Frutos most of all: go by train and, if you can, on a weekday.'
@@ -813,13 +822,13 @@
     en: A town founded in 1730, about 115 km from Buenos Aires on route 8, tied to gaucho tradition and to Güiraldes’s novel Don Segundo Sombra. It has silverwork and leatherwork workshops, and estancias around it that take visitors.
   todo:
     es:
-      - Cruzar el Puente Viejo, de 1857, hacia el Museo Gauchesco y el Parque Criollo
-      - Entrar a un taller de platería
-      - Pasar un día de campo en una estancia, con comida y cabalgata
+      - 'Cruzar el Puente Viejo, de 1857, hacia el [Museo Gauchesco](museo-gauchesco-guiraldes) y el Parque Criollo'
+      - 'Entrar a un taller de platería'
+      - 'Pasar un día de campo en una estancia, con comida y cabalgata'
     en:
-      - Cross the Puente Viejo, from 1857, to the Museo Gauchesco and the Parque Criollo
-      - Step into a silverwork workshop
-      - Spend a day at an estancia, with a meal and a horse ride
+      - 'Cross the Puente Viejo, from 1857, to the [Gaucho Museum](museo-gauchesco-guiraldes) and the Parque Criollo'
+      - "Step into a silversmith's workshop"
+      - 'Spend a country day on an estancia, with food and horse riding'
   tip:
     es: 'La Semana de la Tradición es en noviembre, con desfiles de tropillas y destrezas criollas: el pueblo se llena y conviene reservar.'
     en: 'The Semana de la Tradición is in November, with parades of horse herds and gaucho skills: the town fills up, so book ahead.'
@@ -841,7 +850,16 @@
   role: visit
   pos: [-34.4864, -59.2192]
   tags: [town, culture]
-  hours: 3
+  kind: town
+  worth: 1
+  plans:
+    - id: paseo
+      what:
+        es: 'Almorzar en un restaurante de campo y recorrer la estación, el granero y la feria de artesanos'
+        en: 'Have lunch at a country restaurant and walk the station, the granary and the crafts fair'
+      hours: 3
+      effort: 1
+  good: [kids]
   appeal: { relax: 3, culture: 2 }
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
@@ -876,7 +894,16 @@
   role: visit
   pos: [-35.1239, -58.8921]
   tags: [town, culture]
-  hours: 3
+  kind: town
+  worth: 1
+  plans:
+    - id: paseo
+      what:
+        es: 'Dar la vuelta a la plaza octogonal, entrar a la iglesia y almorzar un asado en una pulpería'
+        en: 'Walk round the octagonal square, step into the church and have a barbecue lunch at a pulpería'
+      hours: 3
+      effort: 1
+  good: [kids]
   appeal: { relax: 3, culture: 2 }
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
@@ -912,6 +939,17 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
+  todo:
+    es:
+      - 'Recorrer el [Museo de La Plata](museo-de-la-plata), en el Paseo del Bosque'
+      - 'Subir en el ascensor de la [catedral](catedral-de-la-plata)'
+      - 'Ver la [Casa Curutchet](casa-curutchet), de Le Corbusier'
+      - 'Salir al [Parque Pereyra Iraola](parque-pereyra-iraola)'
+    en:
+      - 'See the [La Plata Museum](museo-de-la-plata), in the Paseo del Bosque'
+      - 'Ride the lift of the [cathedral](catedral-de-la-plata)'
+      - 'See the [Casa Curutchet](casa-curutchet), by Le Corbusier'
+      - 'Head out to the [Pereyra Iraola Park](parque-pereyra-iraola)'
   wikipedia: La Plata
 - id: junin
   name:
@@ -924,6 +962,13 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
+  todo:
+    es:
+      - 'Ir a la [laguna de Gómez](laguna-de-gomez) a pescar, navegar o hacer un asado'
+      - 'Caminar por el centro y la plaza'
+    en:
+      - 'Go to [Laguna de Gómez](laguna-de-gomez) to fish, sail or have a barbecue'
+      - 'Walk around the centre and the square'
   wikipedia: Junín (Buenos Aires)
 - id: pergamino
   name:
@@ -1009,3 +1054,712 @@
   access: paved
   car: no
   wikipedia: Bahía Blanca
+
+- id: museo-de-arte-tigre
+  name: { es: 'Museo de Arte Tigre', en: 'Tigre Art Museum' }
+  role: visit
+  kind: museum
+  worth: 1
+  appeal: { culture: 3 }
+  pos: [-34.4091, -58.5908]
+  tags: [city, culture]
+  plans:
+    - id: museo
+      what:
+        {
+          es: 'Recorrer las salas del museo en el viejo club, con vista al río, y la costanera',
+          en: 'Go through the museum rooms in the old club, with river views, and walk the waterfront',
+        }
+      hours: 1.5
+      effort: 1
+  good: [rain]
+  crowd: [4, 4, 3, 3, 2, 2, 3, 2, 2, 3, 3, 4]
+  access: paved
+  car: helps
+  about:
+    es: 'Museo de arte en un edificio de 1910 sobre el río Luján, declarado monumento histórico. Queda en el Paseo Victorica y se combina con el paseo por el río.'
+    en: 'An art museum in a 1910 building on the Luján river, a national monument. It stands on the Paseo Victorica and pairs well with a river outing.'
+  todo:
+    es:
+      [
+        'Mirar el edificio, con sus torres y su mirador',
+        'Recorrer las muestras de arte argentino',
+        'Caminar el Paseo Victorica',
+      ]
+    en:
+      [
+        'Look at the building, with its towers and lookout',
+        'Go through the Argentine art shows',
+        'Walk the Paseo Victorica',
+      ]
+  tip:
+    es: 'Confirmá días y horarios en su sitio antes de ir. En fin de semana de verano, Tigre se llena y estacionar cuesta.'
+    en: 'Confirm days and hours on its site before going. On summer weekends Tigre is packed and parking is hard.'
+  wikipedia: 'Museo de Arte Tigre'
+  sources:
+    - {
+        title: 'Wikipedia: Museo de Arte de Tigre',
+        url: 'https://es.wikipedia.org/wiki/Museo_de_Arte_Tigre',
+      }
+
+- id: puerto-de-frutos
+  name: { es: 'Puerto de Frutos', en: 'Puerto de Frutos' }
+  role: visit
+  kind: market
+  worth: 2
+  appeal: { culture: 2, relax: 2 }
+  pos: [-34.4194, -58.5718]
+  tags: [town, water, culture]
+  plans:
+    - id: mercado
+      what:
+        {
+          es: 'Recorrer el mercado de artesanías y comidas junto a los canales y comer algo en la costa',
+          en: 'Browse the craft and food market beside the canals and eat something on the waterfront',
+        }
+      hours: 2
+      effort: 1
+  good: [kids]
+  crowd: [4, 4, 3, 3, 2, 2, 3, 2, 3, 3, 3, 4]
+  access: paved
+  car: helps
+  about:
+    es: 'Mercado a cielo abierto sobre el arroyo Tigre, que fue puerto de frutas del Delta y hoy vende artesanías, muebles y comida. Es una parada entre la estación fluvial y el paseo en lancha.'
+    en: "An open-air market on the Tigre stream that was the Delta's fruit port and now sells crafts, furniture and food. A stop between the river station and the boat trip."
+  todo:
+    es:
+      [
+        'Revolver los puestos de artesanías y muebles',
+        'Almorzar frente al canal',
+        'Combinarlo con un paseo en lancha por el Delta',
+      ]
+    en:
+      [
+        'Browse the craft and furniture stalls',
+        'Have lunch by the canal',
+        'Combine it with a boat trip through the Delta',
+      ]
+  tip:
+    es: 'Los fines de semana se llena y el tránsito para entrar es lento. Confirmá los días de apertura de cada sector.'
+    en: 'Weekends are crowded and traffic to get in is slow. Confirm opening days for each section.'
+  sources:
+    - {
+        title: 'Wikipedia: Tigre (Buenos Aires)',
+        url: 'https://es.wikipedia.org/wiki/Tigre_(Buenos_Aires)',
+      }
+
+- id: temaiken
+  name: { es: 'Bioparque Temaikèn', en: 'Temaikèn Bioparque' }
+  role: visit
+  kind: wildlife
+  worth: 2
+  appeal: { wildlife: 3 }
+  pos: [-34.3657, -58.8029]
+  tags: [wildlife, forest]
+  plans:
+    - id: bioparque
+      what:
+        {
+          es: 'Recorrer las áreas de África, Asia, fauna autóctona y el acuario, y ver las aves',
+          en: 'Go through the Africa, Asia and native fauna areas and the aquarium, and see the birds',
+        }
+      hours: 5
+      effort: 1
+  good: [kids]
+  crowd: [4, 3, 3, 3, 2, 2, 5, 2, 3, 3, 3, 3]
+  access: paved
+  car: needed
+  about:
+    es: 'Bioparque de unas 34 hectáreas en Escobar, a unos 50 km de la ciudad, con áreas de África, Asia, fauna autóctona y un acuario. Es una salida de día entero con chicos.'
+    en: 'A bioparque of about 34 hectares in Escobar, some 50 km from the city, with Africa, Asia, native fauna and an aquarium. A full-day outing with children.'
+  todo:
+    es:
+      [
+        'Ver los hipopótamos y los tigres',
+        'Pasar por el acuario con los tiburones',
+        'Recorrer la zona de fauna patagónica',
+      ]
+    en:
+      [
+        'See the hippos and the tigers',
+        'Visit the aquarium with the sharks',
+        'Walk the Patagonian fauna area',
+      ]
+  tip:
+    es: 'Confirmá días, horarios y precios en temaiken.org.ar, y comprá las entradas antes en vacaciones. Tiene estacionamiento propio.'
+    en: 'Confirm days, hours and prices on temaiken.org.ar, and buy tickets ahead in holidays. It has its own car park.'
+  wikipedia: 'Temaikèn'
+  sources:
+    - { title: 'Wikipedia: Temaikèn', url: 'https://es.wikipedia.org/wiki/Temaik%C3%A8n' }
+
+- id: museo-gauchesco-guiraldes
+  name: { es: 'Museo Gauchesco Ricardo Güiraldes', en: 'Ricardo Güiraldes Gaucho Museum' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 4 }
+  pos: [-34.2375, -59.4815]
+  tags: [town, culture]
+  plans:
+    - id: museo
+      what:
+        {
+          es: 'Recorrer las salas del museo, la pulpería, la ermita y el parque criollo',
+          en: 'Go through the museum rooms, the pulpería, the chapel and the criollo park',
+        }
+      hours: 1.5
+      effort: 1
+  good: [kids, picnic]
+  crowd: [2, 2, 3, 3, 3, 3, 4, 3, 3, 4, 5, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Museo y parque criollo junto al pueblo, inaugurados en 1938 en homenaje a Güiraldes y a su Don Segundo Sombra. Hay platería, ropa de época y cuadros de Figari.'
+    en: 'A museum and criollo park by the town, opened in 1938 in tribute to Güiraldes and his Don Segundo Sombra. It has silverwork, period clothing and Figari paintings.'
+  todo:
+    es:
+      [
+        'Ver la platería y el vestuario gaucho',
+        'Mirar los cuadros de Figari',
+        'Pasear por el parque y la pulpería',
+      ]
+    en:
+      [
+        'See the silverwork and gaucho clothing',
+        'Look at the Figari paintings',
+        'Stroll the park and the pulpería',
+      ]
+  tip:
+    es: 'Los horarios cambian entre verano e invierno; confirmalos antes de ir. Por la Fiesta de la Tradición, en noviembre, el pueblo se llena de gente y conviene reservar alojamiento.'
+    en: 'Hours change between summer and winter; confirm before going. During the Fiesta de la Tradición in November the town fills up and lodging should be booked ahead.'
+  sources:
+    - {
+        title: 'La Nación: Museo Gauchesco y Parque Criollo Ricardo Güiraldes',
+        url: 'https://www.lanacion.com.ar/turismo/museo-gauchesco-y-parque-criollo-ricardo-guiraldes-nid1964506/',
+      }
+    - {
+        title: 'Welcome Argentina: Museo Güiraldes',
+        url: 'https://www.welcomeargentina.com/sanantoniodeareco/museo-guiraldes.html',
+      }
+
+- id: basilica-de-lujan
+  name: { es: 'Basílica de Luján', en: 'Basilica of Luján' }
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { culture: 4 }
+  pos: [-34.5644, -59.1215]
+  tags: [town, culture]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Entrar a la basílica, ver la imagen de la Virgen, bajar a la cripta y recorrer la plaza',
+          en: 'Enter the basilica, see the image of the Virgin, go down to the crypt and walk the square',
+        }
+      hours: 1.5
+      effort: 1
+  good: [rain]
+  crowd: [3, 3, 3, 3, 3, 3, 3, 3, 3, 5, 3, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Santuario nacional dedicado a la patrona de la Argentina, un templo neogótico de dos torres de 106 metros que se construyó entre 1890 y 1935. Es la meta de las peregrinaciones de octubre.'
+    en: "The national shrine of Argentina's patroness, a neo-Gothic church with two 106 m towers built between 1890 and 1935. It is the goal of the October pilgrimages."
+  todo:
+    es:
+      [
+        'Entrar a la basílica y a la cripta',
+        'Ver la muestra histórica del santuario',
+        'Seguir al Cabildo y su museo, a una cuadra',
+      ]
+    en:
+      [
+        'Enter the basilica and the crypt',
+        "See the sanctuary's historical exhibition",
+        'Continue to the Cabildo and its museum, one block away',
+      ]
+  tip:
+    es: 'En la peregrinación de octubre la ciudad se llena de gente y el acceso es difícil. Los domingos también hay mucha gente y conviene llegar temprano.'
+    en: 'In the October pilgrimage the city fills up and access is hard. Sundays are busy too, so arrive early.'
+  wikipedia: 'Basílica de Nuestra Señora de Luján'
+  sources:
+    - {
+        title: 'Wikipedia: Basílica de Nuestra Señora de Luján',
+        url: 'https://es.wikipedia.org/wiki/Bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_de_Luj%C3%A1n',
+      }
+    - {
+        title: 'Wikipedia: Luján (Buenos Aires)',
+        url: 'https://es.wikipedia.org/wiki/Luj%C3%A1n_(Buenos_Aires)',
+      }
+
+- id: complejo-museografico-udaondo
+  name: { es: 'Complejo Museográfico Enrique Udaondo', en: 'Enrique Udaondo Museum Complex' }
+  role: visit
+  kind: museum
+  worth: 1
+  appeal: { culture: 3 }
+  pos: [-34.5631, -59.122]
+  tags: [town, culture]
+  plans:
+    - id: museos
+      what:
+        {
+          es: 'Recorrer el Cabildo y la Casa del Virrey, con arte religioso, objetos gauchescos y pertenencias de Rosas',
+          en: "Go through the Cabildo and the Viceroy's House, with religious art, gaucho items and Rosas's belongings",
+        }
+      hours: 2
+      effort: 1
+  good: [rain]
+  crowd: [3, 3, 3, 3, 3, 3, 3, 3, 3, 4, 3, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Complejo de museos en el Cabildo y la Casa del Virrey, alrededor de la plaza Belgrano. Muestra arte religioso, uniformes, moda de 1860 y costumbres gauchas.'
+    en: "A museum complex in the Cabildo and the Viceroy's House, around Plaza Belgrano. It shows religious art, uniforms, 1860s fashion and gaucho customs."
+  todo:
+    es:
+      [
+        'Ver las pertenencias de Rosas',
+        'Entrar a la casa de Pepa Galarza, la más antigua de la ciudad',
+        'Pasar por el museo del transporte',
+      ]
+    en:
+      [
+        "See Rosas's belongings",
+        "Step into Pepa Galarza's house, the town's oldest",
+        'Visit the transport museum',
+      ]
+  tip:
+    es: 'Queda en la misma plaza que la basílica: se combinan en un día. Confirmá días y horarios antes de ir.'
+    en: 'It stands on the same square as the basilica: combine them in one day. Confirm days and hours before going.'
+  sources:
+    - {
+        title: 'Wikipedia: Luján (Buenos Aires)',
+        url: 'https://es.wikipedia.org/wiki/Luj%C3%A1n_(Buenos_Aires)',
+      }
+
+- id: museo-de-la-plata
+  name: { es: 'Museo de La Plata', en: 'La Plata Museum' }
+  role: visit
+  kind: museum
+  worth: 3
+  appeal: { culture: 5 }
+  pos: [-34.909, -57.9355]
+  tags: [city, culture]
+  plans:
+    - id: museo
+      what:
+        {
+          es: 'Recorrer las salas de paleontología, zoología, geología y antropología',
+          en: 'Go through the halls of palaeontology, zoology, geology and anthropology',
+        }
+      hours: 3
+      effort: 1
+  good: [kids, rain]
+  crowd: [2, 2, 3, 3, 3, 3, 4, 3, 3, 3, 3, 3]
+  access: paved
+  car: helps
+  openDays: [0, 3, 4, 5, 6]
+  about:
+    es: 'Museo de ciencias naturales en el Paseo del Bosque, fundado en 1884, con unas veinte salas y más de tres millones de piezas. Tiene una sala egipcia y salas de fósiles.'
+    en: 'A natural history museum in the Paseo del Bosque, founded in 1884, with some twenty halls and over three million items. It has an Egyptian hall and fossil halls.'
+  todo:
+    es:
+      [
+        'Ver los esqueletos de animales prehistóricos',
+        'Pasar por la sala egipcia',
+        'Caminar el Paseo del Bosque',
+      ]
+    en:
+      [
+        'See the prehistoric animal skeletons',
+        'Pass through the Egyptian hall',
+        'Walk the Paseo del Bosque',
+      ]
+  tip:
+    es: 'Cierra los lunes y martes. En el Paseo del Bosque se estaciona sin problema.'
+    en: 'Closed on Mondays and Tuesdays. There is no trouble parking in the Paseo del Bosque.'
+  notes:
+    - {
+        es: 'Abre de miércoles a domingo y feriados, de 10 a 18 h.',
+        en: 'It opens Wednesday to Sunday and on public holidays, 10 am to 6 pm.',
+        checked: '2026-12-25',
+        url: 'https://es.wikipedia.org/wiki/Museo_de_La_Plata',
+      }
+  wikipedia: 'Museo de La Plata'
+  sources:
+    - {
+        title: 'Wikipedia: Museo de La Plata',
+        url: 'https://es.wikipedia.org/wiki/Museo_de_La_Plata',
+      }
+
+- id: catedral-de-la-plata
+  name: { es: 'Catedral de La Plata', en: 'La Plata Cathedral' }
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { culture: 4 }
+  pos: [-34.9228, -57.9561]
+  tags: [city, culture]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Entrar a la catedral y a su museo y subir en el ascensor mirador con guía',
+          en: 'Enter the cathedral and its museum and ride the lookout lift with a guide',
+        }
+      hours: 1
+      effort: 1
+  good: [rain]
+  crowd: [2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Catedral neogótica de ladrillo y piedra, con torres de 112 metros, construida entre 1884 y 1932. Su museo tiene un ascensor que sube con guía y da una vista de la ciudad.'
+    en: 'A neo-Gothic cathedral with 112 m towers, built between 1884 and 1932. Its museum has a guided lift with a view of the city.'
+  todo:
+    es:
+      ['Subir con el ascensor del museo', 'Ver la cripta de Dardo Rocha', 'Cruzar la plaza Moreno']
+    en: ['Ride the museum lift', "See Dardo Rocha's crypt", 'Cross Plaza Moreno']
+  tip:
+    es: 'La subida es con guía, desde las 10.30 de martes a domingo; los fines de semana hay cola. Confirmá los horarios antes.'
+    en: 'The ride is guided, from 10.30 am Tuesday to Sunday; weekends have queues. Confirm times beforehand.'
+  wikipedia: 'Catedral de La Plata'
+  sources:
+    - {
+        title: 'Wikipedia: Catedral de La Plata',
+        url: 'https://es.wikipedia.org/wiki/Catedral_de_La_Plata',
+      }
+
+- id: casa-curutchet
+  name: { es: 'Casa Curutchet', en: 'Casa Curutchet' }
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-34.9114, -57.9418]
+  tags: [city, culture]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Recorrer la casa que proyectó Le Corbusier, con su rampa, su patio y sus ventanas',
+          en: 'Tour the house designed by Le Corbusier, with its ramp, courtyard and windows',
+        }
+      hours: 1
+      effort: 1
+  good: [rain]
+  crowd: [2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Casa que Le Corbusier proyectó entre 1949 y 1953 y que en 2016 la Unesco incluyó en la lista del patrimonio mundial. Hoy funciona el Colegio de Arquitectos.'
+    en: "A house Le Corbusier designed between 1949 and 1953, added to the Unesco World Heritage list in 2016. It is now the headquarters of the architects' association."
+  todo:
+    es:
+      [
+        'Recorrer la casa y la rampa',
+        'Mirar la terraza y el patio',
+        'Seguir al Paseo del Bosque, a unas cuadras',
+      ]
+    en:
+      [
+        'Tour the house and the ramp',
+        'Look at the terrace and the courtyard',
+        'Walk on to the Paseo del Bosque, a few blocks away',
+      ]
+  tip:
+    es: 'Se visita en horarios acotados: confirmalos con el Colegio de Arquitectos antes de ir.'
+    en: "Visits run in limited hours: confirm with the architects' association before going."
+  wikipedia: 'Casa Curutchet'
+  sources:
+    - { title: 'Wikipedia: Casa Curutchet', url: 'https://es.wikipedia.org/wiki/Casa_Curutchet' }
+
+- id: parque-pereyra-iraola
+  name: { es: 'Parque Pereyra Iraola', en: 'Pereyra Iraola Park' }
+  role: visit
+  kind: park
+  worth: 1
+  appeal: { nature: 2, relax: 2 }
+  pos: [-34.8454, -58.1167]
+  tags: [forest, wildlife]
+  plans:
+    - id: estacion
+      what:
+        {
+          es: 'Recorrer en auto la estación de cría de animales silvestres, ver el bosque y hacer un picnic',
+          en: 'Drive through the wild-animal breeding station, see the woodland and picnic',
+        }
+      hours: 3
+      effort: 1
+  good: [kids, picnic]
+  crowd: [3, 3, 3, 3, 2, 2, 3, 2, 3, 3, 3, 3]
+  access: paved
+  car: needed
+  about:
+    es: 'Reserva de biosfera de la Unesco de más de 10.000 hectáreas, entre La Plata y Berazategui, con bosques y pastizales. Una parte se recorre en auto por una estación de cría de animales.'
+    en: 'A Unesco biosphere reserve of over 10,000 hectares between La Plata and Berazategui, with woods and grassland. Part of it is driven through a wild-animal breeding station.'
+  todo:
+    es:
+      [
+        'Recorrer en auto la estación de cría de animales silvestres',
+        'Hacer un picnic bajo los árboles',
+        'Mirar aves en los bosques',
+      ]
+    en:
+      [
+        'Drive through the wild-animal breeding station',
+        'Picnic under the trees',
+        'Watch birds in the woods',
+      ]
+  tip:
+    es: 'El recorrido en auto se hace solo en temporada y se paga: confirmá fechas y horarios antes de ir. Ese recorrido es solo en auto.'
+    en: 'The drive-through runs in season only and is charged: confirm dates and hours before going. It is by car only.'
+  wikipedia: 'Parque Pereyra Iraola'
+  sources:
+    - {
+        title: 'Wikipedia: Parque Pereyra Iraola',
+        url: 'https://es.wikipedia.org/wiki/Parque_Pereyra_Iraola',
+      }
+
+- id: parque-nacional-ciervo-de-los-pantanos
+  name: { es: 'Parque Nacional Ciervo de los Pantanos', en: 'Ciervo de los Pantanos National Park' }
+  role: visit
+  kind: park
+  worth: 2
+  appeal: { wildlife: 3, nature: 3 }
+  pos: [-34.2376, -58.8843]
+  tags: [wildlife, water]
+  plans:
+    - id: senderos
+      what:
+        {
+          es: 'Caminar los senderos entre bañados y lomas, mirando aves y carpinchos',
+          en: 'Walk the paths among marshes and hills, watching birds and capybaras',
+        }
+      hours: 3
+      effort: 1
+      best: morning
+  good: [kids, picnic]
+  crowd: [2, 2, 3, 3, 3, 2, 3, 2, 3, 3, 3, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Parque nacional de unas 5.500 hectáreas de humedales cerca de Campana, a unos 69 km de la ciudad, creado en 2018. Viven el ciervo de los pantanos, carpinchos y más de 200 especies de aves.'
+    en: 'A national park of about 5,500 hectares of wetlands near Campana, some 69 km from the city, created in 2018. It is home to the marsh deer, capybaras and over 200 bird species.'
+  todo:
+    es:
+      [
+        'Caminar los senderos de 10.30 a 17',
+        'Buscar el ciervo de los pantanos y los carpinchos',
+        'Mirar aves en los pastizales',
+      ]
+    en:
+      [
+        'Walk the paths from 10.30 am to 5 pm',
+        'Look for the marsh deer and capybaras',
+        'Watch birds in the grasslands',
+      ]
+  tip:
+    es: 'Los senderos son solo a pie. Llevá repelente, agua y protector. Desde la Panamericana hay unos 2 km por la calle principal hasta la entrada.'
+    en: 'Paths are on foot only. Bring repellent, water and sunscreen. From the Panamericana it is about 2 km along the main street to the entrance.'
+  notes:
+    - {
+        es: 'Abre todos los días de 10 a 18 h; los senderos, de 10.30 a 17 h.',
+        en: 'It opens daily from 10 am to 6 pm; the paths from 10.30 am to 5 pm.',
+        checked: '2026-12-25',
+        url: 'https://www.argentina.gob.ar/node/138491',
+      }
+  wikipedia: 'Parque nacional Ciervo de los Pantanos'
+  sources:
+    - {
+        title: 'Parques Nacionales: Ciervo de los Pantanos',
+        url: 'https://www.argentina.gob.ar/node/138491',
+      }
+    - {
+        title: 'Wikipedia: Parque nacional Ciervo de los Pantanos',
+        url: 'https://es.wikipedia.org/wiki/Parque_nacional_Ciervo_de_los_Pantanos',
+      }
+
+- id: vuelta-de-obligado
+  name: { es: 'Vuelta de Obligado', en: 'Vuelta de Obligado' }
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { culture: 3, nature: 2 }
+  pos: [-33.598, -59.8089]
+  tags: [culture, water]
+  plans:
+    - id: sitio
+      what:
+        {
+          es: 'Ver el monumento a la batalla de 1845 y caminar la reserva sobre la barranca del Paraná',
+          en: 'See the monument to the 1845 battle and walk the reserve above the Paraná bluff',
+        }
+      hours: 1.5
+      effort: 1
+  good: [kids, picnic]
+  crowd: [3, 3, 3, 3, 2, 2, 3, 2, 3, 3, 4, 3]
+  access: gravel
+  car: needed
+  about:
+    es: 'Lugar de la batalla de 1845, en la que una escuadra anglo-francesa forzó las cadenas tendidas sobre el Paraná. El monumento de la Soberanía, de 2010, está en una reserva sobre la barranca.'
+    en: 'Site of the 1845 battle in which an Anglo-French fleet broke the chains stretched across the Paraná. The 2010 Sovereignty monument stands in a reserve above the bluff.'
+  todo:
+    es:
+      [
+        'Ver el monumento de las cadenas',
+        'Caminar la reserva sobre el río',
+        'Venir el 20 de noviembre, Día de la Soberanía',
+      ]
+    en:
+      [
+        'See the chain monument',
+        'Walk the reserve along the river',
+        'Come on 20 November, Sovereignty Day',
+      ]
+  tip:
+    es: 'El 20 de noviembre se hacen actos y hay mucha gente. Confirmá cómo está el camino de acceso antes de ir.'
+    en: 'On 20 November there are ceremonies and big crowds. Check the state of the access road before going.'
+  wikipedia: 'Batalla de la Vuelta de Obligado'
+  sources:
+    - {
+        title: 'Wikipedia: Batalla de la Vuelta de Obligado',
+        url: 'https://es.wikipedia.org/wiki/Batalla_de_la_Vuelta_de_Obligado',
+      }
+
+- id: laguna-de-lobos
+  name: { es: 'Laguna de Lobos', en: 'Laguna de Lobos' }
+  role: visit
+  kind: lake
+  worth: 1
+  appeal: { water: 3, relax: 2 }
+  pos: [-35.2829, -59.1208]
+  tags: [water, wildlife]
+  plans:
+    - id: laguna
+      what:
+        {
+          es: 'Pescar pejerrey, andar en bote y caminar por la costanera de la laguna',
+          en: "Fish for pejerrey, go boating and walk the lagoon's waterfront",
+        }
+      hours: 3
+      effort: 1
+  good: [kids, picnic, dogs]
+  crowd: [3, 3, 3, 3, 2, 3, 3, 3, 3, 3, 3, 4]
+  access: paved
+  car: needed
+  about:
+    es: 'Laguna a unos 15 km de la ciudad de Lobos y a unos 115 km de Buenos Aires. Es conocida por la pesca de pejerrey y tiene muelle, costanera y botes de alquiler.'
+    en: 'A lagoon about 15 km from the town of Lobos and 115 km from Buenos Aires. Known for pejerrey fishing, with a pier, waterfront and rental boats.'
+  todo:
+    es:
+      [
+        'Pescar pejerrey desde el muelle o en bote',
+        'Caminar la costanera',
+        'Mirar aves en la orilla',
+      ]
+    en:
+      [
+        'Fish for pejerrey from the pier or a boat',
+        'Walk the waterfront',
+        'Watch birds on the shore',
+      ]
+  tip:
+    es: 'Las sequías bajan el nivel de agua y cambian lo que se puede hacer: preguntá antes en el club de pesca. En diciembre hay una fiesta del pescador y el lugar se llena.'
+    en: "Droughts lower the water and change what is possible: ask at the fishing club first. December brings a fishermen's festival and crowds."
+  sources:
+    - {
+        title: 'Wikipedia: Lobos (Buenos Aires)',
+        url: 'https://es.wikipedia.org/wiki/Lobos_(Buenos_Aires)',
+      }
+
+- id: laguna-de-gomez
+  name: { es: 'Laguna de Gómez', en: 'Laguna de Gómez' }
+  role: visit
+  kind: lake
+  worth: 1
+  appeal: { water: 3, relax: 2 }
+  pos: [-34.658, -61.0247]
+  tags: [water, forest]
+  plans:
+    - id: parque
+      what:
+        {
+          es: 'Pasar el día en el parque de la laguna: costa, deportes náuticos, pesca y asado',
+          en: 'Spend the day in the lagoon park: shore, water sports, fishing and a barbecue',
+        }
+      hours: 4
+      effort: 1
+  good: [kids, swim, picnic]
+  crowd: [5, 4, 3, 2, 1, 1, 2, 1, 2, 3, 3, 4]
+  access: paved
+  car: needed
+  about:
+    es: 'Parque natural de más de 200 hectáreas en el borde sur de Junín, a unos 11 km del centro, sobre la laguna. Se viene a navegar, pescar pejerrey y hacer asado bajo los eucaliptos.'
+    en: "A nature park of over 200 hectares on Junín's south edge, about 11 km from the centre, on the lagoon. People come to sail, fish for pejerrey and grill under the eucalyptus."
+  todo:
+    es:
+      [
+        'Pescar pejerrey',
+        'Navegar o practicar kitesurf',
+        'Hacer un asado en las parrillas del parque',
+      ]
+    en: ['Fish for pejerrey', 'Sail or kitesurf', "Barbecue at the park's grills"]
+  tip:
+    es: 'En ráfagas fuertes se caen ramas de los eucaliptos: no acampes bajo los árboles con viento. En verano se llena los fines de semana.'
+    en: "Strong gusts drop eucalyptus branches: don't camp under the trees in wind. It is crowded on summer weekends."
+  wikipedia: 'Laguna de Gómez'
+  sources:
+    - {
+        title: 'Wikipedia: Laguna de Gómez',
+        url: 'https://es.wikipedia.org/wiki/Laguna_de_G%C3%B3mez',
+      }
+
+- id: parque-costero-del-sur
+  name: { es: 'Parque Costero del Sur', en: 'Parque Costero del Sur' }
+  role: visit
+  kind: park
+  worth: 1
+  appeal: { nature: 2, wildlife: 2 }
+  pos: [-35.2644, -57.2512]
+  tags: [forest, wildlife]
+  plans:
+    - id: sendero
+      what:
+        {
+          es: 'Caminar el sendero interpretativo por el talar, la costa y los arroyos',
+          en: 'Walk the interpretive path through the tala woods, the shore and the streams',
+        }
+      hours: 2
+      effort: 1
+  good: [dogs]
+  crowd: [3, 3, 2, 2, 1, 1, 1, 1, 2, 2, 2, 3]
+  access: gravel
+  car: needed
+  about:
+    es: 'Reserva de biosfera de unas 23.500 hectáreas sobre la costa del Río de la Plata, entre Magdalena y Punta Indio, con talares y lagunas. Es un lugar tranquilo para caminar y mirar aves.'
+    en: 'A biosphere reserve of about 23,500 hectares on the Río de la Plata coast between Magdalena and Punta Indio, with tala woods and lagoons. A quiet place to walk and watch birds.'
+  todo:
+    es:
+      [
+        'Caminar entre talas centenarios',
+        'Mirar aves en lagunas y arroyos',
+        'Visitar una estancia de la zona',
+      ]
+    en:
+      [
+        'Walk among old tala trees',
+        'Watch birds on lagoons and streams',
+        'Visit an estancia nearby',
+      ]
+  tip:
+    es: 'Los caminos de la zona son de tierra y se ponen mal con lluvia. Preguntá en Magdalena por el estado del acceso.'
+    en: 'Roads in the area are dirt and get bad in rain. Ask in Magdalena about access.'
+  wikipedia: 'Parque Costero del Sur'
+  sources:
+    - {
+        title: 'Wikipedia: Parque Costero del Sur',
+        url: 'https://es.wikipedia.org/wiki/Parque_Costero_del_Sur',
+      }

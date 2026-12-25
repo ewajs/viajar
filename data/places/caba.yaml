@@ -15,15 +15,21 @@
     en: 'The capital: 48 neighbourhoods and about 3.1 million people (2022 census) on the shore of the Río de la Plata. Almost every trip starts here, and it is worth staying a few days before hitting the road to walk its neighbourhoods and see its theatres and buildings.'
   todo:
     es:
-      - Caminar de la Casa Rosada al Congreso por la Avenida de Mayo
-      - Entrar al Teatro Colón
-      - Ir a Caminito, en La Boca
-      - Cruzar el Puente de la Mujer, en Puerto Madero
+      - 'Caminar de la [Casa Rosada](casa-rosada) al [Congreso](palacio-del-congreso) por la Avenida de Mayo'
+      - 'Entrar al [Teatro Colón](teatro-colon)'
+      - 'Ir a [Caminito](caminito), en La Boca'
+      - 'Recorrer el [Cementerio de la Recoleta](cementerio-de-la-recoleta) y el [Museo Nacional de Bellas Artes](museo-nacional-de-bellas-artes)'
+      - 'Pasar un domingo en la [Feria de San Telmo](feria-de-san-telmo)'
+      - 'Caminar los [Bosques de Palermo](bosques-de-palermo) o la [Reserva Ecológica Costanera Sur](reserva-ecologica-costanera-sur)'
+      - 'Cruzar el Puente de la Mujer, en Puerto Madero'
     en:
-      - Walk from the Casa Rosada to Congress along Avenida de Mayo
-      - Step inside the Teatro Colón
-      - Go to Caminito, in La Boca
-      - Cross the Puente de la Mujer, in Puerto Madero
+      - 'Walk from the [Casa Rosada](casa-rosada) to [Congress](palacio-del-congreso) along Avenida de Mayo'
+      - 'Step inside the [Teatro Colón](teatro-colon)'
+      - 'Go to [Caminito](caminito), in La Boca'
+      - 'See the [Recoleta Cemetery](cementerio-de-la-recoleta) and the [Museo Nacional de Bellas Artes](museo-nacional-de-bellas-artes)'
+      - 'Spend a Sunday at the [San Telmo Fair](feria-de-san-telmo)'
+      - 'Walk the [Bosques de Palermo](bosques-de-palermo) or the [Costanera Sur Ecological Reserve](reserva-ecologica-costanera-sur)'
+      - 'Cross the Puente de la Mujer, in Puerto Madero'
   tip:
     es: 'En la ciudad el auto estorba: movete en subte, colectivo o a pie, y sacalo recién el día que salís.'
     en: 'A car is a nuisance in the city: get around by underground, bus or on foot, and only take it out the day you leave.'
@@ -37,3 +43,822 @@
       url: https://turismo.buenosaires.gob.ar/es/atractivo/puente-de-la-mujer
     - title: Turismo Buenos Aires
       url: https://turismo.buenosaires.gob.ar/es
+
+- id: teatro-colon
+  name: { es: 'Teatro Colón', en: 'Teatro Colón' }
+  role: visit
+  kind: heritage
+  worth: 3
+  appeal: { culture: 5 }
+  pos: [-34.6011, -58.3832]
+  tags: [city, culture]
+  plans:
+    - id: visita-guiada
+      what:
+        {
+          es: 'Hacer la visita guiada por la sala, los palcos y los talleres del teatro',
+          en: 'Take the guided tour of the main hall, the boxes and the theatre workshops',
+        }
+      hours: 1
+      effort: 1
+      guide: true
+  good: [rain]
+  crowd: [3, 3, 3, 3, 3, 3, 5, 3, 3, 3, 3, 3]
+  access: paved
+  car: no
+  about:
+    es: 'Teatro de ópera inaugurado en 1908, con una sala de siete niveles y la fama de tener una de las mejores acústicas del mundo. Se viene a recorrerlo con guía por dentro, aunque no haya función.'
+    en: 'An opera house opened in 1908, with a seven-level hall and a name for some of the best acoustics in the world. People come for the guided walk inside, even when there is no show.'
+  todo:
+    es:
+      [
+        'Mirar la cúpula pintada por Soldi desde la platea',
+        'Pasar por el Salón Dorado y el Foyer de los Bustos',
+        'Sacar entradas para una función, si coincide con tu viaje',
+      ]
+    en:
+      [
+        'Look up at the dome painted by Soldi from the stalls',
+        'Walk through the Salón Dorado and the Foyer de los Bustos',
+        'Book a show if one fits your trip',
+      ]
+  tip:
+    es: 'Las visitas se agotan en vacaciones y fines de semana: sacá el turno antes. En el centro, estacionar es caro y difícil; dejá el auto en una cochera.'
+    en: 'Tours sell out in holidays and at weekends: book ahead. Parking in the centre is expensive and hard; use a car park.'
+  notes:
+    - {
+        es: 'La visita guiada de 50 minutos costaba $ 37.000 en diciembre de 2026 (residentes argentinos con DNI, $ 18.000). Cierra el 1 de mayo, el 24, 25 y 31 de diciembre y el 1 de enero.',
+        en: 'The 50-minute guided tour cost $ 37,000 in December 2026 (Argentine residents with ID, $ 18,000). It is closed on 1 May, 24, 25 and 31 December and 1 January.',
+        checked: '2026-12-25',
+        url: 'https://www.teatrocolon.org.ar/es/visitas-guiadas',
+      }
+  wikipedia: 'Teatro Colón'
+  sources:
+    - {
+        title: 'Teatro Colón: visitas guiadas',
+        url: 'https://www.teatrocolon.org.ar/es/visitas-guiadas',
+      }
+    - {
+        title: 'Turismo Buenos Aires: Teatro Colón',
+        url: 'https://turismo.buenosaires.gob.ar/es/atractivo/teatro-colon',
+      }
+    - { title: 'Wikipedia: Teatro Colón', url: 'https://es.wikipedia.org/wiki/Teatro_Col%C3%B3n' }
+
+- id: casa-rosada
+  name: { es: 'Casa Rosada', en: 'Casa Rosada' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 4 }
+  pos: [-34.6083, -58.3696]
+  tags: [city, culture]
+  plans:
+    - id: museo
+      what:
+        {
+          es: 'Recorrer el museo anexo a la Casa Rosada, con objetos de presidentes y el mural de Siqueiros, y sacar fotos en la Plaza de Mayo',
+          en: "Walk the museum next to the Casa Rosada, with presidents' belongings and the Siqueiros mural, and take photos on Plaza de Mayo",
+        }
+      hours: 1.5
+      effort: 1
+  good: [rain]
+  crowd: [3, 3, 3, 3, 3, 3, 4, 3, 3, 3, 3, 3]
+  access: paved
+  car: no
+  openDays: [0, 3, 4, 5, 6]
+  about:
+    es: 'La sede del gobierno nacional frente a la Plaza de Mayo. Al lado, el museo del Bicentenario ocupa las antiguas galerías de la Aduana de Taylor y cuenta la historia del país en catorce arcos.'
+    en: "The seat of the national government, facing Plaza de Mayo. Beside it, the Bicentennial museum fills the old Aduana de Taylor galleries and tells the country's history in fourteen arches."
+  todo:
+    es:
+      [
+        'Recorrer la línea de tiempo de los catorce arcos del museo',
+        'Ver el mural Ejercicio plástico, de Siqueiros',
+        'Dar una vuelta a la plaza y mirar el frente de la Casa Rosada',
+      ]
+    en:
+      [
+        "Follow the timeline through the museum's fourteen arches",
+        'See the mural Ejercicio plástico by Siqueiros',
+        "Walk around the square and look at the Casa Rosada's front",
+      ]
+  tip:
+    es: 'El museo abre de miércoles a domingo y los horarios cambian: confirmalos antes de ir. Las visitas guiadas al edificio piden reserva previa y documento. Estacionar en la zona es complicado: usá una cochera o el subte (línea A).'
+    en: 'The museum opens Wednesday to Sunday and hours change: confirm before going. Tours of the building need advance booking and ID. Parking nearby is hard: use a car park or the underground (line A).'
+  wikipedia: 'Museo Casa Rosada'
+  sources:
+    - {
+        title: 'Wikipedia: Museo Casa Rosada',
+        url: 'https://es.wikipedia.org/wiki/Museo_Casa_Rosada',
+      }
+
+- id: cabildo-de-buenos-aires
+  name: { es: 'Cabildo de Buenos Aires', en: 'Buenos Aires Cabildo' }
+  role: visit
+  kind: museum
+  worth: 1
+  appeal: { culture: 3 }
+  pos: [-34.6088, -58.3737]
+  tags: [city, culture]
+  plans:
+    - id: museo
+      what:
+        {
+          es: 'Recorrer las salas del Cabildo, bajar al patio con aljibes y pasear por la galería de afuera',
+          en: "Go through the Cabildo's rooms, step into the courtyard with its cisterns and stroll the outer gallery",
+        }
+      hours: 1
+      effort: 1
+  good: [rain]
+  crowd: [3, 3, 3, 3, 3, 3, 4, 3, 3, 3, 3, 3]
+  access: paved
+  car: no
+  about:
+    es: 'Edificio colonial sobre la Plaza de Mayo donde funcionó el cabildo de la ciudad, hoy museo de la Revolución de Mayo. Guarda pinturas, joyas y objetos del siglo XVIII, y un patio con aljibes.'
+    en: 'A colonial building on Plaza de Mayo that housed the city council, now a museum of the May Revolution. It keeps paintings, jewellery and 18th-century objects, and a courtyard with cisterns.'
+  todo:
+    es:
+      [
+        'Ver la imprenta del virrey Vértiz y el arca de caudales',
+        'Pasar al patio de los aljibes',
+        'Combinarlo con el museo de la Casa Rosada, que queda a dos cuadras',
+      ]
+    en:
+      [
+        "See Viceroy Vértiz's printing press and the treasury chest",
+        'Step into the courtyard with the cisterns',
+        'Pair it with the Casa Rosada museum, two blocks away',
+      ]
+  tip:
+    es: 'Confirmá los días y horarios en el sitio del museo antes de ir. Para el auto, mejor una cochera lejos de la plaza.'
+    en: "Confirm days and hours on the museum's site before you go. For the car, use a car park away from the square."
+  wikipedia: 'Cabildo de Buenos Aires'
+  sources:
+    - {
+        title: 'Wikipedia: Cabildo de Buenos Aires',
+        url: 'https://es.wikipedia.org/wiki/Cabildo_de_Buenos_Aires',
+      }
+
+- id: feria-de-san-telmo
+  name: { es: 'Feria de San Telmo', en: 'San Telmo Fair' }
+  role: visit
+  kind: market
+  worth: 3
+  appeal: { culture: 4 }
+  pos: [-34.6205, -58.3718]
+  tags: [city, culture]
+  plans:
+    - id: feria
+      what:
+        {
+          es: 'Caminar la feria de antigüedades de la plaza Dorrego y los puestos de arte de la calle Humberto 1º',
+          en: 'Walk the antiques fair on Plaza Dorrego and the art stalls along Humberto 1º',
+        }
+      hours: 2.5
+      effort: 1
+      best: afternoon
+  good: [kids]
+  crowd: [4, 4, 3, 3, 3, 3, 4, 3, 3, 3, 3, 4]
+  access: paved
+  car: no
+  openDays: [0]
+  about:
+    es: 'Feria de domingo en la plaza Dorrego, con puestos de antigüedades y objetos viejos, y una feria de artistas a pocos pasos. Es la cita para sentarse en un bar del barrio y mirar el patio de tango.'
+    en: "A Sunday fair on Plaza Dorrego with antiques and old objects, and an artists' fair a few steps away. A good excuse to sit at a neighbourhood café and watch the tango on the square."
+  todo:
+    es:
+      [
+        'Revolver los puestos de antigüedades de la plaza',
+        'Mirar el patio de tango, todos los domingos',
+        'Seguir por Humberto 1º hasta los puestos de arte',
+      ]
+    en:
+      [
+        'Browse the antiques stalls on the square',
+        'Watch the tango on the square, every Sunday',
+        'Continue along Humberto 1º to the art stalls',
+      ]
+  tip:
+    es: 'Los domingos se llena y las calles se cortan: estacionar es muy difícil, así que dejá el auto en una cochera o vení en taxi. Cuidá la billetera entre la multitud.'
+    en: 'It gets packed on Sundays and streets are closed: parking is very hard, so use a car park or take a cab. Watch your wallet in the crowd.'
+  sources:
+    - {
+        title: 'Turismo Buenos Aires: Feria de San Telmo',
+        url: 'https://turismo.buenosaires.gob.ar/es/atractivo/feria-de-san-telmo',
+      }
+
+- id: caminito
+  name: { es: 'Caminito', en: 'Caminito' }
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-34.6393, -58.3625]
+  tags: [city, culture]
+  plans:
+    - id: paseo
+      what:
+        {
+          es: 'Caminar la calle de casas pintadas, mirar los bailarines de tango y recorrer los puestos de artesanos',
+          en: 'Walk the street of painted houses, watch the tango dancers and browse the craft stalls',
+        }
+      hours: 1.5
+      effort: 1
+      best: morning
+  good: [kids]
+  crowd: [4, 4, 3, 3, 3, 3, 4, 3, 3, 3, 3, 4]
+  access: paved
+  car: helps
+  about:
+    es: 'Pasaje peatonal de unos 130 metros en La Boca, con casas de colores que se repintaron según fotos históricas. Es la postal del barrio y queda a unos 400 metros de la Bombonera.'
+    en: "A pedestrian lane of about 130 metres in La Boca, with coloured houses repainted from historical photos. It is the neighbourhood's postcard, about 400 metres from La Bombonera."
+  todo:
+    es:
+      [
+        'Caminar el pasaje y ver las casas de chapa pintadas',
+        'Mirar a los bailarines de tango en las veredas',
+        'Seguir hasta la Bombonera, a unas cuadras',
+      ]
+    en:
+      [
+        'Walk the lane and see the painted tin houses',
+        'Watch the tango dancers on the pavements',
+        'Continue to La Bombonera, a few blocks away',
+      ]
+  tip:
+    es: 'El área turística es chica y vigilada, pero no te alejes de ella a pie. Si viajás en auto, dejalo en una playa de estacionamiento cerca de Caminito y evitá estacionar en la calle.'
+    en: "The tourist area is small and patrolled, but don't wander away from it on foot. If you drive, leave the car in a car park near Caminito and avoid street parking."
+  wikipedia: 'Caminito (La Boca)'
+  sources:
+    - {
+        title: 'Wikipedia: Caminito (La Boca)',
+        url: 'https://es.wikipedia.org/wiki/Caminito_(La_Boca)',
+      }
+
+- id: cementerio-de-la-recoleta
+  name: { es: 'Cementerio de la Recoleta', en: 'Recoleta Cemetery' }
+  role: visit
+  kind: heritage
+  worth: 3
+  appeal: { culture: 4 }
+  pos: [-34.5877, -58.3935]
+  tags: [city, culture]
+  plans:
+    - id: recorrido
+      what:
+        {
+          es: 'Recorrer los pasillos entre bóvedas y mausoleos y buscar la tumba de Evita',
+          en: "Walk the aisles between vaults and mausoleums and look for Evita's tomb",
+        }
+      hours: 1.5
+      effort: 1
+  crowd: [3, 3, 3, 3, 3, 3, 4, 3, 3, 3, 3, 3]
+  access: paved
+  car: no
+  about:
+    es: 'Primer cementerio público de la ciudad, abierto en 1822, con más de 4.700 bóvedas; muchas son monumentos históricos. Entre sus tumbas están las de Evita, Sarmiento, Roca y Mitre.'
+    en: "The city's first public cemetery, opened in 1822, with over 4,700 vaults; many are historic monuments. Its tombs include Evita, Sarmiento, Roca and Mitre."
+  todo:
+    es:
+      [
+        'Buscar la bóveda de Eva Perón',
+        'Ver el monumento a Rufina Cambaceres',
+        'Salir a la plaza de la basílica del Pilar y la feria de los fines de semana',
+      ]
+    en:
+      [
+        "Find Eva Perón's vault",
+        'See the Rufina Cambaceres monument',
+        'Step out to the square by the Pilar basilica and its weekend fair',
+      ]
+  tip:
+    es: 'Es un laberinto: pedí el plano en la entrada. La zona tiene estacionamiento escaso, mejor una cochera.'
+    en: 'It is a maze: ask for a map at the entrance. Parking around is scarce, use a car park.'
+  notes:
+    - {
+        es: 'Abre todos los días de 9 a 17 h.',
+        en: 'It opens daily from 9 am to 5 pm.',
+        checked: '2026-12-25',
+        url: 'https://turismo.buenosaires.gob.ar/es/atractivo/cementerio-de-la-recoleta',
+      }
+  wikipedia: 'Cementerio de la Recoleta'
+  sources:
+    - {
+        title: 'Turismo Buenos Aires: Cementerio de la Recoleta',
+        url: 'https://turismo.buenosaires.gob.ar/es/atractivo/cementerio-de-la-recoleta',
+      }
+    - {
+        title: 'Wikipedia: Cementerio de la Recoleta',
+        url: 'https://es.wikipedia.org/wiki/Cementerio_de_la_Recoleta',
+      }
+
+- id: museo-nacional-de-bellas-artes
+  name: { es: 'Museo Nacional de Bellas Artes', en: 'National Museum of Fine Arts' }
+  role: visit
+  kind: museum
+  worth: 3
+  appeal: { culture: 5 }
+  pos: [-34.5839, -58.3929]
+  tags: [city, culture]
+  plans:
+    - id: museo
+      what:
+        {
+          es: 'Recorrer las salas de arte argentino, europeo y latinoamericano',
+          en: 'Go through the rooms of Argentine, European and Latin American art',
+        }
+      hours: 2
+      effort: 1
+  good: [rain]
+  crowd: [2, 2, 3, 3, 3, 3, 4, 3, 3, 3, 3, 3]
+  access: paved
+  car: no
+  openDays: [0, 2, 3, 4, 5, 6]
+  about:
+    es: 'Museo de Recoleta con la mayor colección de arte argentino del país y obras de Goya, Rodin, Rembrandt y Picasso. Se ve en un par de horas y queda a pasos del cementerio.'
+    en: "A Recoleta museum with the country's largest collection of Argentine art and works by Goya, Rodin, Rembrandt and Picasso. A couple of hours is enough, a few steps from the cemetery."
+  todo:
+    es:
+      [
+        'Ver las obras de Cándido López y de Quinquela Martín',
+        'Pasar por las salas de arte europeo',
+        'Subir a las terrazas de esculturas',
+      ]
+    en:
+      [
+        'See the works of Cándido López and Quinquela Martín',
+        'Go through the European art rooms',
+        'Step up to the sculpture terraces',
+      ]
+  tip:
+    es: 'Cierra los lunes. Estacionar en Recoleta es difícil; usá una cochera.'
+    en: 'Closed on Mondays. Parking in Recoleta is hard; use a car park.'
+  notes:
+    - {
+        es: 'Abre de martes a viernes de 11 a 19.30 y sábados y domingos de 10 a 19.30.',
+        en: 'It opens Tuesday to Friday 11 am to 7.30 pm and Saturday and Sunday 10 am to 7.30 pm.',
+        checked: '2026-12-25',
+        url: 'https://turismo.buenosaires.gob.ar/es/atractivo/museo-nacional-de-bellas-artes',
+      }
+  sources:
+    - {
+        title: 'Turismo Buenos Aires: Museo Nacional de Bellas Artes',
+        url: 'https://turismo.buenosaires.gob.ar/es/atractivo/museo-nacional-de-bellas-artes',
+      }
+
+- id: malba
+  name: { es: 'MALBA', en: 'MALBA' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 4 }
+  pos: [-34.5769, -58.4034]
+  tags: [city, culture]
+  plans:
+    - id: museo
+      what:
+        {
+          es: 'Recorrer las salas de arte latinoamericano y las muestras temporarias',
+          en: 'Go through the Latin American art rooms and the temporary shows',
+        }
+      hours: 2
+      effort: 1
+  good: [rain]
+  crowd: [2, 2, 3, 3, 3, 3, 4, 3, 3, 3, 3, 3]
+  access: paved
+  car: no
+  openDays: [0, 1, 3, 4, 5, 6]
+  about:
+    es: 'Museo de arte latinoamericano del siglo XX y contemporáneo, en Palermo. Su colección permanente y sus muestras temporarias lo hacen una buena tarde de lluvia.'
+    en: 'A museum of 20th-century and contemporary Latin American art in Palermo. Its permanent collection and temporary shows make it a good rainy afternoon.'
+  todo:
+    es:
+      [
+        'Ver la colección permanente de arte latinoamericano',
+        'Recorrer la muestra temporaria del momento',
+        'Tomar un café en el museo',
+      ]
+    en:
+      [
+        'See the permanent collection of Latin American art',
+        'Go through the current temporary show',
+        'Have a coffee at the museum',
+      ]
+  tip:
+    es: 'Cierra los martes. Los horarios cambian por muestra y feriados: mirá su sitio antes de ir. La entrada con descuento los miércoles hay que confirmarla.'
+    en: 'Closed on Tuesdays. Hours change with shows and holidays: check its site before going. A Wednesday discount should be confirmed.'
+  notes:
+    - {
+        es: 'Abre jueves a lunes de 12 a 20 h y miércoles de 11 a 20 h; cierra los martes.',
+        en: 'It opens Thursday to Monday 12 pm to 8 pm and Wednesday 11 am to 8 pm; closed on Tuesdays.',
+        checked: '2026-12-25',
+        url: 'https://www.malba.org.ar/visitas/',
+      }
+  sources:
+    - { title: 'MALBA: visitas', url: 'https://www.malba.org.ar/visitas/' }
+
+- id: bosques-de-palermo
+  name: { es: 'Bosques de Palermo', en: 'Bosques de Palermo' }
+  role: visit
+  kind: park
+  worth: 2
+  appeal: { relax: 3, nature: 2 }
+  pos: [-34.5707, -58.4173]
+  tags: [city, forest, water]
+  plans:
+    - id: paseo
+      what:
+        {
+          es: 'Caminar por el Rosedal, bordear los lagos y recorrer el Jardín de los Poetas',
+          en: 'Walk the Rosedal, circle the lakes and stroll the Jardín de los Poetas',
+        }
+      hours: 3
+      effort: 1
+  good: [kids, picnic, dogs]
+  crowd: [3, 3, 3, 4, 3, 3, 3, 3, 4, 4, 4, 3]
+  access: paved
+  car: no
+  about:
+    es: 'Parque de unas 370 hectáreas en Palermo, con lagos, el Rosedal y el Planetario. Es el paseo de domingo de los porteños: mate, bicis y botes.'
+    en: "A park of about 370 hectares in Palermo, with lakes, the Rosedal and the Planetarium. It is the porteños' Sunday outing: mate, bikes and paddle boats."
+  todo:
+    es:
+      [
+        'Cruzar el puente blanco al Rosedal',
+        'Alquilar un bote en los lagos',
+        'Ir al Museo Sívori, junto al Rosedal',
+      ]
+    en:
+      [
+        'Cross the white bridge into the Rosedal',
+        'Rent a boat on the lakes',
+        'Visit the Sívori museum next to the Rosedal',
+      ]
+  tip:
+    es: 'Los fines de semana se llena de gente y falta lugar para estacionar: andá en subte o en bici. Si venís en auto, dejalo en una cochera de Palermo.'
+    en: 'Weekends bring crowds and little parking: take the underground or a bike. If you drive, use a car park in Palermo.'
+  wikipedia: 'Bosques de Palermo'
+  sources:
+    - {
+        title: 'Wikipedia: Bosques de Palermo',
+        url: 'https://es.wikipedia.org/wiki/Bosques_de_Palermo',
+      }
+
+- id: jardin-botanico-carlos-thays
+  name: { es: 'Jardín Botánico Carlos Thays', en: 'Carlos Thays Botanical Garden' }
+  role: visit
+  kind: park
+  worth: 1
+  appeal: { relax: 2, nature: 2 }
+  pos: [-34.5829, -58.4173]
+  tags: [city, forest]
+  plans:
+    - id: paseo
+      what:
+        {
+          es: 'Pasear entre árboles de todo el mundo y entrar al invernadero art nouveau',
+          en: 'Stroll among trees from all over the world and enter the art nouveau greenhouse',
+        }
+      hours: 1.5
+      effort: 1
+  good: [kids, picnic]
+  crowd: [2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+  access: paved
+  car: no
+  about:
+    es: 'Jardín de casi ocho hectáreas inaugurado en 1898 y diseñado por Carlos Thays, con cinco invernaderos. Es gratis y sirve para un descanso entre museos.'
+    en: 'A garden of almost eight hectares opened in 1898 and designed by Carlos Thays, with five greenhouses. It is free and a good break between museums.'
+  todo:
+    es:
+      [
+        'Recorrer el invernadero de bromelias y helechos',
+        'Caminar entre los senderos del jardín',
+        'Seguir hacia el Ecoparque o el Rosedal, a unos minutos',
+      ]
+    en:
+      [
+        'Walk through the bromeliad and fern greenhouse',
+        "Stroll the garden's paths",
+        'Continue to the Ecoparque or the Rosedal, minutes away',
+      ]
+  tip:
+    es: 'Confirmá los horarios en el sitio oficial. Es mejor llegar en subte o a pie: el estacionamiento en Palermo es complicado.'
+    en: 'Confirm hours on the official site. Better to come by underground or on foot: parking in Palermo is awkward.'
+  wikipedia: 'Jardín Botánico Carlos Thays'
+  sources:
+    - {
+        title: 'Wikipedia: Jardín Botánico Carlos Thays',
+        url: 'https://es.wikipedia.org/wiki/Jard%C3%ADn_Bot%C3%A1nico_Carlos_Thays',
+      }
+
+- id: reserva-ecologica-costanera-sur
+  name: { es: 'Reserva Ecológica Costanera Sur', en: 'Costanera Sur Ecological Reserve' }
+  role: visit
+  kind: park
+  worth: 2
+  appeal: { nature: 2, wildlife: 3 }
+  pos: [-34.6069, -58.3515]
+  tags: [city, wildlife, water]
+  plans:
+    - id: sendero
+      what:
+        {
+          es: 'Caminar los senderos entre lagunas y pastizales, buscando aves, hasta los miradores del río',
+          en: 'Walk the paths between lagoons and grassland, looking for birds, as far as the river viewpoints',
+        }
+      hours: 2.5
+      effort: 1
+      best: morning
+      km: 8
+  good: [kids]
+  crowd: [3, 3, 3, 3, 3, 2, 3, 2, 3, 3, 3, 3]
+  access: paved
+  car: helps
+  openDays: [0, 2, 3, 4, 5, 6]
+  about:
+    es: 'Unas 350 hectáreas de humedal en la costa del Río de la Plata, que crecieron sobre escombros. Hay cientos de especies de aves y varios circuitos a pie.'
+    en: 'About 350 hectares of wetland on the Río de la Plata shore, grown over rubble. It has hundreds of bird species and several walking circuits.'
+  todo:
+    es:
+      [
+        'Hacer el Circuito Grande, de unos 8 km',
+        'Mirar aves desde el Circuito del Río',
+        'Ver los cisnes de cuello negro en las lagunas',
+      ]
+    en:
+      [
+        'Do the Circuito Grande, about 8 km',
+        'Watch birds from the Circuito del Río',
+        'See black-necked swans on the lagoons',
+      ]
+  tip:
+    es: 'Cierra los lunes y los días de lluvia. Llevá agua y protector: casi no hay sombra. La entrada sur tiene baños e información.'
+    en: 'Closed on Mondays and rainy days. Bring water and sunscreen: there is little shade. The south entrance has toilets and information.'
+  notes:
+    - {
+        es: 'Abre de martes a domingo de 8 a 18 h en invierno y hasta las 19 h en verano; cierra los lunes y con lluvia. La entrada es gratis.',
+        en: 'It opens Tuesday to Sunday 8 am to 6 pm in winter and until 7 pm in summer; closed on Mondays and in rain. Entry is free.',
+        checked: '2026-12-25',
+        url: 'https://es.wikipedia.org/wiki/Reserva_Ecol%C3%B3gica_Costanera_Sur',
+      }
+  wikipedia: 'Reserva Ecológica Costanera Sur'
+  sources:
+    - {
+        title: 'Wikipedia: Reserva Ecológica Costanera Sur',
+        url: 'https://es.wikipedia.org/wiki/Reserva_Ecol%C3%B3gica_Costanera_Sur',
+      }
+
+- id: palacio-barolo
+  name: { es: 'Palacio Barolo', en: 'Palacio Barolo' }
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-34.6097, -58.3857]
+  tags: [city, culture]
+  plans:
+    - id: visita-guiada
+      what:
+        {
+          es: 'Hacer la visita guiada por el edificio, de los pasillos a la torre',
+          en: 'Take the guided visit through the building, from the corridors to the tower',
+        }
+      hours: 1.5
+      effort: 1
+      guide: true
+  good: [rain]
+  crowd: [3, 3, 3, 3, 3, 3, 4, 3, 3, 3, 3, 3]
+  access: paved
+  car: no
+  about:
+    es: 'Edificio de oficinas de la avenida de Mayo, de 1923, con una torre y un faro que se visita con guía. Se recorre en un rato y queda a dos pasos del Congreso.'
+    en: 'An office building on Avenida de Mayo, from 1923, with a tower and a lighthouse that you visit on a guided tour. It takes a short while and is a step from Congress.'
+  todo:
+    es:
+      [
+        'Hacer la visita guiada y subir a la torre',
+        'Mirar el hall de entrada y los pasillos',
+        'Cruzar a ver el Congreso',
+      ]
+    en:
+      [
+        'Take the guided visit and go up the tower',
+        'Look at the entrance hall and corridors',
+        'Cross the road to see Congress',
+      ]
+  tip:
+    es: 'Se visita con guía y conviene reservar. Los horarios cambian según el día; confirmalos con los operadores del edificio. Estacionar cerca es difícil.'
+    en: "Visits are guided and booking is wise. Hours change by day; confirm with the building's operators. Parking nearby is hard."
+  sources:
+    - {
+        title: 'Palacio Barolo: visitas guiadas',
+        url: 'https://www.palaciobarolo.com.ar/visitas-guiadas',
+      }
+    - {
+        title: 'Turismo Buenos Aires: Palacio Barolo',
+        url: 'https://turismo.buenosaires.gob.ar/es/atractivo/palacio-barolo',
+      }
+
+- id: palacio-del-congreso
+  name: { es: 'Palacio del Congreso', en: 'Palacio del Congreso' }
+  role: visit
+  kind: heritage
+  worth: 1
+  appeal: { culture: 3 }
+  pos: [-34.6098, -58.3927]
+  tags: [city, culture]
+  plans:
+    - id: visita-guiada
+      what:
+        {
+          es: 'Hacer la visita guiada por el recinto, el Salón Azul y la biblioteca',
+          en: 'Take the guided visit of the chamber, the Salón Azul and the library',
+        }
+      hours: 1
+      effort: 1
+      guide: true
+  good: [rain]
+  crowd: [2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+  access: paved
+  car: no
+  about:
+    es: 'El edificio del Poder Legislativo, terminado en 1906 y rematado por una cúpula de unos 80 metros. Se visita con guía y muestra salones con mucho mármol y vitrales.'
+    en: 'The home of the legislature, finished in 1906 and topped by a dome about 80 metres high. It is visited with a guide and shows halls full of marble and stained glass.'
+  todo:
+    es:
+      [
+        'Hacer la visita guiada por el recinto y el Salón Azul',
+        'Ver la biblioteca de nogal',
+        'Cruzar a la plaza y mirar la fachada',
+      ]
+    en:
+      [
+        'Take the guided visit through the chamber and the Salón Azul',
+        'See the walnut library',
+        'Cross to the square and look at the façade',
+      ]
+  tip:
+    es: 'Las visitas dependen del calendario legislativo: mirá congreso.gob.ar antes de ir. Dejá el auto en una cochera.'
+    en: 'Visits depend on the legislative calendar: check congreso.gob.ar before going. Leave the car in a car park.'
+  wikipedia: 'Palacio del Congreso de la Nación Argentina'
+  sources:
+    - {
+        title: 'Wikipedia: Palacio del Congreso de la Nación Argentina',
+        url: 'https://es.wikipedia.org/wiki/Palacio_del_Congreso_de_la_Naci%C3%B3n_Argentina',
+      }
+
+- id: museo-evita
+  name: { es: 'Museo Evita', en: 'Evita Museum' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-34.5807, -58.4147]
+  tags: [city, culture]
+  plans:
+    - id: museo
+      what:
+        {
+          es: 'Recorrer la muestra sobre la vida de Eva Perón, con su ropa y objetos personales',
+          en: "Go through the exhibition on Eva Perón's life, with her clothes and personal objects",
+        }
+      hours: 1.5
+      effort: 1
+  good: [rain]
+  crowd: [2, 2, 3, 3, 3, 3, 4, 3, 3, 3, 3, 3]
+  access: paved
+  car: no
+  openDays: [0, 2, 3, 4, 5, 6]
+  about:
+    es: 'Museo en Palermo sobre la vida de Eva Perón, con su vestuario, objetos personales y material gráfico. Hay un restaurante en el patio.'
+    en: "A museum in Palermo about Eva Perón's life, with her wardrobe, personal objects and printed material. There is a restaurant in the courtyard."
+  todo:
+    es:
+      [
+        'Hacer la visita guiada por su carrera política',
+        'Ver los vestidos y objetos personales',
+        'Almorzar en el patio',
+      ]
+    en:
+      [
+        'Take the guided tour of her political career',
+        'See the dresses and personal objects',
+        'Have lunch in the courtyard',
+      ]
+  tip:
+    es: 'Cierra los lunes. Se paga entrada: confirmá el valor antes de ir.'
+    en: 'Closed on Mondays. There is an admission fee: confirm the price before you go.'
+  notes:
+    - {
+        es: 'Abre de martes a domingo de 11 a 19 h; cierra los lunes.',
+        en: 'It opens Tuesday to Sunday 11 am to 7 pm; closed on Mondays.',
+        checked: '2026-12-25',
+        url: 'https://turismo.buenosaires.gob.ar/es/atractivo/museo-evita',
+      }
+  sources:
+    - {
+        title: 'Turismo Buenos Aires: Museo Evita',
+        url: 'https://turismo.buenosaires.gob.ar/es/atractivo/museo-evita',
+      }
+
+- id: museo-argentino-de-ciencias-naturales
+  name: { es: 'Museo Argentino de Ciencias Naturales', en: 'Argentine Museum of Natural Sciences' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-34.6056, -58.4375]
+  tags: [city, culture]
+  plans:
+    - id: museo
+      what:
+        {
+          es: 'Recorrer las salas de dinosaurios, aves, minerales y el acuario',
+          en: 'Go through the halls of dinosaurs, birds, minerals and the aquarium',
+        }
+      hours: 2
+      effort: 1
+  good: [kids, rain]
+  crowd: [2, 2, 3, 3, 3, 3, 4, 3, 3, 3, 3, 3]
+  access: paved
+  car: no
+  about:
+    es: 'Museo del Parque Centenario con millones de ejemplares, salas de dinosaurios, aves, geología y un acuario. Es una buena opción con chicos o con mal tiempo.'
+    en: 'A museum by Parque Centenario with millions of specimens and halls on dinosaurs, birds, geology and an aquarium. A good pick with children or in bad weather.'
+  todo:
+    es:
+      [
+        'Ver las reproducciones de dinosaurios',
+        'Recorrer la sala de aves y el acuario',
+        'Caminar por el Parque Centenario, al lado',
+      ]
+    en:
+      [
+        'See the dinosaur reproductions',
+        'Go through the bird hall and the aquarium',
+        'Stroll Parque Centenario next door',
+      ]
+  tip:
+    es: 'Confirmá días y horarios en el sitio del museo. Queda en un barrio residencial, con estacionamiento más fácil que en el centro.'
+    en: "Confirm days and hours on the museum's site. It is in a residential area where parking is easier than downtown."
+  wikipedia: 'Museo Argentino de Ciencias Naturales Bernardino Rivadavia'
+  sources:
+    - {
+        title: 'Wikipedia: Museo Argentino de Ciencias Naturales Bernardino Rivadavia',
+        url: 'https://es.wikipedia.org/wiki/Museo_Argentino_de_Ciencias_Naturales_Bernardino_Rivadavia',
+      }
+
+- id: feria-de-mataderos
+  name: { es: 'Feria de Mataderos', en: 'Mataderos Fair' }
+  role: visit
+  kind: market
+  worth: 3
+  appeal: { culture: 4 }
+  pos: [-34.6625, -58.5]
+  tags: [city, culture]
+  plans:
+    - id: feria
+      what:
+        {
+          es: 'Recorrer los puestos de artesanías y comidas, mirar los espectáculos folklóricos y las destrezas gauchas',
+          en: 'Browse the craft and food stalls, watch folk shows and gaucho skills',
+        }
+      hours: 3
+      effort: 1
+  good: [kids]
+  crowd: [1, 1, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+  access: paved
+  car: helps
+  closedMonths: [1, 2]
+  openDays: [0]
+  about:
+    es: 'Feria de domingo en Mataderos, frente al viejo mercado de hacienda, con artesanías, comida criolla y música folklórica. Es la salida de los porteños para el folklore.'
+    en: "A Sunday fair in Mataderos, in front of the old livestock market, with crafts, criollo food and folk music. It is the porteños' folklore outing."
+  todo:
+    es:
+      [
+        'Comer empanadas, locro o choripán en los puestos',
+        'Mirar las carreras de sortija',
+        'Anotarte en un taller de danza o guitarra',
+      ]
+    en:
+      [
+        'Eat empanadas, locro or choripán at the stalls',
+        'Watch the ring-catching races',
+        'Join a dance or guitar workshop',
+      ]
+  tip:
+    es: 'Se suspende con lluvia. Queda lejos del centro: venir en auto es lo más fácil y hay lugar para estacionar en las calles vecinas.'
+    en: 'It is cancelled in rain. It is far from the centre: driving is easiest, with parking on the nearby streets.'
+  notes:
+    - {
+        es: 'La feria funciona los domingos de marzo a diciembre, de 11 a 19 h.',
+        en: 'The fair runs on Sundays from March to December, 11 am to 7 pm.',
+        checked: '2026-12-25',
+        url: 'https://turismo.buenosaires.gob.ar/es/atractivo/feria-de-mataderos',
+      }
+  sources:
+    - {
+        title: 'Turismo Buenos Aires: Feria de Mataderos',
+        url: 'https://turismo.buenosaires.gob.ar/es/atractivo/feria-de-mataderos',
+      }

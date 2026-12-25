@@ -78,8 +78,8 @@
       url: https://es.wikipedia.org/wiki/Paran%C3%A1_(Argentina)
 - id: cayasta
   name:
-    es: Cayastá (Santa Fe la Vieja)
-    en: Cayastá (Old Santa Fe)
+    es: Ruinas de Santa Fe la Vieja
+    en: Ruins of Old Santa Fe
   role: visit
   pos: [-31.2092, -60.1608]
   tags: [culture, water]
