@@ -14,12 +14,12 @@
   todo:
     es:
       - 'Caminar la plaza Libertad, el centro histórico'
-      - 'Ver la catedral y el Centro Cultural del Bicentenario, en el ex Cabildo'
+      - 'Ver la catedral y recorrer el [Centro Cultural del Bicentenario](centro-cultural-del-bicentenario), en el ex Cabildo'
       - 'Pasear por la costanera del río Dulce'
       - 'Ir a una peña a escuchar chacareras'
     en:
       - 'Walk Plaza Libertad, the historic centre'
-      - 'See the cathedral and the Centro Cultural del Bicentenario, in the former Cabildo'
+      - 'See the cathedral and tour the [Centro Cultural del Bicentenario](centro-cultural-del-bicentenario), in the former Cabildo'
       - 'Stroll the Dulce river waterfront'
       - 'Go to a peña to hear chacareras'
   tip:
@@ -60,11 +60,13 @@
   todo:
     es:
       - 'Bañarte en aguas termales'
-      - 'Practicar deportes náuticos o pescar en el dique Frontal y el embalse'
+      - 'Caminar las pasarelas de la [reserva Tara Inti](reserva-tara-inti), sobre el río'
+      - 'Practicar deportes náuticos o pescar en el [dique Frontal](dique-frontal-de-rio-hondo) y el embalse'
       - 'Pasar por el autódromo'
     en:
       - 'Bathe in thermal water'
-      - 'Do water sports or fish at the Frontal dam and the reservoir'
+      - 'Walk the boardwalks of the [Tara Inti reserve](reserva-tara-inti), over the river'
+      - 'Do water sports or fish at the [Frontal dam](dique-frontal-de-rio-hondo) and the reservoir'
       - 'Drop by the racing circuit'
   tip:
     es: 'La mejor época es de marzo a noviembre: en verano es temporada de lluvias.'
@@ -83,13 +85,21 @@
       }
 
 - id: villa-ojo-de-agua
-  name:
-    es: 'Villa Ojo de Agua y sierras de Sumampa'
-    en: 'Villa Ojo de Agua and the Sumampa hills'
+  name: { es: 'Villa Ojo de Agua', en: 'Villa Ojo de Agua' }
   role: visit
   pos: [-29.5028, -63.695]
   tags: [town, mountain, trek]
-  hours: 5
+  kind: park
+  worth: 1
+  plans:
+    - id: sierras
+      what:
+        es: 'Bañarte en el arroyo El Cajón o en el dique de Báez y caminar por las sierras'
+        en: 'Swim in the El Cajón stream or the Báez dam and walk through the hills'
+      hours: 5
+      effort: 2
+      best: morning
+  good: [kids, swim, picnic, dogs]
   appeal: { nature: 2, trek: 2 }
   crowd: [3, 2, 2, 2, 1, 1, 2, 1, 1, 2, 2, 3]
   access: paved
@@ -102,10 +112,12 @@
       - 'Ir al arroyo El Cajón'
       - 'Acercarte al dique de Báez'
       - 'Preguntar en el pueblo por las pinturas rupestres'
+      - 'Visitar el [santuario de Sumampa](santuario-de-sumampa), a unos 40 km'
     en:
       - 'Go to the El Cajón stream'
       - 'Visit the Báez dam'
       - 'Ask in town about the rock paintings'
+      - 'Visit the [Sumampa sanctuary](santuario-de-sumampa), about 40 km away'
   tip:
     es: 'Las lluvias de diciembre a marzo complican el acceso a las sierras: la época recomendada es de abril a noviembre. Consultá en el pueblo cómo están los caminos a cada paraje.'
     en: 'Rains from December to March make the hills hard to reach: the recommended season is April to November. Ask in town about the roads to each site.'
@@ -125,7 +137,17 @@
   role: visit
   pos: [-28.3697, -64.7946]
   tags: [town, mountain, trek]
-  hours: 4
+  kind: town
+  worth: 1
+  plans:
+    - id: sierras
+      what:
+        es: 'Caminar los senderos de las sierras de Guasayán y bajar a los arroyos'
+        en: 'Walk the Guasayán hill trails and go down to the streams'
+      hours: 4
+      effort: 2
+      best: morning
+  good: [kids, picnic, dogs]
   appeal: { relax: 1, nature: 2 }
   crowd: [2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
   access: paved
@@ -160,3 +182,240 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
+
+- id: centro-cultural-del-bicentenario
+  name: { es: 'Centro Cultural del Bicentenario', en: 'Centro Cultural del Bicentenario' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-27.7871, -64.2601]
+  tags: [culture, city]
+  plans:
+    - id: museos
+      what:
+        {
+          es: 'Recorrer los tres museos del ex Cabildo: historia, ciencias antropológicas y bellas artes',
+          en: 'Walk the three museums in the former Cabildo: history, anthropology and fine arts',
+        }
+      hours: 2
+      effort: 1
+  good: [rain, kids]
+  crowd: [1, 1, 2, 2, 2, 2, 3, 2, 2, 2, 2, 1]
+  access: paved
+  car: no
+  openDays: [0, 2, 3, 4, 5, 6]
+  about:
+    es: 'Complejo cultural en el centro, en parte del antiguo edificio de gobierno de 1868. Reúne el museo histórico Di Lullo, el de ciencias Wagner y el de bellas artes Gómez Cornet.'
+    en: 'A cultural complex downtown, in part of the old government building of 1868. It holds the Di Lullo history museum, the Wagner science museum and the Gómez Cornet fine arts museum.'
+  todo:
+    es:
+      [
+        'Ver las piezas arqueológicas del Chaco santiagueño en el museo Wagner',
+        'Subir a las salas de arte de Gómez Cornet y Quinquela Martín',
+      ]
+    en:
+      [
+        'See the archaeological pieces from the Santiago Chaco in the Wagner museum',
+        'Go up to the art rooms with Gómez Cornet and Quinquela Martín',
+      ]
+  tip:
+    es: 'Es una buena mañana de calor para estar adentro, que acá aprieta. Cierra los lunes.'
+    en: 'A good way to spend a hot morning indoors, which matters here. Closed Mondays.'
+  notes:
+    - {
+        es: 'Abre de martes a sábado de 9 a 14 y de 16 a 21 h, y los domingos de 16 a 21 h; cierra los lunes. Confirmá antes de ir.',
+        en: 'Open Tuesday to Saturday 9:00 to 14:00 and 16:00 to 21:00, and Sundays 16:00 to 21:00; closed Mondays. Confirm before going.',
+        checked: '2026-12-25',
+        url: 'https://es.wikipedia.org/wiki/Centro_Cultural_del_Bicentenario_(Santiago_del_Estero)',
+      }
+  wikipedia: 'Centro Cultural del Bicentenario (Santiago del Estero)'
+  sources:
+    - {
+        title: 'Wikipedia: Centro Cultural del Bicentenario (Santiago del Estero)',
+        url: 'https://es.wikipedia.org/wiki/Centro_Cultural_del_Bicentenario_(Santiago_del_Estero)',
+      }
+
+- id: reserva-tara-inti
+  name: { es: 'Reserva Tara Inti', en: 'Tara Inti Reserve' }
+  role: visit
+  kind: park
+  worth: 2
+  appeal: { nature: 2, wildlife: 3, relax: 2 }
+  pos: [-27.5167, -64.8829]
+  tags: [forest, wildlife, water]
+  plans:
+    - id: pasarelas
+      what:
+        {
+          es: 'Caminar las pasarelas de madera entre los humedales y parar en los cuatro miradores',
+          en: 'Walk the wooden walkways through the wetland and stop at the four lookouts',
+        }
+      hours: 1.5
+      effort: 1
+      best: morning
+  good: [kids, picnic, dogs]
+  crowd: [1, 1, 1, 2, 3, 4, 4, 4, 3, 2, 1, 1]
+  access: paved
+  car: helps
+  about:
+    es: 'Reserva de 24 hectáreas en una isla del río Dulce, a unos 3 km de las termas, con 600 m de pasarelas de quebracho y cuatro miradores. Pasan más de cien especies de aves al año.'
+    en: 'A 24-hectare reserve on an island in the Dulce river, about 3 km from the hot springs, with 600 m of quebracho walkways and four lookouts. Over a hundred bird species pass through each year.'
+  todo:
+    es: ['Mirar aves desde los miradores', 'Hacer el picnic en la isla']
+    en: ['Watch birds from the lookouts', 'Have a picnic on the island']
+  tip:
+    es: 'Llegás por un puente sobre el río. Andá temprano o a la tarde: en verano hace mucho calor y llueve.'
+    en: 'You get there over a bridge across the river. Go early or late: summer is very hot and rainy.'
+  notes:
+    - {
+        es: 'Abre todos los días, desde temprano hasta la tardecita. El acceso puede cambiar con el nivel del río: confirmalo en la oficina de turismo.',
+        en: 'Open daily, from early morning until late afternoon. Access can change with the river level: confirm at the tourist office.',
+        checked: '2026-12-25',
+        url: 'https://www.welcomeargentina.com/termasderiohondo/reserva-recreativa-natural-tara-inti.html',
+      }
+  sources:
+    - {
+        title: 'Reserva Tara Inti (Welcome Argentina)',
+        url: 'https://www.welcomeargentina.com/termasderiohondo/reserva-recreativa-natural-tara-inti.html',
+      }
+
+- id: dique-frontal-de-rio-hondo
+  name: { es: 'Dique Frontal de Río Hondo', en: 'Río Hondo Frontal Dam' }
+  role: visit
+  kind: lake
+  worth: 1
+  appeal: { water: 3, relax: 2 }
+  pos: [-27.5289, -64.8813]
+  tags: [water]
+  plans:
+    - id: dique
+      what:
+        {
+          es: 'Mirar el embalse desde el dique y pasar la tarde con pesca o deportes náuticos',
+          en: 'Look over the reservoir from the dam and spend the afternoon fishing or on the water',
+        }
+      hours: 2
+      effort: 1
+      best: afternoon
+  good: [kids, picnic]
+  crowd: [1, 1, 1, 2, 3, 4, 4, 4, 3, 2, 1, 1]
+  access: paved
+  car: helps
+  about:
+    es: 'Embalse de unos 330 km² a 3,5 km de las termas, entre Santiago del Estero y Tucumán, con un dique de más de 4 km. Se pesca dorado, boga y pejerrey y se practican vela y esquí acuático.'
+    en: 'A reservoir of about 330 km² 3.5 km from the hot springs, between Santiago del Estero and Tucumán, with a dam over 4 km long. It has dorado, boga and silverside fishing, plus sailing and water skiing.'
+  todo:
+    es: ['Pescar dorado, boga o pejerrey', 'Mirar el atardecer sobre el lago']
+    en: ['Fish for dorado, boga or silverside', 'Watch the sunset over the lake']
+  tip:
+    es: 'El agua del embalse tiene sedimentos y contaminación que viene de Tucumán: consultá antes de meterte a nadar.'
+    en: 'The reservoir water carries silt and pollution from Tucumán: ask before swimming.'
+  wikipedia: 'Embalse de Río Hondo'
+  sources:
+    - {
+        title: 'Wikipedia: Embalse de Río Hondo',
+        url: 'https://es.wikipedia.org/wiki/Embalse_de_R%C3%ADo_Hondo',
+      }
+
+- id: santuario-de-sumampa
+  name:
+    {
+      es: 'Santuario de Nuestra Señora de la Consolación de Sumampa',
+      en: 'Sanctuary of Nuestra Señora de la Consolación de Sumampa',
+    }
+  role: visit
+  kind: heritage
+  worth: 1
+  appeal: { culture: 2 }
+  pos: [-29.3833, -63.4718]
+  tags: [culture, town]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Visitar el santuario de la Virgen de Sumampa y caminar el pueblo en el valle serrano',
+          en: 'Visit the sanctuary of the Virgin of Sumampa and walk the village in the hill valley',
+        }
+      hours: 1
+      effort: 1
+  good: [rain]
+  crowd: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 3, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Santuario jesuita de 1648, reconstruido en 1782 y 1808, que se considera el más antiguo del país. Guarda la Virgen de Sumampa, una imagen de barro de unos 25 cm, que atrae peregrinos cada noviembre.'
+    en: 'A Jesuit sanctuary from 1648, rebuilt in 1782 and 1808, regarded as the oldest in the country. It houses the Virgin of Sumampa, a 25 cm clay image that draws pilgrims every November.'
+  todo:
+    es:
+      [
+        'Ver la imagen de la Virgen de Sumampa',
+        'Combinarlo con las sierras de Sumampa, en Villa Ojo de Agua',
+      ]
+    en:
+      [
+        'See the image of the Virgin of Sumampa',
+        'Combine it with the Sumampa hills, at Villa Ojo de Agua',
+      ]
+  tip:
+    es: 'Las fiestas patronales son del 21 al 23 de noviembre y el pueblo se llena de peregrinos. El resto del año es muy tranquilo.'
+    en: 'The patronal festivities run 21 to 23 November and the village fills with pilgrims. The rest of the year it is very quiet.'
+  wikipedia: 'Sumampa'
+  sources:
+    - { title: 'Wikipedia: Sumampa', url: 'https://es.wikipedia.org/wiki/Sumampa' }
+
+- id: parque-nacional-copo
+  name: { es: 'Parque Nacional Copo', en: 'Copo National Park' }
+  role: visit
+  kind: park
+  worth: 1
+  appeal: { nature: 3, wildlife: 4 }
+  pos: [-26.237, -61.8329]
+  tags: [forest, wildlife]
+  plans:
+    - id: monte
+      what:
+        {
+          es: 'Recorrer los caminos del monte chaqueño buscando fauna y pasar por la intendencia',
+          en: 'Drive the tracks of the Chaco forest looking for wildlife, and stop at the park office',
+        }
+      hours: 4
+      effort: 2
+      best: morning
+  crowd: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'Parque de unas 118.000 hectáreas en el Chaco seco, en el extremo norte de la provincia, con quebrachos centenarios, sabanas y fauna como el tatú carreta, el chancho quimilero y el ñandú. La entrada es gratuita.'
+    en: 'A park of about 118,000 hectares in the dry Chaco, in the far north of the province, with old quebracho forest, savannas and wildlife such as the giant armadillo, collared peccary and rhea. Entry is free.'
+  todo:
+    es:
+      [
+        'Pasar por la intendencia en Pampa de los Guanacos para pedir indicaciones',
+        'Buscar al tatú carreta y al ñandú',
+      ]
+    en:
+      [
+        'Stop at the park office in Pampa de los Guanacos for directions',
+        'Look for the giant armadillo and the rhea',
+      ]
+  tip:
+    es: 'Está lejos y sin servicios, no hay agua permanente y en verano supera los 43 °C con lluvias fuertes, así que conviene ir entre abril y octubre. Escribí o llamá a la intendencia (copo@apn.gob.ar, 03841-400606) antes de ir, para saber cómo están los caminos.'
+    en: 'It is remote with no services, has no permanent water, and in summer it exceeds 43 °C with heavy rain, so April to October is the better window. Email or call the park office (copo@apn.gob.ar, 03841-400606) before going to learn the state of the tracks.'
+  notes:
+    - {
+        es: 'La intendencia atiende de 7 a 15 h, en la ruta nacional 16, en Pampa de los Guanacos.',
+        en: 'The park office is open 7:00 to 15:00, on National Route 16, in Pampa de los Guanacos.',
+        checked: '2026-12-25',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/copo',
+      }
+  wikipedia: 'Parque nacional Copo'
+  sources:
+    - {
+        title: 'Parque Nacional Copo (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/copo',
+      }
+    - {
+        title: 'Wikipedia: Parque nacional Copo',
+        url: 'https://es.wikipedia.org/wiki/Parque_nacional_Copo',
+      }

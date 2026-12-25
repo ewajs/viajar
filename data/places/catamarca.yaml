@@ -16,10 +16,18 @@
       - 'Entrar a la basílica de la Virgen del Valle, monumento histórico nacional desde 1941'
       - 'Caminar la plaza 25 de Mayo, armada entre 1859 y 1869'
       - 'Ver en la iglesia de San Francisco el corazón de Fray Mamerto Esquiú'
+      - 'Recorrer el [Museo Adán Quiroga](museo-adan-quiroga)'
+      - 'Visitar el [Pueblo Perdido de la Quebrada](pueblo-perdido-de-la-quebrada)'
+      - 'Salir en kayak al [dique El Jumeal](dique-el-jumeal), al atardecer'
+      - 'Subir a la [Cuesta del Portezuelo](cuesta-del-portezuelo) o al [dique Las Pirquitas](dique-las-pirquitas)'
     en:
       - 'Step into the Virgen del Valle basilica, a national historic monument since 1941'
       - 'Walk Plaza 25 de Mayo, laid out between 1859 and 1869'
       - 'See Fray Mamerto Esquiú’s heart in the church of San Francisco'
+      - 'Tour the [Adán Quiroga Museum](museo-adan-quiroga)'
+      - 'Visit the [Pueblo Perdido de la Quebrada](pueblo-perdido-de-la-quebrada)'
+      - 'Go kayaking at [El Jumeal dam](dique-el-jumeal) at sunset'
+      - 'Go up the [Cuesta del Portezuelo](cuesta-del-portezuelo) or to [Las Pirquitas dam](dique-las-pirquitas)'
   tip:
     es: 'Es semiárida y calurosa: en verano las máximas rondan los 34 °C, y en octubre y noviembre sopla fuerte el viento del noreste.'
     en: 'It is semi-arid and hot: summer highs are around 34 °C, and in October and November a strong north-east wind blows.'
@@ -57,12 +65,16 @@
       - 'Ver tejer y comprar ponchos belichos'
       - 'Visitar el museo arqueológico Cóndor Huasi'
       - 'Subir al monumento a la Virgen de Belén, que es el mirador de la ciudad'
-      - 'Hacer una escapada a El Shincal, cerca de Londres, a unos 20 km'
+      - 'Hacer una escapada a [El Shincal](el-shincal), cerca de Londres, a unos 20 km'
+      - 'Ir con guía a los [Castillos de Villa Vil](castillos-de-villa-vil)'
+      - 'Seguir por la ruta 43 hasta la [reserva Laguna Blanca](laguna-blanca) a ver vicuñas'
     en:
       - 'Watch ponchos being woven, and buy one'
       - 'Visit the Cóndor Huasi archaeological museum'
       - 'Climb to the Virgin of Belén monument, which is the town’s viewpoint'
-      - 'Make a side trip to El Shincal, near Londres, about 20 km away'
+      - 'Make a side trip to [El Shincal](el-shincal), near Londres, about 20 km away'
+      - 'Go with a guide to the [Castillos de Villa Vil](castillos-de-villa-vil)'
+      - 'Carry on along Route 43 to the [Laguna Blanca reserve](laguna-blanca) to see vicuñas'
   wikipedia: 'Belén (Catamarca)'
   sources:
     - {
@@ -91,12 +103,16 @@
     en: 'A vineyard village at about 1,600 m, founded in 1702, where Route 60 leaves the last settlement behind and heads for the San Francisco pass. Some 15 km away there are hot springs in a gorge: 14 pools stepped up the hillside, from 28 to 51 °C.'
   todo:
     es:
-      - 'Ir a las termas y probar las piletas de arriba abajo'
-      - 'Manejar la Ruta de los Seismiles hasta donde te dé la altura'
+      - 'Ir a las [termas](termas-de-fiambala) y probar las piletas de arriba abajo'
+      - 'Manejar la [Ruta de los Seismiles](ruta-de-los-seismiles) hasta donde te dé la altura'
+      - 'Tirarte en tabla por la [Duna Mágica de Saujil](duna-magica-de-saujil) o las [dunas de Tatón](dunas-de-taton)'
+      - 'Hacer la [Ruta del Adobe](ruta-del-adobe) hasta Tinogasta'
       - 'Ver la iglesia de San Pedro, de 1770'
     en:
-      - 'Go to the hot springs and try the pools from top to bottom'
-      - 'Drive the Six-Thousanders Route as far as the altitude lets you'
+      - 'Go to the [hot springs](termas-de-fiambala) and try the pools from top to bottom'
+      - 'Drive the [Six-Thousanders Route](ruta-de-los-seismiles) as far as the altitude lets you'
+      - 'Go sandboarding on the [Duna Mágica of Saujil](duna-magica-de-saujil) or the [Tatón dunes](dunas-de-taton)'
+      - 'Drive the [Adobe Route](ruta-del-adobe) to Tinogasta'
       - 'See the church of San Pedro, from 1770'
   tip:
     es: 'Llená el tanque antes de salir hacia la cordillera.'
@@ -118,7 +134,16 @@
   role: visit
   pos: [-27.5619, -68.1455]
   tags: [mountain, desert]
-  hours: 4
+  kind: road
+  worth: 3
+  plans:
+    - id: ruta
+      what:
+        es: 'Subir por la ruta 60 hasta Cortaderas y seguir mientras la altura te deje, con paradas en los miradores'
+        en: 'Drive Route 60 up to Cortaderas and keep going as far as the altitude lets you, stopping at the lookouts'
+      hours: 4
+      effort: 1
+      best: morning
   appeal: { nature: 5, sky: 3, wildlife: 1 }
   crowd: [1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
   access: paved
@@ -130,9 +155,11 @@
     es:
       - 'Parar en Cortaderas y decidir si seguís subiendo'
       - 'Llegar a Las Grutas, a unos 4.000 m, la última parada antes de Chile'
+      - 'Subir con guía al [Balcón del Pissis](balcon-del-pissis), sobre las lagunas'
     en:
       - 'Stop at Cortaderas and decide whether to keep climbing'
       - 'Reach Las Grutas, at about 4,000 m, the last stop before Chile'
+      - 'Go up with a guide to the [Balcón del Pissis](balcon-del-pissis), above the lagoons'
   tip:
     es: 'La altura pega: subí aclimatado y sin apuro, con agua, abrigo y el tanque lleno. Si alguien se siente mal, lo que cura es bajar. Hay viento y tormentas seguido.'
     en: 'The altitude hits: go up acclimatised and unhurried, with water, warm clothes and a full tank. If someone feels ill, the cure is to go down. Wind and storms are frequent.'
@@ -168,10 +195,14 @@
     en: 'A village on the Catamarca Puna at 3,323 m, 284 km from Belén on Provincial Route 43, surrounded by mountains over 6,000 m and near great salt flats. From here, and from El Peñón, 63 km earlier, you visit the Campo de Piedra Pómez.'
   todo:
     es:
-      - 'Hacer la excursión al Campo de Piedra Pómez'
+      - 'Hacer la excursión al [Campo de Piedra Pómez](campo-de-piedra-pomez)'
+      - 'Caminar el [Pucará de La Alumbrera](pucara-de-la-alumbrera) y seguir hasta la laguna'
+      - 'Ir con guía a la caldera del [volcán Galán](volcan-galan)'
       - 'Mirar el cielo de noche'
     en:
-      - 'Take the trip to the Campo de Piedra Pómez'
+      - 'Take the trip to the [Campo de Piedra Pómez](campo-de-piedra-pomez)'
+      - 'Walk the [Pucará de La Alumbrera](pucara-de-la-alumbrera) and carry on to the lagoon'
+      - 'Go with a guide to the caldera of [Galán volcano](volcan-galan)'
       - 'Look at the night sky'
   tip:
     es: 'Es un tramo largo y solitario: salí de Belén con el tanque lleno, agua y abrigo, y con un par de días previos de altura.'
@@ -199,7 +230,18 @@
   role: visit
   pos: [-26.588, -67.4838]
   tags: [desert, mountain]
-  hours: 8
+  kind: desert
+  worth: 3
+  plans:
+    - id: excursion
+      what:
+        es: 'Hacer la excursión de día entero en 4x4 con guía y caminar entre los bloques blancos'
+        en: 'Take the full-day 4x4 excursion with a guide and walk among the white blocks'
+      hours: 8
+      effort: 2
+      best: morning
+      from: antofagasta-de-la-sierra
+      guide: true
   appeal: { nature: 5, trek: 2, sky: 2 }
   crowd: [2, 1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
   access: tour
@@ -240,7 +282,15 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
-
+  todo:
+    es:
+      - 'Hacer la [Ruta del Adobe](ruta-del-adobe) hasta Fiambalá, con parada en capillas y casonas'
+      - 'Entrar a la capilla del [Mayorazgo de Anillaco](mayorazgo-de-anillaco), la más antigua de Catamarca'
+      - 'Seguir hasta las [termas de Fiambalá](termas-de-fiambala)'
+    en:
+      - 'Drive the [Adobe Route](ruta-del-adobe) to Fiambalá, stopping at chapels and manor houses'
+      - 'Step into the chapel at the [Mayorazgo de Anillaco](mayorazgo-de-anillaco), the oldest in Catamarca'
+      - 'Carry on to the [Fiambalá hot springs](termas-de-fiambala)'
 - id: santa-maria-catamarca
   name: { es: Santa María, en: Santa María }
   role: stopover
@@ -250,7 +300,15 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: no
-
+  todo:
+    es:
+      - 'Ver la cerámica del [museo Eric Boman](museo-eric-boman), en la plaza'
+      - 'Ir a las ruinas de [Fuerte Quemado](fuerte-quemado), sobre la ruta 40'
+      - 'Seguir hasta las ruinas de Quilmes, en Tucumán'
+    en:
+      - 'See the pottery at the [Eric Boman museum](museo-eric-boman), on the square'
+      - 'Go to the ruins of [Fuerte Quemado](fuerte-quemado), on Route 40'
+      - 'Carry on to the Quilmes ruins, in Tucumán'
 - id: recreo
   name: { es: Recreo, en: Recreo }
   role: stopover
@@ -268,7 +326,16 @@
   role: visit
   pos: [-27.6885, -67.1828]
   tags: [culture]
-  hours: 2
+  kind: heritage
+  worth: 3
+  plans:
+    - id: visita-guiada
+      what:
+        es: 'Hacer la visita guiada por la plaza, el ushnu, la kallanka y los depósitos'
+        en: 'Take the guided tour of the plaza, the ushnu, the kallanka and the storehouses'
+      hours: 1.5
+      effort: 1
+      best: morning
   appeal: { culture: 4 }
   crowd: [2, 2, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
   access: paved
@@ -286,8 +353,8 @@
       - 'Walk among the long halls and the storehouses'
       - 'Stop at the site museum, at the entrance'
   tip:
-    es: 'Es un sitio abierto de más de 20 hectáreas: llevá agua y gorra.'
-    en: 'It is an open site of over 20 hectares: bring water and a hat.'
+    es: 'Se entra solo con guía, en horarios fijos a la mañana y a la tarde: confirmalos antes. Es un sitio abierto de más de 20 hectáreas: llevá agua y gorra.'
+    en: 'You can only go in with a guide, at set times in the morning and afternoon: check them first. It is an open site of over 20 hectares: bring water and a hat.'
   photos:
     - 'Shincal de Quimivil.jpg'
   sources:
@@ -308,7 +375,17 @@
   role: visit
   pos: [-28.482, -65.6105]
   tags: [mountain]
-  hours: 2
+  kind: road
+  worth: 2
+  plans:
+    - id: subida
+      what:
+        es: 'Subir las curvas hasta el mirador de la cima, a media mañana, y mirar los cóndores'
+        en: 'Climb the bends to the summit lookout in mid-morning and watch for condors'
+      hours: 2
+      effort: 1
+      best: morning
+  good: [picnic]
   appeal: { nature: 2 }
   crowd: [2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
   access: paved
@@ -348,7 +425,17 @@
   role: visit
   pos: [-28.2125, -65.8774]
   tags: [mountain, trek, town]
-  hours: 5
+  kind: town
+  worth: 2
+  plans:
+    - id: pueblo-y-cerro
+      what:
+        es: 'Caminar el pueblo, subir al Cristo del cerro Huayco y bajar a los ríos'
+        en: 'Stroll the village, climb to the Christ on Cerro Huayco and go down to the rivers'
+      hours: 4
+      effort: 2
+      best: morning
+  good: [kids, picnic]
   appeal: { relax: 2, nature: 2, trek: 2 }
   crowd: [4, 3, 3, 2, 1, 1, 2, 1, 1, 2, 2, 3]
   access: paved
@@ -359,10 +446,12 @@
   todo:
     es:
       - 'Subir al cerro Huayco, con el Cristo Redentor de 1966'
+      - 'Subir a la [Virgen de El Rodeo](virgen-de-el-rodeo) por el Camino de la Fe'
       - 'Pescar en los ríos de la zona'
       - 'Salir a caballo con un baqueano'
     en:
       - 'Climb Cerro Huayco, with the Christ the Redeemer monument from 1966'
+      - 'Go up to the [Virgin of El Rodeo](virgen-de-el-rodeo) by the Camino de la Fe'
       - 'Fish in the local rivers'
       - 'Go out riding with a local guide'
   tip:
@@ -392,10 +481,10 @@
     en: 'A hamlet of 263 people on the Puna, 63 km from Antofagasta de la Sierra and 221 km from Belén. The closest village to the Campo de Piedra Pómez and Carachi Pampa lake.'
   todo:
     es:
-      - 'Salir a la excursión al Campo de Piedra Pómez'
+      - 'Salir a la excursión al [Campo de Piedra Pómez](campo-de-piedra-pomez)'
       - 'Sumar el volcán y la laguna Carachi Pampa'
     en:
-      - 'Take the trip to the Campo de Piedra Pómez'
+      - 'Take the trip to the [Campo de Piedra Pómez](campo-de-piedra-pomez)'
       - 'Add the Carachi Pampa volcano and lake'
   tip:
     es: 'Estás en plena Puna, a más de 3.000 m: dormí un par de noches en altura antes y no hagas esfuerzo el primer día.'
@@ -407,4 +496,872 @@
     - {
         title: 'Wikipedia: El Peñón (Catamarca)',
         url: 'https://es.wikipedia.org/wiki/El_Pe%C3%B1%C3%B3n_(Catamarca)',
+      }
+
+- id: museo-adan-quiroga
+  name: { es: 'Museo Arqueológico Adán Quiroga', en: 'Adán Quiroga Archaeological Museum' }
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-28.4663, -65.7797]
+  tags: [culture, city]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Recorrer las salas de cerámica de las culturas Ciénaga, Aguada y Condorhuasi',
+          en: 'Walk the rooms of Ciénaga, Aguada and Condorhuasi pottery',
+        }
+      hours: 1.5
+      effort: 1
+  good: [rain]
+  crowd: [2, 2, 2, 2, 2, 2, 4, 2, 2, 2, 3, 4]
+  access: paved
+  car: no
+  about:
+    es: 'El museo con más piezas arqueológicas de la provincia, unas 7.000 de los últimos 12.000 años, en el Complejo Cultural Esquiú. Es el lugar para entender qué había en el valle antes de la ciudad.'
+    en: "The province's largest archaeological museum, with some 7,000 pieces from the last 12,000 years, inside the Esquiú Cultural Complex. The place to understand what the valley held before the city."
+  todo:
+    es:
+      [
+        'Mirar la cerámica de la cultura Aguada, con sus felinos',
+        'Seguir la línea de tiempo desde los primeros cazadores hasta la época inca',
+      ]
+    en:
+      [
+        'Look at the Aguada pottery, with its felines',
+        'Follow the timeline from the first hunters to Inca times',
+      ]
+  tip:
+    es: 'No te quedes esperando momias: los restos humanos dejaron de exhibirse en 2012. Los horarios cambian seguido, así que confirmalos antes.'
+    en: "Don't expect mummies: human remains stopped being displayed in 2012. Hours change often, so confirm them first."
+  wikipedia: 'Museo Arqueológico Adán Quiroga'
+  sources:
+    - {
+        title: 'Wikipedia: Museo Arqueológico Adán Quiroga',
+        url: 'https://es.wikipedia.org/wiki/Museo_Arqueol%C3%B3gico_Ad%C3%A1n_Quiroga',
+      }
+
+- id: pueblo-perdido-de-la-quebrada
+  name: { es: 'Pueblo Perdido de la Quebrada', en: 'Pueblo Perdido de la Quebrada' }
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-28.467, -65.8322]
+  tags: [culture, mountain]
+  plans:
+    - id: recorrido
+      what:
+        {
+          es: 'Hacer la visita guiada entre las ruinas de piedra y pasar por el centro de interpretación',
+          en: 'Take the guided tour among the stone ruins and stop at the interpretation centre',
+        }
+      hours: 1.5
+      effort: 1
+      best: morning
+      guide: true
+  crowd: [2, 2, 2, 2, 2, 2, 4, 2, 2, 2, 3, 3]
+  access: paved
+  car: helps
+  about:
+    es: 'Aldea de la cultura Aguada, de más de 40 construcciones de piedra alrededor de una plaza, en la quebrada del Tala. Está a unos 4 km del centro de la capital.'
+    en: 'A village of the Aguada culture, with over 40 stone structures around a plaza, in the Tala ravine. It is about 4 km from the centre of the capital.'
+  todo:
+    es:
+      [
+        'Entrar con el guía por el sendero de piedra y ver los cardones centenarios',
+        'Pasar por el centro de interpretación',
+      ]
+    en:
+      [
+        'Go in with the guide along the stony path and see the centuries-old cardón cacti',
+        'Stop at the interpretation centre',
+      ]
+  tip:
+    es: 'Solo se entra con guía en los horarios de las visitas, y el acceso es un sendero empinado de unos 200 m con piedras sueltas. Llevá agua, gorra y calzado cerrado; no se admiten mascotas.'
+    en: 'You can only go in with a guide at tour times, and the way in is a steep 200 m path of loose stones. Bring water, a hat and closed shoes; pets are not allowed.'
+  notes:
+    - {
+        es: 'Abre todos los días de 8 a 19 h, con visitas guiadas a las 9, 10, 11, 16, 17 y 18 h. Confirmá antes de ir.',
+        en: 'Open daily 8:00 to 19:00, with guided tours at 9, 10, 11, 16, 17 and 18. Confirm before going.',
+        checked: '2026-12-25',
+        url: 'https://www.visitcatamarca.com/en/imperdibles/pueblo-perdido-de-la-quebrada',
+      }
+  sources:
+    - {
+        title: 'Pueblo Perdido de la Quebrada (Visit Catamarca)',
+        url: 'https://www.visitcatamarca.com/en/imperdibles/pueblo-perdido-de-la-quebrada',
+      }
+    - {
+        title: 'Pueblo Perdido de la Quebrada (Turismo de la capital)',
+        url: 'https://sfvc.tur.ar/pueblo-perdido-de-la-quebrada/',
+      }
+
+- id: dique-el-jumeal
+  name: { es: 'Dique El Jumeal', en: 'El Jumeal Dam' }
+  role: visit
+  kind: lake
+  worth: 1
+  appeal: { water: 2, relax: 2 }
+  pos: [-28.4612, -65.8103]
+  tags: [water, mountain]
+  plans:
+    - id: tarde
+      what:
+        {
+          es: 'Alquilar un bote o un kayak y caminar por la costa hasta los miradores',
+          en: 'Rent a paddle boat or kayak and walk the shore to the viewpoints',
+        }
+      hours: 2.5
+      effort: 1
+      best: afternoon
+  good: [kids, dogs]
+  crowd: [3, 3, 2, 2, 2, 2, 3, 2, 2, 2, 3, 4]
+  access: paved
+  car: helps
+  about:
+    es: 'Embalse chico al pie de la sierra de Ambato, a 4 km al noroeste del centro. Es el paseo de la tarde de los catamarqueños, con costa para caminar y botes a pedal.'
+    en: "A small reservoir at the foot of the Ambato hills, 4 km north-west of the centre. It is the locals' afternoon outing, with a shore to walk and pedal boats."
+  todo:
+    es:
+      [
+        'Subir al Balcón de la Ciudad para ver el atardecer',
+        'Salir en kayak o hidropedal',
+        'Caminar el Parque de los Vientos hasta el dique',
+      ]
+    en:
+      [
+        'Go up to the Balcón de la Ciudad for the sunset',
+        'Go out in a kayak or hydrobike',
+        'Walk the Parque de los Vientos up to the dam',
+      ]
+  tip:
+    es: 'La costa casi no tiene sombra: andá a la tarde y llevá protector. En verano de día pasan los 30 °C.'
+    en: 'The shore has almost no shade: go in the afternoon and bring sunscreen. Summer days top 30 °C.'
+  notes:
+    - {
+        es: 'El alquiler de botes funciona a la tarde, de 15 a 20 h (de martes a domingo, de 16 a 21 h en el sector sur), y la tirolesa los domingos de 17 a 21 h. Confirmá antes de ir.',
+        en: 'Boat rental runs in the afternoon, 15:00 to 20:00 (Tuesday to Sunday, 16:00 to 21:00 on the south side), and the zip line on Sundays 17:00 to 21:00. Confirm before going.',
+        checked: '2026-12-25',
+        url: 'https://www.visitcatamarca.com/en/imperdibles/dique-el-jumeal',
+      }
+  sources:
+    - {
+        title: 'Dique El Jumeal (Visit Catamarca)',
+        url: 'https://www.visitcatamarca.com/en/imperdibles/dique-el-jumeal',
+      }
+
+- id: dique-las-pirquitas
+  name: { es: 'Dique Las Pirquitas', en: 'Las Pirquitas Dam' }
+  role: visit
+  kind: lake
+  worth: 2
+  appeal: { water: 3, nature: 2, relax: 2 }
+  pos: [-28.2578, -65.7425]
+  tags: [water, mountain]
+  plans:
+    - id: dia-en-el-dique
+      what:
+        {
+          es: 'Pasar el día junto al embalse: pescar, remar en kayak o caminar la costa',
+          en: 'Spend the day by the reservoir: fish, kayak or walk the shore',
+        }
+      hours: 3
+      effort: 1
+  good: [kids, picnic, dogs]
+  crowd: [3, 3, 2, 2, 1, 1, 2, 1, 1, 2, 2, 3]
+  access: paved
+  car: needed
+  about:
+    es: 'El embalse más grande de la provincia, a media hora de la capital por la ruta provincial 1. Tiene un club náutico con camping y parrillas, y senderos para caminar o ir en bici.'
+    en: "The province's largest reservoir, half an hour from the capital on Provincial Route 1. It has a sailing club with camping and grills, and trails for walking or cycling."
+  todo:
+    es:
+      [
+        'Alquilar un kayak en el club náutico',
+        'Pescar pejerrey o trucha',
+        'Subir al mirador del vertedero',
+      ]
+    en:
+      [
+        'Rent a kayak at the sailing club',
+        'Fish for silverside or trout',
+        'Go up to the spillway viewpoint',
+      ]
+  tip:
+    es: 'Primavera y otoño son más amables: en verano hace calor y llueve. Llevá repelente, gorra y agua.'
+    en: 'Spring and autumn are kinder: summer is hot and rainy. Bring repellent, a hat and water.'
+  sources:
+    - {
+        title: 'Dique Las Pirquitas (Visit Catamarca)',
+        url: 'https://www.visitcatamarca.com/en/imperdibles/dique-las-pirquitas',
+      }
+
+- id: tuneles-de-la-merced
+  name: { es: 'Túneles de La Merced', en: 'La Merced Tunnels' }
+  role: visit
+  kind: trail
+  worth: 2
+  appeal: { nature: 3, trek: 2, culture: 2 }
+  pos: [-28.1176, -65.6401]
+  tags: [trek, forest, culture]
+  plans:
+    - id: caminata-con-guia
+      what:
+        {
+          es: 'Caminar con guía hasta los túneles que quedaron sin terminar de un ferrocarril a Tucumán',
+          en: 'Walk with a guide to the unfinished tunnels of a railway meant to reach Tucumán',
+        }
+      hours: 3
+      effort: 2
+      guide: true
+  crowd: [2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: gravel
+  car: needed
+  about:
+    es: 'Túneles de un proyecto de ferrocarril entre Catamarca y Tucumán que nunca se terminó, en la selva de montaña de Paclín. Están a unos 55 km de la capital y a 5 km del pueblo de La Merced.'
+    en: 'Tunnels of a railway project between Catamarca and Tucumán that was never finished, in the mountain forest of Paclín. They are about 55 km from the capital and 5 km from the village of La Merced.'
+  todo:
+    es: ['Recorrer los túneles con linterna', 'Probar quesos y dulces regionales en La Merced']
+    en: ['Explore the tunnels with a torch', 'Try regional cheeses and sweets in La Merced']
+  tip:
+    es: 'Se va con guía habilitado. El verano es la época de lluvias fuertes y tormentas: mirá el pronóstico y consultá si el camino está en condiciones.'
+    en: 'Go with a certified guide. Summer brings heavy rain and storms: check the forecast and ask whether the road is in good shape.'
+  sources:
+    - {
+        title: 'Túneles de La Merced (Visit Catamarca)',
+        url: 'https://www.visitcatamarca.com/en/imperdibles/t%C3%BAneles-de-la-merced',
+      }
+
+- id: parque-arqueologico-la-tunita
+  name: { es: 'Parque Arqueológico La Tunita', en: 'La Tunita Archaeological Park' }
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { culture: 4, nature: 2 }
+  pos: [-28.9004, -65.4279]
+  tags: [culture, forest]
+  plans:
+    - id: visita-guiada
+      what:
+        {
+          es: 'Ir con el guardaparque a los aleros con pinturas rupestres del chamán y el felino',
+          en: 'Go with the ranger to the rock shelters with paintings of the shaman and the feline',
+        }
+      hours: 2
+      effort: 2
+      best: morning
+      guide: true
+  crowd: [1, 1, 2, 2, 2, 2, 3, 2, 2, 2, 2, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'Aleros en un bosque de cebil de la sierra de Ancasti con pinturas rupestres de un chamán y de felinos. Está a unos 82 km de la capital y a 22 km del pueblo de Ancasti.'
+    en: 'Rock shelters in a cebil forest in the Ancasti hills, with paintings of a shaman and felines. It is about 82 km from the capital and 22 km from the town of Ancasti.'
+  todo:
+    es:
+      [
+        'Cruzar los arroyos hasta los aleros con el guía',
+        'Mirar las pinturas del chamán y del felino',
+      ]
+    en:
+      [
+        'Cross the streams to the shelters with your guide',
+        'Look at the paintings of the shaman and the feline',
+      ]
+  tip:
+    es: 'Hay que reservar antes, y las visitas son a la mañana. De diciembre a marzo llueve seguido y los arroyos crecen: traé calzado para cruzar agua y preguntá cómo está el camino.'
+    en: 'Book ahead; visits are in the morning. From December to March it rains often and the streams rise: bring shoes for crossing water and ask about the road.'
+  notes:
+    - {
+        es: 'Se entra solo con guardaparque y guía, con reserva previa al +54 383 469 6070, a las 9 y a las 12 h.',
+        en: 'Entry is only with a ranger and guide, with advance booking on +54 383 469 6070, at 9:00 and 12:00.',
+        checked: '2026-12-25',
+        url: 'https://www.visitcatamarca.com/en/imperdibles/parque-arqueol%C3%B3gico-la-tunita',
+      }
+  sources:
+    - {
+        title: 'Parque Arqueológico La Tunita (Visit Catamarca)',
+        url: 'https://www.visitcatamarca.com/en/imperdibles/parque-arqueol%C3%B3gico-la-tunita',
+      }
+
+- id: virgen-de-el-rodeo
+  name: { es: 'Virgen de El Rodeo (Camino de la Fe)', en: 'Virgin of El Rodeo (Camino de la Fe)' }
+  role: visit
+  kind: viewpoint
+  worth: 1
+  appeal: { nature: 2, culture: 2 }
+  pos: [-28.2546, -65.8611]
+  tags: [culture, mountain]
+  plans:
+    - id: mirador
+      what:
+        {
+          es: 'Subir por el Camino de la Fe hasta la estatua y trepar los 117 escalones del mirador interior',
+          en: 'Drive up the Camino de la Fe to the statue and climb the 117 steps of the inside viewpoint',
+        }
+      hours: 1.5
+      effort: 1
+      best: afternoon
+  good: [kids]
+  crowd: [4, 3, 3, 2, 2, 2, 3, 2, 2, 2, 3, 4]
+  access: paved
+  car: needed
+  openDays: [0, 4, 5, 6]
+  about:
+    es: 'Estatua de la Virgen del Valle de 52 m en un cerro de El Rodeo, a la altura del km 33 de la ruta provincial 4. Adentro se sube por escalera a un mirador sobre el valle.'
+    en: 'A 52 m statue of the Virgin of the Valley on a hill at El Rodeo, near km 33 of Provincial Route 4. Inside, stairs lead up to a lookout over the valley.'
+  todo:
+    es: ['Subir los 117 escalones hasta el mirador', 'Tomar un café en el predio']
+    en: ['Climb the 117 steps to the lookout', 'Have a coffee at the site']
+  tip:
+    es: 'Solo abre de jueves a domingo y feriados. En el predio se paga en efectivo.'
+    en: 'It is only open Thursday to Sunday and on holidays. Payment on site is cash only.'
+  notes:
+    - {
+        es: 'Abre de jueves a domingo y feriados, de 9:30 a 20 h, y el último traslado sube a las 18 h. Se reserva por WhatsApp al +54 383 459 1979. Confirmá antes de ir.',
+        en: 'Open Thursday to Sunday and holidays, 9:30 to 20:00; the last shuttle goes up at 18:00. Book by WhatsApp on +54 383 459 1979. Confirm before going.',
+        checked: '2026-12-25',
+        url: 'https://www.visitcatamarca.com/en/imperdibles/la-virgen-de-el-rodeo',
+      }
+  sources:
+    - {
+        title: 'La Virgen de El Rodeo (Visit Catamarca)',
+        url: 'https://www.visitcatamarca.com/en/imperdibles/la-virgen-de-el-rodeo',
+      }
+
+- id: laguna-blanca
+  name: { es: 'Reserva de Biosfera Laguna Blanca', en: 'Laguna Blanca Biosphere Reserve' }
+  role: visit
+  kind: wildlife
+  worth: 2
+  appeal: { nature: 4, wildlife: 4 }
+  pos: [-26.5858, -66.9501]
+  tags: [wildlife, desert, mountain]
+  plans:
+    - id: vicunas
+      what:
+        {
+          es: 'Pasar por el museo de la reserva y salir a buscar vicuñas por los caminos de la laguna',
+          en: 'Stop at the reserve museum and drive out to look for vicuñas along the lagoon tracks',
+        }
+      hours: 3
+      effort: 1
+      best: morning
+  crowd: [2, 2, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'Reserva de unas 770.000 hectáreas en la Puna, sobre el camino de Belén a Antofagasta de la Sierra, creada para cuidar las vicuñas. Tiene grabados y pinturas rupestres, y las comunidades locales siguen criando animales.'
+    en: 'A reserve of some 770,000 hectares on the Puna, on the road from Belén to Antofagasta de la Sierra, created to protect the vicuñas. It has engravings and rock paintings, and local communities still herd animals.'
+  todo:
+    es: ['Ver las vicuñas al amanecer o al atardecer', 'Visitar el museo integral de la reserva']
+    en: ['See the vicuñas at dawn or dusk', "Visit the reserve's museum"]
+  tip:
+    es: 'Es altura de Puna y las noches son frías: llevá abrigo, el tanque lleno y preguntá por el estado del camino. Cada noviembre se hace el chaku, la esquila de vicuñas.'
+    en: 'It is Puna altitude and nights are cold: bring warm clothes, a full tank and ask about the road. Each November the chaku, the vicuña shearing, takes place.'
+  notes:
+    - {
+        es: 'El museo de la reserva abría de lunes a viernes de 10 a 16 h. Confirmalo antes de ir.',
+        en: 'The reserve museum opened Monday to Friday, 10:00 to 16:00. Confirm before going.',
+        checked: '2026-12-25',
+        url: 'https://www.visitcatamarca.com/en/imperdibles/laguna-blanca',
+      }
+  wikipedia: 'Reserva de biosfera Laguna Blanca'
+  sources:
+    - {
+        title: 'Laguna Blanca (Visit Catamarca)',
+        url: 'https://www.visitcatamarca.com/en/imperdibles/laguna-blanca',
+      }
+
+- id: castillos-de-villa-vil
+  name: { es: 'Castillos de Villa Vil', en: 'Castillos de Villa Vil' }
+  role: visit
+  kind: trail
+  worth: 2
+  appeal: { nature: 4, trek: 2 }
+  pos: [-27.0561, -66.8611]
+  tags: [desert, mountain, trek]
+  plans:
+    - id: caminata
+      what:
+        {
+          es: 'Recorrer a pie con guía las formaciones de roca que parecen torres de castillos',
+          en: 'Walk with a guide among the rock formations that look like castle towers',
+        }
+      hours: 8
+      effort: 2
+      best: morning
+      from: belen
+      guide: true
+  crowd: [1, 1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: tour
+  tour: { from: belen, hours: 8 }
+  car: no
+  about:
+    es: 'Formaciones de roca erosionadas por el viento y el agua, alargadas y de varios colores, a unos 15 km de Villa Vil. El recorrido a pie ronda los 5 km, de dificultad media.'
+    en: 'Wind- and water-eroded rock formations, elongated and in several colours, about 15 km from Villa Vil. The walk is around 5 km, of medium difficulty.'
+  todo:
+    es:
+      [
+        'Caminar entre las torres de roca',
+        'Pasar por las termas de Villa Vil después de la caminata',
+      ]
+    en: ['Walk among the rock towers', 'Stop at the Villa Vil hot springs after the walk']
+  tip:
+    es: 'Se entra solo por huellas marcadas, con guía habilitado y en 4x4. En verano, entrá antes de las 12 o después de las 16: el calor aprieta.'
+    en: 'You enter only by marked tracks, with a certified guide and a 4x4. In summer, go before 12:00 or after 16:00: the heat bites.'
+  sources:
+    - {
+        title: 'Los Castillos de Villa Vil (Visit Catamarca)',
+        url: 'https://www.visitcatamarca.com/en/imperdibles/los-castillos-de-villa-vil',
+      }
+
+- id: museo-eric-boman
+  name: { es: 'Museo Arqueológico Eric Boman', en: 'Eric Boman Archaeological Museum' }
+  role: visit
+  kind: museum
+  worth: 1
+  appeal: { culture: 3 }
+  pos: [-26.6954, -66.0476]
+  tags: [culture, town]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Mirar la cerámica de las culturas santamariana, Belén y Aguada, en la esquina de la plaza',
+          en: 'Look at the pottery of the Santa María, Belén and Aguada cultures, on a corner of the square',
+        }
+      hours: 1
+      effort: 1
+  good: [rain]
+  crowd: [2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: no
+  about:
+    es: 'Museo municipal de Santa María con cerámica de las culturas que vivieron en los valles calchaquíes, en una esquina de la plaza. Sirve para entender lo que se ve después en las ruinas de la zona.'
+    en: 'The Santa María municipal museum, with pottery from the cultures of the Calchaquí valleys, on a corner of the square. It helps make sense of the ruins you see later around here.'
+  todo:
+    es:
+      [
+        'Ver las urnas funerarias y la cerámica santamariana',
+        'Seguir a Fuerte Quemado con lo que viste en las vitrinas',
+      ]
+    en:
+      [
+        'See the funerary urns and Santa María pottery',
+        'Go on to Fuerte Quemado with what you saw in the cases',
+      ]
+  tip:
+    es: 'Los horarios cambian en enero y en feriados, y hay un edificio nuevo en obra: llamá antes.'
+    en: 'Hours change in January and on holidays, and a new building is under construction: call ahead.'
+  sources:
+    - {
+        title: 'Santa María (argentina.travel)',
+        url: 'https://www.argentina.travel/actividades/santa-maria',
+      }
+
+- id: fuerte-quemado
+  name: { es: 'Fuerte Quemado', en: 'Fuerte Quemado' }
+  role: visit
+  kind: heritage
+  worth: 1
+  appeal: { culture: 3 }
+  pos: [-26.6227, -66.0493]
+  tags: [culture, desert]
+  plans:
+    - id: ruinas
+      what:
+        {
+          es: 'Recorrer las ruinas del pueblo antiguo sobre el río Santa María',
+          en: 'Walk the ruins of the old village beside the Santa María river',
+        }
+      hours: 1.5
+      effort: 1
+  crowd: [2, 2, 2, 2, 2, 2, 3, 2, 2, 2, 2, 2]
+  access: paved
+  car: needed
+  about:
+    es: 'Sitio arqueológico habitado por los incas, junto a la ruta 40 y la comuna del mismo nombre, al norte de Santa María. Está a 15 km de Quilmes, ya en Tucumán.'
+    en: 'An archaeological site inhabited by the Incas, beside Route 40 and the village of the same name, north of Santa María. It is 15 km from Quilmes, across the border in Tucumán.'
+  todo:
+    es:
+      ['Caminar entre los muros de piedra', 'Combinarlo con las ruinas de Quilmes en el mismo día']
+    en: ['Walk among the stone walls', 'Combine it with the Quilmes ruins on the same day']
+  tip:
+    es: 'Preguntá los horarios y cómo se entra en la oficina de turismo de Santa María antes de ir. Es campo abierto, con sol y viento: llevá agua y gorra.'
+    en: 'Ask at the Santa María tourist office about hours and how to get in before you go. It is open ground with sun and wind: bring water and a hat.'
+  sources:
+    - {
+        title: 'Santa María (argentina.travel)',
+        url: 'https://www.argentina.travel/actividades/santa-maria',
+      }
+    - { title: 'Wikipedia: Fuerte Quemado', url: 'https://es.wikipedia.org/wiki/Fuerte_Quemado' }
+
+- id: termas-de-fiambala
+  name: { es: 'Termas de Fiambalá', en: 'Fiambalá Hot Springs' }
+  role: visit
+  kind: spa
+  worth: 3
+  appeal: { relax: 5, nature: 3 }
+  pos: [-27.7429, -67.5509]
+  tags: [spa, mountain, desert]
+  plans:
+    - id: bano
+      what:
+        {
+          es: 'Bajar por las 14 piletas de piedra, de 28 a 51 °C, empezando por las más frescas',
+          en: 'Work down through the 14 stone pools, from 28 to 51 °C, starting with the coolest',
+        }
+      hours: 2.5
+      effort: 1
+      best: evening
+  good: [swim]
+  crowd: [2, 2, 1, 3, 2, 2, 4, 2, 2, 2, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Termas en una quebrada al pie de la cordillera, a 17 km de Fiambalá, con 14 piletas en la piedra y agua de 28 a 51 °C. Abren de día y de noche.'
+    en: 'Hot springs in a gorge at the foot of the Andes, 17 km from Fiambalá, with 14 rock pools and water from 28 to 51 °C. They open day and night.'
+  todo:
+    es:
+      [
+        'Ir de noche, cuando el cielo está más oscuro',
+        'Pasar por la iglesia de San Pedro, camino a las termas',
+      ]
+    en: ['Go at night, when the sky is darkest', 'Stop at the church of San Pedro, on the way']
+  tip:
+    es: 'Las piletas de arriba son las más calientes: bajá de a poco. Se pueden alquilar batas en la entrada y no se aceptan mascotas.'
+    en: 'The top pools are the hottest: ease in. You can rent bathrobes at the entrance and pets are not allowed.'
+  notes:
+    - {
+        es: 'Abren de 8 a 13, de 14 a 19 y de 20 a 24 h, y el miércoles a la noche cierran para limpieza. La entrada para argentinos costaba $ 16.000 en diciembre de 2026, con descuento a jubilados. Las entradas se compran en la oficina de turismo frente a la plaza de Fiambalá.',
+        en: "Open 8:00 to 13:00, 14:00 to 19:00 and 20:00 to 24:00, closed Wednesday evenings for cleaning. Entry for Argentines cost $ 16,000 in December 2026, with a seniors discount. Tickets are sold at the tourist office opposite Fiambalá's square.",
+        checked: '2026-12-25',
+        url: 'https://www.visitcatamarca.com/en/imperdibles/termas-de-fiambal%C3%A1',
+      }
+  sources:
+    - {
+        title: 'Termas de Fiambalá (Visit Catamarca)',
+        url: 'https://www.visitcatamarca.com/en/imperdibles/termas-de-fiambal%C3%A1',
+      }
+
+- id: duna-magica-de-saujil
+  name: { es: 'Duna Mágica de Saujil', en: 'Duna Mágica of Saujil' }
+  role: visit
+  kind: desert
+  worth: 2
+  appeal: { nature: 3 }
+  pos: [-27.5667, -67.6124]
+  tags: [desert]
+  plans:
+    - id: sandboard
+      what:
+        {
+          es: 'Subir la duna de unos 90 m y bajarla en tabla',
+          en: 'Climb the 90 m dune and ride down on a board',
+        }
+      hours: 2
+      effort: 2
+      best: morning
+  good: [kids]
+  crowd: [1, 1, 1, 2, 1, 1, 3, 2, 1, 1, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'Duna de unos 90 m de alto y 45 grados de pendiente en el desierto de Fiambalá, junto a la ruta provincial 34 en Saujil. Es la duna fácil de alcanzar, para tirarse en tabla.'
+    en: 'A dune about 90 m high with a 45-degree slope in the Fiambalá desert, beside Provincial Route 34 at Saujil. The easy-to-reach dune, for sandboarding.'
+  todo:
+    es: ['Alquilar la tabla en los negocios de la plaza de Fiambalá', 'Subir al mirador de la duna']
+    en: ["Rent a board at the shops on Fiambalá's square", 'Go up to the dune lookout']
+  tip:
+    es: 'De diciembre a marzo el calor es muy fuerte: andá a la mañana. Llevá protector, gorra, agua y abrigo para el viento.'
+    en: 'From December to March the heat is fierce: go in the morning. Bring sunscreen, a hat, water and a layer for the wind.'
+  sources:
+    - {
+        title: 'Dunas (Visit Catamarca)',
+        url: 'https://www.visitcatamarca.com/en/imperdibles/dunas',
+      }
+
+- id: dunas-de-taton
+  name: { es: 'Dunas de Tatón', en: 'Tatón Dunes' }
+  role: visit
+  kind: desert
+  worth: 3
+  appeal: { nature: 4 }
+  pos: [-27.3448, -67.551]
+  tags: [desert]
+  plans:
+    - id: medanos
+      what:
+        {
+          es: 'Caminar y bajar en tabla por los médanos, con la mañana de luz baja',
+          en: 'Walk the dunes and ride down on a board in the soft morning light',
+        }
+      hours: 3
+      effort: 2
+      best: morning
+  crowd: [1, 1, 1, 2, 1, 1, 3, 2, 1, 1, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'Un campo de médanos a unos 30 km de Fiambalá por la ruta provincial 34, pasando Saujil y Medanitos. Tiene dunas de más de 1.000 m de desnivel y estuvo en varios Dakar.'
+    en: 'A field of dunes about 30 km from Fiambalá on Provincial Route 34, past Saujil and Medanitos. Its dunes have over 1,000 m of drop and it featured in several Dakar rallies.'
+  todo:
+    es: ['Subir lo que puedas y bajar en tabla', 'Parar antes en la Duna Mágica de Saujil']
+    en:
+      [
+        'Climb as far as you can and ride down on a board',
+        'Stop first at the Duna Mágica of Saujil',
+      ]
+  tip:
+    es: 'Se visita todo el año, mejor a la mañana. Cuando llueve los caminos pueden quedar intransitables: preguntá en Fiambalá antes de salir.'
+    en: 'It can be visited all year, best in the morning. When it rains the roads can become impassable: ask in Fiambalá before setting out.'
+  sources:
+    - {
+        title: 'Dunas (Visit Catamarca)',
+        url: 'https://www.visitcatamarca.com/en/imperdibles/dunas',
+      }
+
+- id: ruta-del-adobe
+  name: { es: 'Ruta del Adobe', en: 'Adobe Route' }
+  role: visit
+  kind: road
+  worth: 3
+  appeal: { culture: 4 }
+  pos: [-27.9578, -67.6313]
+  tags: [culture, desert]
+  plans:
+    - id: ruta
+      what:
+        {
+          es: 'Manejar los 50 km entre Tinogasta y Fiambalá parando en las capillas y casas de adobe',
+          en: 'Drive the 50 km between Tinogasta and Fiambalá, stopping at the adobe chapels and houses',
+        }
+      hours: 4
+      effort: 1
+      best: morning
+  good: [rain]
+  crowd: [2, 2, 1, 2, 2, 2, 3, 2, 2, 2, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Unos 50 km de la ruta nacional 60 entre Tinogasta y Fiambalá, con capillas, casonas y muros de adobe de más de 200 años. El punto del mapa es el Oratorio de los Orquera, de hacia 1740, en El Puesto.'
+    en: 'About 50 km of National Route 60 between Tinogasta and Fiambalá, with adobe chapels, manor houses and walls over 200 years old. The pin is the Orquera Oratory, from about 1740, at El Puesto.'
+  todo:
+    es:
+      [
+        'Entrar al Oratorio de los Orquera, de unos 1740, con vigas curvas de algarrobo',
+        'Parar en la iglesia de Nuestra Señora del Rosario de Andacollo, de dos torres',
+        'Terminar en la iglesia de San Pedro, en Fiambalá',
+      ]
+    en:
+      [
+        'Step into the Orquera Oratory, from about 1740, with curved carob beams',
+        'Stop at the two-towered church of Nuestra Señora del Rosario de Andacollo',
+        'Finish at the church of San Pedro in Fiambalá',
+      ]
+  tip:
+    es: 'Las capillas abren solo unas horas (a la mañana y de tarde, con cierre al mediodía): armá el recorrido para llegar dentro de esas horas. Las casas abandonadas al costado de la ruta son privadas y se pueden caer: mirá desde afuera.'
+    en: 'The chapels open only a few hours (morning and afternoon, closed midday): plan to arrive within them. The abandoned houses by the road are private and may collapse: look from outside.'
+  notes:
+    - {
+        es: 'Oratorio de los Orquera: de 8 a 12 y de 14 a 18 h. Iglesia de Andacollo y capilla del Mayorazgo: de 8 a 12 y de 15 a 19 h. San Pedro, en Fiambalá: de 9 a 19 h. Son horarios de 2022: confirmalos.',
+        en: 'Orquera Oratory: 8:00 to 12:00 and 14:00 to 18:00. Andacollo church and Mayorazgo chapel: 8:00 to 12:00 and 15:00 to 19:00. San Pedro, in Fiambalá: 9:00 to 19:00. These are 2022 hours: confirm them.',
+        checked: '2026-12-25',
+        url: 'https://www.lanacion.com.ar/revista-lugares/los-hitos-de-la-ruta-del-adobe-catamarquena-de-tinogasta-a-fiambala-nid01062022/',
+      }
+  sources:
+    - {
+        title: 'Los hitos de la Ruta del Adobe (La Nación, 2022)',
+        url: 'https://www.lanacion.com.ar/revista-lugares/los-hitos-de-la-ruta-del-adobe-catamarquena-de-tinogasta-a-fiambala-nid01062022/',
+      }
+    - {
+        title: 'Ruta del Adobe en Catamarca (argentina.travel)',
+        url: 'https://www.argentina.travel/en/actividades/ruta-del-adobe-en-catamarca',
+      }
+
+- id: mayorazgo-de-anillaco
+  name: { es: 'Mayorazgo de Anillaco', en: 'Mayorazgo de Anillaco' }
+  role: visit
+  kind: heritage
+  worth: 1
+  appeal: { culture: 3 }
+  pos: [-27.9114, -67.615]
+  tags: [culture, desert]
+  plans:
+    - id: visita
+      what:
+        {
+          es: 'Ver los restos de las casas coloniales y entrar a la capilla de 1712, con altar de barro',
+          en: 'See the remains of the colonial houses and step into the 1712 chapel, with its mud altar',
+        }
+      hours: 1
+      effort: 1
+  crowd: [2, 2, 1, 2, 2, 2, 3, 2, 2, 2, 1, 1]
+  access: paved
+  car: needed
+  about:
+    es: 'Conjunto colonial de casas, campo y capilla nacido de una merced real de 1687. La capilla, de 1712, es la más antigua de Catamarca y monumento histórico provincial.'
+    en: 'A colonial estate of houses, farmland and chapel born from a royal grant of 1687. The chapel, from 1712, is the oldest in Catamarca and a provincial historic monument.'
+  todo:
+    es:
+      [
+        'Entrar a la capilla, con piso de tierra y muros de un metro de espesor',
+        'Mirar los restos de las residencias',
+      ]
+    en:
+      [
+        'Step into the chapel, with its earth floor and one-metre-thick walls',
+        'Look at the remains of the residences',
+      ]
+  tip:
+    es: 'No lo confundas con Anillaco, en La Rioja. Abre de día con un corte al mediodía.'
+    en: "Don't mix it up with Anillaco in La Rioja. It opens in the daytime with a midday break."
+  notes:
+    - {
+        es: 'En 2022 abría de 8 a 12 y de 15 a 19 h. Confirmá antes de ir.',
+        en: 'In 2022 it opened 8:00 to 12:00 and 15:00 to 19:00. Confirm before going.',
+        checked: '2026-12-25',
+        url: 'https://www.lanacion.com.ar/revista-lugares/los-hitos-de-la-ruta-del-adobe-catamarquena-de-tinogasta-a-fiambala-nid01062022/',
+      }
+  sources:
+    - {
+        title: 'Los hitos de la Ruta del Adobe (La Nación, 2022)',
+        url: 'https://www.lanacion.com.ar/revista-lugares/los-hitos-de-la-ruta-del-adobe-catamarquena-de-tinogasta-a-fiambala-nid01062022/',
+      }
+
+- id: balcon-del-pissis
+  name: { es: 'Balcón del Pissis', en: 'Balcón del Pissis' }
+  role: visit
+  kind: viewpoint
+  worth: 3
+  appeal: { nature: 5 }
+  pos: [-27.582, -68.539]
+  tags: [mountain, desert, sky]
+  plans:
+    - id: excursion
+      what:
+        {
+          es: 'Subir en 4x4 con guía hasta el mirador a más de 4.700 m, frente a las lagunas y al Pissis',
+          en: 'Go up with a guide in a 4x4 to the lookout above 4,700 m, facing the lagoons and Pissis',
+        }
+      hours: 10
+      effort: 2
+      best: morning
+      from: fiambala
+      guide: true
+  crowd: [1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: tour
+  tour: { from: fiambala, hours: 10 }
+  car: no
+  about:
+    es: 'Mirador a más de 4.700 m en la ruta de los Seismiles, con vista a tres lagunas, a picos de más de 6.000 m y al Pissis. Queda a unos 125 a 150 km de Fiambalá.'
+    en: 'A lookout above 4,700 m on the Six-Thousanders route, with a view of three lagoons, peaks over 6,000 m and Pissis. It is about 125 to 150 km from Fiambalá.'
+  todo:
+    es: ['Mirar las lagunas azul, negra y verde con el agua quieta', 'Buscar vicuñas y guanacos']
+    en:
+      [
+        'Look at the blue, black and green lagoons while the water is still',
+        'Look for vicuñas and guanacos',
+      ]
+  tip:
+    es: 'Se va con guía habilitado en 4x4 por huellas marcadas, y conviene estar entre las 10 y las 14 h. Hace mucho frío y viento y la altura pega: llegá aclimatado.'
+    en: 'Go with a certified guide in a 4x4 on marked tracks, and aim to be there between 10:00 and 14:00. It is very cold and windy and the altitude bites: arrive acclimatised.'
+  sources:
+    - {
+        title: 'Balcón del Pissis (Visit Catamarca)',
+        url: 'https://www.visitcatamarca.com/en/imperdibles/balc%C3%B3n-del-pissis',
+      }
+
+- id: volcan-galan
+  name: { es: 'Volcán Galán', en: 'Galán Volcano' }
+  role: visit
+  kind: peak
+  worth: 3
+  appeal: { nature: 5, wildlife: 2 }
+  pos: [-26.0423, -67.0738]
+  tags: [mountain, desert, wildlife]
+  plans:
+    - id: caldera
+      what:
+        {
+          es: 'Ir en 4x4 con guía hasta el borde de la caldera y bajar a la laguna Diamante a ver flamencos',
+          en: 'Go with a guide in a 4x4 to the caldera rim and down to Laguna Diamante to see flamingos',
+        }
+      hours: 10
+      effort: 2
+      from: antofagasta-de-la-sierra
+      guide: true
+  crowd: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+  access: tour
+  tour: { from: antofagasta-de-la-sierra, hours: 10 }
+  car: no
+  about:
+    es: 'Una de las calderas más grandes del planeta, de unos 42 km de diámetro, con lagunas con flamencos, fumarolas y vicuñas. Es una excursión larga, de 4x4, entre los 3.500 y los 5.000 m.'
+    en: 'One of the largest calderas on the planet, about 42 km across, with lagoons holding flamingos, fumaroles and vicuñas. It is a long 4x4 trip between 3,500 and 5,000 m.'
+  todo:
+    es: ['Parar en la laguna Diamante y la laguna Grande', 'Ver las fumarolas del volcán']
+    en: ['Stop at Laguna Diamante and Laguna Grande', "See the volcano's fumaroles"]
+  tip:
+    es: 'Es la excursión más exigente de la zona por el tiempo y la altura: se hace con guía de Antofagasta, con abrigo, agua y un par de días de aclimatación.'
+    en: 'It is the most demanding trip in the area for time and altitude: go with a guide from Antofagasta, with warm clothes, water and a couple of days of acclimatisation.'
+  sources:
+    - {
+        title: 'Volcán Galán (Visit Catamarca)',
+        url: 'https://www.visitcatamarca.com/en/imperdibles/volc%C3%A1n-gal%C3%A1n',
+      }
+    - {
+        title: 'Antofagasta de la Sierra (argentina.travel)',
+        url: 'https://www.argentina.travel/en/activities/antofagasta-de-la-sierra',
+      }
+
+- id: pucara-de-la-alumbrera
+  name: { es: 'Pucará de La Alumbrera', en: 'Pucará de La Alumbrera' }
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { culture: 3, nature: 2 }
+  pos: [-26.1151, -67.4191]
+  tags: [culture, desert]
+  plans:
+    - id: ruinas
+      what:
+        {
+          es: 'Recorrer la muralla y los cimientos de la fortaleza de basalto negro',
+          en: 'Walk the wall and foundations of the black-basalt fortress',
+        }
+      hours: 1.5
+      effort: 1
+  crowd: [2, 1, 1, 2, 1, 1, 2, 1, 1, 1, 1, 1]
+  access: gravel
+  car: needed
+  about:
+    es: 'Fortaleza y poblado de piedra basáltica de unos 1.100 años, a unos 8 km de Antofagasta de la Sierra, con una muralla en herradura de unos 2 km. Los incas lo usaron como fuerte desde mediados del siglo XV.'
+    en: 'A basalt-stone fortress and village about 1,100 years old, some 8 km from Antofagasta de la Sierra, with a horseshoe wall about 2 km long. The Incas used it as a fort from the mid-15th century.'
+  todo:
+    es:
+      [
+        'Caminar por la muralla y los cimientos de las casas',
+        'Seguir hasta la laguna Antofagasta, con flamencos',
+      ]
+    en:
+      [
+        'Walk along the wall and the house foundations',
+        'Carry on to Laguna Antofagasta, with flamingos',
+      ]
+  tip:
+    es: 'Es un sitio poco visitado: conviene ir con un guía o con alguien del pueblo para el último tramo. Estás a más de 3.300 m, con sol y viento fuertes.'
+    en: 'Few people go: take a guide or a local for the last stretch. You are above 3,300 m, with strong sun and wind.'
+  wikipedia: 'Pucará de La Alumbrera'
+  sources:
+    - {
+        title: 'Pucará de La Alumbrera (Billiken)',
+        url: 'https://billiken.lat/interesante/pucara-de-la-alumbrera-las-ruinas-de-1-100-anos-que-se-ocultan-en-catamarca/',
+      }
+    - {
+        title: 'Wikipedia: Pucará de La Alumbrera',
+        url: 'https://es.wikipedia.org/wiki/Pucar%C3%A1_de_La_Alumbrera',
       }
