@@ -14,13 +14,21 @@
     en: 'A city on the Beagle Channel, 593 km by road from Río Gallegos and the base for Tierra del Fuego National Park, about 11 km away. By land you arrive on route 3, which from Santa Cruz means crossing Chile.'
   todo:
     es:
-      - 'Pasar un día en el Parque Nacional Tierra del Fuego'
-      - 'Recorrer el Museo Marítimo y del Presidio, en la antigua cárcel'
-      - 'Caminar a la Laguna Esmeralda, a 18 km del centro'
+      - 'Pasar un día en el [Parque Nacional Tierra del Fuego](parque-nacional-tierra-del-fuego)'
+      - 'Recorrer el [Museo Marítimo y del Presidio](museo-maritimo-y-del-presidio), en la antigua cárcel'
+      - 'Subir al [Tren del Fin del Mundo](tren-del-fin-del-mundo) hasta el parque'
+      - 'Caminar a la [Laguna Esmeralda](laguna-esmeralda), a 18 km del centro'
+      - 'Subir a pie al [glaciar Martial](glaciar-martial), a 7 km del centro'
+      - 'Hacer el día de trekking al [glaciar Vinciguerra](glaciar-vinciguerra)'
+      - 'Navegar el canal Beagle hasta el [faro Les Éclaireurs](faro-les-eclaireurs) o caminar entre pingüinos en la [isla Martillo](isla-martillo)'
     en:
-      - 'Spend a day in Tierra del Fuego National Park'
-      - 'Tour the Maritime and Prison museums, in the old jail'
-      - 'Hike to Laguna Esmeralda, 18 km from the centre'
+      - 'Spend a day in [Tierra del Fuego National Park](parque-nacional-tierra-del-fuego)'
+      - 'Tour the [Maritime and Prison Museum](museo-maritimo-y-del-presidio), in the old jail'
+      - 'Ride the [End of the World Train](tren-del-fin-del-mundo) into the park'
+      - 'Hike to [Laguna Esmeralda](laguna-esmeralda), 18 km from the centre'
+      - 'Walk up to the [Martial glacier](glaciar-martial), 7 km from the centre'
+      - 'Do the full-day trek to the [Vinciguerra glacier](glaciar-vinciguerra)'
+      - 'Sail the Beagle Channel to [Les Éclaireurs lighthouse](faro-les-eclaireurs) or walk among penguins on [Isla Martillo](isla-martillo)'
   tip:
     es: 'Desde Santa Cruz hay que cruzar Chile y volver a entrar: llevá los papeles en regla y leé las notas de abajo antes de salir.'
     en: 'From Santa Cruz you cross Chile and re-enter: carry your papers in order and read the notes below before leaving.'
@@ -73,7 +81,16 @@
   role: visit
   pos: [-54.8347, -68.4478]
   tags: [forest, water, trek, mountain]
-  hours: 6
+  kind: park
+  worth: 3
+  plans:
+    - id: dia
+      what:
+        es: 'Recorrer en auto los sectores del parque y hacer senderos cortos por bosque, turbal y costa'
+        en: 'Drive through the park sectors and do short trails through forest, peat bog and coast'
+      hours: 6
+      effort: 1
+  good: [kids, picnic]
   appeal: { nature: 4, trek: 3, water: 2, wildlife: 2, relax: 2 }
   crowd: [5, 5, 4, 2, 1, 1, 2, 2, 2, 2, 3, 4]
   access: gravel
@@ -83,13 +100,15 @@
     en: 'A park of forest and coast on the Beagle Channel, entered by route 3 from Ushuaia, about 11 km away. Route 3 ends at Lapataia Bay.'
   todo:
     es:
-      - 'Llegar al cartel del final de la ruta 3 en bahía Lapataia'
-      - 'Caminar por la costa desde la ensenada Zaratiegui'
+      - 'Llegar al cartel del final de la ruta 3 en [bahía Lapataia](bahia-lapataia)'
+      - 'Caminar por la costa desde la ensenada Zaratiegui por la [Senda Costera](senda-costera)'
       - 'Parar en el lago Acigami y en el centro de visitantes Alakush'
+      - 'Subir al [cerro Guanaco](cerro-guanaco), el sendero más exigente, con registro previo'
     en:
-      - 'Reach the sign at the end of route 3 in Lapataia Bay'
-      - 'Walk along the coast from Ensenada Zaratiegui'
+      - 'Reach the sign at the end of route 3 in [Lapataia Bay](bahia-lapataia)'
+      - 'Walk along the coast from Ensenada Zaratiegui on the [Coastal Trail](senda-costera)'
       - 'Stop at Lago Acigami and the Alakush visitor centre'
+      - 'Climb [Cerro Guanaco](cerro-guanaco), the most demanding trail, with prior registration'
   tip:
     es: 'Adentro se maneja a 40 km/h como máximo y hay estacionamiento en seis sectores. Sin auto, el traslado regular sale del centro de Ushuaia, en Fadul y Maipú, y hace siete paradas.'
     en: 'The speed limit inside is 40 km/h and there is parking in six areas. Without a car, the regular shuttle leaves central Ushuaia, at Fadul and Maipú, and makes seven stops.'
@@ -118,7 +137,16 @@
   role: visit
   pos: [-54.7218, -68.1219]
   tags: [trek, water, forest, mountain]
-  hours: 5
+  kind: trail
+  worth: 3
+  plans:
+    - id: laguna
+      what:
+        es: 'Caminar por bosque y turbales hasta la laguna, en un sendero húmedo que empieza en la ruta 3'
+        en: 'Walk through forest and peat bog to the lagoon, on a wet trail that starts on route 3'
+      hours: 5
+      effort: 2
+      km: 8.6
   appeal: { trek: 4, nature: 4, water: 1 }
   crowd: [5, 5, 4, 2, 1, 1, 2, 2, 1, 2, 3, 4]
   access: paved
@@ -157,7 +185,16 @@
   role: visit
   pos: [-54.6893, -67.8408]
   tags: [mountain, forest, water]
-  hours: 0.5
+  kind: viewpoint
+  worth: 2
+  plans:
+    - id: mirador
+      what:
+        es: 'Parar en el mirador de dos niveles con vista al lago Escondido y a la cordillera'
+        en: 'Stop at the two-level lookout with views of Lago Escondido and the range'
+      hours: 0.5
+      effort: 1
+  good: [picnic]
   appeal: { nature: 3, relax: 1 }
   crowd: [3, 3, 2, 2, 1, 1, 2, 2, 1, 2, 2, 3]
   access: paved
@@ -192,7 +229,18 @@
   role: visit
   pos: [-54.8778, -67.3294]
   tags: [culture, water, wildlife]
-  hours: 3
+  kind: heritage
+  worth: 2
+  plans:
+    - id: visita
+      what:
+        es: 'Hacer una visita guiada por la estancia, ver el museo de huesos de mamíferos marinos y tomar el té frente al canal'
+        en: 'Take a guided tour of the ranch, see the marine mammal bone museum and have tea facing the channel'
+      hours: 3
+      effort: 1
+      best: afternoon
+      guide: true
+  good: [kids]
   appeal: { culture: 4, nature: 3, wildlife: 3 }
   crowd: [3, 3, 2, 1, 1, 1, 1, 1, 1, 2, 2, 3]
   access: gravel
@@ -240,7 +288,17 @@
   role: visit
   pos: [-54.8695, -67.5624]
   tags: [town, water, culture]
-  hours: 2.5
+  kind: town
+  worth: 2
+  plans:
+    - id: almuerzo
+      what:
+        es: 'Almorzar centolla frente al canal en el caserío de pescadores'
+        en: 'Have king crab for lunch facing the channel in the fishing hamlet'
+      hours: 2.5
+      effort: 1
+      best: afternoon
+  good: [kids]
   appeal: { culture: 3, nature: 3, relax: 3 }
   crowd: [3, 3, 2, 1, 1, 1, 1, 1, 1, 1, 2, 3]
   access: gravel
@@ -291,11 +349,11 @@
     es:
       - 'Subir al mirador del cerro Jeujepen'
       - 'Visitar la reserva Laguna Negra'
-      - 'Ir a Cabo San Pablo, a 81 km'
+      - 'Ir a [Cabo San Pablo](cabo-san-pablo), a 81 km'
     en:
       - 'Climb to the Cerro Jeujepen lookout'
       - 'Visit the Laguna Negra reserve'
-      - 'Go to Cabo San Pablo, 81 km away'
+      - 'Go to [Cabo San Pablo](cabo-san-pablo), 81 km away'
   tip:
     es: 'Para Cabo San Pablo son 81 km desde el pueblo y los últimos 40 son de ripio: salí con tiempo y tanque lleno.'
     en: 'It is 81 km from the village to Cabo San Pablo and the last 40 are gravel: leave with time and a full tank.'
@@ -320,7 +378,17 @@
   role: visit
   pos: [-54.2994, -66.7037]
   tags: [beach, culture, forest]
-  hours: 2
+  kind: beach
+  worth: 2
+  plans:
+    - id: mirador
+      what:
+        es: 'Caminar el sendero al mirador del cabo y bajar a la playa a ver el casco del Desdémona con marea baja'
+        en: 'Walk the trail to the cape viewpoint and go down to the beach to see the hull of the Desdémona at low tide'
+      hours: 2
+      effort: 1
+      km: 4.4
+  good: [dogs]
   appeal: { nature: 3, beach: 2, culture: 2, sky: 1 }
   crowd: [2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2]
   access: gravel
@@ -360,6 +428,15 @@
   crowd: [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
   access: paved
   car: 'no'
+  todo:
+    es:
+      - 'Mirar aves playeras en la [Reserva Costa Atlántica](reserva-costa-atlantica), sin salir de la costanera'
+      - 'Visitar la [Misión Salesiana](mision-salesiana) y su museo, a 14 km por la ruta 3'
+      - 'Seguir hasta [Tolhuin](tolhuin) y [Cabo San Pablo](cabo-san-pablo), con 40 km de ripio'
+    en:
+      - 'Watch shorebirds at the [Costa Atlántica Reserve](reserva-costa-atlantica), without leaving the waterfront'
+      - 'Visit the [Salesian Mission](mision-salesiana) and its museum, 14 km along route 3'
+      - 'Carry on to [Tolhuin](tolhuin) and [Cabo San Pablo](cabo-san-pablo), with 40 km of gravel'
   notes:
     - es: 'Es la primera ciudad después de cruzar por Chile: Monte Aymond, barcaza de Primera Angostura y reingreso por San Sebastián. El paso San Sebastián atiende de 6 a 22 para entrar al país y hasta las 21:40 para salir; el horario de Monte Aymond no pudimos confirmarlo.'
       en: 'This is the first city after the crossing through Chile: Monte Aymond, the Primera Angostura ferry and re-entry at San Sebastián. The San Sebastián post is open 6 am to 10 pm to enter Argentina and until 9:40 pm to leave; we could not confirm the Monte Aymond hours.'
@@ -405,4 +482,555 @@
     - {
         title: 'La barcaza de Primera Angostura amplía su horario (InterPatagonia, 2026)',
         url: 'https://www.interpatagonia.com/noticias/2026/12/04/360-la-barcaza-de-primera-angostura-amplia-su-horario-hasta-la-medianoche',
+      }
+
+- id: bahia-lapataia
+  name: { es: 'Bahía Lapataia', en: 'Lapataia Bay' }
+  role: visit
+  kind: viewpoint
+  worth: 3
+  appeal: { nature: 4 }
+  pos: [-54.8553, -68.5767]
+  tags: [water, forest]
+  plans:
+    - id: pasarelas
+      what:
+        {
+          es: 'Caminar las pasarelas de la bahía, la senda a La Baliza hasta la costa marina y el mirador Lapataia',
+          en: 'Walk the bay boardwalks, the path to La Baliza on the sea coast and the Lapataia viewpoint',
+        }
+      hours: 2
+      effort: 1
+  good: [kids, picnic]
+  crowd: [5, 5, 4, 2, 1, 1, 2, 2, 2, 2, 3, 4]
+  access: paved
+  car: helps
+  about:
+    es: 'El final de la ruta 3, dentro del Parque Nacional Tierra del Fuego, con pasarelas sobre la bahía y senderos cortos por bosque y costa. Es el cartel que cierra la ruta que arranca en Buenos Aires.'
+    en: 'The end of route 3, inside Tierra del Fuego National Park, with boardwalks over the bay and short trails through forest and coast. It is the sign that closes the road that starts in Buenos Aires.'
+  todo:
+    es:
+      [
+        'Sacarte la foto en el cartel del final de la ruta 3',
+        'Caminar a La Baliza, 30 minutos hasta la costa',
+        'Subir al mirador Lapataia, 30 minutos entre bosque y turbal',
+      ]
+    en:
+      [
+        'Take the photo at the sign at the end of route 3',
+        'Walk to La Baliza, 30 minutes to the coast',
+        'Go up to the Lapataia viewpoint, 30 minutes through forest and peat bog',
+      ]
+  tip:
+    es: 'Adentro del parque se maneja a 40 km/h como máximo y los guanacos y zorros cruzan seguido. Los senderos cortos están abiertos todo el año.'
+    en: 'Inside the park the speed limit is 40 km/h and guanacos and foxes often cross. The short trails are open all year.'
+  notes:
+    - {
+        es: 'La entrada general al Parque Nacional Tierra del Fuego costaba $ 40.000 desde el 1 de junio de 2026 ($ 18.000 para residentes argentinos).',
+        en: 'General entry to Tierra del Fuego National Park was AR$ 40,000 from 1 June 2026 (AR$ 18,000 for Argentine residents).',
+        checked: '2026-12-25',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-tierra-del-fuego/tarifas',
+      }
+  sources:
+    - {
+        title: 'Actividades en Tierra del Fuego (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-tierra-del-fuego/actividades',
+      }
+    - {
+        title: 'Horarios y cómo llegar (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-tierra-del-fuego/horarios-como-llegar',
+      }
+
+- id: senda-costera
+  name: { es: 'Senda Costera', en: 'Coastal Trail' }
+  role: visit
+  kind: trail
+  worth: 3
+  appeal: { nature: 4, trek: 3 }
+  pos: [-54.8465, -68.4807]
+  tags: [trek, water, forest]
+  plans:
+    - id: costera
+      what:
+        {
+          es: 'Caminar por la costa del canal Beagle desde Ensenada Zaratiegui hasta cerca del centro de visitantes Alakush',
+          en: 'Walk the Beagle Channel coast from Ensenada Zaratiegui to near the Alakush visitor centre',
+        }
+      hours: 4
+      effort: 2
+  crowd: [5, 5, 4, 1, 1, 1, 1, 1, 1, 1, 3, 4]
+  closedMonths: [5, 6, 7, 8, 9, 10]
+  access: paved
+  car: helps
+  about:
+    es: 'Sendero de 8 km dentro del Parque Nacional Tierra del Fuego, de dificultad media, que bordea el canal Beagle entre bosque y playa. Sale del estacionamiento de Ensenada Zaratiegui y llega cerca de Alakush.'
+    en: 'An 8 km trail inside Tierra del Fuego National Park, of medium difficulty, following the Beagle Channel between forest and beach. It starts at the Ensenada Zaratiegui car park and ends near Alakush.'
+  todo:
+    es: ['Caminar una pierna y volver en el traslado del parque', 'Parar en las playas del canal']
+    en: ['Walk one leg and return on the park shuttle', 'Stop at the channel beaches']
+  tip:
+    es: 'Son unas 4 horas por tramo: decidí antes cómo volvés al auto. Está habilitado de noviembre a abril; fuera de esos meses preguntá en el parque.'
+    en: 'It takes about 4 hours each way: decide beforehand how you get back to the car. It is open from November to April; outside those months ask at the park.'
+  notes:
+    - {
+        es: 'La entrada general al Parque Nacional Tierra del Fuego costaba $ 40.000 desde el 1 de junio de 2026.',
+        en: 'General entry to Tierra del Fuego National Park was AR$ 40,000 from 1 June 2026.',
+        checked: '2026-12-25',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-tierra-del-fuego/tarifas',
+      }
+  sources:
+    - {
+        title: 'Actividades en Tierra del Fuego (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-tierra-del-fuego/actividades',
+      }
+
+- id: cerro-guanaco
+  name: { es: 'Cerro Guanaco', en: 'Cerro Guanaco' }
+  role: visit
+  kind: peak
+  worth: 2
+  appeal: { nature: 4, trek: 4 }
+  pos: [-54.8306, -68.5636]
+  tags: [trek, mountain, forest]
+  plans:
+    - id: cumbre
+      what:
+        {
+          es: 'Subir desde el lago Acigami por bosque, turbales y terreno alto-andino hasta el cerro, de ida y vuelta en el día',
+          en: 'Climb from Lago Acigami through forest, peat bog and high-Andean terrain up the mountain, return the same day',
+        }
+      hours: 7.5
+      effort: 3
+      best: morning
+  crowd: [4, 4, 3, 1, 1, 1, 1, 1, 1, 1, 2, 3]
+  closedMonths: [5, 6, 7, 8, 9, 10]
+  access: paved
+  car: needed
+  about:
+    es: 'La caminata más exigente del Parque Nacional Tierra del Fuego, desde el estacionamiento del lago Roca o Acigami: unas 7 horas y media. Se sube por bosque y turbal hasta lo alto, con vista al canal Beagle.'
+    en: 'The most demanding hike in Tierra del Fuego National Park, from the Lago Roca (Acigami) car park: about seven and a half hours. You climb through forest and peat bog to the top, with views of the Beagle Channel.'
+  todo:
+    es:
+      [
+        'Registrarte antes en el centro Alakush o en línea',
+        'Salir temprano: no se puede subir después de las 12',
+      ]
+    en:
+      [
+        'Register beforehand at the Alakush centre or online',
+        'Set off early: you cannot start up after noon',
+      ]
+  tip:
+    es: 'El registro de trekking es obligatorio y el horario máximo para empezar el ascenso son las 12. Está habilitado de noviembre a abril y puede cerrarse por clima: confirmá en el parque.'
+    en: 'Trekking registration is compulsory and the latest time to start the ascent is 12 noon. It is open from November to April and can close because of weather: check with the park.'
+  notes:
+    - {
+        es: 'La entrada general al Parque Nacional Tierra del Fuego costaba $ 40.000 desde el 1 de junio de 2026.',
+        en: 'General entry to Tierra del Fuego National Park was AR$ 40,000 from 1 June 2026.',
+        checked: '2026-12-25',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-tierra-del-fuego/tarifas',
+      }
+  sources:
+    - {
+        title: 'Actividades en Tierra del Fuego (Parques Nacionales)',
+        url: 'https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-tierra-del-fuego/actividades',
+      }
+
+- id: glaciar-martial
+  name: { es: 'Glaciar Martial', en: 'Martial Glacier' }
+  role: visit
+  kind: trail
+  worth: 2
+  appeal: { nature: 3, trek: 3 }
+  pos: [-54.799, -68.3705]
+  tags: [trek, mountain]
+  plans:
+    - id: circuito
+      what:
+        {
+          es: 'Caminar desde el refugio base por la morena hasta el mirador de los Cóndores, junto al hielo, con vista a Ushuaia y al canal',
+          en: 'Walk from the base refuge along the moraine to Los Cóndores viewpoint beside the ice, with views of Ushuaia and the channel',
+        }
+      hours: 3
+      effort: 2
+      km: 6.2
+      climb: 520
+  good: [kids]
+  crowd: [5, 5, 4, 2, 1, 2, 3, 3, 2, 2, 3, 4]
+  access: paved
+  car: helps
+  about:
+    es: 'Glaciar de circo a unos 7 km de Ushuaia, dentro del área protegida que lleva su nombre, que alimenta de agua al pueblo. Se llega con auto o taxi hasta el refugio base y se camina por senderos que suben hacia el hielo.'
+    en: 'A cirque glacier about 7 km from Ushuaia, inside the protected area of the same name, which supplies the town with water. You reach the base refuge by car or taxi and walk trails that climb towards the ice.'
+  todo:
+    es:
+      [
+        'Hacer el circuito de las Nubes hasta el mirador de los Cóndores',
+        'Ver el pueblo y el canal Beagle desde la morena',
+      ]
+    en:
+      [
+        'Do the Circuito de las Nubes up to Los Cóndores viewpoint',
+        'See the town and the Beagle Channel from the moraine',
+      ]
+  tip:
+    es: 'El glaciar es un resto que retrocede: no esperes una gran masa de hielo. No se puede hacer fuego ni llevar mascotas, y el circuito de los Vientos suele estar sin habilitar.'
+    en: 'The glacier is a shrinking remnant: do not expect a big mass of ice. Fires and pets are not allowed, and the Circuito de los Vientos is often closed.'
+  wikipedia: 'Glaciar Martial'
+  sources:
+    - {
+        title: 'Glaciar Martial (Turismo Ushuaia)',
+        url: 'https://turismoushuaia.com/actividad/glaciar-martial/',
+      }
+    - { title: 'Wikipedia: Glaciar Martial', url: 'https://es.wikipedia.org/wiki/Glaciar_Martial' }
+
+- id: glaciar-vinciguerra
+  name: { es: 'Glaciar Vinciguerra', en: 'Vinciguerra Glacier' }
+  role: visit
+  kind: trail
+  worth: 2
+  appeal: { nature: 4, trek: 4 }
+  pos: [-54.7807, -68.276]
+  tags: [trek, mountain, water]
+  plans:
+    - id: laguna
+      what:
+        {
+          es: 'Caminar por el valle de Andorra y el bosque hasta la laguna de los Témpanos, frente al glaciar',
+          en: 'Hike through the Andorra valley and forest to the Laguna de los Témpanos, facing the glacier',
+        }
+      hours: 8
+      effort: 3
+  crowd: [4, 4, 3, 2, 1, 1, 2, 2, 1, 2, 3, 3]
+  access: gravel
+  car: helps
+  about:
+    es: 'Glaciar de montaña con turberas protegidas como sitio Ramsar, que se alcanza por el valle de Andorra, a unos 7 km de Ushuaia. La caminata sube por bosque hasta la laguna de los Témpanos, donde el glaciar se ve de frente.'
+    en: 'A mountain glacier with peat bogs protected as a Ramsar site, reached through the Andorra valley, about 7 km from Ushuaia. The hike climbs through forest to Laguna de los Témpanos, where you see the glacier head-on.'
+  todo:
+    es:
+      [
+        'Subir hasta la laguna de los Témpanos y las cuevas de hielo',
+        'Hacerlo con un guía si querés pisar el hielo',
+      ]
+    en:
+      [
+        'Climb to Laguna de los Témpanos and the ice caves',
+        'Go with a guide if you want to step on the ice',
+      ]
+  tip:
+    es: 'Es un día entero con pendientes fuertes, barro, nieve o lluvia según la época: llevá ropa y calzado impermeables. Caminar sobre el hielo se hace con guía y crampones.'
+    en: 'It is a full day with steep slopes, and mud, snow or rain depending on the season: bring waterproof clothes and footwear. Walking on the ice is done with a guide and crampons.'
+  wikipedia: 'Glaciar Vinciguerra'
+  sources:
+    - {
+        title: 'Trekking Glaciar Vinciguerra (Piratour)',
+        url: 'https://piratour.net/producto/trekking-glaciar-vinciguerra-2/',
+      }
+    - {
+        title: 'Wikipedia: Glaciar Vinciguerra',
+        url: 'https://es.wikipedia.org/wiki/Glaciar_Vinciguerra',
+      }
+
+- id: faro-les-eclaireurs
+  name: { es: 'Faro Les Éclaireurs', en: 'Les Éclaireurs Lighthouse' }
+  role: visit
+  kind: wildlife
+  worth: 3
+  appeal: { wildlife: 4, nature: 3, water: 2 }
+  pos: [-54.8715, -68.0833]
+  tags: [wildlife, water]
+  plans:
+    - id: navegacion
+      what:
+        {
+          es: 'Navegar por el canal Beagle desde el muelle de Ushuaia para ver lobos marinos, cormoranes y el faro',
+          en: 'Sail the Beagle Channel from the Ushuaia pier to see sea lions, cormorants and the lighthouse',
+        }
+      hours: 2.5
+      effort: 1
+      from: ushuaia
+      guide: true
+  good: [kids]
+  crowd: [5, 5, 4, 2, 1, 2, 4, 3, 2, 2, 3, 4]
+  access: tour
+  tour: { from: ushuaia, hours: 2.5 }
+  car: 'no'
+  about:
+    es: 'Faro rojo y blanco de ladrillo en un islote del canal Beagle, frente a la bahía de Ushuaia, el hito de la navegación clásica de la ciudad. En las islas cercanas hay colonias de lobos marinos y de aves.'
+    en: 'A red and white brick lighthouse on an islet in the Beagle Channel, off Ushuaia Bay, the highlight of the city’s classic boat trip. Nearby islands have colonies of sea lions and seabirds.'
+  todo:
+    es:
+      [
+        'Ver los lobos marinos en la isla de los Lobos',
+        'Mirar cormoranes imperiales y roqueros junto al faro',
+      ]
+    en:
+      [
+        'See the sea lions on Isla de los Lobos',
+        'Look for imperial and rock cormorants next to the lighthouse',
+      ]
+  tip:
+    es: 'La salida es del muelle turístico y puede variar o suspenderse por viento: llevá campera impermeable, gorro y guantes aun en verano.'
+    en: 'It leaves from the tourist pier and may change or be cancelled in wind: bring a waterproof jacket, hat and gloves even in summer.'
+  notes:
+    - {
+        es: 'El catamarán de dos horas y media sale todo el año y el precio incluye la tasa portuaria.',
+        en: 'The two-and-a-half-hour catamaran runs all year and the price includes the port fee.',
+        checked: '2026-12-25',
+        url: 'https://piratour.net/producto/navegacion-en-canal-beagle-catamaran-verano/',
+      }
+  wikipedia: 'Faro Les Éclaireurs'
+  sources:
+    - {
+        title: 'Navegación en el canal Beagle (Piratour)',
+        url: 'https://piratour.net/producto/navegacion-en-canal-beagle-catamaran-verano/',
+      }
+    - {
+        title: 'Wikipedia: Faro Les Éclaireurs',
+        url: 'https://es.wikipedia.org/wiki/Faro_Les_%C3%89claireurs',
+      }
+
+- id: isla-martillo
+  name: { es: 'Isla Martillo', en: 'Isla Martillo' }
+  role: visit
+  kind: wildlife
+  worth: 3
+  appeal: { wildlife: 5 }
+  pos: [-54.9068, -67.3873]
+  tags: [wildlife, water]
+  plans:
+    - id: pinguinera
+      what:
+        {
+          es: 'Navegar el canal Beagle, bajar en zodiac a la isla y caminar media hora con guía junto a pingüinos papúa y de Magallanes',
+          en: 'Sail the Beagle Channel, go ashore by Zodiac and walk half an hour with a guide among gentoo and Magellanic penguins',
+        }
+      hours: 5
+      effort: 1
+      from: ushuaia
+      guide: true
+  good: [kids]
+  crowd: [4, 4, 3, 1, 1, 1, 2, 2, 1, 2, 3, 4]
+  access: tour
+  tour: { from: ushuaia, hours: 5 }
+  car: 'no'
+  about:
+    es: 'Isla pequeña en el canal Beagle, frente a Estancia Harberton, con una colonia de pingüinos de Magallanes y algunos papúa. La visita con desembarco es solo con operadores autorizados y siempre con guía.'
+    en: 'A small island in the Beagle Channel, off Estancia Harberton, with a colony of Magellanic penguins and some gentoos. Landing is only with authorised operators and always with a guide.'
+  todo:
+    es:
+      [
+        'Caminar entre los pingüinos con el guía',
+        'Ver desde el barco los islotes de lobos y aves del canal',
+      ]
+    en:
+      [
+        'Walk among the penguins with the guide',
+        'See the sea lion and bird islets of the channel from the boat',
+      ]
+  tip:
+    es: 'Solo se baja con el operador habilitado y el cupo es limitado: reservá con tiempo. Al principio y al final de la temporada hay menos pingüinos.'
+    en: 'You can land only with the authorised operator and places are limited: book early. There are fewer penguins at the start and end of the season.'
+  notes:
+    - {
+        es: 'La navegación a la pingüinera dura unas 5 horas y se ofrece de octubre a marzo; en invierno hay una caminata más corta con pingüinos papúa.',
+        en: 'The penguin-colony cruise lasts about 5 hours and runs October to March; in winter there is a shorter walk with gentoo penguins.',
+        checked: '2026-12-25',
+        url: 'https://piratour.net/producto/navegacion-pinguinera/',
+      }
+  wikipedia: 'Isla Martillo'
+  sources:
+    - {
+        title: 'Navegación pingüinera (Piratour)',
+        url: 'https://piratour.net/producto/navegacion-pinguinera/',
+      }
+    - { title: 'Wikipedia: Isla Martillo', url: 'https://es.wikipedia.org/wiki/Isla_Martillo' }
+
+- id: museo-maritimo-y-del-presidio
+  name: { es: 'Museo Marítimo y del Presidio', en: 'Maritime and Prison Museum' }
+  role: visit
+  kind: museum
+  worth: 3
+  appeal: { culture: 4 }
+  pos: [-54.8034, -68.2971]
+  tags: [culture, city]
+  plans:
+    - id: museo
+      what:
+        {
+          es: 'Recorrer los pabellones de la antigua cárcel, con la historia del presidio, la navegación y la Antártida',
+          en: 'Go through the wings of the old prison, with the story of the penal colony, seafaring and Antarctica',
+        }
+      hours: 2.5
+      effort: 1
+  good: [rain, kids]
+  crowd: [5, 5, 4, 3, 2, 3, 4, 3, 3, 3, 3, 4]
+  access: paved
+  car: 'no'
+  about:
+    es: 'Edificio de la cárcel de reincidentes de Ushuaia, hoy con cuatro museos: marítimo, del presidio, antártico y de arte marino. Es el plan de lluvia de la ciudad y cuenta cómo se pobló el fin del mundo.'
+    en: 'The former Ushuaia recidivists’ prison, now home to four museums: maritime, prison, Antarctic and marine art. It is the city’s rainy-day plan and tells how the end of the world was settled.'
+  todo:
+    es:
+      [
+        'Entrar a las celdas del pabellón del presidio',
+        'Ver las maquetas de barcos del museo antártico',
+      ]
+    en: ['Step into the cells of the prison wing', 'See the ship models in the Antarctic museum']
+  tip:
+    es: 'La entrada vale dos días, así que podés partir la visita. Confirmá horarios y precio en el sitio del museo.'
+    en: 'The ticket is valid for two days, so you can split the visit. Check hours and price on the museum website.'
+  wikipedia: 'Museo Marítimo y del Presidio de Ushuaia'
+  sources:
+    - { title: 'Museo Marítimo de Ushuaia', url: 'https://www.museomaritimo.com' }
+    - {
+        title: 'Wikipedia: Museo Marítimo y del Presidio de Ushuaia',
+        url: 'https://es.wikipedia.org/wiki/Museo_Mar%C3%ADtimo_y_del_Presidio_de_Ushuaia',
+      }
+
+- id: tren-del-fin-del-mundo
+  name: { es: 'Tren del Fin del Mundo', en: 'End of the World Train' }
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { culture: 3, nature: 2 }
+  pos: [-54.8332, -68.4238]
+  tags: [culture, forest]
+  plans:
+    - id: viaje
+      what:
+        {
+          es: 'Subir al tren que recrea el último tramo del ferrocarril de los presos y cruza el Parque Nacional Tierra del Fuego, con audioguía',
+          en: 'Ride the train that recreates the last stretch of the prisoners’ railway through Tierra del Fuego National Park, with audio guide',
+        }
+      hours: 2.5
+      effort: 1
+  good: [kids, rain]
+  crowd: [5, 5, 4, 2, 1, 2, 3, 3, 2, 2, 3, 4]
+  access: paved
+  car: helps
+  about:
+    es: 'Tren turístico que sale de la Estación del Fin del Mundo, sobre la ruta 3 a las afueras de Ushuaia, y recorre el valle del parque. Cuenta la historia del tren con que se llevaba leña desde el presidio.'
+    en: 'A tourist train leaving the End of the World Station, on route 3 on the outskirts of Ushuaia, running through the park valley. It tells the story of the line used to haul wood for the prison.'
+  todo:
+    es:
+      [
+        'Elegir clase turista o premium según la salida',
+        'Combinarlo con la excursión al parque nacional',
+      ]
+    en:
+      [
+        'Pick tourist or premium class for your departure',
+        'Combine it with the national park excursion',
+      ]
+  tip:
+    es: 'La entrada al parque no está incluida en el pasaje y es obligatoria. Comprá antes en temporada alta: hay pocas salidas por día.'
+    en: 'Park entry is not included in the ticket and is compulsory. Buy ahead in high season: there are few departures a day.'
+  notes:
+    - {
+        es: 'Las salidas publicadas eran a las 9:30, 12:00, 13:15 y 15:00; confirmalas antes de ir.',
+        en: 'The published departures were 9:30, 12:00, 1:15 pm and 3:00 pm; check them before going.',
+        checked: '2026-12-25',
+        url: 'https://www.trendelfindelmundo.com.ar',
+      }
+  sources:
+    - { title: 'Tren del Fin del Mundo', url: 'https://www.trendelfindelmundo.com.ar' }
+    - {
+        title: 'Wikipedia: Estación del Fin del Mundo',
+        url: 'https://es.wikipedia.org/wiki/Estaci%C3%B3n_del_Fin_del_Mundo',
+      }
+
+- id: reserva-costa-atlantica
+  name: { es: 'Reserva Costa Atlántica', en: 'Costa Atlántica Reserve' }
+  role: visit
+  kind: wildlife
+  worth: 1
+  appeal: { wildlife: 3 }
+  pos: [-53.7548, -67.7267]
+  tags: [wildlife, beach, water]
+  plans:
+    - id: aves
+      what:
+        {
+          es: 'Mirar aves playeras migratorias desde la costanera y los puestos de observación, a la hora de marea baja',
+          en: 'Watch migratory shorebirds from the waterfront and observation posts, at low tide',
+        }
+      hours: 2
+      effort: 1
+      best: morning
+  good: [kids]
+  crowd: [2, 2, 2, 2, 1, 1, 1, 1, 1, 2, 2, 2]
+  access: paved
+  car: 'no'
+  about:
+    es: 'Reserva y sitio Ramsar de 28.600 hectáreas en la costa norte de la isla, importante parada de aves playeras que llegan del Ártico cada verano austral. Desde Río Grande se las ve sin salir de la costanera.'
+    en: 'A 28,600-hectare Ramsar reserve on the island’s north coast, a key stop for shorebirds arriving from the Arctic every austral summer. From Río Grande you can see them without leaving the waterfront.'
+  todo:
+    es:
+      [
+        'Pasar por el centro de interpretación y ver las aves',
+        'Cruzar el puente a Punta Popper, con senderos y puestos de observación',
+      ]
+    en:
+      [
+        'Stop at the interpretation centre and see the birds',
+        'Cross the bridge to Punta Popper, with trails and observation posts',
+      ]
+  tip:
+    es: 'Las aves están de la primavera al otoño austral: en invierno hay mucho menos. Llevá binoculares y abrigo, que en la costa sopla el viento.'
+    en: 'The birds are there from austral spring to autumn: in winter there are far fewer. Bring binoculars and warm layers, the wind blows on the coast.'
+  wikipedia: 'Reserva Costa Atlántica'
+  sources:
+    - {
+        title: 'Aves playeras en Río Grande (InterPatagonia)',
+        url: 'https://www.interpatagonia.com/riogrande/aves-playeras-en-la-reserva-costa-atlantica.html',
+      }
+    - {
+        title: 'Wikipedia: Reserva Costa Atlántica',
+        url: 'https://es.wikipedia.org/wiki/Reserva_Costa_Atl%C3%A1ntica',
+      }
+
+- id: mision-salesiana
+  name: { es: 'Misión Salesiana', en: 'Salesian Mission' }
+  role: visit
+  kind: museum
+  worth: 1
+  appeal: { culture: 3 }
+  pos: [-53.7254, -67.7983]
+  tags: [culture]
+  plans:
+    - id: museo
+      what:
+        {
+          es: 'Recorrer el museo histórico y de ciencias naturales, la capilla de la Candelaria y el predio de la misión',
+          en: 'Tour the history and natural sciences museum, the Candelaria chapel and the mission grounds',
+        }
+      hours: 1.5
+      effort: 1
+  good: [rain, kids]
+  crowd: [2, 2, 2, 2, 1, 1, 1, 1, 1, 2, 2, 2]
+  access: paved
+  car: helps
+  about:
+    es: 'Asentamiento salesiano a 14 km de Río Grande por la ruta 3, fundado en 1897 junto al cabo Santo Domingo. Tiene un museo con la historia de los selk’nam, los misioneros y las estancias, y una capilla de 1899.'
+    en: 'A Salesian settlement 14 km from Río Grande on route 3, founded in 1897 beside Cabo Santo Domingo. It has a museum on the Selk’nam, the missionaries and the sheep ranches, and a chapel from 1899.'
+  todo:
+    es:
+      [
+        'Ver la muestra de fauna fueguina y la réplica de la choza selk’nam',
+        'Tomar mate y probar dulces o cordero en el restaurante del predio',
+      ]
+    en:
+      [
+        'See the Fuegian wildlife display and the replica Selk’nam hut',
+        'Have maté and try sweets or lamb at the restaurant on the grounds',
+      ]
+  tip:
+    es: 'El museo y la capilla son monumentos históricos y los horarios cambian: confirmalos antes de ir. Se puede combinar con una cabalgata.'
+    en: 'The museum and chapel are historic monuments and the hours change: check them before going. You can combine it with a horse ride.'
+  sources:
+    - {
+        title: 'Misión Salesiana (InterPatagonia)',
+        url: 'https://www.interpatagonia.com/riogrande/mision-salesiana.html',
       }
