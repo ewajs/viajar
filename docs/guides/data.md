@@ -21,7 +21,8 @@ One entry is one place, with one pin. Two that go together are two entries: neve
 ## What to do there
 
 `plans` says it: a line (`what`), the `hours` it takes, `effort` (1 anyone, 2 some, 3 only for who's used
-to it), and the part of the day it's `best`. One is enough; two or three when they're really different days,
+to it), the part of the day it's `best`, and the `months`
+it's worth it if what one goes to see isn't always there (whales). One is enough; two or three when they're really different days,
 like Champaquí in a 4x4 or on foot. `from` is where the car stays when it isn't there. A trek of several
 `days` is told and never put in a day. Nothing that's only for the ski season: the app could suggest it in
 January, so it goes in `todo`.

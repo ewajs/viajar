@@ -55,6 +55,7 @@
         es: 'Mirar a las ballenas francas con sus crías desde la playa, con marea alta'
         en: 'Watch southern right whales and their calves from the beach, at high tide'
       hours: 2
+      months: [6, 7, 8, 9, 10, 11, 12]
       effort: 1
   good: [kids, picnic]
   appeal: { wildlife: 5, nature: 4, beach: 2, relax: 3 }

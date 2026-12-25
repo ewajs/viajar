@@ -41,6 +41,7 @@ const NOT_OFFERED: Record<NotOffered, Bilingual> = {
   gravel: { es: 'Mucho ripio', en: 'A lot of gravel' },
   rough: { es: 'Pide vehículo alto', en: 'Needs a high vehicle' },
   closed: { es: 'Cerrado en esa época', en: 'Closed at that time of year' },
+  season: { es: 'No es la época', en: 'Not the right time of year' },
 };
 
 interface Row {
