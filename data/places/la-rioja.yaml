@@ -424,6 +424,8 @@
       - 'Book the tour to the [Ocre Canyon](canon-del-ocre)'
       - 'Go up by 4x4 with a guide to the [La Mejicana mine](mina-la-mejicana), 54 km on mountain gravel'
       - 'Look for the “El Famatina no se toca” murals, from the anti-mining protests'
+  photos:
+    - 'Parapente Famatina.jpg'
   wikipedia: 'Famatina'
   sources:
     - {
@@ -1191,6 +1193,8 @@
       en: 'The site opens Thursday to Sunday, 10:00 to 19:00. A pilgrimage is held every third Sunday of August.'
       checked: '2026-12-25'
       url: 'https://turismo.larioja.gob.ar/actividades/iglesia-de-las-padercitas/'
+  photos:
+    - 'Iglesia - Tapiales de Las Padercitas..jpg'
   sources:
     - {
         title: 'Iglesia de Las Padercitas (Turismo La Rioja)',
@@ -1322,6 +1326,9 @@
       en: 'Open every day, 9:00 to 19:00, with free entry and free guided visits.'
       checked: '2026-12-25'
       url: 'https://turismo.larioja.gob.ar/actividades/cable-carril-estacion-1/'
+  photos:
+    - 'Cable carril.JPG'
+    - 'Herramientas La Mejicana.jpg'
   sources:
     - {
         title: 'Cable Carril: Estación 1 (Turismo La Rioja)',
@@ -1361,6 +1368,9 @@
       en: 'Open every day, 9:00 to 19:00, with free entry.'
       checked: '2026-12-25'
       url: 'https://turismo.larioja.gob.ar/actividades/cable-carril-estacion-2-el-durazno/'
+  photos:
+    - 'Mina La Mejicana Chilecito 003.jpg'
+    - 'Torres del Cablecarril hacia la mina La Mejicana, Santa Florentina, La Rioja, Argentina - panoramio.jpg'
   sources:
     - {
         title: 'Cable Carril: Estación 2 El Durazno (Turismo La Rioja)',
@@ -1406,6 +1416,9 @@
       en: 'The best time to go is October to April. Outside those months access can be cut.'
       checked: '2026-12-25'
       url: 'https://turismo.larioja.gob.ar/actividades/mina-la-mejicana/'
+  photos:
+    - 'Estación Nº9 (4603m), Cablecarril mina La Mejicana, La Rioja, Argentina - panoramio.jpg'
+    - 'Vagonetas caídas, Estación Nº9 (4603m), Cablecarril mina La Mejicana, La Rioja, Argentina - panoramio.jpg'
   sources:
     - {
         title: 'Mina La Mejicana (Turismo La Rioja)',
@@ -1446,6 +1459,8 @@
       en: 'Open every day, 9:00 to 18:00, with free entry; you have to book the visit by phone or email.'
       checked: '2026-12-25'
       url: 'https://turismo.larioja.gob.ar/actividades/museo-samay-huasi/'
+  photos:
+    - 'Samay Huasi patio.jpg'
   sources:
     - {
         title: 'Museo Samay Huasi (Turismo La Rioja)',
@@ -1484,6 +1499,8 @@
   tip:
     es: 'No hay sombra en la escalera: en verano evitá la siesta.'
     en: 'There is no shade on the stairs: in summer avoid the afternoon heat.'
+  photos:
+    - 'Cristo del Portezuelo.jpg'
   sources:
     - {
         title: 'Cristo del Portezuelo (Turismo La Rioja)',
@@ -1643,6 +1660,8 @@
       en: 'Open every day, 9:00 to 20:00, with free entry.'
       checked: '2026-12-25'
       url: 'https://turismo.larioja.gob.ar/actividades/senor-de-la-pena/'
+  photos:
+    - 'Barrial de la Peña - Alejandro Rivero - panoramio.jpg'
   sources:
     - {
         title: 'Señor de La Peña (Turismo La Rioja)',

@@ -343,6 +343,9 @@
       en: 'Entry to Los Cardones National Park is free.'
       checked: '2026-12-24'
       url: https://www.argentina.gob.ar/parquesnacionales/loscardones
+  photos:
+    - 'Cuesta del obispo 01.jpg'
+    - 'Piedra del molino - Salta - Argentina - panoramio - littletroll (1).jpg'
   wikipedia: 'Cuesta del Obispo'
   sources:
     - {
@@ -624,6 +627,8 @@
         checked: '2026-12-25',
         url: 'http://www.maam.gob.ar/',
       }
+  photos:
+    - 'Ajuar 02.jpg'
   wikipedia: 'Museo de Arqueología de Alta Montaña de Salta'
   sources:
     - { title: 'MAAM (sitio oficial)', url: 'http://www.maam.gob.ar/' }
@@ -674,6 +679,9 @@
   tip:
     es: 'Queda a una cuadra del MAAM: se combinan en una misma mañana. Los horarios cambian en feriados, así que confirmalos antes.'
     en: 'It is a block from the MAAM: the two combine in one morning. Hours change on holidays, so confirm them first.'
+  photos:
+    - 'Arcos Cabildo de Salta.jpg'
+    - 'Cabildo - Salta (5708).jpg'
   wikipedia: 'Cabildo de Salta'
   sources:
     - {
@@ -730,6 +738,8 @@
   tip:
     es: 'El teleférico depende del viento y del clima, y los horarios y precios cambian: miralos en su sitio antes de ir.'
     en: 'The cable car depends on wind and weather, and hours and prices change: check its website before going.'
+  photos:
+    - 'Cerro san bernardo 1-verano.JPG'
   wikipedia: 'Cerro San Bernardo'
   sources:
     - {
@@ -782,6 +792,9 @@
   tip:
     es: 'Hay tramos en fincas privadas y reservas cerradas: preguntá en Villa San Lorenzo qué senderos están abiertos y salí con un guía local si vas a subir lejos. En verano llueve fuerte a la tarde y los arroyos crecen.'
     en: 'Some stretches cross private land and closed reserves: ask in Villa San Lorenzo which trails are open and go with a local guide if you climb far. In summer it rains hard in the afternoons and the streams swell.'
+  photos:
+    - 'Quebrada de San Lorenzo trail 2.jpg'
+    - 'Villa San Lorenzo.jpg'
   wikipedia: 'Quebrada de San Lorenzo'
   sources:
     - {
@@ -838,6 +851,9 @@
   tip:
     es: 'Las pinturas rupestres y la Quebrada de los Cóndores se visitan solo en barco y con guías locales habilitados, para no dañarlas. Por el río Juramento, cerca del km 35 de la ruta 47, hay una formación con huellas de dinosaurio.'
     en: 'The rock paintings and the Quebrada de los Cóndores are visited only by boat with authorised local guides, so they are not damaged. Along the Juramento river, near km 35 of Route 47, there is a formation with dinosaur footprints.'
+  photos:
+    - 'Embalse Cabra Corral desde el puente.jpg'
+    - 'Cerca del Camping ‘El Prestamo’ - Dique lleno - Coronel Moldes - La Viña - panoramio.jpg'
   wikipedia: 'Embalse de Cabra Corral'
   sources:
     - {
@@ -887,6 +903,8 @@
   tip:
     es: 'Hay poca sombra y el sol pega fuerte: llevá agua y gorra. Si viene de Salta es la primera parada; desde Cafayate conviene ir de un tirón hasta acá y parar a la vuelta.'
     en: 'There is little shade and the sun is strong: bring water and a hat. Coming from Salta it is the first stop; from Cafayate, drive straight here and make the stops on the way back.'
+  photos:
+    - 'Garganta del Diablo, Quebrada de Cafayate, Salta, Argentina - panoramio.jpg'
   sources:
     - {
         title: 'Quebrada de las Conchas (Salta Turismo)',
@@ -984,6 +1002,8 @@
   tip:
     es: 'No te subas ni te apoyes en las torres: la roca es blanda y ya se cayó una. Es la parada más cercana a Cafayate, ideal para ir al atardecer.'
     en: 'Do not climb or lean on the towers: the rock is soft and one has already collapsed. It is the stop closest to Cafayate, ideal at sunset.'
+  photos:
+    - 'Los Castillos - Quebrada de las Conchas - Salta - Argentina - panoramio.jpg'
   sources:
     - {
         title: 'Quebrada de las Conchas (Salta Turismo)',
@@ -1034,6 +1054,8 @@
   tip:
     es: 'Es buen plan para el mediodía, cuando el sol aprieta o si llueve. Confirmá horarios antes de ir.'
     en: 'A good midday plan, when the sun is strong or if it rains. Confirm hours before going.'
+  photos:
+    - 'Museo de la vid y el vino de Salta.jpg'
   wikipedia: 'Museo de la Vid y el Vino'
   sources:
     - {
@@ -1343,6 +1365,8 @@
   tip:
     es: 'Es buen plan para la hora de más sol o si el día se pone feo. Confirmá horarios en la oficina de turismo del pueblo.'
     en: 'A good plan for the hours of strongest sun or if the day turns bad. Confirm hours at the town’s tourist office.'
+  photos:
+    - 'VISTA FACHADA DEL MUSEO DEL PUEBLO DE CACHI - panoramio.jpg'
   sources:
     - { title: 'Cachi (Salta Turismo)', url: 'https://visitsalta.ar/valles-calchaquies/cachi/' }
 
@@ -1424,6 +1448,8 @@
   tip:
     es: 'La bajada es en pendiente y sin cuidado: andá con calzado firme. Con lluvias en la cabecera el río sube, así que no bajes si llovió.'
     en: 'The descent is steep and unmaintained: wear sturdy shoes. With rain upstream the river rises, so do not go down if it has rained.'
+  photos:
+    - 'Puentedeldiablo2.jpg'
   sources:
     - { title: 'Wikipedia: La Poma', url: 'https://es.wikipedia.org/wiki/La_Poma' }
 
@@ -1467,6 +1493,8 @@
   tip:
     es: 'No hay camino marcado: se llega por el lecho seco del río Montenieva, a pie, a caballo o en un vehículo adecuado. Con lluvias el cauce y el cañón se inundan. Preguntá en Seclantás o Molinos por un guía.'
     en: 'There is no marked road: you go along the dry bed of the Montenieva river, on foot, on horseback or in a suitable vehicle. With rain the riverbed and canyon flood. Ask in Seclantás or Molinos for a guide.'
+  photos:
+    - 'Cuevas de Acsibi, Salta (Argentina).jpg'
   wikipedia: 'Cuevas de Acsibi'
   sources:
     - {

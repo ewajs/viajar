@@ -1191,6 +1191,9 @@
   tip:
     es: 'Confirmá días y horarios en su sitio antes de ir. En fin de semana de verano, Tigre se llena y estacionar cuesta.'
     en: 'Confirm days and hours on its site before going. On summer weekends Tigre is packed and parking is hard.'
+  photos:
+    - 'Canales del Delta de Tigre 02.jpg'
+    - 'Edificio Museo de Arte Tigre.jpg'
   wikipedia: 'Museo de Arte Tigre'
   sources:
     - {
@@ -1238,6 +1241,9 @@
   tip:
     es: 'Los fines de semana se llena y el tránsito para entrar es lento. Confirmá los días de apertura de cada sector.'
     en: 'Weekends are crowded and traffic to get in is slow. Confirm opening days for each section.'
+  photos:
+    - 'Puerto de frutos.JPG'
+    - 'J34 889 Puerto de Frutos.jpg'
   sources:
     - {
         title: 'Wikipedia: Tigre (Buenos Aires)',
@@ -1284,6 +1290,8 @@
   tip:
     es: 'Confirmá días, horarios y precios en temaiken.org.ar, y comprá las entradas antes en vacaciones. Tiene estacionamiento propio.'
     en: 'Confirm days, hours and prices on temaiken.org.ar, and buy tickets ahead in holidays. It has its own car park.'
+  photos:
+    - 'Temaiken.jpg'
   wikipedia: 'Temaikèn'
   sources:
     - { title: 'Wikipedia: Temaikèn', url: 'https://es.wikipedia.org/wiki/Temaik%C3%A8n' }
@@ -1328,6 +1336,8 @@
   tip:
     es: 'Los horarios cambian entre verano e invierno; confirmalos antes de ir. Por la Fiesta de la Tradición, en noviembre, el pueblo se llena de gente y conviene reservar alojamiento.'
     en: 'Hours change between summer and winter; confirm before going. During the Fiesta de la Tradición in November the town fills up and lodging should be booked ahead.'
+  photos:
+    - 'Parque criollo Ricardo Güiraldes 05 parque.JPG'
   sources:
     - {
         title: 'La Nación: Museo Gauchesco y Parque Criollo Ricardo Güiraldes',
@@ -1378,6 +1388,8 @@
   tip:
     es: 'En la peregrinación de octubre la ciudad se llena de gente y el acceso es difícil. Los domingos también hay mucha gente y conviene llegar temprano.'
     en: 'In the October pilgrimage the city fills up and access is hard. Sundays are busy too, so arrive early.'
+  photos:
+    - 'Nuestra Señora de Luján Basilica in the night - 1.JPG'
   wikipedia: 'Basílica de Nuestra Señora de Luján'
   sources:
     - {
@@ -1429,6 +1441,9 @@
   tip:
     es: 'Queda en la misma plaza que la basílica: se combinan en un día. Confirmá días y horarios antes de ir.'
     en: 'It stands on the same square as the basilica: combine them in one day. Confirm days and hours before going.'
+  photos:
+    - 'Fachada del Cabildo y Museo Historico Udaondo de Lujan.jpg'
+    - 'Patio del museo Enrique Udaondo.jpg'
   sources:
     - {
         title: 'Wikipedia: Luján (Buenos Aires)',
@@ -1483,6 +1498,8 @@
         checked: '2026-12-25',
         url: 'https://es.wikipedia.org/wiki/Museo_de_La_Plata',
       }
+  photos:
+    - 'Fachada Museo de la Plata.JPG'
   wikipedia: 'Museo de La Plata'
   sources:
     - {
@@ -1521,6 +1538,8 @@
   tip:
     es: 'La subida es con guía, desde las 10.30 de martes a domingo; los fines de semana hay cola. Confirmá los horarios antes.'
     en: 'The ride is guided, from 10.30 am Tuesday to Sunday; weekends have queues. Confirm times beforehand.'
+  photos:
+    - 'NS La Catedral.jpg'
   wikipedia: 'Catedral de La Plata'
   sources:
     - {
@@ -1568,6 +1587,8 @@
   tip:
     es: 'Se visita en horarios acotados: confirmalos con el Colegio de Arquitectos antes de ir.'
     en: "Visits run in limited hours: confirm with the architects' association before going."
+  photos:
+    - 'Casa Curuchet (3).JPG'
   wikipedia: 'Casa Curutchet'
   sources:
     - { title: 'Wikipedia: Casa Curutchet', url: 'https://es.wikipedia.org/wiki/Casa_Curutchet' }
@@ -1612,6 +1633,8 @@
   tip:
     es: 'El recorrido en auto se hace solo en temporada y se paga: confirmá fechas y horarios antes de ir. Ese recorrido es solo en auto.'
     en: 'The drive-through runs in season only and is charged: confirm dates and hours before going. It is by car only.'
+  photos:
+    - 'Arco Parque Provincial Pereyra Iraola.jpg'
   wikipedia: 'Parque Pereyra Iraola'
   sources:
     - {
@@ -1667,6 +1690,9 @@
         checked: '2026-12-25',
         url: 'https://www.argentina.gob.ar/node/138491',
       }
+  photos:
+    - 'Cortaderas en Parque Nacional Ciervo de los Pantanos.jpg'
+    - 'Cartel entrada Parque Nacional Ciervo de los Pantanos.jpg'
   wikipedia: 'Parque nacional Ciervo de los Pantanos'
   sources:
     - {
@@ -1718,6 +1744,9 @@
   tip:
     es: 'El 20 de noviembre se hacen actos y hay mucha gente. Confirmá cómo está el camino de acceso antes de ir.'
     en: 'On 20 November there are ceremonies and big crowds. Check the state of the access road before going.'
+  photos:
+    - 'Munumento a la batalla de de Vuelta de Obligado, Cadenas y busto del General Rosas.JPG'
+    - 'ID 076 Vuelta de Obligado, río Paraná - CAZ.jpg'
   wikipedia: 'Batalla de la Vuelta de Obligado'
   sources:
     - {
@@ -1765,6 +1794,9 @@
   tip:
     es: 'Las sequías bajan el nivel de agua y cambian lo que se puede hacer: preguntá antes en el club de pesca. En diciembre hay una fiesta del pescador y el lugar se llena.'
     en: "Droughts lower the water and change what is possible: ask at the fishing club first. December brings a fishermen's festival and crowds."
+  photos:
+    - 'Laguna de Lobos.jpg'
+    - 'Lrargerich - Lobos Lagoon HDR Panorama (by).jpg'
   sources:
     - {
         title: 'Wikipedia: Lobos (Buenos Aires)',
@@ -1806,6 +1838,9 @@
   tip:
     es: 'En ráfagas fuertes se caen ramas de los eucaliptos: no acampes bajo los árboles con viento. En verano se llena los fines de semana.'
     en: "Strong gusts drop eucalyptus branches: don't camp under the trees in wind. It is crowded on summer weekends."
+  photos:
+    - 'Junín Partido, Buenos Aires Province, Argentina - panoramio (18).jpg'
+    - 'Atardecer - Laguna de Gomez.JPG'
   wikipedia: 'Laguna de Gómez'
   sources:
     - {
@@ -1853,6 +1888,8 @@
   tip:
     es: 'Los caminos de la zona son de tierra y se ponen mal con lluvia. Preguntá en Magdalena por el estado del acceso.'
     en: 'Roads in the area are dirt and get bad in rain. Ask in Magdalena about access.'
+  photos:
+    - 'Punta Indio Coronillo Abuelo.jpg'
   wikipedia: 'Parque Costero del Sur'
   sources:
     - {
@@ -1887,6 +1924,9 @@
   tip:
     es: 'Las calles están numeradas y los cruces con la playa se llaman paseos: anotá el número del paseo donde dejás el auto o dormís, porque ayuda a ubicarse.'
     en: 'Streets are numbered and the ones reaching the beach are called paseos: note the number of the paseo where you park or sleep, it helps you find your way.'
+  photos:
+    - 'Villa Gesell - panoramio - VANT Vistas Aéreas (5) (cropped).jpg'
+    - 'Atardecer en Villa Gesell 2 - panoramio.jpg'
   wikipedia: 'Villa Gesell'
   sources:
     - { title: 'Villa Gesell (Wikipedia)', url: 'https://es.wikipedia.org/wiki/Villa_Gesell' }
@@ -1919,6 +1959,8 @@
       - 'Spend an afternoon at the [Florentino Ameghino dune nursery](vivero-dunicola-miramar)'
       - 'Hit the beach and walk the seafront'
       - 'Go on to [Mar del Sud](mar-del-sud), 17 km away'
+  photos:
+    - 'MiramarMarzo2013.JPG'
   wikipedia: 'Miramar (Buenos Aires)'
   sources:
     - { title: 'Miramar (Wikipedia)', url: 'https://es.wikipedia.org/wiki/Miramar_(Buenos_Aires)' }
@@ -1960,6 +2002,8 @@
   tip:
     es: 'El faro se puede visitar, pero la subida depende del día y de la Armada: confirmá antes de ir. Con viento fuerte la punta es muy abierta, llevá abrigo.'
     en: 'The lighthouse can be visited, but the climb depends on the day and on the Navy: confirm before going. The point is wide open in a strong wind: bring a jacket.'
+  photos:
+    - 'Faro San Antonio, Punta Rasa extremo norte del cabo San Antonio.jpg'
   wikipedia: 'Faro San Antonio'
   sources:
     - {
@@ -2099,6 +2143,9 @@
         checked: '2026-12-25',
         url: 'https://www.lanacion.com.ar/turismo/reserva-municipal-faro-querandi-nid1963537',
       }
+  photos:
+    - 'Faro Querandi.JPG'
+    - 'Villa Gesell Partido, Buenos Aires Province, Argentina - panoramio (12).jpg'
   wikipedia: 'Faro Querandí'
   sources:
     - {
@@ -2148,6 +2195,8 @@
   tip:
     es: 'Los horarios cambian con la temporada y con las muestras: confirmalos antes de ir.'
     en: 'Hours change with the season and the exhibitions: confirm them before going.'
+  photos:
+    - 'Villa Victoria (fachada delantera), Mar del Plata, Argentina.JPG'
   wikipedia: 'Villa Victoria (Mar del Plata)'
   sources:
     - {
@@ -2196,6 +2245,9 @@
         checked: '2026-12-25',
         url: 'https://www.lacapitalmdp.com/luego-del-brote-de-gripe-aviar-reabrieron-la-escollera-sur/',
       }
+  photos:
+    - 'Reserva Lobos Marinos.JPG'
+    - 'Cementerio de barcos y colonia de lobos marinos - panoramio.jpg'
   sources:
     - {
         title: 'La reserva de lobos marinos en Mar del Plata (Cadena 3, 2026)',
@@ -2242,6 +2294,9 @@
   tip:
     es: 'Se entra por el km 12,5 de la ruta 226, camino a Balcarce. El museo y las visitas tienen horarios propios: confirmalos.'
     en: 'The entrance is at km 12.5 of Route 226, on the way to Balcarce. The museum and the visits keep their own hours: confirm them.'
+  photos:
+    - 'Laguna de los Padres, Partido de General Pueyrredón, Buenos Aires 6.jpg'
+    - 'Laguna de los Padres, Partido de General Pueyrredón, Buenos Aires 0.jpg'
   wikipedia: 'Laguna de los Padres'
   sources:
     - {
@@ -2321,6 +2376,8 @@
       - 'See the Japanese garden and Swan Lake'
       - 'Cycle through the forest'
       - 'Walk out to the beach along the paths'
+  photos:
+    - 'Necochea Parque Miguel Lillo Buenos Aires Argentina.JPG'
   wikipedia: 'Parque Miguel Lillo'
   sources:
     - {
@@ -2362,6 +2419,8 @@
   tip:
     es: 'El faro es de la Armada y no siempre se sube: consultá antes de ir.'
     en: 'The lighthouse belongs to the Navy and cannot always be climbed: ask before going.'
+  photos:
+    - 'Quequen.JPG'
   wikipedia: 'Faro Quequén'
   sources:
     - { title: 'Faro Quequén (Wikipedia)', url: 'https://es.wikipedia.org/wiki/Faro_Quequ%C3%A9n' }
@@ -2400,6 +2459,9 @@
   tip:
     es: 'Es un faro habitado de la Armada: los horarios para subir cambian, confirmalos en la oficina de turismo.'
     en: 'It is a Navy lighthouse with people living in it: climbing hours change, confirm them at the tourist office.'
+  photos:
+    - 'Vista aerea O → E - panoramio.jpg'
+    - 'Desde el Faro Claromecó - panoramio.jpg'
   wikipedia: 'Faro Claromecó'
   sources:
     - {
@@ -2442,6 +2504,9 @@
   tip:
     es: 'Las huellas aparecen según la marea y el viento: consultá el horario con el guía y no las toques ni las pises.'
     en: 'The footprints show up depending on the tide and the wind: ask the guide for the time and do not touch or step on them.'
+  photos:
+    - 'Reserva natural Pehuen Có-Monte Hermoso 01.jpg'
+    - 'Huellas humanas de mas de 7000 años de antiguedad. - panoramio.jpg'
   wikipedia: 'Reserva natural Pehuen Có-Monte Hermoso'
   sources:
     - {
@@ -2481,6 +2546,9 @@
     en:
       - 'See the replica of the stone and the grounds'
       - 'Look over the city from the hill'
+  photos:
+    - 'PIEDRA MOVEDIZA - panoramio.jpg'
+    - 'Réplica de la piedra movediza de Tandil.jpg'
   wikipedia: 'Piedra movediza de Tandil'
   sources:
     - {
@@ -2527,6 +2595,8 @@
   tip:
     es: 'Mejor al atardecer; con viento fuerte el mirador es muy abierto.'
     en: 'Best near sunset; in a strong wind the lookout is very exposed.'
+  photos:
+    - 'Cerro El Centinela.JPG'
   wikipedia: 'El Centinela (Buenos Aires)'
   sources:
     - {
@@ -2568,6 +2638,8 @@
   tip:
     es: 'En Semana Santa se llena por las procesiones: andá otro día o muy temprano.'
     en: 'At Easter it fills up with processions: go another day or very early.'
+  photos:
+    - 'Cristo en el Monte Calvario, Tandil.jpg'
   sources:
     - {
         title: 'Recorrido por el Vía Crucis en Tandil (Welcome Argentina)',
@@ -2608,6 +2680,8 @@
   tip:
     es: 'Confirmá los días y horarios de ingreso antes de ir.'
     en: 'Confirm the days and entry hours before going.'
+  photos:
+    - 'Sierra Del Tigre en Tandil.jpg'
   wikipedia: 'Reserva natural Sierra del Tigre'
   sources:
     - {
@@ -2646,6 +2720,9 @@
     en:
       - 'Have a picnic in the north shore area'
       - 'Fish or watch birds'
+  photos:
+    - 'Laguna La Brava - Balcarce.jpg'
+    - 'Laguna La Brava.jpg'
   wikipedia: 'Laguna La Brava'
   sources:
     - { title: 'Laguna La Brava (Wikipedia)', url: 'https://es.wikipedia.org/wiki/Laguna_La_Brava' }
@@ -2691,6 +2768,8 @@
         checked: '2026-12-25',
         url: 'https://www.lanacion.com.ar/turismo/sierra-de-ventana-parque-provincial-tornquist-nid1963598',
       }
+  photos:
+    - 'Pque Torquinst - Acceso Admin.JPG'
   wikipedia: 'Cerro Bahía Blanca'
   sources:
     - {
@@ -2834,6 +2913,9 @@
     en:
       - 'Walk through the ruins'
       - 'Go on through Villa Ventana, among its groves'
+  photos:
+    - 'Provincia de Buenos Aires - Villa Ventana - Ex Club Hotel de la Ventana.jpg'
+    - 'Interior del Club Hotel de La Ventana.jpg'
   wikipedia: 'Club Hotel de la Ventana'
   sources:
     - {
@@ -2873,6 +2955,8 @@
     en:
       - 'Climb to the summit'
       - 'Look at the Tornquist Park hills from above'
+  photos:
+    - 'Villa Arcadia desde el cerro.JPG'
   wikipedia: 'Cerro Ceferino'
   sources:
     - { title: 'Cerro Ceferino (Wikipedia)', url: 'https://es.wikipedia.org/wiki/Cerro_Ceferino' }
@@ -2910,6 +2994,9 @@
   tip:
     es: 'Queda a más de 80 km de Azul y de Tandil: tiene sentido solo si te interesa Salamone o hacés la ruta de sus obras.'
     en: 'It is over 80 km from Azul and from Tandil: worth it only if you care about Salamone or are doing the trail of his works.'
+  photos:
+    - 'Laprida Cemetery Facade 03.JPG'
+    - 'Cementerio de laprida salamone.jpg'
   wikipedia: 'Laprida (Buenos Aires)'
   sources:
     - { title: 'Laprida (Wikipedia)', url: 'https://es.wikipedia.org/wiki/Laprida_(Buenos_Aires)' }
@@ -2948,6 +3035,8 @@
   tip:
     es: 'Los horarios y las actividades de los domingos cambian: confirmalos antes de ir.'
     en: 'Hours and Sunday activities change: confirm them before going.'
+  photos:
+    - 'Puerto de Ingeniero White - panoramio.jpg'
   wikipedia: 'Museo del Puerto de Ingeniero White'
   sources:
     - {

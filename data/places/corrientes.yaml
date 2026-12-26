@@ -494,6 +494,8 @@
         checked: '2026-12-25',
         url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-ibera/horarios-como-llegar',
       }
+  photos:
+    - 'Flying Over Esteros del Iberá The kingdom of water, North-eastern Argentina.jpg'
   wikipedia: 'Parque nacional Iberá'
   sources:
     - {
@@ -602,6 +604,9 @@
         checked: '2026-12-25',
         url: 'https://www.argentina.gob.ar/parquesnacionales/nea/parque-nacional-ibera/actividades',
       }
+  photos:
+    - 'Puente al amanecer (26550788450).jpg'
+    - 'Hydrochoerus hydrochaeris 201214369.jpg'
   wikipedia: 'Parque nacional Iberá'
   sources:
     - {
@@ -805,6 +810,9 @@
         'See the original locomotives and wagons',
         'Stop by the history museum and the cultural centre',
       ]
+  photos:
+    - 'Santa Ana de los Guácaras.jpg'
+    - 'Capilla de Santa Ana, Santa Ana de los Guácaras, Corrientes.JPG'
   sources:
     - {
         title: 'Ferrocarril Provincial El Económico (Ministerio de Turismo de Corrientes)',
@@ -841,6 +849,8 @@
   tip:
     es: 'Hacia el 16 de julio el pueblo está desbordado de gente y de tránsito: evitá esos días si no vas a la peregrinación.'
     en: 'Around 16 July the village is overrun with people and traffic: avoid those days unless you are joining the pilgrimage.'
+  photos:
+    - 'Lateral Basílica Itatí.jpg'
   sources:
     - {
         title: 'Basílica de Nuestra Señora de Itatí (Ministerio de Turismo de Corrientes)',
@@ -928,6 +938,8 @@
         checked: '2026-12-25',
         url: 'https://corrientes.tur.ar/tour/santuario-del-gauchito-gil/',
       }
+  photos:
+    - 'Gauchito Gil - Mercedes, Ctes. - panoramio.jpg'
   sources:
     - {
         title: 'Santuario del Gauchito Gil (Ministerio de Turismo de Corrientes)',

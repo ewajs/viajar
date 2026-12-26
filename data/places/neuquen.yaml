@@ -1005,6 +1005,9 @@
   tip:
     es: 'La senda cruza tierras de la comunidad mapuche Curruhuinca y tiene tramos al borde de la ladera: andá sin apuro, con buen calzado y efectivo por si cobran. En el Lanín conviene registrarte antes de salir a caminar.'
     en: 'The path crosses land of the Curruhuinca Mapuche community and has stretches along the edge of the slope: take it slowly, with good shoes and some cash in case they charge. In Lanín it is wise to register before walking.'
+  photos:
+    - 'LacarCPCpanoramica.JPG'
+    - 'Lago Lacar - panoramio (3).jpg'
   sources:
     - {
         title: 'Mirador Bandurrias (Interpatagonia)',
@@ -1043,6 +1046,8 @@
   tip:
     es: 'La bajada final al lago es empinada y de ripio: manejá despacio. El estacionamiento se paga y el camping lo maneja la comunidad mapuche Curruhuinca.'
     en: 'The final descent to the lake is steep gravel: drive slowly. Parking is charged and the campsite is run by the Curruhuinca Mapuche community.'
+  photos:
+    - 'Catritre - panoramio.jpg'
   sources:
     - {
         title: 'Playas del Lácar: Catritre y Quila Quina (Interpatagonia)',
@@ -1087,6 +1092,9 @@
   tip:
     es: 'El camino sale a unos 6 km del pueblo y son 12 km de montaña hasta la villa: despacio, y preguntá cómo está si llovió. El barco evita el camino y sale con buen clima.'
     en: 'The road leaves about 6 km out of town and is 12 km of mountain road to the settlement: take it slowly and ask how it is after rain. The boat avoids the road and runs in good weather.'
+  photos:
+    - 'Llegando a quila quina - panoramio.jpg'
+    - 'Arroyo en Quila Quina - panoramio.jpg'
   sources:
     - {
         title: 'Playas del Lácar: Catritre y Quila Quina (Interpatagonia)',
@@ -1132,6 +1140,8 @@
   tip:
     es: 'La temporada de verano es corta (enero y febrero, con algo de diciembre): confirmá fechas y horarios de la telecabina antes de ir.'
     en: 'The summer season is short (January and February, with a bit of December): confirm the gondola dates and hours before going.'
+  photos:
+    - 'Cerro Chapelco Paisaje.jpg'
   sources:
     - {
         title: 'Chapelco en verano (Interpatagonia)',
@@ -1176,6 +1186,9 @@
   tip:
     es: 'La ruta provincial 62 tiene tramos de ripio y obras: preguntá cómo está. Con viento, el kayak se hace cerca de la orilla.'
     en: 'Provincial Route 62 has gravel stretches and roadworks: ask how it is. In wind, keep the kayak close to the shore.'
+  photos:
+    - 'Lago Lolog - panoramio - Estany3.jpg'
+    - 'Lago Lolog.jpg'
   sources:
     - {
         title: 'Lago Lolog y Villa Lolog (Interpatagonia)',
@@ -1401,6 +1414,8 @@
   tip:
     es: 'Es corto, pero la vuelta es en subida. El cauce sigue por terrenos privados: no pases los límites.'
     en: 'It is short, but the way back is uphill. The stream continues on private land: do not go past the limits.'
+  photos:
+    - 'VillaLaAngostura128.JPG'
   sources:
     - {
         title: 'Tres miradores y una cascada en el cerro Bayo (Interpatagonia)',
@@ -1470,6 +1485,9 @@
   tip:
     es: 'Hay un estacionamiento detrás del muelle y unos 200 metros a pie hasta la costa.'
     en: 'There is parking behind the pier and about 200 m on foot to the shore.'
+  photos:
+    - 'Espejos y Nubes (25615649805).jpg'
+    - 'Lago Espejo.JPG'
   sources:
     - {
         title: 'Lago Espejo, el sitio donde el sol acompaña toda la tarde (Diario Río Negro, 2016)',
@@ -1601,6 +1619,8 @@
         checked: '2026-12-25',
         url: 'https://www.rionegro.com.ar/?p=2166778',
       }
+  photos:
+    - 'Viewpoint in Lake Traful - panoramio.jpg'
   sources:
     - {
         title: 'Villa Traful, un plan para sumergirse en la belleza (Diario Río Negro)',
@@ -1868,6 +1888,8 @@
         checked: '2026-12-25',
         url: 'https://www.anbariloche.com.ar/noticias/2026/09/07/116411-neuquen-y-su-ruta-hacia-el-cretacico',
       }
+  photos:
+    - 'Centro Paleontológico Lago Barreales.jpg'
   sources:
     - {
         title: 'Neuquén y su ruta hacia el Cretácico (ANBariloche, 2026)',

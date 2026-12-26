@@ -749,6 +749,8 @@
       en: 'The trail is open all year. Ask the national park whether you need to register before walking up.'
       checked: '2026-12-25'
       url: 'https://barilochetrekking.com/en/sendero-mb6/'
+  photos:
+    - 'Cerro Campanario with cable car.jpg'
   sources:
     - {
         title: 'Campanario peak, Circuito Chico (Bariloche Trekking)',
@@ -808,6 +810,9 @@
       en: 'In June 2025 it opened at 10:00 with the last ascent at 16:30, weather allowing. The ticket includes a free shuttle from the centre to the base. Hours change with the season: confirm them.'
       checked: '2026-12-25'
       url: 'https://rionegro.gov.ar/articulo/54225/con-tarifas-congeladas-abre-el-cerro-otto-y-su-emblematico-teleferico'
+  photos:
+    - 'Cerro Otto - panoramio.jpg'
+    - 'Cima del Cerro Otto.JPG'
   wikipedia: 'Cerro Otto'
   sources:
     - {
@@ -864,6 +869,9 @@
       en: 'The summer lifts usually run from January: confirm dates, hours and prices with the ski area.'
       checked: '2026-12-25'
       url: 'https://www.interpatagonia.com/bariloche/cerro-catedral-in-summer-the-peaks-without-skis.html'
+  photos:
+    - 'Aerosillas Catedral - panoramio.jpg'
+    - 'Aerosilla Princesa en Cerro Catedral.jpg'
   wikipedia: 'Cerro Catedral (Argentina)'
   sources:
     - {
@@ -916,6 +924,9 @@
       en: 'The hut is open all year according to the trekking page, and booking is compulsory to sleep or camp. Sleeping beside the Piedritas shelter is not allowed.'
       checked: '2026-12-25'
       url: 'https://barilochetrekking.com/en/sendero-63/'
+  photos:
+    - 'Refugio Frey Catedral.jpg'
+    - 'Cerro Catedral. Torre Principal.jpg'
   sources:
     - {
         title: 'Catedral base to Emilio Frey Hut (Bariloche Trekking)',
@@ -1016,6 +1027,9 @@
       en: 'The trail season is November to April and the hut opens from November to May. Traffic goes up to Pampa Linda from 10:30 to 14:00 and down from 16:00 to 18:00.'
       checked: '2026-12-25'
       url: 'https://barilochetrekking.com/en/sendero-124/'
+  photos:
+    - 'Tronador Mountain Hut.jpg'
+    - 'Refugio Otto Meiling Stevage.jpg'
   sources:
     - {
         title: 'Pampa Linda to Otto Meiling Hut (Bariloche Trekking)',
@@ -1066,6 +1080,8 @@
       en: 'You must pay the municipal park entrance before entering, online or with the QR code at the gate: residents, retirees and children under 12 enter free. National park registration is also required. Bikes and fires are not allowed.'
       checked: '2026-12-25'
       url: 'https://barilochetrekking.com/en/sendero-mb2/'
+  photos:
+    - 'Top Of The Llao Llao (246913795).jpeg'
   sources:
     - {
         title: 'Llao Llao peak, Municipal Park Llao Llao (Bariloche Trekking)',
@@ -1107,6 +1123,9 @@
   tip:
     es: 'La feria funciona los miércoles y domingos todo el año, y en verano también viernes y sábados. Los días pueden cambiar: confirmalos antes de ir.'
     en: 'The fair runs on Wednesdays and Sundays all year, and on Fridays and Saturdays in summer too. Days can change: confirm before you go.'
+  photos:
+    - 'Colonia Suiza - panoramio.jpg'
+    - 'Casa de Té en Colonia Suiza.jpg'
   sources:
     - {
         title: 'La feria regional en Colonia Suiza (Interpatagonia)',
@@ -1234,6 +1253,9 @@
   tip:
     es: 'Los horarios cambian seguido: llamá antes de ir. Es un buen plan para un día de lluvia.'
     en: 'Hours change often: call before you go. A good plan for a rainy day.'
+  photos:
+    - 'Vitrina de fauna patagónica.JPG'
+    - 'Sala del Museo de la Patagonia.JPG'
   wikipedia: 'Museo de la Patagonia'
   sources:
     - {
@@ -1282,6 +1304,9 @@
       en: 'The only company with a concession for the daily service to Puerto Blest is Turisur. You pay the park entrance and the boat fare at the port before boarding. Agencies sell it as 8 to 10 hours, leaving Puerto Pañuelo around 9:00.'
       checked: '2026-12-25'
       url: 'https://barilochetrekking.com/en/sendero-74/'
+  photos:
+    - 'Parque Nacional Nahuel Huapi 1994 05.jpg'
+    - 'Parque Nacional Nahuel Huapi 1994 04.jpg'
   sources:
     - {
         title: 'Puerto Cántaros, Lago Cántaros (Bariloche Trekking)',
@@ -1419,6 +1444,9 @@
   tip:
     es: 'Si cierra la niebla volvé al refugio: arriba es fácil perder el rumbo. En la explanada también está la rampa de los parapentes.'
     en: 'If cloud comes in, return to the hut: it is easy to lose your way higher up. The paragliding launch is also on the plateau.'
+  photos:
+    - 'Atardecer en el Piltriquitrón.jpg'
+    - 'El Bolson vista desde Cerro Piltriquitron.JPG'
   wikipedia: 'Cerro Piltriquitrón'
   sources:
     - {
@@ -1464,6 +1492,8 @@
   tip:
     es: 'Confirmá el horario y la entrada en la oficina de turismo antes de subir.'
     en: 'Confirm the hours and the fee at the tourist office before you go up.'
+  photos:
+    - 'Bosque tallado.jpg'
   sources:
     - {
         title: 'El cerro Piltriquitrón (Welcome Argentina)',
@@ -1591,6 +1621,9 @@
   tip:
     es: 'El último tramo se hace a pie por un borde angosto: no es para quien le tenga miedo a la altura. Preguntá en turismo por el camino antes de salir.'
     en: 'The last stretch is on foot along a narrow edge: not for anyone afraid of heights. Ask at the tourist office about the road before setting out.'
+  photos:
+    - 'Cabeza del indio - panoramio (2).jpg'
+    - 'Cabeza del indio - panoramio.jpg'
   sources:
     - {
         title: 'Cabalgando por las huellas del pasado (Welcome Argentina)',
@@ -1816,6 +1849,8 @@
   tip:
     es: 'Desde Viedma son unos 132 km por la ruta 3 y la ruta provincial 52, que es de ripio, o unos 145 por el Camino de la Costa. La colonia de lobos marinos a 4 km de Punta Mejillón es zona intangible: no te podés acercar.'
     en: 'From Viedma it is about 132 km by Route 3 and gravel Provincial Route 52, or about 145 km by the Camino de la Costa. The sea lion colony 4 km from Punta Mejillón is an off-limits zone: do not approach it.'
+  photos:
+    - 'Caleta de los Loros.jpg'
   wikipedia: 'Reserva Caleta de Los Loros'
   sources:
     - {

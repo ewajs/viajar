@@ -505,6 +505,9 @@
   tip:
     es: 'Estás a unos 2.300 m y casi no hay sombra: llevá agua, gorro y protector. Son entre 3 y 4 km. Se paga una entrada en una casilla del camino: confirmá el valor.'
     en: 'You are at about 2,300 m and there is hardly any shade: take water, a hat and sunscreen. It is 3 to 4 km. There is a fee at a booth on the way: check the price.'
+  photos:
+    - 'Paseo de los Colorados - Purmamarca.jpg'
+    - 'Paseo de "Los Colorados" - panoramio.jpg'
   sources:
     - {
         title: 'Paseo de los Colorados (Argentina.travel)',
@@ -553,6 +556,8 @@
   tip:
     es: 'Es la ruta de los camiones que van a Chile: andá despacio y no frenes en las curvas. Con la altura, subí aclimatado y con agua.'
     en: 'It is the lorry route to Chile: drive slowly and do not stop on the bends. Because of the altitude, go up acclimatised and with water.'
+  photos:
+    - 'Cuesta de Lipán, llegando a Purmamarca - panoramio.jpg'
   wikipedia: 'Cuesta de Lipán'
   sources:
     - {
@@ -595,6 +600,9 @@
   tip:
     es: 'Es un sitio abierto, sin sombra y a unos 2.450 m: andá a la mañana y llevá agua y gorro. Es un sitio muy reconstruido: leé los carteles para distinguir lo original.'
     en: 'It is an open site with no shade at about 2,450 m: go in the morning and take water and a hat. Much of it is rebuilt: read the signs to tell what is original.'
+  photos:
+    - 'Provincia de Jujuy - Tilcara - Vista del Pucará de Tilcara 3.JPG'
+    - 'Provincia de Jujuy - Tilcara - Vista del Pucará de Tilcara 1.JPG'
   wikipedia: 'Pucará de Tilcara'
   sources:
     - {
@@ -775,6 +783,8 @@
   tip:
     es: 'Es una iglesia de la comunidad: no siempre está abierta. Confirmá el horario en el pueblo y entrá en silencio.'
     en: 'It is a community church and is not always open. Check the hours in the village and go in quietly.'
+  photos:
+    - 'Saint Francis of Paola church, Uquía 01.jpg'
   wikipedia: 'Iglesia de San Francisco de Paula (Uquía)'
   sources:
     - {
@@ -897,6 +907,9 @@
   tip:
     es: 'Queda al lado de la ruta 9, de camino entre Purmamarca y Tilcara. Confirmá los horarios antes de ir.'
     en: 'It sits beside Route 9, on the way between Purmamarca and Tilcara. Check the hours before you go.'
+  photos:
+    - '122-Capilla de la Posta de Hornillos Tilcara.jpg'
+    - 'Posta de los Hornillos - museo.jpg'
   wikipedia: 'Posta de Hornillos'
   sources:
     - {
@@ -976,6 +989,8 @@
   tip:
     es: 'La niebla es frecuente y llueve sobre todo de octubre a marzo: llevá abrigo e impermeable. Confirmá en la entrada el horario y el estado del camino.'
     en: 'Fog is frequent and rain falls mostly from October to March: take warm clothes and a rain jacket. Check the hours and the road’s state at the entrance.'
+  photos:
+    - 'Lagunas de Yala, 8.jpg'
   wikipedia: 'Parque provincial Potrero de Yala'
   sources:
     - {

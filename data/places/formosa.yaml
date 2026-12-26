@@ -273,6 +273,8 @@
       en: 'Visiting hours are 8 to 18 from 1 May to 21 September and 7 to 19 the rest of the year. Camping is 24 hours.'
       checked: '2026-12-25'
       url: https://www.argentina.gob.ar/parquesnacionales/nea/reserva-natural-formosa/horarios-como-llegar
+  photos:
+    - 'Costa del Río Bermejo - panoramio.jpg'
   sources:
     - {
         title: 'Horarios y cómo llegar (Parques Nacionales)',
