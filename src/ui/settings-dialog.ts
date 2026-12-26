@@ -120,8 +120,8 @@ export class SettingsDialog extends ViajarElement {
         <h3>${t({ es: 'Sin señal', en: 'Without signal' })}</h3>
         <p class="small muted">
           ${t({
-            es: 'Los lugares, las rutas y los tiempos ya funcionan sin conexión. Esto baja también el mapa y las fotos.',
-            en: 'Places, routes and times already work offline. This also downloads the map and photos.',
+            es: 'Los lugares, las rutas y los tiempos ya funcionan sin conexión. Esto baja también el mapa y las fotos: las grandes, solo de las provincias de tus viajes.',
+            en: 'Places, routes and times already work offline. This also downloads the map and photos: the big ones, only for the provinces of your trips.',
           })}
         </p>
         <button

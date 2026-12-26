@@ -206,6 +206,8 @@
         title: 'Diario de Cuyo, 2023 (Gran San Juan)',
         url: 'https://diariodecuyo.com.ar/sanjuan/Cifras-que-dejo-el-turismo-en-enero-ocupacion-del-75-y-gastos-por-mas-de-2-100-millones-20230131-0053.html',
       }
+  photos:
+    - 'Nueva Catedral de San Juan (11426785093).jpg'
   wikipedia: 'San Juan (Argentina)'
   sources:
     - {
@@ -732,6 +734,9 @@
       en: 'Entry is free. It is at Sarmiento 21 Sur, in the centre.'
       checked: '2026-12-25'
       url: 'https://casanatalsarmiento.cultura.gob.ar'
+  photos:
+    - 'Casa natal de Sarmiento (11426878916).jpg'
+    - 'Casa Natal D.F.Sarmiento San Juan (ciudad) Argentina (EagLau--2008).jpg'
   wikipedia: 'Casa Natal de Domingo Faustino Sarmiento'
   sources:
     - {
@@ -781,6 +786,8 @@
       en: 'Visits run Thursday to Saturday at 11:00, 14:00 and 16:00, for a fee (over-12s pay). The listing ran until 31 March; the next season may differ. Colón 1342 norte.'
       checked: '2026-12-25'
       url: 'https://sanjuan.tur.ar/atractivos/espacios-culturales/museo-bodega-santiago-graffigna'
+  photos:
+    - 'Museo graffigna.JPG'
   sources:
     - {
         title: 'Museo Santiago Graffigna (San Juan Turismo)',
@@ -865,6 +872,9 @@
       en: 'Sport fishing is allowed from 8:00 to 16:00, with a permit, and banned from 1 October to 15 November.'
       checked: '2026-12-25'
       url: 'https://sanjuan.tur.ar/atractivos/naturales/dique-punta-negra'
+  photos:
+    - 'Dique Punta Negra enero 2024 - BugWarp (1).jpg'
+    - 'Una foto de la presa.jpg'
   sources:
     - {
         title: 'Dique Punta Negra (San Juan Turismo)',
@@ -951,6 +961,9 @@
   tip:
     es: 'Es frágil: no trepes las formaciones ni te lleves piedras ni sedimentos.'
     en: 'It is fragile: do not climb the formations or take stones or sediment.'
+  photos:
+    - 'Cerro Alkazar de San Juan-1.JPG'
+    - 'Cerro Alcázar, Calingasta, San Juan, Argentina.jpg'
   wikipedia: 'Monumento natural Cerro Alcázar'
   sources:
     - {
@@ -1113,6 +1126,9 @@
   tip:
     es: 'Es camino de montaña con curvas y un túnel: manejá despacio y cargá combustible en Jáchal. Preguntá por el estado de la ruta antes de salir.'
     en: 'It is a mountain road with bends and a tunnel: drive slowly and fill up in Jáchal. Ask about road conditions before setting out.'
+  photos:
+    - 'Cuesta de Huaco, Jáchal, prov. de San Juan, Argentina.JPG'
+    - 'Cienaga-Huaco-SanJuan.jpg'
   sources:
     - {
         title: 'El camino que une Jáchal con Huaco (Tiempo de San Juan, 2026)',
@@ -1156,6 +1172,8 @@
   tip:
     es: 'No hay sombra: en verano, con más de 32 °C, andá a la mañana o al final de la tarde.'
     en: 'There is little shade: in summer, with over 32 °C, go in the morning or late afternoon.'
+  photos:
+    - 'Embalse Cauquenes, Jáchal, prov. de San Juan, Arg.JPG'
   sources:
     - {
         title: 'El camino que une Jáchal con Huaco (Tiempo de San Juan, 2026)',
@@ -1195,6 +1213,8 @@
   tip:
     es: 'Si querés pescar, averiguá en el pueblo qué permiso hace falta.'
     en: 'If you want to fish, ask in town what permit you need.'
+  photos:
+    - '031P - Dique San Agustín en Valle Fertil - San Juan.jpg'
   wikipedia: 'Villa San Agustín'
   sources:
     - {

@@ -459,6 +459,8 @@
   tip:
     es: 'Hay que coordinar antes con el guardaparque el día y la hora de la visita. En verano el calor y los mosquitos pesan.'
     en: 'You must arrange the day and time with the ranger beforehand. In summer heat and mosquitoes weigh.'
+  photos:
+    - 'Entry to Stict Natural Reserve Colonia Benítez.jpg'
   sources:
     - {
         title: 'Reserva Natural Educativa Colonia Benítez (Welcome Argentina)',

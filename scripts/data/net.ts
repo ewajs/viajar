@@ -7,6 +7,10 @@ import { setTimeout as sleep } from 'node:timers/promises';
 
 /** Generic on purpose: this repository is public and the scripts run on anyone's machine. */
 export const USER_AGENT = 'viajar-data/0.1 (open source trip planner build script)';
+/** Wikimedia asks scripts for a contact, and gives those that have one twenty times the requests (ADR 0044). */
+const WITH_CONTACT = USER_AGENT.replace('(', '(https://github.com/ewajs/viajar; ');
+const agentFor = (url: string) =>
+  /\.(wikimedia|wikipedia|wikidata)\.org$/.test(new URL(url).host) ? WITH_CONTACT : USER_AGENT;
 
 export const root = new URL('../../', import.meta.url);
 /** Raw answers and downloads, git-ignored: deleting it only costs fetching again. */
@@ -40,7 +44,7 @@ export async function get(url: string, tries = 6): Promise<Response> {
     let failure: unknown;
     try {
       const response = await fetch(url, {
-        headers: { 'User-Agent': USER_AGENT },
+        headers: { 'User-Agent': agentFor(url) },
         signal: AbortSignal.timeout(60_000),
       });
       if (response.ok) return response;

@@ -7,7 +7,9 @@ test.use({ locale: 'es-AR' });
 test.beforeEach(({ page }) => {
   page.on('pageerror', (error) => {
     // WebKit's way of saying that leaving the page cut the map's loading short: a tile, or a worker.
-    if (/(\.webp|^Cannot load blob: .*) due to access control checks/.test(error.message)) return;
+    // The worker's address is a blob's: Playwright takes "Cannot load blob" for the error's name.
+    if (/(\.webp|\/[\da-f]{8}(-[\da-f]{4,12}){4}) due to access control checks/.test(error.message))
+      return;
     throw error;
   });
 });

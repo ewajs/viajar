@@ -892,6 +892,8 @@
   tip:
     es: 'Llevá binoculares y un buen cortaviento: casi siempre sopla viento del oeste. Confirmá horarios y si cobran entrada antes de ir.'
     en: 'Bring binoculars and a good windbreaker: the west wind blows almost every day. Check opening hours and whether there is an entry fee before going.'
+  photos:
+    - 'Argentina 2015-11-17 (23846872734).jpg'
   wikipedia: 'Laguna Nimez'
   sources:
     - { title: 'Wikipedia: Laguna Nimez', url: 'https://es.wikipedia.org/wiki/Laguna_Nimez' }
@@ -982,6 +984,8 @@
   tip:
     es: 'Hay un transfer gratuito desde el centro de El Calafate, con salidas desde el mediodía. Los horarios cambian según la temporada: confirmalos.'
     en: 'A free shuttle runs from central El Calafate, from around noon. Hours change with the season: check them.'
+  photos:
+    - 'Glaciarium v El Calafate - panoramio.jpg'
   wikipedia: 'Glaciarium'
   sources:
     - { title: 'Glaciarium', url: 'https://www.glaciarium.com/' }
@@ -1201,6 +1205,8 @@
         checked: '2026-12-25',
         url: 'https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-los-glaciares/actividades',
       }
+  photos:
+    - 'Spegazzini Glacier 2023.jpg'
   wikipedia: 'Glaciar Spegazzini'
   sources:
     - {
@@ -1258,6 +1264,8 @@
         checked: '2026-12-25',
         url: 'https://elchalten.com/v4/en/laguna-de-los-tres-trek-el-chalten.php',
       }
+  photos:
+    - 'Argentina 2015-11-20 (24190473654).jpg'
   sources:
     - {
         title: 'Laguna de los Tres (elchalten.com)',
@@ -1313,6 +1321,9 @@
         checked: '2026-12-25',
         url: 'https://elchalten.com/v4/en/laguna-torre-trek-el-chalten.php',
       }
+  photos:
+    - 'Laguna Torre reflection.jpg'
+    - 'Laguna Torre - El Chaltén.jpg'
   sources:
     - {
         title: 'Laguna Torre (elchalten.com)',
@@ -1367,6 +1378,9 @@
         checked: '2026-12-25',
         url: 'https://elchalten.com/v4/en/laguna-capri-trek-el-chalten.php',
       }
+  photos:
+    - 'Fitz Roy y laguna Capri.JPG'
+    - '160 - Fitz Roy - Janvier 2010.jpg'
   sources:
     - {
         title: 'Laguna Capri (elchalten.com)',
@@ -1421,6 +1435,8 @@
         checked: '2026-12-25',
         url: 'https://elchalten.com/v4/en/los-condores-las-aguilas-viewpoints-el-chalten.php',
       }
+  photos:
+    - 'Rainbow at Mirador Condores, El Chalten (7098771583).jpg'
   sources:
     - {
         title: 'Mirador de los Cóndores y de las Águilas (elchalten.com)',
@@ -1610,6 +1626,9 @@
   tip:
     es: 'La temporada va de fines de septiembre a abril y la duración (media jornada o día entero) se arregla con el operador. Si hay viento fuerte no se sale: reservá con un día de margen.'
     en: 'The season runs from late September to April and the length (half or full day) is agreed with the operator. In strong wind boats do not go out: book with a day to spare.'
+  photos:
+    - 'Meandros en la ría Deseado.jpg'
+    - 'Isla de los Pajaros (Santa Cruz).jpg'
   wikipedia: 'Ría Deseado'
   sources:
     - {
@@ -1655,6 +1674,9 @@
   tip:
     es: 'Son 24 km de asfalto por la ruta 281 y después ripio por las provinciales 14 y 91, sin servicios: llevá nafta, agua y rueda de auxilio. Respetá las distancias con los lobos.'
     en: 'It is 24 km of paved route 281, then gravel on provincial routes 14 and 91, with no services: bring fuel, water and a spare tyre. Keep your distance from the sea lions.'
+  photos:
+    - 'Cabo Blanco Argentina 2000.jpg'
+    - 'Casas de Cabo Blanco.jpg'
   wikipedia: 'Reserva natural Cabo Blanco'
   sources:
     - {
@@ -1696,6 +1718,9 @@
   tip:
     es: 'Queda sobre la ruta 3, así que es una buena parada para estirar las piernas en el viaje entre Río Gallegos y el norte. Confirmá horarios del museo antes de ir.'
     en: 'It is on route 3, so a good stop to stretch your legs on the drive between Río Gallegos and the north. Check the museum hours before going.'
+  photos:
+    - 'Isla Pavon - Casa de Piedrabuena.jpg'
+    - 'Isla Pavón y Río Santa Cruz.jpg'
   wikipedia: 'Isla Pavón'
   sources:
     - {
@@ -1742,6 +1767,9 @@
   tip:
     es: 'Los acantilados del cráter son empinados y el viento es fuerte: no te acerques al borde. Confirmá cómo está el camino y si está abierto antes de ir.'
     en: 'The crater cliffs are steep and the wind is strong: stay away from the edge. Check the road condition and whether the site is open before going.'
+  photos:
+    - 'LAGUNA AZUL ARGENTINA.jpg'
+    - 'La Laguna Azul, Monte Aymond, Santa Cruz, Argentina - panoramio.jpg'
   wikipedia: 'Laguna Azul (Argentina)'
   sources:
     - {

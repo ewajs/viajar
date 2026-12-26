@@ -187,6 +187,9 @@
   tip:
     es: 'Algunas partes pueden estar cerradas por obras o por horarios: confirmá antes de ir.'
     en: 'Some parts may be closed for works or by schedule: check before going.'
+  photos:
+    - 'MONUMENTO BANDERA 3.JPG'
+    - 'Monumento a la Bandera, Rosario, Santa Fe (Argentina).jpg'
   wikipedia: 'Monumento histórico nacional a la Bandera'
   sources:
     - {
@@ -228,6 +231,8 @@
   tip:
     es: 'Confirmá los días y horarios antes de ir: los museos municipales suelen cerrar un día de la semana.'
     en: 'Check days and hours before going: municipal museums usually close one day a week.'
+  photos:
+    - 'MuseoCastagnino.jpg'
   wikipedia: 'Museo Municipal de Bellas Artes Juan B. Castagnino'
   sources:
     - {
@@ -273,6 +278,8 @@
   tip:
     es: 'Confirmá los horarios antes de ir y si hay exposiciones nuevas.'
     en: 'Check hours before going, and whether there are new shows.'
+  photos:
+    - 'Museo de Arte Contemporáneo (MACRO), Rosario, Santa Fe, Argentina - panoramio.jpg'
   wikipedia: 'Museo de Arte Contemporáneo de Rosario'
   sources:
     - {
@@ -307,6 +314,8 @@
   todo:
     es: ['Dar la vuelta al laguito', 'Visitar el museo Castagnino, al borde del parque']
     en: ['Walk around the little lake', 'Visit the Castagnino museum, at the edge of the park']
+  photos:
+    - 'Independencia Park.JPG'
   wikipedia: 'Parque de la Independencia (Rosario)'
   sources:
     - {
@@ -344,6 +353,9 @@
   tip:
     es: 'Confirmá horarios y días de cierre antes de ir.'
     en: 'Check hours and closing days before going.'
+  photos:
+    - 'Acuario del Río Paraná previo a su inauguración en 2018 - Provincia de Santa Fe - 02.jpg'
+    - 'Acuario del Río Paraná, Rosario (interior) 2019.jpg'
   wikipedia: 'Acuario del Río Paraná'
   sources:
     - {
@@ -418,6 +430,9 @@
   tip:
     es: 'Confirmá los días y horarios: algunos sectores cierran por refacciones.'
     en: 'Check days and hours: some areas close for refurbishing.'
+  photos:
+    - 'Convento San Carlos (San Lorenzo) 2019 02.jpg'
+    - 'Celda de San Martín.JPG'
   sources:
     - {
         title: 'San Carlos Convent (Wikipedia)',
@@ -451,6 +466,9 @@
   todo:
     es: ['Ver el templo y el claustro', 'Entrar al museo Estanislao López, al lado']
     en: ['See the church and cloister', 'Step into the Estanislao López museum next door']
+  photos:
+    - 'Templo y Convento de San Francisco.jpg'
+    - 'SanFrancisco interior01.jpg'
   wikipedia: 'Convento de San Francisco (Santa Fe)'
   sources:
     - {
@@ -523,6 +541,9 @@
   tip:
     es: 'El nivel del agua varía mucho: en sequía la laguna se vuelve salada y se aleja de la costa. Preguntá en el pueblo cómo está antes de ir.'
     en: 'The water level swings: in drought the lagoon turns salty and pulls back from the shore. Ask in town how it is before going.'
+  photos:
+    - 'HotelMelincue.jpg'
+    - 'Melincué Laguna DSCN2922.jpg'
   wikipedia: 'Laguna Melincué'
   sources:
     - {

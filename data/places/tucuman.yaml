@@ -306,6 +306,8 @@
   tip:
     es: 'Alrededor del 9 de julio hay mucha gente y actos. Confirmá los horarios antes de ir.'
     en: 'Around 9 July it is crowded and there are ceremonies. Check the hours before you go.'
+  photos:
+    - 'Casa de tucuman - panoramio (1).jpg'
   wikipedia: 'Casa de Tucumán'
   sources:
     - {
@@ -354,6 +356,9 @@
         checked: '2026-12-25',
         url: 'https://www.tucumanturismo.gob.ar/articulos/articulo/235/padilla-house-museum?lang=EN',
       }
+  photos:
+    - 'Casa Padilla - Tucumán - panoramio.jpg'
+    - 'Galería de Casa Padilla.JPG'
   sources:
     - {
         title: 'Padilla House Museum (Tucumán Turismo)',
@@ -394,6 +399,8 @@
   tip:
     es: 'Por las avenidas pasan autos rápido: cruzá con cuidado. De noche conviene ir por los sectores con gente.'
     en: 'Cars move fast along the avenues: cross with care. At night stick to the busier parts.'
+  photos:
+    - 'Tucuman Parque 9 de Julio aerea.JPG'
   sources:
     - {
         title: '9 de Julio Park (Tucumán Turismo)',
@@ -486,6 +493,8 @@
   tip:
     es: 'Los senderos resbalan después de la lluvia: calzado con agarre. Se paga entrada; confirmá el horario antes de ir.'
     en: 'The trails get slippery after rain: wear shoes with grip. There is an entrance fee; check the hours before you go.'
+  photos:
+    - 'Visita guiada en la Reserva Horco Molle.jpg'
   sources:
     - {
         title: 'Horco Molle Reserve and Botanical Garden (Tucumán Turismo)',
@@ -568,6 +577,9 @@
   tip:
     es: 'En verano y los fines de semana se llena. La pesca tiene vedas: confirmá en el lugar.'
     en: 'It fills up in summer and on weekends. Fishing has closed seasons: check on the spot.'
+  photos:
+    - 'Dique Celestino Gelsi (1).jpg'
+    - 'Embudo Dique Celestino Gelsi.jpg'
   wikipedia: 'Embalse El Cadillal'
   sources:
     - {
@@ -651,6 +663,8 @@
         checked: '2026-12-25',
         url: 'https://www.tucumanturismo.gob.ar/articulos/articulo/854/los-menhires-open-air-archaeological-museum',
       }
+  photos:
+    - 'Reserva Menhires 001.jpg'
   sources:
     - {
         title: 'Los Menhires open-air Archaeological Museum (Tucumán Turismo)',
@@ -691,6 +705,9 @@
   tip:
     es: 'El agua es fría y el viento sopla fuerte a la tarde: llevá abrigo.'
     en: 'The water is cold and the wind blows hard in the afternoon: take warm clothes.'
+  photos:
+    - 'Dique angostura tucuman.JPG'
+    - 'Embalse La Angostura.jpg'
   wikipedia: 'Lago El Mollar'
   sources:
     - { title: 'Wikipedia: Lago El Mollar', url: 'https://es.wikipedia.org/wiki/Lago_El_Mollar' }
@@ -821,6 +838,9 @@
   tip:
     es: 'Ideal para cuando el sol aprieta o para un día gris. Confirmá los horarios antes de ir.'
     en: 'Ideal for when the sun is fierce or on a grey day. Check the opening times before you go.'
+  photos:
+    - 'Museo Pachamama 01.jpg'
+    - 'Amaicha del Valle - Museo Pachamama (2).JPG'
   wikipedia: 'Museo Pachamama (Amaicha del Valle)'
   sources:
     - {
@@ -861,6 +881,9 @@
   tip:
     es: 'El asfalto está en mal estado y hay tramos angostos. Hay viento, nubes y lluvia seguido, y con niebla se maneja casi a ciegas: salí con buen tiempo.'
     en: 'The tarmac is in poor shape and some stretches are narrow. There is often wind, cloud and rain, and in fog you drive almost blind: set out in good weather.'
+  photos:
+    - 'El Infiernillo (Tucuman).jpg'
+    - 'Ruta 307 - panoramio.jpg'
   sources:
     - {
         title: 'Viewpoints (Tucumán Turismo)',
@@ -944,6 +967,8 @@
   tip:
     es: 'Es un lugar poco visitado y sin muchos servicios: llevá agua y confirmá si hay quien atienda. Con lluvia el último tramo se pone barroso.'
     en: 'It is little visited and has few services: take water and check whether anyone is on duty. After rain the last stretch gets muddy.'
+  photos:
+    - 'Ruinas de Ibatín.jpg'
   wikipedia: 'Parque provincial Ibatín'
   sources:
     - {

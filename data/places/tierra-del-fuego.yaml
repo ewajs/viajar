@@ -406,6 +406,9 @@
   tip:
     es: 'No hay servicios: la hostería junto al cabo está abandonada. Mirá la tabla de mareas, porque el casco queda al descubierto con marea baja.'
     en: 'There are no services: the inn by the cape is abandoned. Check the tide table, because the hull is exposed at low tide.'
+  photos:
+    - 'Desdémona Cabo San Pablo.jpg'
+    - 'Near Cabo San Pablo (8576631593).jpg'
   wikipedia: 'Cabo San Pablo'
   sources:
     - {
@@ -531,6 +534,9 @@
         checked: '2026-12-25',
         url: 'https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-tierra-del-fuego/tarifas',
       }
+  photos:
+    - 'Bahia de Lapataia II.JPG'
+    - '00 1901 Panamericana (Pan Amerika Highway).jpg'
   sources:
     - {
         title: 'Actividades en Tierra del Fuego (Parques Nacionales)',
@@ -578,6 +584,9 @@
         checked: '2026-12-25',
         url: 'https://www.argentina.gob.ar/parquesnacionales/patagonia-austral/parque-nacional-tierra-del-fuego/tarifas',
       }
+  photos:
+    - 'Bahia Ensenada Tierra del Fuego.JPG'
+    - 'Bahia Ensenada y oficina de correos.JPG'
   sources:
     - {
         title: 'Actividades en Tierra del Fuego (Parques Nacionales)',
@@ -676,6 +685,8 @@
   tip:
     es: 'El glaciar es un resto que retrocede: no esperes una gran masa de hielo. No se puede hacer fuego ni llevar mascotas, y el circuito de los Vientos suele estar sin habilitar.'
     en: 'The glacier is a shrinking remnant: do not expect a big mass of ice. Fires and pets are not allowed, and the Circuito de los Vientos is often closed.'
+  photos:
+    - 'Cerro Martial (Ushuaia).jpg'
   wikipedia: 'Glaciar Martial'
   sources:
     - {
@@ -721,6 +732,9 @@
   tip:
     es: 'Es un día entero con pendientes fuertes, barro, nieve o lluvia según la época: llevá ropa y calzado impermeables. Caminar sobre el hielo se hace con guía y crampones.'
     en: 'It is a full day with steep slopes, and mud, snow or rain depending on the season: bring waterproof clothes and footwear. Walking on the ice is done with a guide and crampons.'
+  photos:
+    - 'Glaciar Vinciguerra.jpg'
+    - 'Cerro Vinciguerra (Tierra del Fuego).jpg'
   wikipedia: 'Glaciar Vinciguerra'
   sources:
     - {
@@ -779,6 +793,9 @@
         checked: '2026-12-25',
         url: 'https://piratour.net/producto/navegacion-en-canal-beagle-catamaran-verano/',
       }
+  photos:
+    - '"Les Eclaireurs" Lighthouse in the Beagle Channel (5525329294).jpg'
+    - 'Atardecer en el Faro Les Eclaireurs.JPG'
   wikipedia: 'Faro Les Éclaireurs'
   sources:
     - {
@@ -837,6 +854,9 @@
         checked: '2026-12-25',
         url: 'https://piratour.net/producto/navegacion-pinguinera/',
       }
+  photos:
+    - 'Magellanic Penguins (5540800197).jpg'
+    - 'Gentoo Penguins (and a few Magellanic Penguins) (5541420886).jpg'
   wikipedia: 'Isla Martillo'
   sources:
     - {
@@ -879,6 +899,9 @@
   tip:
     es: 'La entrada vale dos días, así que podés partir la visita. Confirmá horarios y precio en el sitio del museo.'
     en: 'The ticket is valid for two days, so you can split the visit. Check hours and price on the museum website.'
+  photos:
+    - 'Antiguo Presidio (15308885494).jpg'
+    - 'Historic Prison at Museo Marítimo de Ushuaia (5540853542).jpg'
   wikipedia: 'Museo Marítimo y del Presidio de Ushuaia'
   sources:
     - { title: 'Museo Marítimo de Ushuaia', url: 'https://www.museomaritimo.com' }
@@ -932,6 +955,8 @@
         checked: '2026-12-25',
         url: 'https://www.trendelfindelmundo.com.ar',
       }
+  photos:
+    - 'Estación Fin del Mundo, Tren del Fin del Mundo.jpg'
   sources:
     - { title: 'Tren del Fin del Mundo', url: 'https://www.trendelfindelmundo.com.ar' }
     - {
@@ -978,6 +1003,8 @@
   tip:
     es: 'Las aves están de la primavera al otoño austral: en invierno hay mucho menos. Llevá binoculares y abrigo, que en la costa sopla el viento.'
     en: 'The birds are there from austral spring to autumn: in winter there are far fewer. Bring binoculars and warm layers, the wind blows on the coast.'
+  photos:
+    - 'Calidris fuscicollis PLAYERO RABADILLA BLANCA.jpg'
   wikipedia: 'Reserva Costa Atlántica'
   sources:
     - {
@@ -1027,6 +1054,8 @@
   tip:
     es: 'El museo y la capilla son monumentos históricos y los horarios cambian: confirmalos antes de ir. Se puede combinar con una cabalgata.'
     en: 'The museum and chapel are historic monuments and the hours change: check them before going. You can combine it with a horse ride.'
+  photos:
+    - 'Misión Salesiana Nuestra Señora de la Candelaria, Río Grande.JPG'
   sources:
     - {
         title: 'Misión Salesiana (InterPatagonia)',

@@ -67,7 +67,7 @@ export default defineConfig({
           {
             urlPattern: /\/viajar\/photos\/.+\.webp$/,
             handler: 'CacheFirst',
-            options: { cacheName: 'viajar-photos', expiration: { maxEntries: 800 } },
+            options: { cacheName: 'viajar-photos', expiration: { maxEntries: 3000 } },
           },
         ],
       },

@@ -21,11 +21,9 @@ All three:
 - **go on when something fails**, say what failed at the end and exit with an error. What was
   already there is kept.
 - **ask one thing at a time**, as `viajar-data/0.1 (open source trip planner build script)`,
-  and wait when a server says so (`scripts/data/net.ts`). The name carries no contact because
-  the repository is public and anyone may run the scripts. Wikimedia treats that as an
-  unidentified client and allows about ten requests a minute for the whole network address:
-  the scripts wait and retry, so they're slow rather than broken, and slower still when
-  something else on the same connection is using Wikipedia.
+  and wait when a server says so (`scripts/data/net.ts`). Only requests to Wikimedia also carry this
+  repository's address: it asks for a contact, and allows 200 requests a minute with one instead of ten. If
+  you run them from a fork, put yours.
 
 `npm run data` reads the three files, copies them to `public/data/` for the app and warns
 about every place a script hasn't reached, or whose photo list, position or article changed
