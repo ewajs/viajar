@@ -188,6 +188,9 @@
   tip:
     es: 'Desde Guatraché son unos 40 km por la ruta provincial 24 y la 3: pasados los primeros 7 km de asfalto, hay más de 30 km de tierra. Es el lugar donde vive una comunidad, no un parque temático: pedí permiso antes de sacar fotos.'
     en: 'From Guatraché it is about 40 km along Provincial Routes 24 and 3: after the first 7 km of tarmac there are more than 30 km of unpaved road. This is where a community lives, not a theme park: ask before taking photos.'
+  photos:
+    - 'Colonia menonita - panoramio (9).jpg'
+    - 'Colonia menonita - panoramio (7).jpg'
   sources:
     - title: 'Colonia menonita en La Pampa (Argentina.travel)'
       url: https://www.argentina.travel/actividades/colonia-menonita-en-la-pampa
@@ -352,6 +355,8 @@
       en: 'In early February the Fiesta Nacional de la Ganadería del Oeste Pampeano takes place, with eight festival nights on the square. Dates change each year: confirm with the town hall.'
       checked: '2026-12-24'
       url: https://www4.hcdn.gob.ar/dependencias/dsecretaria/Periodo2023/PDF2023/TP2023/5237-D-2023.pdf
+  photos:
+    - 'Parque Los Pisaderos 3.jpg'
   wikipedia: Victorica
   sources:
     - title: 'Parque Los Pisaderos (Wildlife Conservation Society)'
@@ -423,6 +428,8 @@
   tip:
     es: 'Los fines de semana hay paseos en lancha de media hora por la laguna. La pesca de pejerrey y carpa rinde sobre todo de marzo a julio o agosto.'
     en: 'At weekends there are half-hour boat rides on the lagoon. Pejerrey and carp fishing is best from March to July or August.'
+  photos:
+    - 'WV banner La Pampa Province Faro in Santa Rosa.jpg'
   sources:
     - {
         title: 'Parque Don Tomás y estancia La Malvina (Welcome Argentina)',
@@ -497,6 +504,8 @@
   tip:
     es: 'Confirmá los horarios antes de ir.'
     en: 'Check the opening hours before you go.'
+  photos:
+    - 'Entrada al Museo Provincial de Historia Natural de La Pampa 1 (cropped).jpg'
   sources:
     - {
         title: 'City tour de Santa Rosa (Welcome Argentina)',
@@ -656,6 +665,9 @@
     en:
       - 'Fish or sail'
       - 'Walk along the shore'
+  photos:
+    - 'Laguna La Arocena.jpg'
+    - 'Maraco, La Pampa, Argentina - panoramio (1).jpg'
   wikipedia: 'Laguna La Arocena'
   sources:
     - {
@@ -695,6 +707,8 @@
   tip:
     es: 'El sol es fuerte todo el año y no hay sombra: llevá protección. Está lejos de todo, a unos 120 km de Catriel, 25 de Mayo o General Roca: cargá combustible y agua.'
     en: 'The sun is strong all year and there is no shade: bring protection. It is far from everything, some 120 km from Catriel, 25 de Mayo or General Roca: fill up with fuel and carry water.'
+  photos:
+    - 'DiqueCasaDePiedra083.JPG'
   wikipedia: 'Embalse de Casa de Piedra'
   sources:
     - {
@@ -736,6 +750,9 @@
     en:
       - 'Walk among the caldén trees'
       - 'Look at the birds'
+  photos:
+    - 'Parque Los Pisaderos 3.jpg'
+    - 'Parque Los Pisaderos 5.jpg'
   sources:
     - {
         title: 'Parque Los Pisaderos (Wildlife Conservation Society)',

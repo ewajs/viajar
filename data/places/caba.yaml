@@ -92,6 +92,8 @@
         checked: '2026-12-25',
         url: 'https://www.teatrocolon.org.ar/es/visitas-guiadas',
       }
+  photos:
+    - 'Fachada del Teatro Colón en Buenos Aires, Argentina.jpg'
   wikipedia: 'Teatro Colón'
   sources:
     - {
@@ -145,6 +147,9 @@
   tip:
     es: 'El museo abre de miércoles a domingo y los horarios cambian: confirmalos antes de ir. Las visitas guiadas al edificio piden reserva previa y documento. Estacionar en la zona es complicado: usá una cochera o el subte (línea A).'
     en: 'The museum opens Wednesday to Sunday and hours change: confirm before going. Tours of the building need advance booking and ID. Parking nearby is hard: use a car park or the underground (line A).'
+  photos:
+    - 'Casa Rosada exterior from Plaza de Mayo.JPG'
+    - 'Museo del Bicentenario - Patio Maniobras 05.jpg'
   wikipedia: 'Museo Casa Rosada'
   sources:
     - {
@@ -192,6 +197,8 @@
   tip:
     es: 'Confirmá los días y horarios en el sitio del museo antes de ir. Para el auto, mejor una cochera lejos de la plaza.'
     en: "Confirm days and hours on the museum's site before you go. For the car, use a car park away from the square."
+  photos:
+    - '25 de mayo en el Cabildo (42410532671).jpg'
   wikipedia: 'Cabildo de Buenos Aires'
   sources:
     - {
@@ -241,6 +248,9 @@
   tip:
     es: 'Los domingos se llena y las calles se cortan: estacionar es muy difícil, así que dejá el auto en una cochera o vení en taxi. Cuidá la billetera entre la multitud.'
     en: 'It gets packed on Sundays and streets are closed: parking is very hard, so use a car park or take a cab. Watch your wallet in the crowd.'
+  photos:
+    - 'San Telmo Antique Fair (5422931525).jpg'
+    - 'San Telmo Antique Fair (5423543246).jpg'
   sources:
     - {
         title: 'Turismo Buenos Aires: Feria de San Telmo',
@@ -288,6 +298,9 @@
   tip:
     es: 'El área turística es chica y vigilada, pero no te alejes de ella a pie. Si viajás en auto, dejalo en una playa de estacionamiento cerca de Caminito y evitá estacionar en la calle.'
     en: "The tourist area is small and patrolled, but don't wander away from it on foot. If you drive, leave the car in a car park near Caminito and avoid street parking."
+  photos:
+    - 'CAMINITO LA BOCA - panoramio.jpg'
+    - 'Caminito (1).jpg'
   wikipedia: 'Caminito (La Boca)'
   sources:
     - {
@@ -341,6 +354,9 @@
         checked: '2026-12-25',
         url: 'https://turismo.buenosaires.gob.ar/es/atractivo/cementerio-de-la-recoleta',
       }
+  photos:
+    - 'Cementerio de la Recoleta.jpg'
+    - 'Cementerio de Recoleta (5344500442).jpg'
   wikipedia: 'Cementerio de la Recoleta'
   sources:
     - {
@@ -400,6 +416,8 @@
         checked: '2026-12-25',
         url: 'https://turismo.buenosaires.gob.ar/es/atractivo/museo-nacional-de-bellas-artes',
       }
+  photos:
+    - 'Museo Nacional de Bellas Artes (5459497909).jpg'
   sources:
     - {
         title: 'Turismo Buenos Aires: Museo Nacional de Bellas Artes',
@@ -454,6 +472,8 @@
         checked: '2026-12-25',
         url: 'https://www.malba.org.ar/visitas/',
       }
+  photos:
+    - 'Malba - Milla Museos.jpg'
   sources:
     - { title: 'MALBA: visitas', url: 'https://www.malba.org.ar/visitas/' }
 
@@ -497,6 +517,8 @@
   tip:
     es: 'Los fines de semana se llena de gente y falta lugar para estacionar: andá en subte o en bici. Si venís en auto, dejalo en una cochera de Palermo.'
     en: 'Weekends bring crowds and little parking: take the underground or a bike. If you drive, use a car park in Palermo.'
+  photos:
+    - 'Rosedal pérgola y rosas.jpg'
   wikipedia: 'Bosques de Palermo'
   sources:
     - {
@@ -544,6 +566,8 @@
   tip:
     es: 'Confirmá los horarios en el sitio oficial. Es mejor llegar en subte o a pie: el estacionamiento en Palermo es complicado.'
     en: 'Confirm hours on the official site. Better to come by underground or on foot: parking in Palermo is awkward.'
+  photos:
+    - 'Buenos Aires Entrada al Jardin Botanico Carlos Thays.jpg'
   wikipedia: 'Jardín Botánico Carlos Thays'
   sources:
     - {
@@ -601,6 +625,8 @@
         checked: '2026-12-25',
         url: 'https://es.wikipedia.org/wiki/Reserva_Ecol%C3%B3gica_Costanera_Sur',
       }
+  photos:
+    - 'Reserva Ecológica Costanera Sur, 01.jpg'
   wikipedia: 'Reserva Ecológica Costanera Sur'
   sources:
     - {
@@ -649,6 +675,8 @@
   tip:
     es: 'Se visita con guía y conviene reservar. Los horarios cambian según el día; confirmalos con los operadores del edificio. Estacionar cerca es difícil.'
     en: "Visits are guided and booking is wise. Hours change by day; confirm with the building's operators. Parking nearby is hard."
+  photos:
+    - 'Palacio Barolo visto de frente.jpg'
   sources:
     - {
         title: 'Palacio Barolo: visitas guiadas',
@@ -700,6 +728,8 @@
   tip:
     es: 'Las visitas dependen del calendario legislativo: mirá congreso.gob.ar antes de ir. Dejá el auto en una cochera.'
     en: 'Visits depend on the legislative calendar: check congreso.gob.ar before going. Leave the car in a car park.'
+  photos:
+    - '2019 Buenos Aires - Palacio del Congreso de la Nación Argentina.jpg'
   wikipedia: 'Palacio del Congreso de la Nación Argentina'
   sources:
     - {
@@ -755,6 +785,9 @@
         checked: '2026-12-25',
         url: 'https://turismo.buenosaires.gob.ar/es/atractivo/museo-evita',
       }
+  photos:
+    - 'Museo Evita 02.JPG'
+    - 'Interior del Museo Evita.jpg'
   sources:
     - {
         title: 'Turismo Buenos Aires: Museo Evita',
@@ -857,6 +890,9 @@
         checked: '2026-12-25',
         url: 'https://turismo.buenosaires.gob.ar/es/atractivo/feria-de-mataderos',
       }
+  photos:
+    - 'Corrida de Sortija.jpg'
+    - 'Feria de mataderos mercado embutidos y fiambres.jpg'
   sources:
     - {
         title: 'Turismo Buenos Aires: Feria de Mataderos',

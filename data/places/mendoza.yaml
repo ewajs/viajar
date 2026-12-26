@@ -1107,6 +1107,9 @@
   tip:
     es: 'La ruta es asfalto hasta Las Leñas. Después sigue de tierra hacia Valle Hermoso: empinada, con caracoles y piedra suelta, no es para auto bajo.'
     en: 'The road is paved as far as Las Leñas. Beyond, it carries on as dirt towards Valle Hermoso: steep, with hairpins and loose stone, not for a low car.'
+  photos:
+    - 'Las Leñas Mendoza Argentina by Andre Charland.jpg'
+    - 'Las Leñas Mendoza Arg.JPG'
   wikipedia: 'Las Leñas'
   sources:
     - {
@@ -1153,6 +1156,9 @@
   tip:
     es: 'Se paga entrada y no se permite pescar. Horarios y precio se consultan en la Dirección de Turismo de Malargüe.'
     en: 'There is an entrance fee and fishing is not allowed. Ask the Malargüe tourism office for hours and price.'
+  photos:
+    - 'Laguna de la Niña Encantada - 26755205164.jpg'
+    - 'Laguna de la Niña Encantada - 27362553565.jpg'
   sources:
     - {
         title: 'Laguna de la Niña Encantada (Interpatagonia)',
@@ -1542,6 +1548,8 @@
   tip:
     es: 'Es enorme: ubicá de antemano a qué sector vas y movete en auto o en bici. El viejo zoológico ya no se visita.'
     en: 'It is huge: decide in advance which part you want and get around by car or bike. The old zoo is no longer open.'
+  photos:
+    - 'Mendoza - Park gate.jpg'
   wikipedia: 'Parque General San Martín (Mendoza)'
   sources:
     - {
@@ -1582,6 +1590,9 @@
   tip:
     es: 'Hay estacionamiento arriba, para unos 40 autos: en días de feriado puede estar lleno y conviene subir a pie por los senderos.'
     en: 'There is parking at the top, for about 40 cars: on public holidays it can be full and it is better to walk up the paths.'
+  photos:
+    - 'Army of the Andes Monument, Mendoza 01.jpg'
+    - 'Army of the Andes Monument, Mendoza 03.jpg'
   wikipedia: 'Cerro de la Gloria'
   sources:
     - {
@@ -1622,6 +1633,8 @@
   tip:
     es: 'Suele abrir de martes a sábado de 8 a 20 y los domingos desde las 14: confirmalo antes de ir.'
     en: 'It usually opens Tuesday to Saturday from 8:00 to 20:00 and Sundays from 14:00: confirm before going.'
+  photos:
+    - 'Mendoza - Museo del Area Fundacional.JPG'
   wikipedia: 'Museo del Área Fundacional'
   sources:
     - {
@@ -1739,6 +1752,9 @@
   tip:
     es: 'Queda en la ruta 89, km 14. Reservá la visita y el almuerzo: las degustaciones especiales piden turno previo.'
     en: 'It is on route 89, km 14. Book the tour and lunch: the special tastings need a slot in advance.'
+  photos:
+    - 'Ingreso - panoramio (1).jpg'
+    - 'Que son - panoramio.jpg'
   sources:
     - {
         title: 'Bodega Salentein (Argentina.travel)',
@@ -1823,6 +1839,8 @@
   tip:
     es: 'Es un camino angosto de suelo natural: las lluvias y las nevadas abren socavones. Preguntá en Villavicencio o a Vialidad cómo está antes de salir, y no lo encares de noche.'
     en: 'It is a narrow road on natural ground: rain and snow cut gullies in it. Ask at Villavicencio or the roads authority how it is before you set off, and do not drive it at night.'
+  photos:
+    - 'Ruta 52, Parque Villavicencio, Mendoza, Argentina - panoramio (31).jpg'
   sources:
     - {
         title: 'Reacondicionan la ruta provincial 52 (Gobierno de Mendoza, 2021)',
@@ -1866,6 +1884,9 @@
   tip:
     es: 'Solo se puede en verano, cuando no hay nieve, y cerca del paso puede hacer mucho frío. Llevá documento: es zona de frontera. Preguntá en Uspallata o en Las Cuevas si el camino está habilitado para tu auto.'
     en: 'It is only possible in summer, when there is no snow, and it can be very cold near the pass. Bring ID: it is a border area. Ask in Uspallata or Las Cuevas whether the road is open for your car.'
+  photos:
+    - 'Cristo Redentor Mendoza Argentina - panoramio.jpg'
+    - 'Cristo Redentor - panoramio - Antonio Gritta.jpg'
   wikipedia: 'Cristo Redentor de los Andes'
   sources:
     - {
@@ -1906,6 +1927,9 @@
   tip:
     es: 'Se llega por un camino de ripio, a 1,5 km de la ruta 52. No se tocan ni se pisan las rocas: son frágiles. Confirmá los días y horarios de visita antes de ir.'
     en: 'You get there on a gravel road, 1.5 km off route 52. Do not touch or step on the rocks: they are fragile. Confirm visiting days and hours before going.'
+  photos:
+    - 'Cerro Tunduqueral.jpg'
+    - 'Tundukeral - panoramio (1).jpg'
   wikipedia: 'Cerro Tunduqueral'
   sources:
     - {
@@ -1949,6 +1973,8 @@
   tip:
     es: 'Queda unos kilómetros al norte de la bifurcación de Uspallata, por un desvío señalizado. Confirmá los horarios antes de ir.'
     en: 'It is a few kilometres north of the Uspallata junction, down a signposted turn-off. Confirm the hours before going.'
+  photos:
+    - 'Las Bovedas- Uspallata - panoramio.jpg'
   sources:
     - {
         title: 'Uspallata, bóvedas y valle de alta montaña (Interpatagonia)',
@@ -2111,6 +2137,8 @@
   tip:
     es: 'El camino es de tierra y pasa por un puesto de Gendarmería: llevá documento. La ruta cruza un río sin puente y a esa altura el frío aprieta aun en verano; avisá a los guardaparques del Manzano antes de subir.'
     en: 'The road is dirt and passes a Gendarmería checkpoint: bring ID. The route crosses a river without a bridge and it gets cold at that altitude even in summer; tell the Manzano rangers before going up.'
+  photos:
+    - 'Cajon arenales feb 21 03.jpg'
   sources:
     - {
         title: 'Hiking Cajón de los Arenales (Destino Montaña)',
@@ -2237,6 +2265,8 @@
       en: 'An article from October 2024 said visits ran from March to November and avoided the hottest days; confirm the dates.'
       checked: '2026-12-25'
       url: 'https://www.sitioandino.com.ar/turismo/escapada-imperdible-una-hora-la-ciudad-mendoza-un-rincon-natural-descubrir-n5686814'
+  photos:
+    - 'Reserva Natural Bosque Telteca2; Mendoza, Argentina.jpg'
   wikipedia: 'Reserva natural Bosques Telteca'
   sources:
     - {
@@ -2324,6 +2354,8 @@
   tip:
     es: 'La visita es gratis pero pide turno, que se solicita en el formulario del portal del observatorio. Los horarios cambian: confirmalos al pedirlo.'
     en: 'The visit is free but needs a slot, requested through the form on the observatory portal. Hours change: confirm them when you book.'
+  photos:
+    - 'Observatorio Pierre Auger.jpg'
   wikipedia: 'Observatorio Pierre Auger'
   sources:
     - {

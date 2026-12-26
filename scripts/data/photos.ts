@@ -36,6 +36,8 @@ const THUMB = { width: 240, height: 160 };
 const QUALITY = 72;
 /** The width we download: one of the sizes Commons keeps ready, enough for `SIZE`. */
 const RENDITION = 1280;
+/** For pictures narrower than that: otherwise Commons gives the original, which it hands out sparingly. */
+const SMALLER = 960;
 /** Part of every file name's hash: change it when the sizes, crop or quality do. */
 const RECIPE = `1:${SIZE.width}x${SIZE.height}:${THUMB.width}x${THUMB.height}:q${QUALITY}`;
 /** Commons allows few requests a minute to scripts that give no contact. */
@@ -57,7 +59,10 @@ type Raw = Record<string, unknown>;
 const isObject = (x: unknown): x is Raw => typeof x === 'object' && x !== null && !Array.isArray(x);
 
 /** What Commons knows about each file name; a name it doesn't have gets a problem instead. */
-async function describeFiles(names: readonly string[]): Promise<Map<string, CommonsFile | string>> {
+async function describeFiles(
+  names: readonly string[],
+  width = RENDITION,
+): Promise<Map<string, CommonsFile | string>> {
   const out = new Map<string, CommonsFile | string>();
   for (let i = 0; i < names.length; i += 50) {
     const batch = names.slice(i, i + 50);
@@ -70,7 +75,7 @@ async function describeFiles(names: readonly string[]): Promise<Map<string, Comm
           formatversion: 2,
           prop: 'imageinfo',
           iiprop: 'extmetadata|url|size|sha1',
-          iiurlwidth: RENDITION,
+          iiurlwidth: width,
           iiextmetadatafilter: 'Artist|License|LicenseShortName|LicenseUrl',
           titles: batch.map((name) => `File:${name}`).join('|'),
         }),
@@ -120,6 +125,11 @@ const places = readPlaces();
 const previous = (readJson(file) as { places: Record<string, PhotoCredit[]> } | null)?.places ?? {};
 const wanted = places.flatMap((place) => (place.photos ?? []).map((name) => ({ place, name })));
 const files = await describeFiles([...new Set(wanted.map((w) => w.name))]);
+const narrow = [...files].flatMap(([name, f]) =>
+  typeof f !== 'string' && f.width > SMALLER && f.width <= RENDITION ? [name] : [],
+);
+for (const [name, f] of await describeFiles(narrow, SMALLER))
+  if (typeof f !== 'string') files.set(name, f);
 
 const credits: Record<string, PhotoCredit[]> = {};
 const problems: string[] = [];

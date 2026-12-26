@@ -539,6 +539,9 @@
   tip:
     es: 'Al atardecer hay mosquitos: llevá repelente. En verano el calor es fuerte hasta tarde, así que mejor ir cerca de la puesta de sol.'
     en: 'There are mosquitoes at dusk: bring repellent. Summer heat lingers late, so go close to sunset.'
+  photos:
+    - 'Rio Parana Rio Iguazu.jpg'
+    - 'EspacoDasAmericas3FronteirasFoz.jpg'
   wikipedia: 'Triple Frontera'
   sources:
     - { title: 'Triple Frontera (Wikipedia)', url: 'https://es.wikipedia.org/wiki/Triple_Frontera' }
@@ -582,6 +585,8 @@
   tip:
     es: 'Se lo mira mejor a la mañana, cuando los animales están más activos. Confirmá horarios y entrada antes de ir.'
     en: 'It is best in the morning, when the animals are most active. Confirm hours and entry fee before you go.'
+  photos:
+    - 'Güira Oga o paisaje protegido Andrés Giai es un centro de rescate, rehabilitación y recría de fauna silvestre, que se encuentra a 5 km de Puerto Iguazú, Provincia de Misiones, Argentina.jpg'
   wikipedia: 'Paisaje protegido Andrés Giai'
   sources:
     - {
@@ -623,6 +628,8 @@
   tip:
     es: 'Las galerías son frescas y húmedas aun en verano: llevá calzado cerrado. Confirmá horarios y precio antes de salir.'
     en: 'The galleries are cool and damp even in summer: wear closed shoes. Confirm hours and price before setting off.'
+  photos:
+    - 'Iguazú, Misiónes, Argentina - panoramio (3).jpg'
   sources:
     - {
         title: 'Rincones turísticos de Misiones (Ministerio de Turismo)',
@@ -748,6 +755,9 @@
   tip:
     es: 'En enero y feriados se llena de gente: si querés tranquilidad, andá en semana o fuera del verano.'
     en: 'It fills up in January and on holidays: for calm, go midweek or outside summer.'
+  photos:
+    - 'Salto Capioví • Parque Natural Don Alberto Nobs (26225).jpg'
+    - 'Salto Capioví • Parque Natural Don Alberto Nobs (22899).jpg'
   wikipedia: 'Salto Capioví'
   sources:
     - {
@@ -796,6 +806,9 @@
   tip:
     es: 'No hay sombra en las ruinas: en verano andá apenas abre o al final de la tarde, con gorra y agua. Confirmá horarios y precio antes de ir.'
     en: 'There is no shade at the ruins: in summer go as soon as it opens or late in the afternoon, with a hat and water. Confirm hours and price before going.'
+  photos:
+    - 'Ruins of San Ignacio Miní.jpg'
+    - 'Decorated lateral doorway of the church at San Ignacio Mini, Argentina.jpg'
   wikipedia: 'Misión jesuítica de San Ignacio Miní'
   sources:
     - {
@@ -842,6 +855,8 @@
         checked: '2026-12-25',
         url: 'https://misiones.tur.ar/museos/',
       }
+  photos:
+    - 'Museo Provincial y Casa de Horacio Quiroga - San Ignacio, Provincia de Misiones, Argentina (02).JPG'
   wikipedia: 'Museo Provincial Horacio Quiroga'
   sources:
     - {
@@ -892,6 +907,8 @@
   tip:
     es: 'El camino pasa por terrenos de Gendarmería: llevá el DNI. Casi no hay sombra en el tramo previo y en verano el calor es fuerte; llevá agua y repelente. Con lluvias fuertes el camino de tierra se pone feo.'
     en: 'The road crosses border-police grounds: carry ID. There is hardly any shade on the approach and summer heat is strong; bring water and repellent. After heavy rain the dirt road gets bad.'
+  photos:
+    - 'Teyu-cuare.jpg'
   wikipedia: 'Parque provincial Teyú Cuaré'
   sources:
     - {
@@ -943,6 +960,8 @@
   tip:
     es: 'Desde la RN 12 se entra por la RP 103; el pueblo de Santa Ana queda a 14 km. Hay colectivo desde Santa Ana pero con pocos horarios: mejor con auto. Comprá las entradas y confirmá horarios antes de ir.'
     en: 'From RN 12 you enter by RP 103; the town of Santa Ana is 14 km away. A bus runs from Santa Ana but with few departures: a car is better. Buy tickets and confirm hours before going.'
+  photos:
+    - 'Cruz de Santa Ana, desde abajo.jpg'
   sources:
     - {
         title: 'Parque Temático de la Cruz (Ministerio de Turismo de Misiones)',
@@ -1018,6 +1037,8 @@
   tip:
     es: 'Se llega por la RN 12 y la RP 204; si llovió, el tramo de tierra se complica. Llevá repelente.'
     en: 'Reached by RN 12 and RP 204; if it has rained the dirt stretch gets difficult. Bring repellent.'
+  photos:
+    - 'Salto El Cañadón de Profundidad - Cartel "No pasar peligro de derrumbe o desprendimiento" en el Parque Provincial Cañadón de Profundidad.jpg'
   wikipedia: 'Parque provincial Cañadón de Profundidad'
   sources:
     - {
@@ -1060,6 +1081,8 @@
   tip:
     es: 'No hay sombra en el pastizal y en verano pega fuerte el sol. Confirmá horarios y servicios antes de ir.'
     en: 'There is no shade in the grassland and the summer sun is strong. Confirm hours and services before going.'
+  photos:
+    - 'Parque Federal Campo San Juan (73294).jpg'
   sources:
     - {
         title: 'Rincones turísticos de Misiones (Ministerio de Turismo)',
@@ -1175,6 +1198,8 @@
   tip:
     es: 'En septiembre es la Fiesta Nacional del Inmigrante: la ciudad se llena, así que reservá alojamiento con tiempo.'
     en: 'The National Immigrant Festival is in September: the city fills up, so book lodging early.'
+  photos:
+    - 'DJI Mini 3 - Misiones - Oberá - Catedral San Antonio (3).jpg'
   wikipedia: 'Oberá'
   sources:
     - { title: 'Oberá (Wikipedia)', url: 'https://es.wikipedia.org/wiki/Ober%C3%A1' }

@@ -947,6 +947,8 @@
   tip:
     es: 'Los lobos no se tocan ni se molestan, y el viento sopla todo el año: llevá abrigo. Confirmá el estado del camino y el horario de la reserva antes de ir.'
     en: 'Sea lions are not to be touched or disturbed, and the wind blows all year: bring a warm layer. Check the road and the reserve opening hours before going.'
+  photos:
+    - 'Punta Loma, Puerto Madryn, Chubut.JPG'
   wikipedia: 'Punta Loma'
   sources:
     - { title: 'Wikipedia: Punta Loma', url: 'https://es.wikipedia.org/wiki/Punta_Loma' }
@@ -987,6 +989,8 @@
   tip:
     es: 'Los días y horarios cambian según la temporada: confirmalos antes de ir.'
     en: 'Days and hours change with the season: check them before going.'
+  photos:
+    - 'Ecocentro (15788236686).jpg'
   wikipedia: 'Ecocentro'
   sources:
     - { title: 'Wikipedia: Ecocentro', url: 'https://es.wikipedia.org/wiki/Ecocentro' }
@@ -1030,6 +1034,8 @@
   tip:
     es: 'Llevá binoculares. Queda en el istmo, la puerta de la península: sumala al día de Valdés en vez de ir aparte.'
     en: 'Bring binoculars. It is on the isthmus, the gateway to the peninsula: add it to your Valdés day rather than making a separate trip.'
+  photos:
+    - 'Isla de los pajaros cerca (Chubut).jpg'
   wikipedia: 'Isla de los Pájaros (Chubut)'
   sources:
     - {
@@ -1073,6 +1079,9 @@
       en: 'Entry to the protected area is paid and the fee changes from year to year: ask the administration for the current amount.'
       checked: '2026-12-25'
       url: 'https://peninsulavaldes.org.ar'
+  photos:
+    - 'Sea Lion Colony (49786730056).jpg'
+    - 'Punta Pirámides (49782803841).jpg'
   wikipedia: 'Punta Pirámide'
   sources:
     - {
@@ -1123,6 +1132,9 @@
   tip:
     es: 'Comprá la entrada en línea y confirmá los horarios en la web del museo. Calculá un par de horas completas.'
     en: 'Buy your ticket online and check the hours on the museum website. Allow a couple of full hours.'
+  photos:
+    - 'Amargasaurus, MEF Trelew 02.JPG'
+    - 'Carnotaurus MEF 01.JPG'
   wikipedia: 'Museo paleontológico Egidio Feruglio'
   sources:
     - { title: 'Museo Paleontológico Egidio Feruglio', url: 'https://mef.org.ar/' }
@@ -1166,6 +1178,8 @@
   tip:
     es: 'En la barda no hay sombra: llevá agua, gorro y abrigo para el viento. Averiguá los horarios de las visitas antes de ir.'
     en: 'There is no shade on the escarpment: bring water, a hat and a windproof layer. Ask for visit hours before going.'
+  photos:
+    - 'Geoparque Bryn Gwyn (12).JPG'
   wikipedia: 'Parque paleontológico Bryn Gwyn'
   sources:
     - {
@@ -1215,6 +1229,9 @@
       en: 'The penguins are here from September to April. The 2024/2025 season opened on 21 September, with the reserve open daily 8:00 to 18:00.'
       checked: '2026-12-25'
       url: 'https://www.lmneuquen.com/pais/chubut-inaugura-la-temporada-pinguinos-magallanes-punta-tombo-y-dos-bahias-dias-y-precios-n1140570'
+  photos:
+    - 'Magellanic Penguin Borrows (49776155482).jpg'
+    - 'Cabo Dos Bahías (49774682371).jpg'
   wikipedia: 'Cabo Dos Bahías'
   sources:
     - {
@@ -1257,6 +1274,9 @@
   tip:
     es: 'No hay reparo del viento ni servicios: llevá abrigo y agua. Confirmá el estado del camino y el horario con la oficina de turismo de Rada Tilly.'
     en: 'There is no shelter from the wind and no services: bring a warm layer and water. Check the road and opening hours with the Rada Tilly tourist office.'
+  photos:
+    - 'Otaria flavescens 3.jpg'
+    - 'Marques punta.JPG'
   wikipedia: 'Reserva natural Punta del Marqués'
   sources:
     - {
@@ -1295,6 +1315,8 @@
   tip:
     es: 'El mar es frío todo el año y el viento levanta arena: llevá abrigo incluso en enero.'
     en: 'The sea is cold all year and the wind lifts sand: bring a warm layer even in January.'
+  photos:
+    - 'Cerro Pan de Azcar y Playa Alsina.jpg'
   wikipedia: 'Rada Tilly'
   sources:
     - { title: 'Wikipedia: Rada Tilly', url: 'https://es.wikipedia.org/wiki/Rada_Tilly' }
@@ -1329,6 +1351,8 @@
   tip:
     es: 'Los horarios cambian según el día de la semana: confirmalos antes de ir.'
     en: 'Hours vary by day of the week: check them before going.'
+  photos:
+    - 'MP COMODORO.JPG'
   wikipedia: 'Museo Nacional del Petróleo'
   sources:
     - {
@@ -1380,6 +1404,9 @@
       en: 'You must be at the station one hour before departure for check-in. Esquel station does not take cash.'
       checked: '2026-12-25'
       url: 'https://latrochita.org.ar/'
+  photos:
+    - 'Locomotora - panoramio (1).jpg'
+    - 'Trochita puente sobre Río Chico.JPG'
   wikipedia: 'La Trochita'
   sources:
     - { title: 'La Trochita: Viejo Expreso Patagónico', url: 'https://latrochita.org.ar/' }
@@ -1671,6 +1698,9 @@
       en: 'In January 2026 there were forest fires in the Chubut Andes and trails and roads of Los Alerces National Park were closed: check the state of the trails before going.'
       checked: '2026-12-25'
       url: 'https://www.interpatagonia.com/cholila/cabana-de-butch-cassidy-y-escuela-17-el-blanco.html'
+  photos:
+    - 'Pasarela lago verde - panoramio.jpg'
+    - 'Parque Nacional Los Alerces - Chubut - Argentina - panoramio (2).jpg'
   sources:
     - {
         title: 'Servicios y prestadores, PN Los Alerces (Parques Nacionales)',
@@ -1782,6 +1812,9 @@
       en: 'The entry is valid for 72 hours for one person. When checked, the official site said the park was not charging entry: ask before going.'
       checked: '2026-12-25'
       url: 'https://www.argentina.gob.ar/parquesnacionales/lagopuelo'
+  photos:
+    - 'PPMuelle Lago Puelo.JPG'
+    - 'Lago Puelo - panoramio - littletroll (2).jpg'
   wikipedia: 'Parque nacional Lago Puelo'
   sources:
     - {
@@ -1872,6 +1905,9 @@
       en: 'Entry is charged and the campsite is paid.'
       checked: '2026-12-25'
       url: 'https://www.rionegro.com.ar/?p=3946918'
+  photos:
+    - 'Patriada 13-01-2023 13-48-16.jpg'
+    - 'El faro patri 13-01-2023 15-47-16.jpg'
   sources:
     - {
         title: 'Cómo llegar a Puerto Patriada (Diario Río Negro, 2024)',

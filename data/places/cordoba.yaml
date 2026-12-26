@@ -1150,6 +1150,9 @@
   tip:
     es: 'Las fiestas patronales son el segundo domingo de octubre.'
     en: 'The patron saint festival is on the second Sunday of October.'
+  photos:
+    - 'IglesiaTulumba.JPG'
+    - 'InterioriglesiaTulumba.jpg'
   wikipedia: 'Villa Tulumba'
   sources:
     - {
@@ -1808,6 +1811,8 @@
   tip:
     es: 'La página de turismo de Villa Rumipal es de 2018: servicios y horarios de los balnearios pueden haber cambiado.'
     en: 'The Villa Rumipal tourism page dates from 2018: beach services and hours may have changed.'
+  photos:
+    - 'Embalse, Córdoba, reservoir.jpg'
   sources:
     - {
         title: 'Villa Rumipal (Agencia Córdoba Turismo)',
@@ -2853,6 +2858,9 @@
   tip:
     es: 'El último tramo, de unos 9 km de ripio, está bastante deteriorado: manejá despacio. El vuelo depende del viento, no te quedes con un solo día.'
     en: 'The last stretch, about 9 km of gravel, is quite worn: drive slowly. Flying depends on the wind, so do not rely on a single day.'
+  photos:
+    - 'Cuchi Corral camino bosque Quebracho colorado.jpg'
+    - 'Cuchi Corral Río Pintos 1.jpg'
   sources:
     - {
         title: 'Cuchi Corral (Welcome Argentina)',
@@ -2895,6 +2903,8 @@
   tip:
     es: 'Entre el dique y el Cristo conviene ir de allá para acá, que es el sentido más liviano.'
     en: 'Between the dam and the Cristo, walk from the Cristo towards the dam, the easier direction.'
+  photos:
+    - 'La Cumbre desde El Cristo Redentor.jpg'
   sources:
     - {
         title: 'La Cumbre (Agencia Córdoba Turismo)',
@@ -3206,6 +3216,9 @@
         checked: '2026-12-25',
         url: 'https://altagracia.ar/actividades/museo-casa-del-che/',
       }
+  photos:
+    - 'Casa Che Alta Gracia.JPG'
+    - 'Che Guevara Bycicle - Museo del Che.jpg'
   wikipedia: 'Museo Ernesto Che Guevara'
   sources:
     - {

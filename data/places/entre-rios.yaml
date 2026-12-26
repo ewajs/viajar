@@ -24,6 +24,8 @@
       - 'Spend the day at [Ñandubaysal](playa-nandubaysal), the beach on the Uruguay river'
       - 'Cross the bridge to Parque Unzué and walk the riverfront'
       - 'Soak in one of the hot springs'
+  photos:
+    - 'Arquitectura - panoramio (4).jpg'
   wikipedia: Gualeguaychú
   sources:
     - title: 'Wikipedia: Gualeguaychú'
@@ -421,6 +423,9 @@
   tip:
     es: 'Se llega por el camino de ripio viejo entre Colón y San José, y el último tramo hasta el molino es corto. Confirmá días y horarios antes de ir.'
     en: 'It is on the old gravel road between Colón and San José, and the last stretch to the windmill is short. Check days and hours before going.'
+  photos:
+    - 'Molino Forclaz en Colón.JPG'
+    - 'Aspas del Molino Forclaz.jpg'
   wikipedia: 'Molino Forclaz'
   sources:
     - { title: 'Wikipedia: Molino Forclaz', url: 'https://es.wikipedia.org/wiki/Molino_Forclaz' }
@@ -535,6 +540,9 @@
   tip:
     es: 'En vacaciones de invierno es el destino más lleno de la provincia: reservá alojamiento con tiempo y confirmá horarios y precios.'
     en: 'During winter holidays it is the busiest destination in the province: book lodging early and check hours and prices.'
+  photos:
+    - 'VistaFederacion-jul2022-0024.jpg'
+    - 'Piscina mayor cubierta de 39° - panoramio.jpg'
   sources:
     - {
         title: 'Las Termas de Federación (Welcome Argentina)',
@@ -571,6 +579,9 @@
   tip:
     es: 'En verano hay poca sombra cerca del castillo: andá a la mañana o al final de la tarde.'
     en: 'In summer there is little shade near the castle: go in the morning or late afternoon.'
+  photos:
+    - 'Castillo de San Carlos (Concordia) 01.jpg'
+    - 'Castillo de San Carlos (Concordia) 03.jpg'
   sources:
     - {
         title: 'Castillo San Carlos: una mansión de 135 años que sobrevivió en Entre Ríos (Billiken)',
@@ -613,6 +624,8 @@
   tip:
     es: 'El coronamiento es un paso internacional: llevá DNI o pasaporte, y averiguá en el museo de la represa si hay visitas guiadas ese día.'
     en: 'The crest is an international crossing: carry ID or a passport, and ask at the dam museum whether guided visits run that day.'
+  photos:
+    - 'Edificio del museo de la represa de Salto Grande.jpg'
   wikipedia: 'Represa de Salto Grande'
   sources:
     - {
@@ -650,6 +663,9 @@
   tip:
     es: 'En enero y febrero se llena: llegá temprano. Fuera de la temporada de verano los servicios cierran, así que confirmá antes de ir.'
     en: 'In January and February it fills up: arrive early. Outside the summer season services close, so check before going.'
+  photos:
+    - 'Playa de Ñandubaysal - panoramio (6).jpg'
+    - 'Ñandubaysal - panoramio.jpg'
   sources:
     - {
         title: 'Balneario-camping Ñandubaysal (Welcome Argentina)',
@@ -687,6 +703,9 @@
   tip:
     es: 'Las noches de desfile son los sábados de verano y las entradas se agotan: comprala con anticipación. Fuera de temporada, confirmá los horarios del museo.'
     en: 'Parade nights are summer Saturdays and tickets sell out: buy ahead. Out of season, check the museum’s hours.'
+  photos:
+    - 'Corsodromo de gualeguaychu 1997.jpg'
+    - 'Carnaval (2239489499).jpg'
   wikipedia: 'Corsódromo de Gualeguaychú'
   sources:
     - {
@@ -724,6 +743,8 @@
   tip:
     es: 'Cuando el río crece la municipalidad cierra la playa, a veces por meses. Preguntá en Concepción del Uruguay si está habilitada antes de ir.'
     en: 'When the river rises the municipality closes the beach, sometimes for months. Ask in Concepción del Uruguay whether it is open before going.'
+  photos:
+    - 'Banco Pelay.jpg'
   sources:
     - {
         title: 'La playa de río más extensa de América Latina (Billiken)',
@@ -760,6 +781,9 @@
   tip:
     es: 'Como funciona un colegio, se visita en días de clase y en horarios acotados; en las vacaciones de verano suele estar cerrado. Confirmá en la oficina de turismo.'
     en: 'It is a working school, so visits are on school days and in limited hours; it is often closed during summer holidays. Check at the tourist office.'
+  photos:
+    - 'Colegio Urquiza (afuera).JPG'
+    - 'Aprender (Entre Ríos) - Concepción del Uruguay - Colegio Nacional del Uruguay (5).jpg'
   wikipedia: 'Colegio del Uruguay'
   sources:
     - {
@@ -795,6 +819,9 @@
   todo:
     es: ['Bajar a la costanera baja por las escaleras', 'Sentarte a mirar el río al atardecer']
     en: ['Take the stairs down to the lower riverside', 'Sit and watch the river at sunset']
+  photos:
+    - 'Parana, Entre Rios, Argentina - panoramio (703).jpg'
+    - 'Panorama islas desde Parque Urquiza - panoramio.jpg'
   wikipedia: 'Parque Urquiza (Paraná)'
   sources:
     - {
@@ -832,6 +859,9 @@
   tip:
     es: 'Es un lugar de oración: vestite con respeto y confirmá horarios de la tienda y de las oraciones antes de ir.'
     en: 'It is a place of prayer: dress respectfully and check the shop and prayer times before going.'
+  photos:
+    - 'Victoria Abadia.jpg'
+    - 'Abadía Benedictina del Niño Dios DSCN2362.jpg'
   wikipedia: 'Abadía Benedictina del Niño Dios'
   sources:
     - {

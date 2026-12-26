@@ -212,6 +212,9 @@
       en: 'In 2022 Route 43 from Belén was paved except for about 12 km of gravel: ask in Belén how it is now.'
       checked: '2026-12-24'
       url: https://www.cadena3.com/noticia/argentina/un-paraiso-de-roca-blanca-para-descubrir-en-catamarca_330510
+  photos:
+    - 'Antofagasta de la sierra, Catamarca..jpg'
+    - 'Antofagasta de la Sierra.jpg'
   wikipedia: 'Antofagasta de la Sierra'
   sources:
     - {
@@ -1040,6 +1043,8 @@
         checked: '2026-12-25',
         url: 'https://www.visitcatamarca.com/en/imperdibles/termas-de-fiambal%C3%A1',
       }
+  photos:
+    - 'Termas de Fiambalá - panoramio.jpg'
   sources:
     - {
         title: 'Termas de Fiambalá (Visit Catamarca)',
@@ -1077,6 +1082,8 @@
   tip:
     es: 'De diciembre a marzo el calor es muy fuerte: andá a la mañana. Llevá protector, gorra, agua y abrigo para el viento.'
     en: 'From December to March the heat is fierce: go in the morning. Bring sunscreen, a hat, water and a layer for the wind.'
+  photos:
+    - 'Dunas Fiambala Argentina.jpg'
   sources:
     - {
         title: 'Dunas (Visit Catamarca)',
@@ -1267,6 +1274,8 @@
   tip:
     es: 'Se va con guía habilitado en 4x4 por huellas marcadas, y conviene estar entre las 10 y las 14 h. Hace mucho frío y viento y la altura pega: llegá aclimatado.'
     en: 'Go with a certified guide in a 4x4 on marked tracks, and aim to be there between 10:00 and 14:00. It is very cold and windy and the altitude bites: arrive acclimatised.'
+  photos:
+    - 'Balcon del Pissis.jpg'
   sources:
     - {
         title: 'Balcón del Pissis (Visit Catamarca)',
