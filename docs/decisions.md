@@ -346,3 +346,9 @@ Towns that only break a drive can say what there is around them too (`todo`), ev
 
 The climate comes a few dozen places a day (0021), so it's asked for in order: towns to sleep in, then what one
 would regret missing.
+
+## 0044. Wikimedia gets a contact, nobody else does (2026-12-26)
+
+0023 kept every request anonymous. With 791 places that meant hours for each round of photos, at ten requests a
+minute. Requests to Wikimedia now carry this repository's address, as its policy asks, and may be 200 a minute.
+The other services still get the generic name.

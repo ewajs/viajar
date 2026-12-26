@@ -782,6 +782,8 @@
   tip:
     es: 'Hay poco alojamiento en la comuna; hay más en Icho Cruz y Tala Huasi, al lado.'
     en: 'There is little lodging in the village; there is more in Icho Cruz and Tala Huasi, next door.'
+  photos:
+    - 'CuestaBlanca3.jpg'
   wikipedia: 'Cuesta Blanca'
   sources:
     - {
@@ -3821,6 +3823,8 @@
     en:
       - 'Go into the rural museum in the chapel'
       - 'Walk a stretch of the Camino Real'
+  photos:
+    - 'Posta de Sinsacate desde la calle.JPG'
   sources:
     - {
         title: 'Sinsacate (Agencia Córdoba Turismo)',

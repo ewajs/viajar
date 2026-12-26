@@ -75,6 +75,9 @@
       - 'Make a side trip to [El Shincal](el-shincal), near Londres, about 20 km away'
       - 'Go with a guide to the [Castillos de Villa Vil](castillos-de-villa-vil)'
       - 'Carry on along Route 43 to the [Laguna Blanca reserve](laguna-blanca) to see vicuñas'
+  photos:
+    - 'Belén desde el mirador.jpg'
+    - 'Ciudad y Río Belen desde el mirador.jpg'
   wikipedia: 'Belén (Catamarca)'
   sources:
     - {
@@ -459,6 +462,9 @@
   tip:
     es: 'Algunos ríos crecen con las lluvias de verano: no acampes en sus orillas.'
     en: 'Some rivers rise with the summer rains: don’t camp on their banks.'
+  photos:
+    - 'Elrodeo.JPG'
+    - 'Catamarca El Rodeo.JPG'
   sources:
     - {
         title: 'Wikipedia: El Rodeo (Catamarca)',
@@ -871,6 +877,8 @@
         checked: '2026-12-25',
         url: 'https://www.visitcatamarca.com/en/imperdibles/laguna-blanca',
       }
+  photos:
+    - 'Laguna Blanca, Catamarca.JPG'
   wikipedia: 'Reserva de biosfera Laguna Blanca'
   sources:
     - {
@@ -1124,6 +1132,8 @@
   tip:
     es: 'Se visita todo el año, mejor a la mañana. Cuando llueve los caminos pueden quedar intransitables: preguntá en Fiambalá antes de salir.'
     en: 'It can be visited all year, best in the morning. When it rains the roads can become impassable: ask in Fiambalá before setting out.'
+  photos:
+    - 'Dunas de Taton. Catamarca.JPG'
   sources:
     - {
         title: 'Dunas (Visit Catamarca)',
@@ -1360,6 +1370,8 @@
   tip:
     es: 'Es un sitio poco visitado: conviene ir con un guía o con alguien del pueblo para el último tramo. Estás a más de 3.300 m, con sol y viento fuertes.'
     en: 'Few people go: take a guide or a local for the last stretch. You are above 3,300 m, with strong sun and wind.'
+  photos:
+    - 'Pucará de la Alumbrera.jpg'
   wikipedia: 'Pucará de La Alumbrera'
   sources:
     - {

@@ -121,6 +121,8 @@
   tip:
     es: 'Las lluvias de diciembre a marzo complican el acceso a las sierras: la época recomendada es de abril a noviembre. Consultá en el pueblo cómo están los caminos a cada paraje.'
     en: 'Rains from December to March make the hills hard to reach: the recommended season is April to November. Ask in town about the roads to each site.'
+  photos:
+    - 'IglesiaOjodeAgua-SantiagodelEstero.jpg'
   wikipedia: 'Villa Ojo de Agua'
   sources:
     - {
@@ -167,6 +169,8 @@
   tip:
     es: 'La zona pide sol fuerte: llevá ropa liviana, protector solar y gorra.'
     en: 'The sun is strong here: bring light clothes, sunscreen and a cap.'
+  photos:
+    - 'Iglesia y cerro en Villa La Punta.JPG'
   sources:
     - {
         title: 'Villa La Punta (argentina.travel)',
@@ -229,6 +233,8 @@
         checked: '2026-12-25',
         url: 'https://es.wikipedia.org/wiki/Centro_Cultural_del_Bicentenario_(Santiago_del_Estero)',
       }
+  photos:
+    - 'CCB Santiago del Estero 2.JPG'
   wikipedia: 'Centro Cultural del Bicentenario (Santiago del Estero)'
   sources:
     - {
@@ -311,6 +317,8 @@
   tip:
     es: 'El agua del embalse tiene sedimentos y contaminación que viene de Tucumán: consultá antes de meterte a nadar.'
     en: 'The reservoir water carries silt and pollution from Tucumán: ask before swimming.'
+  photos:
+    - 'Dique Frontal Río Hondo.JPG'
   wikipedia: 'Embalse de Río Hondo'
   sources:
     - {

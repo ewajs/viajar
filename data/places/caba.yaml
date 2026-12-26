@@ -834,6 +834,8 @@
   tip:
     es: 'Confirmá días y horarios en el sitio del museo. Queda en un barrio residencial, con estacionamiento más fácil que en el centro.'
     en: "Confirm days and hours on the museum's site. It is in a residential area where parking is easier than downtown."
+  photos:
+    - 'Museo de Ciencias Naturales Bernardino Rivadavia.JPG'
   wikipedia: 'Museo Argentino de Ciencias Naturales Bernardino Rivadavia'
   sources:
     - {

@@ -719,6 +719,9 @@
   tip:
     es: 'Los 6 km desde la ruta pueden ponerse barrosos con lluvia: averiguá el estado del camino antes de ir. Llevá repelente.'
     en: 'The 6 km from the highway can turn muddy in rain: ask about the road before going. Bring repellent.'
+  photos:
+    - 'Gruta India en municipio Garuhapé, Misiones, Argentina.jpg'
+    - 'Vista panorámica de la Gruta India y el Salto 3 de Mayo en el municipio de Garuhapé.jpg'
   sources:
     - {
         title: 'Rincones turísticos de Misiones (Ministerio de Turismo)',
@@ -1160,7 +1163,6 @@
   tip:
     es: 'Después de lluvias fuertes el agua se pone marrón. Confirmá horarios y entrada antes de ir.'
     en: 'After heavy rain the water turns brown. Confirm hours and entry fee before going.'
-  wikipedia: 'Salto Berrondo'
   sources:
     - {
         title: 'Rincones turísticos de Misiones (Ministerio de Turismo)',

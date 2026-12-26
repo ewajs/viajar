@@ -1769,6 +1769,8 @@
         checked: '2026-12-25',
         url: 'https://www.interpatagonia.com/villapehuenia/circuito-pehuenia_p.html',
       }
+  photos:
+    - 'En la Isla del lago Moquehue. - panoramio.jpg'
   sources:
     - {
         title: 'Circuito Pehuenia (Interpatagonia)',
@@ -1846,6 +1848,8 @@
   tip:
     es: 'Los horarios varían según la época y los feriados: confirmalos antes de ir.'
     en: 'Hours vary by season and holidays: confirm them before going.'
+  photos:
+    - 'Interior del Museo municipal "Carmen Funes". Exhibición Paleontólogica.jpg'
   sources:
     - {
         title: 'Museo Municipal Carmen Funes (Welcome Argentina)',

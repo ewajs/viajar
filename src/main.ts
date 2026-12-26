@@ -6,6 +6,7 @@ import type { Place } from './core/places.ts';
 import type { CarModel } from './core/car.ts';
 import { readStations, type StationsFile } from './core/stations.ts';
 import type { Camera, LatLng, MapView } from './core/providers.ts';
+import { picturesToKeep } from './core/offline.ts';
 import { keepKnown, type SharedTrip } from './core/share.ts';
 import { reduce, type Action, type State } from './core/state.ts';
 import { reloadAllowed, UPDATE_CHECK_MS, updateNow } from './core/updates.ts';
@@ -216,11 +217,11 @@ app.addEventListener(
 
 async function saveOffline(progress: (done: number) => void) {
   await navigator.serviceWorker?.ready;
-  const photos = Object.values(app.photos).flat();
+  const photos = picturesToKeep(app.world.places, app.photos, app.state.trips);
   const terrain = await load<readonly string[]>('terrain.json');
   const files = [
     ...terrain.map((file) => `terrain/${file}`),
-    ...photos.flatMap((p) => [`photos/${p.thumb}`, `photos/${p.file}`]),
+    ...photos.map((file) => `photos/${file}`),
   ];
   let done = 0;
   let failed = 0;

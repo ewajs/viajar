@@ -557,6 +557,9 @@
   tip:
     es: 'En fechas de carreras el circuito puede estar cerrado: confirmalo antes de ir.'
     en: 'On race dates the circuit can be closed: check before you go.'
+  photos:
+    - 'A orillas del Lago Potrero de los Funes.jpg'
+    - 'Cabañas flotantes del Hotel Potrero de los Funes, San Luis.jpg'
   wikipedia: 'Potrero de los Funes'
   sources:
     - {
@@ -678,6 +681,8 @@
   tip:
     es: 'Confirmá los días y horarios de apertura antes de ir.'
     en: 'Check the opening days and hours before you go.'
+  photos:
+    - 'Reserva Florofaunistica La Florida, San Luis, Argentina.jpg'
   wikipedia: 'Reserva de flora y fauna La Florida'
   sources:
     - {
@@ -840,6 +845,9 @@
   tip:
     es: 'Es una visita corta: sumala a un día por la zona. Confirmá los horarios en el pueblo.'
     en: 'It is a short visit: combine it with a day in the area. Check the hours in the village.'
+  photos:
+    - 'Escuela sarmiento 01.jpg'
+    - 'Escuela Rancho de Sarmiento en San Francisco del Monte de Oro, San Luis, Argentina.jpg'
   sources:
     - {
         title: 'La primera escuela de Sarmiento (Billiken)',
@@ -959,6 +967,9 @@
   tip:
     es: 'Elegí un día sin viento para el circuito. El camino es sinuoso: manejá despacio y con el tanque lleno.'
     en: 'Choose a windless day for the circuit. The road is winding: drive slowly and with a full tank.'
+  photos:
+    - 'Filo Serrano - Mirador del Sol.jpg'
+    - 'Merlo - panoramio (1).jpg'
   sources:
     - {
         title: 'Filo Serrano y miradores (Welcome Argentina)',
@@ -1033,6 +1044,9 @@
     en:
       - 'Walk round the tree and take photos'
       - 'Add the Lolma museum in Piedra Blanca'
+  photos:
+    - 'Algarrobo Abuelo por D2000.JPG'
+    - 'Algarrobo Abuelo - Merlo (SL).JPG'
   sources:
     - {
         title: 'Qué hacer en Merlo (InterPatagonia)',
@@ -1107,6 +1121,9 @@
   tip:
     es: 'En verano, andá temprano o al final de la tarde: no hay sombra en todos los tramos.'
     en: 'In summer, go early or late in the day: not every stretch has shade.'
+  photos:
+    - 'Reserva Mogote Bayo 08.jpg'
+    - 'Reserva Mogote Bayo 10.jpg'
   wikipedia: 'Reserva provincial natural Mogote Bayo'
   sources:
     - {

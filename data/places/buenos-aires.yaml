@@ -2828,6 +2828,9 @@
         checked: '2026-12-25',
         url: 'https://revista-airelibre.com/2024/06/12/fin-de-semana-largo-en-tornquist',
       }
+  photos:
+    - 'Quebrada del Diablo - panoramio.jpg'
+    - 'Piletón cerca de la Garganta del Diablo - panoramio.jpg'
   sources:
     - {
         title: 'Fin de semana largo en Tornquist (Revista Aire Libre, 2024)',

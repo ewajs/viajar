@@ -1018,6 +1018,8 @@
   tip:
     es: 'No te acerques al borde ni te metas debajo de las barrancas, que pueden desmoronarse. En verano la playa se llena.'
     en: 'Stay away from the edge and do not sit under the bluffs, which can crumble. The beach fills up in summer.'
+  photos:
+    - 'Barrancas de Empedrado.jpg'
   sources:
     - {
         title: 'Barrancas de Empedrado (Ministerio de Turismo de Corrientes)',

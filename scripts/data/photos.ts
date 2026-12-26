@@ -40,8 +40,8 @@ const RENDITION = 1280;
 const SMALLER = 960;
 /** Part of every file name's hash: change it when the sizes, crop or quality do. */
 const RECIPE = `1:${SIZE.width}x${SIZE.height}:${THUMB.width}x${THUMB.height}:q${QUALITY}`;
-/** Commons allows few requests a minute to scripts that give no contact. */
-const PAUSE_MS = 1500;
+/** Commons allows 200 requests a minute to scripts that give a contact. */
+const PAUSE_MS = 500;
 
 const photosDir = new URL('public/photos/', root);
 const file = new URL('photos.json', generated);
