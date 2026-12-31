@@ -12,6 +12,7 @@ import { placeIn, shared, ViajarElement } from './base.ts';
 import { clock, hours } from './format.ts';
 import { icon, type IconName } from './icons.ts';
 import { KIND_TEXT } from './texts.ts';
+import { inWords, written } from './written.ts';
 
 const PART_TEXT: Record<PartOfDay, { es: string; en: string }> = {
   morning: { es: 'Mañana', en: 'Morning' },
@@ -369,10 +370,11 @@ export class DayTimeline extends ViajarElement {
   #own(slot: Slot) {
     const { ctx } = this;
     const own = slot.own!;
+    const words = inWords(ctx, own.text);
     return html`<div class="slot own">
       <span class="time">${clock(slot.start % 24)}</span>${icon('star', 18)}
       <span
-        ><b>${own.text}</b>
+        ><b>${written(ctx, own.text)}</b>
         <span class="small muted">· ${hours(own.hours)}</span>${this.#late(slot)}</span
       >
       ${
@@ -380,11 +382,11 @@ export class DayTimeline extends ViajarElement {
           ? html`<span></span>`
           : html`<button
               class="icon-button"
-              aria-label=${t({ es: `Sacar ${own.text}`, en: `Remove ${own.text}` })}
+              aria-label=${t({ es: `Sacar ${words}`, en: `Remove ${words}` })}
               @click=${() =>
                 this.#edit(
                   removeOwn(ctx.trip!.plan, own),
-                  t({ es: `Sacaste ${own.text}`, en: `Removed ${own.text}` }),
+                  t({ es: `Sacaste ${words}`, en: `Removed ${words}` }),
                 )}
             >
               ${icon('close', 16)}
@@ -500,14 +502,14 @@ export class DayTimeline extends ViajarElement {
         this.adding = false;
         this.#edit(
           addOwn(plan, { day: dayKey(plan, day), at, hours: Number(data.get('hours')) || 1, text }),
-          t({ es: `Sumaste ${text}`, en: `Added ${text}` }),
+          t({ es: `Sumaste ${inWords(ctx, text)}`, en: `Added ${inWords(ctx, text)}` }),
         );
       }}
     >
       <input
         class="full"
         name="text"
-        maxlength="80"
+        maxlength="200"
         required
         placeholder=${t({ es: 'Asado, turno en el spa, siesta…', en: 'A barbecue, a spa booking, a nap…' })}
         aria-label=${t({ es: 'Qué', en: 'What' })}

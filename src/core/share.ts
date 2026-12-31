@@ -116,7 +116,7 @@ function readOwn(raw: unknown): OwnPlan[] {
   return (Array.isArray(raw) ? (raw as unknown[]) : []).slice(0, 100).flatMap((o): OwnPlan[] => {
     if (!isObject(o) || !isDayKey(o.day) || !isHour(o.at) || typeof o.text !== 'string') return [];
     const hours = isHour(o.hours) && o.hours > 0 ? o.hours : 1;
-    return [{ day: o.day, at: o.at, hours, text: o.text.slice(0, 80) }];
+    return [{ day: o.day, at: o.at, hours, text: o.text.slice(0, 200) }];
   });
 }
 

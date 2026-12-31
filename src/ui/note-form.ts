@@ -5,14 +5,7 @@ import { t } from '../i18n/i18n.ts';
 import { shared, ViajarElement } from './base.ts';
 import { fieldStyles, moneyField, textField } from './fields.ts';
 import { icon } from './icons.ts';
-
-/** What a contact opens when tapped, if it's something one can open. */
-export function contactLink(contact: string): string | null {
-  if (/^https?:\/\/\S+$/i.test(contact)) return contact;
-  const digits = contact.replaceAll(/[^\d+]/g, '');
-  // Only when it's nearly all digits: an address has numbers too.
-  return /^[\d\s()+.-]{6,}$/.test(contact) && digits.length >= 6 ? `tel:${digits}` : null;
-}
+import { noteActions } from './written.ts';
 
 /**
  * @component What the traveller writes about one place of the trip: the booking, a note, the
@@ -36,6 +29,14 @@ export class NoteForm extends ViajarElement {
       .chip {
         justify-self: start;
       }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      .actions:empty {
+        display: none;
+      }
     `,
   ];
 
@@ -44,7 +45,6 @@ export class NoteForm extends ViajarElement {
     const note = ctx.trip?.notes[place] ?? {};
     const save = (change: Partial<PlaceNote>) =>
       ctx.dispatch({ type: 'set-note', place, note: change });
-    const link = note.contact ? contactLink(note.contact) : null;
     return html`<div class="form">
       ${
         stay
@@ -71,21 +71,14 @@ export class NoteForm extends ViajarElement {
       </button>
       ${textField(t({ es: 'Código o nombre de la reserva', en: 'Booking code or name' }), note.ref, (x) => save({ ref: x }))}
       ${textField(
-        t({ es: 'Teléfono, dirección o link', en: 'Phone, address or link' }),
+        t({
+          es: 'Teléfono, dirección o link de Google Maps',
+          en: 'Phone, address or Google Maps link',
+        }),
         note.contact,
         (x) => save({ contact: x }),
       )}
-      ${
-        link
-          ? html`<a class="button" href=${link} target="_blank" rel="noopener"
-              >${icon('out', 18)}${
-                link.startsWith('tel:')
-                  ? t({ es: 'Llamar', en: 'Call' })
-                  : t({ es: 'Abrir el link', en: 'Open the link' })
-              }</a
-            >`
-          : nothing
-      }
+      <div class="actions">${noteActions(ctx, note)}</div>
       ${moneyField(
         stay
           ? t({ es: 'Costo de toda la estadía', en: 'Cost of the whole stay' })

@@ -5,6 +5,7 @@ import type { Car, CarModel, Habits } from '../core/car.ts';
 import type { DriveFuel } from '../core/planner/refuel.ts';
 import type { Proposal } from '../core/planner/propose.ts';
 import type { World } from '../core/planner/world.ts';
+import type { MapSpot } from '../core/map-links.ts';
 import type { Place } from '../core/places.ts';
 import type { DayForecast, WeatherProvider } from '../core/providers.ts';
 import type { Station } from '../core/stations.ts';
@@ -110,6 +111,8 @@ export interface Context {
   synced(id: string): SyncState | undefined;
   toast(text: string): void;
   showStation(station: Station): void;
+  /** What a Google Maps link says about its place; nothing, until a short one is opened. */
+  spot(url: string): MapSpot;
   /** The settings, where the car is. */
   openSettings(): void;
   /** Goes to where the open trip's car is set. */
@@ -173,6 +176,10 @@ export const shared = css`
   }
   a {
     color: var(--color-accent-strong);
+  }
+  .spot .icon {
+    margin-right: 3px;
+    vertical-align: -2px;
   }
   .muted {
     color: var(--color-muted);

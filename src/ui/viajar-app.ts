@@ -13,6 +13,7 @@ import { daysOf } from '../core/planner/read.ts';
 import type { World } from '../core/planner/world.ts';
 import { APPEALS, REGIONS, type Region } from '../core/places.ts';
 import type { Credit, Forecast, MapPadding, WeatherProvider } from '../core/providers.ts';
+import { mapLinksOf, readMapLink, shortLink, type MapSpot } from '../core/map-links.ts';
 import { same } from '../core/merge.ts';
 import type { SharedTrip } from '../core/share.ts';
 import { currentTrip, type Action, type State } from '../core/state.ts';
@@ -35,7 +36,7 @@ import { BASE } from './parts.ts';
 import { googleMapsLink } from './navigation.ts';
 import { addToDay } from './planning.ts';
 import { momentOf } from './moment.ts';
-import { FUEL_ID, type Scene } from './scene.ts';
+import { FUEL_ID, SPOT_ID, spotMarkers, type Scene } from './scene.ts';
 import type { SettingsDialog } from './settings-dialog.ts';
 import type { LinkDialog } from './link-dialog.ts';
 import type { Whereabouts } from './near-view.ts';
@@ -123,6 +124,8 @@ export class ViajarApp extends LitElement {
   @property({ attribute: false }) credits: readonly Credit[] = [];
   /** How each trip planned together is doing. */
   @property({ attribute: false }) syncs: ReadonlyMap<string, SyncState> = new Map();
+  /** Where each of Google's short links goes, once known. */
+  @property({ attribute: false }) opened: ReadonlyMap<string, string> = new Map();
   @property({ attribute: false }) planTogether!: (trip: Trip) => Promise<boolean>;
   @property({ attribute: false }) saveOffline!: (progress: (done: number) => void) => Promise<void>;
   /** Where the phone is, while it's being followed. */
@@ -478,7 +481,7 @@ export class ViajarApp extends LitElement {
 
   /** The mouse is over a marker, or left it. */
   pointed(id: string | null, at: { x: number; y: number }) {
-    if (id && !id.startsWith(FUEL_ID) && id !== this.place)
+    if (id && !id.startsWith(FUEL_ID) && !id.startsWith(SPOT_ID) && id !== this.place)
       this.peek.show(id, { x: at.x, y: at.y });
     else this.peek.hide();
   }
@@ -501,6 +504,12 @@ export class ViajarApp extends LitElement {
     if (id?.startsWith(FUEL_ID)) {
       const stop = this.#fills()[Number(id.slice(FUEL_ID.length))];
       if (stop) this.station(stop.station);
+      return;
+    }
+    if (id?.startsWith(SPOT_ID)) {
+      const link = this.#links()[Number(id.slice(SPOT_ID.length))];
+      if (link?.place) this.#show(link.place);
+      else if (link) window.open(link.url, '_blank', 'noopener');
       return;
     }
     // In the itinerary a stop opens there first, and the map goes to it; again, and it's told whole.
@@ -619,6 +628,7 @@ export class ViajarApp extends LitElement {
       synced: (id) => this.syncs.get(id),
       toast: (text) => this.notify(text),
       showStation: (station) => void this.stationDialog.open(station),
+      spot: (url) => this.#spot(url),
       openSettings: () => this.settings.open(),
       openCar: () => {
         const trip = currentTrip(this.state);
@@ -626,6 +636,8 @@ export class ViajarApp extends LitElement {
       },
     };
   }
+
+  #spot = (url: string): MapSpot => readMapLink(this.opened.get(shortLink(url) ?? '') ?? url);
 
   #fuelOf: { of: readonly unknown[]; plan: ReadonlyMap<string, DriveFuel> } | null = null;
 
@@ -1323,6 +1335,12 @@ export class ViajarApp extends LitElement {
   #fills = (): FuelStop[] =>
     [...this.#fuel(currentTrip(this.state)).values()].flatMap((day) => day.stops);
 
+  /** The map links written on the open trip. */
+  #links = () => {
+    const trip = currentTrip(this.state);
+    return trip && ['trip', 'days', 'near'].includes(this.screen.name) ? mapLinksOf(trip) : [];
+  };
+
   /** What the sheet covers of the map, on a phone. */
   #covered(): number {
     if (innerWidth >= WIDE) return 0;
@@ -1346,8 +1364,9 @@ export class ViajarApp extends LitElement {
       whole: this.whole,
       fuel: this.#fuel(trip),
     });
+    const spots = spotMarkers(this.#links().map(({ url }) => this.#spot(url)));
     return {
-      scene,
+      scene: spots.length ? { ...scene, markers: [...scene.markers, ...spots] } : scene,
       framing,
       selected: this.place,
       stations: this.#visibleStations(),

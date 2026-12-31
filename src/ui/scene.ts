@@ -1,6 +1,7 @@
 /** What the map shows for what's on screen. Pure: the root hands the result to the map. */
 import { legsOf } from '../core/planner/read.ts';
 import { fitOf, placeOf, usedIn, nodesOf, visitOf, type World } from '../core/planner/world.ts';
+import type { MapSpot } from '../core/map-links.ts';
 import type { FuelStop } from '../core/planner/refuel.ts';
 import type { LatLng, MapLine, MapMarker } from '../core/providers.ts';
 import type { Plan, TripQuery } from '../core/trip.ts';
@@ -14,6 +15,8 @@ import { KIND_TEXT } from './texts.ts';
 
 /** What a fill-up's marker is called, before its number: it isn't a place. */
 export const FUEL_ID = 'fuel:';
+/** The same for what the traveller linked: the hotel, a restaurant. */
+export const SPOT_ID = 'spot:';
 
 type Tone = NonNullable<MapLine['tone']>;
 
@@ -121,6 +124,25 @@ export function sceneOf(options: SceneOptions): Scene {
     : markers.map((m) => m.pos);
   return { markers, lines, frame };
 }
+
+/** The places of the links the traveller wrote, by their place in the list, once one is close. */
+export const spotMarkers = (spots: readonly MapSpot[]): MapMarker[] =>
+  spots.flatMap(({ name, pos }, i): MapMarker[] =>
+    pos
+      ? [
+          {
+            id: `${SPOT_ID}${i}`,
+            kind: 'place',
+            rank: 75,
+            pos,
+            label: name ?? t({ es: 'Tu lugar', en: 'Your place' }),
+            icon: shapesOf('pin'),
+            look: 'culture',
+            from: 9,
+          },
+        ]
+      : [],
+  );
 
 /** A plan's drives and day trips. */
 function linesOf(world: World, query: TripQuery, plan: Plan, tone?: Tone): MapLine[] {

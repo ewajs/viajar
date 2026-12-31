@@ -1,4 +1,12 @@
-import { isTripId, MAX_DATA, readPush, type Push, type Stored } from '../src/core/wire.ts';
+import {
+  isTripId,
+  MAX_DATA,
+  readPush,
+  type Opened,
+  type Push,
+  type Stored,
+} from '../src/core/wire.ts';
+import { openLink } from './links.ts';
 
 export interface Env {
   readonly DB: D1Database;
@@ -10,7 +18,7 @@ export interface Env {
 
 export interface Answer {
   readonly status: number;
-  readonly body?: Stored | { readonly version: number };
+  readonly body?: Stored | Opened | { readonly version: number };
 }
 
 const DAY_MS = 86_400_000;
@@ -24,9 +32,12 @@ const MAX_BYTES = 1_000_000_000;
 export async function answer(request: Request, env: Env, now: number): Promise<Answer> {
   const url = new URL(request.url);
   const id = /^\/v1\/trips\/([^/]+)$/.exec(url.pathname)?.[1];
-  if (!isTripId(id)) return { status: 404 };
+  const link = url.pathname === '/v1/links' && request.method === 'GET';
+  if (!link && !isTripId(id)) return { status: 404 };
   const who = request.headers.get('cf-connecting-ip') ?? '';
   if (!(await env.REQUESTS.limit({ key: who })).success) return { status: 429 };
+  if (link) return openLink(url.searchParams.get('url') ?? '');
+  if (!isTripId(id)) return { status: 404 };
   const today = Math.floor(now / DAY_MS);
   if (request.method === 'GET')
     return read(env.DB, id, Number(url.searchParams.get('after')) || 0, today);

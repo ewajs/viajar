@@ -2,11 +2,12 @@
  * Keeps trips planned with someone else in step with the server (server/), which only ever sees
  * them encrypted: the key comes from the link's secret, and the secret stays on the devices.
  */
+import { isMapLink } from '../core/map-links.ts';
 import type { World } from '../core/planner/world.ts';
 import { allKnown, packTrip, unpackTrip, type SharedTrip } from '../core/share.ts';
 import { contentOf, hasNews, receive, type Received, type SyncState } from '../core/together.ts';
 import type { Trip } from '../core/trip.ts';
-import { readStored, type Push, type Stored } from '../core/wire.ts';
+import { readStored, type Opened, type Push, type Stored } from '../core/wire.ts';
 import { deflate, fromLetters, inflate, toLetters } from './pack.ts';
 
 /** More than any trip takes, unpacked, in characters. */
@@ -103,6 +104,17 @@ export class Server {
     if (response.status === 409) return this.#read(response);
     if (!response.ok) throw new Error(`put: ${response.status}`);
     return ((await response.json()) as { version: number }).version;
+  }
+
+  /** Where one of Google's short links goes; `null` when it goes nowhere. Throws without signal. */
+  async open(link: string): Promise<string | null> {
+    const response = await fetch(`${this.#url}/v1/links?url=${encodeURIComponent(link)}`, {
+      signal: AbortSignal.timeout(TIMEOUT_MS),
+    });
+    if (response.status === 404) return null;
+    if (!response.ok) throw new Error(`open: ${response.status}`);
+    const { url } = (await response.json()) as Opened;
+    return isMapLink(url) ? url : null;
   }
 
   async #ask(secret: string, more: string, init: RequestInit = {}): Promise<Response> {

@@ -14,7 +14,7 @@ import { fuelNotes, fuelStyles } from './fuel-notes.ts';
 import { icon } from './icons.ts';
 import './day-timeline.ts';
 import { googleMapsLeg, wazeTo } from './navigation.ts';
-import { contactLink } from './note-form.ts';
+import { noteActions, phoneLink, written } from './written.ts';
 import { thumb } from './parts.ts';
 import { SKY_ICON, warningText, weatherStyles } from './weather-bits.ts';
 
@@ -502,14 +502,14 @@ export class TodayView extends ViajarElement {
     if (!day.sleep) return nothing;
     const id = day.sleep;
     const note = trip.notes[id];
-    const link = note?.contact ? contactLink(note.contact) : null;
     return html`<section class="card">
       <h3>${icon('bed', 20)}${t({ es: 'Esta noche', en: 'Tonight' })}</h3>
       <p>
-        <b>${note?.stay ?? this.#name(id)}</b>${note?.stay ? ` · ${this.#name(id)}` : ''}<br />
-        ${note?.ref ? html`${t({ es: 'Reserva', en: 'Booking' })}: ${note.ref}<br />` : nothing}
-        ${note?.contact && !link ? html`${note.contact}<br />` : nothing}
-        ${note?.text ? html`<span class="text">${note.text}</span>` : nothing}
+        <b>${note?.stay ? written(ctx, note.stay) : this.#name(id)}</b
+        >${note?.stay ? ` · ${this.#name(id)}` : ''}<br />
+        ${note?.ref ? html`${t({ es: 'Reserva', en: 'Booking' })}: ${written(ctx, note.ref)}<br />` : nothing}
+        ${note?.contact && !phoneLink(note.contact) ? html`${written(ctx, note.contact)}<br />` : nothing}
+        ${note?.text ? html`<span class="text">${written(ctx, note.text)}</span>` : nothing}
         ${
           note?.booked
             ? nothing
@@ -519,13 +519,7 @@ export class TodayView extends ViajarElement {
         }
       </p>
       <div class="actions">
-        ${
-          link
-            ? html`<a class="button" href=${link} target="_blank" rel="noopener"
-                >${icon('out', 18)}${link.startsWith('tel:') ? t({ es: 'Llamar', en: 'Call' }) : t({ es: 'Abrir el link', en: 'Open the link' })}</a
-              >`
-            : nothing
-        }
+        ${noteActions(ctx, note)}
         <button class="button" @click=${() => ctx.showPlace(id)}>
           ${icon('edit', 18)}${t({ es: 'Reserva y notas', en: 'Booking and notes' })}
         </button>
