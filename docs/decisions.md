@@ -368,3 +368,15 @@ That holds up to about 100 km from a station, ten metres of height counting as o
 wrong as the model, either way, so there's no number of days: the page says whether the month is one of the
 wettest or driest of the year there, which the model does get right, or nothing. `climate.json` in
 `data/generated/` keeps the model's own values, so a better correction needs no new downloads.
+
+## 0046. Two people's changes are merged by what they're about (2026-12-31)
+
+A trip in a link is a copy: from then on each has their own. To plan one together, `mergeTrips`
+(`src/core/merge.ts`) takes the last version both had and what each has now, and keeps both sets of changes:
+by stop, by day, by note, by wish. When both changed the same thing the one that arrives last wins; a booking
+isn't lost because somebody moved a day. If the result is a plan neither of them had, it's settled like any edit:
+beds on the way worked out again, no more nights than the dates give, no visit twice.
+
+Discarded: the last whole trip wins, which loses work whenever two people edit in the same afternoon, or one of
+them without signal; and a CRDT library, which merges lists of text well but knows nothing of nights, dates or
+places that can't be visited twice, so its result would need the same settling.
