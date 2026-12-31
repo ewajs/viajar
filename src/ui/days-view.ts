@@ -324,11 +324,20 @@ export class DaysView extends ViajarElement {
       </div>
       ${
         searching
-          ? results.length
-            ? html`<ul>
-                ${results.slice(0, PAGE * 2).map((row) => this.#row(row))}
-              </ul>`
-            : this.#nothing(t({ es: 'No tenemos ese lugar.', en: 'We don’t have that place.' }))
+          ? html`${
+                results.length
+                  ? html`<ul>
+                      ${results.slice(0, PAGE * 2).map((row) => this.#row(row))}
+                    </ul>`
+                  : this.#nothing(
+                      t({ es: 'No tenemos ese lugar.', en: 'We don’t have that place.' }),
+                    )
+              }
+              <google-results
+                .ctx=${ctx}
+                .text=${this.text}
+                .near=${placeIn(ctx, stop.id).pos}
+              ></google-results>`
           : html`<idea-filters
                 .value=${this.filter}
                 .kinds=${[...new Set(all.map((i) => kindOf(placeIn(ctx, i.id))))]}

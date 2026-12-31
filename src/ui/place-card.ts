@@ -455,6 +455,7 @@ export class PlaceCard extends ViajarElement {
     const month = query ? tripMonth(query) : Number(ctx.today.slice(5, 7)) - 1;
     const climate = ctx.weather.climate(place.id)?.[month];
     const way = query ? drive(ctx.world, query, [query.origin, place.id]) : null;
+    const theirs = ctx.google ? ctx.googleId(place.id) : undefined;
     return html`<ul class="facts">
       ${
         climate
@@ -504,6 +505,15 @@ export class PlaceCard extends ViajarElement {
           >${t({ es: 'Ir con Waze', en: 'Go with Waze' })}</a
         >
       </li>
+      ${
+        theirs
+          ? html`<li>
+              ${icon('star')}<button class="inline" @click=${() => ctx.showGoogle(theirs, true)}>
+                ${t({ es: 'Opiniones, fotos y horarios en Google', en: 'Reviews, photos and hours on Google' })}
+              </button>
+            </li>`
+          : nothing
+      }
     </ul>`;
   }
 

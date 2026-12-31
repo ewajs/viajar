@@ -150,3 +150,11 @@ count of visitors.
 5. `npm run data` once more: it should have nothing left to warn about, except places that
    name no photo or article yet.
 6. Commit `data/generated/` and `public/photos/` together with the places.
+
+## Google's place ids
+
+`VITE_GOOGLE_MAPS_KEY=$(gh variable get GOOGLE_MAPS_KEY) npm run data:google` finds what Google calls each
+new place, so its search opens our page instead of its card. It looks each one up by name around our point, and
+takes it only if the name and the distance agree (`scripts/data/same-place.ts`); the rest are listed, and not asked
+again until `.cache/google.json` is deleted. Only the ids are kept: Google allows nothing else (decision 0049).
+The ids are free; checking them takes a request each from a free allowance of 5,000 a month.

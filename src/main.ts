@@ -18,6 +18,7 @@ import { followPosition } from './data/position.ts';
 import { loadLinks, loadState, onOtherTab, saveLinks, saveState } from './data/storage.ts';
 import { newSecret, Server, sync, unlock, type Shelf } from './data/together.ts';
 import { language, pickLanguage, setLanguage, t } from './i18n/i18n.ts';
+import { createGoogle } from './providers/google.ts';
 import { createOpenMeteo } from './providers/open-meteo.ts';
 import { ownRoads } from './providers/own-roads.ts';
 import type { Photo } from './ui/base.ts';
@@ -336,6 +337,13 @@ async function join(secret: string) {
   await app.offer({ ...trip, together: { secret, version: stored.version, base: trip } });
 }
 
+// ---- What people look for and we don't have, so we know what to add
+
+app.addEventListener('missed', (event) => {
+  // Nobody has to wait for it, nor hear that it failed.
+  void server.missed((event as CustomEvent<string>).detail).catch(() => undefined);
+});
+
 // ---- Offline copy: the service worker keeps whatever is fetched
 
 async function saveOffline(progress: (done: number) => void) {
@@ -426,12 +434,13 @@ addEventListener('online', refresh);
 async function start() {
   const places = await load<Place[]>('places.json');
   const roads = ownRoads(`${base}data/roads.json`);
-  const [table, photos, climate, popularity, cars] = await Promise.all([
+  const [table, photos, climate, popularity, cars, google] = await Promise.all([
     roads.load(places),
     optional<{ places: Record<string, Photo[]> }>('photos.json', { places: {} }),
     optional<unknown>('climate.json', null),
     optional<{ places: Record<string, { rank: number }> }>('popularity.json', { places: {} }),
     optional<readonly CarModel[]>('cars.json', []),
+    optional<{ places: Record<string, string> }>('google.json', { places: {} }),
   ]);
   app.world = { places: new Map(places.map((p) => [p.id, p])), table };
   app.photos = photos.places;
@@ -444,6 +453,9 @@ async function start() {
   app.saveOffline = saveOffline;
   app.planTogether = planTogether;
   app.opened = loadLinks();
+  const key = import.meta.env.VITE_GOOGLE_MAPS_KEY;
+  if (key) app.google = createGoogle(key, () => (language() === 'es' ? 'es-419' : 'en'));
+  app.googleIds = new Map(Object.entries(google.places));
   // Trips saved with places that are gone since.
   const known = (id: string) => app.world.places.has(id);
   setState({

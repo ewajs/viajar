@@ -1,4 +1,4 @@
-import { css, html } from 'lit';
+import { css, html, nothing } from 'lit';
 import { customElement, property, query, state } from 'lit/decorators.js';
 import type { Credit } from '../core/providers.ts';
 import { THEMES, type Mode, type Settings, type Theme } from '../core/state.ts';
@@ -23,6 +23,8 @@ export class SettingsDialog extends ViajarElement {
   @property({ attribute: false }) credits: readonly Credit[] = [];
   @property() version = '';
   @property({ attribute: false }) saveOffline!: (progress: (done: number) => void) => Promise<void>;
+  /** Whether there's a Google Maps to turn on or off. */
+  @property({ type: Boolean }) google = false;
   @query('dialog') private dialog!: HTMLDialogElement;
   @state() private saving: number | 'done' | 'failed' | null = null;
 
@@ -47,6 +49,17 @@ export class SettingsDialog extends ViajarElement {
       }
       .credits li {
         padding: 4px 0;
+      }
+      .check {
+        display: flex;
+        align-items: start;
+        gap: 12px;
+      }
+      .check input {
+        flex: none;
+        width: 22px;
+        height: 22px;
+        accent-color: var(--color-accent-strong);
       }
     `,
   ];
@@ -131,6 +144,28 @@ export class SettingsDialog extends ViajarElement {
         >
           ${icon(this.saving === 'done' ? 'check' : 'download', 18)}${this.#downloadText()}
         </button>
+        ${
+          this.google
+            ? html`<h3>Google Maps</h3>
+                <label class="check">
+                  <input
+                    type="checkbox"
+                    .checked=${settings.google}
+                    @change=${(e: Event) =>
+                      this.#set({ google: (e.target as HTMLInputElement).checked })}
+                  />
+                  <span
+                    >${t({ es: 'Buscar también en Google Maps', en: 'Search Google Maps too' })}<br /><span
+                      class="small muted"
+                      >${t({
+                        es: 'Con señal, y solo cuando buscás algo por su nombre. Google recibe lo que escribís. Si abrís un lugar que no tenemos, contamos cuál es, sin saber quién lo buscó.',
+                        en: 'With signal, and only when you look for something by name. Google gets what you type. If you open a place we don’t have, we count which one, without knowing who looked for it.',
+                      })}</span
+                    ></span
+                  >
+                </label>`
+            : nothing
+        }
         <h3>${t({ es: 'Créditos', en: 'Credits' })}</h3>
         <ul class="credits small">
           ${this.credits.map(
@@ -141,6 +176,11 @@ export class SettingsDialog extends ViajarElement {
               es: 'Cada foto dice de quién es y su licencia. Los textos son nuestros; los tiempos, el gusto y la cantidad de gente son estimaciones.',
               en: 'Each photo says whose it is and its licence. The texts are ours; times, fit and crowds are estimates.',
             })}
+          </li>
+          <li>
+            <a href="${import.meta.env.BASE_URL}legal.html" target="_blank" rel="noopener"
+              >${t({ es: 'Términos y privacidad', en: 'Terms and privacy' })}</a
+            >
           </li>
           <li>
             <a href="https://github.com/ewajs/viajar" target="_blank" rel="noopener"

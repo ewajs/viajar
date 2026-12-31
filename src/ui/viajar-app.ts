@@ -12,7 +12,13 @@ import { planName, proposePlans, type Proposal } from '../core/planner/propose.t
 import { daysOf } from '../core/planner/read.ts';
 import type { World } from '../core/planner/world.ts';
 import { APPEALS, REGIONS, type Region } from '../core/places.ts';
-import type { Credit, Forecast, MapPadding, WeatherProvider } from '../core/providers.ts';
+import type {
+  Credit,
+  Forecast,
+  MapPadding,
+  PlaceFinder,
+  WeatherProvider,
+} from '../core/providers.ts';
 import { mapLinksOf, readMapLink, shortLink, type MapSpot } from '../core/map-links.ts';
 import { same } from '../core/merge.ts';
 import type { SharedTrip } from '../core/share.ts';
@@ -38,6 +44,7 @@ import { addToDay } from './planning.ts';
 import { momentOf } from './moment.ts';
 import { FUEL_ID, SPOT_ID, spotMarkers, type Scene } from './scene.ts';
 import type { SettingsDialog } from './settings-dialog.ts';
+import type { GoogleDialog } from './google-dialog.ts';
 import type { LinkDialog } from './link-dialog.ts';
 import type { Whereabouts } from './near-view.ts';
 import type { PlacePeek } from './place-peek.ts';
@@ -47,6 +54,8 @@ import type { SharedDialog } from './shared-dialog.ts';
 import './bottom-sheet.ts';
 import './budget-view.ts';
 import './itinerary-view.ts';
+import './google-dialog.ts';
+import './google-results.ts';
 import './link-dialog.ts';
 import './day-strip.ts';
 import './days-view.ts';
@@ -112,7 +121,7 @@ export interface MapState {
  *
  * Properties: the data it works with, and `state`, which `main.ts` keeps and saves.
  * Events: `action` (detail: an `Action`), `map-state`, `share-trip` (detail: what to share), `zoom`
- * (detail: 1 or -1), `locate` and `locate-stop`, `open-link` (detail: what was pasted), `copy-link` (detail: the trip).
+ * (detail: 1 or -1), `missed` (detail: Google's id of a place we don't have), `locate` and `locate-stop`, `open-link` (detail: what was pasted), `copy-link` (detail: the trip).
  */
 @customElement('viajar-app')
 export class ViajarApp extends LitElement {
@@ -124,6 +133,9 @@ export class ViajarApp extends LitElement {
   @property({ attribute: false }) credits: readonly Credit[] = [];
   /** How each trip planned together is doing. */
   @property({ attribute: false }) syncs: ReadonlyMap<string, SyncState> = new Map();
+  @property({ attribute: false }) google: PlaceFinder | null = null;
+  /** What Google calls our places, by our id. */
+  @property({ attribute: false }) googleIds: ReadonlyMap<string, string> = new Map();
   /** Where each of Google's short links goes, once known. */
   @property({ attribute: false }) opened: ReadonlyMap<string, string> = new Map();
   @property({ attribute: false }) planTogether!: (trip: Trip) => Promise<boolean>;
@@ -159,6 +171,7 @@ export class ViajarApp extends LitElement {
   @query('settings-dialog') private settings!: SettingsDialog;
   @query('station-dialog') private stationDialog!: StationDialog;
   @query('link-dialog') private linkDialog!: LinkDialog;
+  @query('google-dialog') private googleDialog!: GoogleDialog;
   @query('place-peek') private peek!: PlacePeek;
   @query('share-dialog') private shareDialog!: ShareDialog;
   @query('shared-dialog') private sharedDialog!: SharedDialog;
@@ -628,6 +641,9 @@ export class ViajarApp extends LitElement {
       synced: (id) => this.syncs.get(id),
       toast: (text) => this.notify(text),
       showStation: (station) => void this.stationDialog.open(station),
+      google: this.state.settings.google ? this.google : null,
+      googleId: (place) => this.googleIds.get(place),
+      showGoogle: (id, theirs) => this.#showGoogle(id, theirs),
       spot: (url) => this.#spot(url),
       openSettings: () => this.settings.open(),
       openCar: () => {
@@ -635,6 +651,14 @@ export class ViajarApp extends LitElement {
         if (trip) this.#go({ name: 'setup', edit: true, query: trip.query, step: 3 });
       },
     };
+  }
+
+  /** Ours if we have it. If not, it's worth knowing what people look for and we lack. */
+  #showGoogle(id: string, theirs = false) {
+    const ours = [...this.googleIds].find(([, google]) => google === id)?.[0];
+    if (ours && !theirs) return this.#show(ours);
+    void this.googleDialog.open(id, !!ours);
+    if (!ours) this.dispatchEvent(new CustomEvent<string>('missed', { detail: id }));
   }
 
   #spot = (url: string): MapSpot => readMapLink(this.opened.get(shortLink(url) ?? '') ?? url);
@@ -912,6 +936,11 @@ export class ViajarApp extends LitElement {
           @pointerover=${this.#overRow}
           @pointerleave=${this.#overRow}
           @resized=${(e: CustomEvent<SheetSize>) => (this.size = e.detail)}
+          @focusin=${(e: FocusEvent) => {
+            // What one looks for shows under the field: there has to be room for it.
+            if (this.size === 'peek' && e.composedPath()[0] instanceof HTMLInputElement)
+              this.size = 'half';
+          }}
         >
           ${this.working ? this.#busy() : this.#content(ctx)}
         </bottom-sheet>
@@ -941,11 +970,13 @@ export class ViajarApp extends LitElement {
           : nothing
       }
       <settings-dialog
+        ?google=${this.google !== null}
         .ctx=${ctx}
         .credits=${this.credits}
         .version=${this.version}
         .saveOffline=${this.saveOffline}
       ></settings-dialog>
+      <google-dialog .ctx=${ctx}></google-dialog>
       <share-dialog
         .ctx=${ctx}
         @share=${(e: CustomEvent<{ trip: Trip; how: Sharing }>) =>

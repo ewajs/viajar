@@ -14,6 +14,8 @@ type Sort = 'fit' | 'popular' | 'quiet' | 'near' | 'name';
 
 /** Drawn at once; the rest as one scrolls. */
 const PAGE = 40;
+/** Up to this many of ours, Google's are offered under them. */
+const FEW = 12;
 
 /**
  * @component Every place, to search, filter and sort. One row of kinds; everything else is
@@ -232,6 +234,12 @@ export class PlacesView extends ViajarElement {
           : html`<p class="muted" style="padding:20px 0">
               ${t({ es: 'Nada con esos filtros. Sacá alguno.', en: 'Nothing with those filters. Drop one.' })}
             </p>`
+      }
+      ${
+        // Past a long list nobody would see it; a name brings a short one.
+        found.length <= FEW
+          ? html`<google-results .ctx=${this.ctx} .text=${this.text}></google-results>`
+          : nothing
       }
       ${
         found.length > this.shown

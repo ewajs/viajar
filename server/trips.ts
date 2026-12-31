@@ -1,4 +1,5 @@
 import {
+  isPlaceId,
   isTripId,
   MAX_DATA,
   readPush,
@@ -33,12 +34,15 @@ export async function answer(request: Request, env: Env, now: number): Promise<A
   const url = new URL(request.url);
   const id = /^\/v1\/trips\/([^/]+)$/.exec(url.pathname)?.[1];
   const link = url.pathname === '/v1/links' && request.method === 'GET';
-  if (!link && !isTripId(id)) return { status: 404 };
+  const missed = /^\/v1\/misses\/([^/]+)$/.exec(url.pathname)?.[1];
+  if (!link && !isPlaceId(missed) && !isTripId(id)) return { status: 404 };
   const who = request.headers.get('cf-connecting-ip') ?? '';
   if (!(await env.REQUESTS.limit({ key: who })).success) return { status: 429 };
   if (link) return openLink(url.searchParams.get('url') ?? '');
-  if (!isTripId(id)) return { status: 404 };
   const today = Math.floor(now / DAY_MS);
+  if (isPlaceId(missed))
+    return request.method === 'POST' ? count(env.DB, missed, today) : { status: 405 };
+  if (!isTripId(id)) return { status: 404 };
   if (request.method === 'GET')
     return read(env.DB, id, Number(url.searchParams.get('after')) || 0, today);
   if (request.method !== 'PUT') return { status: 405 };
@@ -90,6 +94,19 @@ async function write(
   if (meta.changes) return { status: 200, body: { version: base + 1 } };
   const trip = await find(db, id).first<Stored>();
   return trip ? { status: 409, body: { version: trip.version, data: trip.data } } : { status: 404 };
+}
+
+/** Only Google's id and how many times: not who, nor what for. */
+async function count(db: D1Database, place: string, today: number): Promise<Answer> {
+  const { meta } = await db.prepare('SELECT 1').run();
+  if (meta.size_after > MAX_BYTES) return { status: 507 };
+  await db
+    .prepare(
+      'INSERT INTO misses (place, times, last) VALUES (?, 1, ?) ON CONFLICT DO UPDATE SET times = times + 1, last = excluded.last',
+    )
+    .bind(place, today)
+    .run();
+  return { status: 204 };
 }
 
 export const forgetOld = (db: D1Database, now: number) =>
