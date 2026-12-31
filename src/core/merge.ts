@@ -4,6 +4,7 @@
  * the one that arrives last. Works by place and by day, not by position, so one can add a day
  * out while the other moves the stops around.
  */
+import { nightsBetween } from './dates.ts';
 import { squeezeDays } from './planner/days.ts';
 import { makeRoom, resplit, trimTrips } from './planner/edit.ts';
 import type { World } from './planner/world.ts';
@@ -158,12 +159,22 @@ const shape = (query: TripQuery, plan: Plan) => [
   plan.stops.map((s) => [s.id, s.overnight === true]),
 ];
 
-/** A plan nobody has seen yet: it has to hold like one that was edited. */
+/** More nights than the dates give. */
+const crowded = ({ query, plan }: SharedTrip): boolean =>
+  plan.stops.reduce((sum, s) => sum + s.nights, 0) > nightsBetween(query.start, query.end);
+
+/**
+ * A plan nobody has seen yet has to hold like one that was edited. One that somebody had stays as
+ * they left it: a night too many is theirs to solve, and the app already tells them.
+ */
 function settle(world: World, trip: SharedTrip, mine: SharedTrip, theirs: SharedTrip): Plan {
-  const { query } = trip;
-  const known = [mine, theirs].some((x) => same(shape(x.query, x.plan), shape(query, trip.plan)));
-  const split = known ? trip.plan : resplit(world, query, trip.plan);
-  const roomy = makeRoom(world, query, split);
+  const { query, plan } = trip;
+  const both = [mine, theirs];
+  const dates = (q: TripQuery) => [shape(q, plan), q.start, q.end];
+  if (both.some((x) => same(x.plan, plan) && same(dates(x.query), dates(query)))) return plan;
+  const known = both.some((x) => same(shape(x.query, x.plan), shape(query, plan)));
+  const split = known ? plan : resplit(world, query, plan);
+  const roomy = both.some(crowded) ? split : makeRoom(world, query, split);
   return trimTrips(world, query, { ...roomy, stops: roomy.stops.map(squeezeDays) });
 }
 

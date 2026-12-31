@@ -7,18 +7,21 @@ import type { CarModel } from './core/car.ts';
 import { readStations, type StationsFile } from './core/stations.ts';
 import type { Camera, LatLng, MapView } from './core/providers.ts';
 import { picturesToKeep } from './core/offline.ts';
-import { keepKnown, type SharedTrip } from './core/share.ts';
+import { allKnown, keepKnown, type SharedTrip } from './core/share.ts';
 import { reduce, type Action, type State } from './core/state.ts';
+import { contentOf, hasNews } from './core/together.ts';
+import type { Trip } from './core/trip.ts';
 import { reloadAllowed, UPDATE_CHECK_MS, updateNow } from './core/updates.ts';
-import { hashIn, hasTrip, tripFromHash, tripLink } from './data/link.ts';
+import { hashIn, hasTrip, secretIn, togetherLink, tripFromHash, tripLink } from './data/link.ts';
 import { followPosition } from './data/position.ts';
 import { loadState, onOtherTab, saveState } from './data/storage.ts';
+import { newSecret, Server, sync, unlock, type Shelf } from './data/together.ts';
 import { language, pickLanguage, setLanguage, t } from './i18n/i18n.ts';
 import { createOpenMeteo } from './providers/open-meteo.ts';
 import { ownRoads } from './providers/own-roads.ts';
 import type { Photo } from './ui/base.ts';
 import './ui/styles.css';
-import type { MapState } from './ui/viajar-app.ts';
+import { tooOld, type MapState } from './ui/viajar-app.ts';
 import './ui/viajar-app.ts';
 
 const base = import.meta.env.BASE_URL;
@@ -48,6 +51,7 @@ function dispatch(action: Action) {
         en: 'It couldn’t be saved on this device.',
       }),
     );
+  sendSoon();
 }
 
 function setState(next: State) {
@@ -157,22 +161,24 @@ app.addEventListener('locate-stop', () => {
 
 // ---- Sharing
 
-app.addEventListener(
-  'share-trip',
-  (event) => void share((event as CustomEvent<SharedTrip>).detail),
-);
+app.addEventListener('share-trip', (event) => void share((event as CustomEvent<Outgoing>).detail));
 
-async function copyLink(trip: SharedTrip) {
+/** A copy, unless it says it's the trip they plan together. */
+type Outgoing = SharedTrip & Pick<Trip, 'together'>;
+const linkTo = async (trip: Outgoing) =>
+  trip.together ? togetherLink(trip.together.secret) : tripLink(trip);
+
+async function copyLink(trip: Outgoing) {
   try {
-    await navigator.clipboard.writeText(await tripLink(trip));
+    await navigator.clipboard.writeText(await linkTo(trip));
     app.notify(t({ es: 'Link copiado', en: 'Link copied' }));
   } catch {
     app.notify(t({ es: 'No se pudo copiar', en: 'It couldn’t be copied' }));
   }
 }
 
-async function share(trip: SharedTrip) {
-  const url = await tripLink(trip);
+async function share(trip: Outgoing) {
+  const url = await linkTo(trip);
   try {
     // A phone's share sheet; on computers, the clipboard is handier.
     if (navigator.share && matchMedia('(pointer: coarse)').matches) {
@@ -195,6 +201,8 @@ async function receive() {
 }
 
 async function offer(hash: string) {
+  const secret = secretIn(hash);
+  if (secret) return join(secret);
   const trip: SharedTrip | null = await tripFromHash(hash);
   const known = (id: string) => app.world.places.has(id);
   if (trip && known(trip.query.origin)) await app.offer(keepKnown(trip, known));
@@ -210,8 +218,97 @@ app.addEventListener(
 );
 app.addEventListener(
   'copy-link',
-  (event) => void copyLink((event as CustomEvent<SharedTrip>).detail),
+  (event) => void copyLink((event as CustomEvent<Outgoing>).detail),
 );
+
+// ---- Planning together: sent a moment after each change, and asked for while it's on screen
+
+const server = new Server(import.meta.env.VITE_API ?? 'https://viajar-api.ezequielwajs.com');
+const SEND_MS = 1_500;
+const ASK_MS = 10_000;
+
+const shelf: Shelf = {
+  trip: (id) => state.trips.find((x) => x.id === id),
+  world: () => app.world,
+  received(id, { trip, together }) {
+    const before = shelf.trip(id)!;
+    dispatch({ type: 'receive', id, now: Date.now(), trip, together });
+    app.received(before, shelf.trip(id)!);
+  },
+  sent(id, version, base) {
+    const { together } = shelf.trip(id) ?? {};
+    if (together) dispatch({ type: 'set-together', id, together: { ...together, version, base } });
+  },
+};
+
+const syncing = new Map<string, Promise<void>>();
+/** One at a time for each trip; asked again meanwhile, it goes once more after. */
+function syncTrip(id: string): Promise<void> {
+  const next = (syncing.get(id) ?? Promise.resolve()).then(async () => {
+    const result = await sync(server, shelf, id);
+    if (result !== app.syncs.get(id)) app.syncs = new Map(app.syncs).set(id, result);
+  });
+  syncing.set(id, next);
+  void next.finally(() => syncing.get(id) === next && syncing.delete(id));
+  return next;
+}
+const shown = () => document.visibilityState === 'visible';
+function syncAll() {
+  if (!app.isConnected || !shown()) return;
+  for (const trip of state.trips)
+    if (trip.together && !syncing.has(trip.id)) void syncTrip(trip.id);
+}
+let sending: number | undefined;
+function sendSoon() {
+  clearTimeout(sending);
+  sending = window.setTimeout(() => {
+    for (const trip of state.trips) if (hasNews(trip)) void syncTrip(trip.id);
+  }, SEND_MS);
+}
+setInterval(() => {
+  const open = shown() && navigator.onLine && state.trips.find((x) => x.id === state.current);
+  if (open && open.together && !syncing.has(open.id)) void syncTrip(open.id);
+}, ASK_MS);
+addEventListener('visibilitychange', syncAll);
+addEventListener('online', syncAll);
+
+/** Puts a trip where someone else can get to it; whether it could. */
+async function planTogether({ id }: Trip): Promise<boolean> {
+  const base = contentOf(shelf.trip(id)!);
+  dispatch({
+    type: 'set-together',
+    id,
+    together: { secret: newSecret(), version: 0, base },
+  });
+  await syncTrip(id);
+  if (shelf.trip(id)?.together?.version) return true;
+  dispatch({ type: 'set-together', id, together: null });
+  return false;
+}
+
+/** Opens a trip that's planned together, from its link. */
+async function join(secret: string) {
+  const mine = state.trips.find((x) => x.together?.secret === secret);
+  if (mine) return app.open(mine.id);
+  const stored = await server.get(secret).catch(() => null);
+  if (!stored)
+    return app.notify(
+      t({
+        es: 'No nos pudimos conectar. Con señal, abrí el link de nuevo.',
+        en: 'We couldn’t connect. Open the link again when you have signal.',
+      }),
+    );
+  if (stored === 'gone')
+    return app.notify(
+      t({
+        es: 'Ese viaje ya no está. Pedí que te manden el link de nuevo.',
+        en: 'That trip is gone. Ask for the link again.',
+      }),
+    );
+  const trip = await unlock(secret, stored.data);
+  if (!trip || !allKnown(trip, (id) => app.world.places.has(id))) return app.notify(tooOld());
+  await app.offer({ ...trip, together: { secret, version: stored.version, base: trip } });
+}
 
 // ---- Offline copy: the service worker keeps whatever is fetched
 
@@ -319,6 +416,7 @@ async function start() {
   app.version = __APP_VERSION__;
   app.today = todayHere();
   app.saveOffline = saveOffline;
+  app.planTogether = planTogether;
   // Trips saved with places that are gone since.
   const known = (id: string) => app.world.places.has(id);
   setState({
@@ -329,6 +427,7 @@ async function start() {
   });
   document.body.replaceChildren(app);
   await receive();
+  syncAll();
   // Not needed to start, but fetched right away so it's there without signal.
   void load<StationsFile>('stations.json')
     .then((file) => (app.stations = readStations(file)))

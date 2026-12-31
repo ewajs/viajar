@@ -10,6 +10,7 @@ import type { DayForecast, WeatherProvider } from '../core/providers.ts';
 import type { Station } from '../core/stations.ts';
 import type { SharedTrip } from '../core/share.ts';
 import type { Action, State } from '../core/state.ts';
+import type { SyncState } from '../core/together.ts';
 import type { Plan, Trip, TripQuery } from '../core/trip.ts';
 
 /** A place's picture, with who to thank. */
@@ -101,8 +102,12 @@ export interface Context {
   propose(query: TripQuery, edit: boolean): void;
   /** The setup for another trip, with the answers as they were left. */
   startTrip(): void;
-  addTrip(trip: SharedTrip): void;
+  addTrip(trip: SharedTrip & Pick<Trip, 'together'>): void;
   share(trip: Trip): void;
+  /** Puts a trip where someone else can change it too; whether it could. */
+  planTogether(trip: Trip): Promise<boolean>;
+  /** How a trip that's planned together is doing; `undefined` until it's known. */
+  synced(id: string): SyncState | undefined;
   toast(text: string): void;
   showStation(station: Station): void;
   /** The settings, where the car is. */

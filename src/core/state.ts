@@ -12,7 +12,8 @@ import {
   type PlaceNote,
 } from './notebook.ts';
 import { readName, readPlan, readQuery, type SharedTrip } from './share.ts';
-import type { Plan, Trip, TripQuery } from './trip.ts';
+import { readTogether } from './together.ts';
+import type { Plan, Together, Trip, TripQuery } from './trip.ts';
 
 export const THEMES = ['argento', 'yerba', 'quebrada'] as const;
 export type Theme = (typeof THEMES)[number];
@@ -61,7 +62,17 @@ export type Action =
       readonly type: 'add-trip';
       readonly id: string;
       readonly now: number;
+      readonly trip: SharedTrip & Pick<Trip, 'together'>;
+    }
+  /** Starts, follows or (with `null`) stops planning a trip with someone else. */
+  | { readonly type: 'set-together'; readonly id: string; readonly together: Together | null }
+  /** The trip as it is after someone else's changes. */
+  | {
+      readonly type: 'receive';
+      readonly id: string;
+      readonly now: number;
       readonly trip: SharedTrip;
+      readonly together?: Together;
     }
   | { readonly type: 'open-trip'; readonly id: string | null }
   | { readonly type: 'delete-trip'; readonly id: string }
@@ -113,6 +124,21 @@ export function reduce(state: State, action: Action): State {
         trips: state.trips.filter((t) => t.id !== action.id),
         current: state.current === action.id ? null : state.current,
       };
+    case 'set-together':
+      return change(action.id, (t) => {
+        const { together, ...alone } = { ...t, together: action.together };
+        return together ? { ...alone, together } : alone;
+      });
+    case 'receive': {
+      const { trip, now, together } = action;
+      return change(action.id, (t) => ({
+        ...t,
+        ...trip,
+        maybe: trip.maybe ?? [],
+        updated: now,
+        ...(together && { together }),
+      }));
+    }
     case 'rename-trip':
       return change(action.id, (t) => ({ ...t, name: readName(action.name) || t.name }));
     case 'set-plan':
@@ -188,8 +214,12 @@ export function readState(raw: unknown): State {
     const maybe = Array.isArray(t.maybe) ? t.maybe.filter((x) => typeof x === 'string') : [];
     const updated = typeof t.updated === 'number' ? t.updated : 0;
     const [notes, budget] = [readNotes(t.notes), readBudget(t.budget)];
+    const together = readTogether(t.together);
     return [
-      { id: t.id, name: readName(t.name), query, plan, loved, maybe, notes, budget, updated },
+      {
+        ...{ id: t.id, name: readName(t.name), query, plan, loved, maybe, notes, budget, updated },
+        ...(together && { together }),
+      },
     ];
   });
   const saved = isObject(raw.settings) ? raw.settings : {};

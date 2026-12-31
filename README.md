@@ -1,7 +1,8 @@
 # Viajar
 
 Plan a road trip through Argentina: where to stop, how long to stay and how far apart, with a
-limit on the hours you drive in a day. Installable, works offline, in Spanish and English.
+limit on the hours you drive in a day. On your own or together with whoever you travel with.
+Installable, works offline, in Spanish and English.
 
 **https://ezequielwajs.com/viajar/**
 

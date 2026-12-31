@@ -2,6 +2,7 @@ import { css, html, nothing } from 'lit';
 import { customElement, query, state } from 'lit/decorators.js';
 import { nightsBetween } from '../core/dates.ts';
 import type { SharedTrip } from '../core/share.ts';
+import type { Trip } from '../core/trip.ts';
 import { t } from '../i18n/i18n.ts';
 import { placeIn, shared, ViajarElement } from './base.ts';
 import { nights, range } from './format.ts';
@@ -9,19 +10,22 @@ import { icon } from './icons.ts';
 import { thumb } from './parts.ts';
 import { dialogStyles } from './settings-dialog.ts';
 
+/** A copy, or with `together`, the way into the trip itself. */
+type Incoming = SharedTrip & Pick<Trip, 'together'>;
+
 /** Whether this is the installed app and not a browser's tab. */
 const installed = () => matchMedia('(display-mode: standalone)').matches;
 
 /**
- * @component A trip that arrived in a link: what it is, and whether to keep it. Keeping it adds
- * it to the others. `open(trip)` shows it.
+ * @component A trip that arrived in a link: what it is, and whether to keep it, or to join in when
+ * it's planned together. Either way it's added to the others. `open(trip)` shows it.
  *
  * Fires `copy-link` (detail: the trip), to take it to the installed app.
  */
 @customElement('shared-dialog')
 export class SharedDialog extends ViajarElement {
   @query('dialog') private dialog!: HTMLDialogElement;
-  @state() private trip: SharedTrip | null = null;
+  @state() private trip: Incoming | null = null;
 
   static override styles = [
     shared,
@@ -51,7 +55,7 @@ export class SharedDialog extends ViajarElement {
     `,
   ];
 
-  async open(trip: SharedTrip) {
+  async open(trip: Incoming) {
     this.trip = trip;
     await this.updateComplete;
     this.dialog.showModal();
@@ -65,7 +69,14 @@ export class SharedDialog extends ViajarElement {
           ? html`<div class="box">
               <div>
                 <p class="muted small">
-                  ${t({ es: 'Te compartieron un viaje', en: 'Someone shared a trip with you' })}
+                  ${
+                    trip.together
+                      ? t({
+                          es: 'Te invitaron a planear un viaje',
+                          en: 'You’re invited to plan a trip',
+                        })
+                      : t({ es: 'Te compartieron un viaje', en: 'Someone shared a trip with you' })
+                  }
                 </p>
                 <h2 id="title">${trip.name}</h2>
                 <p class="muted">
@@ -88,7 +99,17 @@ export class SharedDialog extends ViajarElement {
                   )}
               </ul>
               ${
-                ctx.state.trips.length
+                trip.together
+                  ? html`<p class="small muted">
+                      ${t({
+                        es: 'Es el mismo viaje para todos: lo que cambies les llega a los demás, y lo de ellos a vos.',
+                        en: 'It’s the same trip for everyone: what you change reaches the others, and theirs reaches you.',
+                      })}
+                    </p>`
+                  : nothing
+              }
+              ${
+                ctx.state.trips.length && !trip.together
                   ? html`<p class="small muted">
                       ${t({ es: 'Se suma a tus viajes: no toca los que ya tenés.', en: 'It’s added to your trips: yours stay as they are.' })}
                     </p>`
@@ -101,7 +122,11 @@ export class SharedDialog extends ViajarElement {
                   ctx.addTrip(trip);
                 }}
               >
-                ${icon('download', 18)}${t({ es: 'Guardar y abrir', en: 'Save and open' })}
+                ${
+                  trip.together
+                    ? html`${icon('people', 18)}${t({ es: 'Planear juntos', en: 'Plan together' })}`
+                    : html`${icon('download', 18)}${t({ es: 'Guardar y abrir', en: 'Save and open' })}`
+                }
               </button>
               ${
                 installed()
@@ -117,7 +142,7 @@ export class SharedDialog extends ViajarElement {
                         class="button wide"
                         @click=${() =>
                           this.dispatchEvent(
-                            new CustomEvent<SharedTrip>('copy-link', { detail: trip }),
+                            new CustomEvent<Incoming>('copy-link', { detail: trip }),
                           )}
                       >
                         ${icon('copy', 18)}${t({ es: 'Copiar el link para la app', en: 'Copy the link for the app' })}

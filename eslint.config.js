@@ -14,6 +14,7 @@ const nodeBuiltins = { module: { origin: 'core' } };
 export default [
   {
     ignores: [
+      '**/.wrangler/**',
       '**/node_modules/**',
       '**/dist/**',
       '**/coverage/**',

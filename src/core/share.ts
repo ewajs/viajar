@@ -6,13 +6,14 @@
 import { isDate, nightsBetween } from './dates.ts';
 import { readBudget, readNotes } from './notebook.ts';
 import { REGIONS, type Region } from './places.ts';
+import { usedIn } from './planner/world.ts';
 import {
   INTERESTS,
   type DayTrip,
   type OwnPlan,
   type Plan,
   type Stop,
-  type Trip,
+  type TripContent,
   type TripQuery,
   type Weight,
 } from './trip.ts';
@@ -20,8 +21,7 @@ import {
 const VERSION = 1;
 
 /** Notes and money only travel when whoever shares says so. */
-export type SharedTrip = Pick<Trip, 'name' | 'query' | 'plan' | 'loved'> &
-  Partial<Pick<Trip, 'maybe' | 'notes' | 'budget'>>;
+export type SharedTrip = TripContent;
 
 export const packTrip = ({ name, query, plan, loved, maybe, notes, budget }: SharedTrip): string =>
   JSON.stringify({
@@ -159,7 +159,12 @@ export function unpackTrip(text: string): SharedTrip | null {
   } catch {
     return null;
   }
-  if (!isObject(raw) || raw.v !== VERSION) return null;
+  return isObject(raw) && raw.v === VERSION ? readTrip(raw) : null;
+}
+
+/** A trip made of known fields only; `null` when what matters can't be read. */
+export function readTrip(raw: unknown): SharedTrip | null {
+  if (!isObject(raw)) return null;
   const query = readQuery(raw.query);
   const plan = readPlan(raw.plan);
   if (!query || !plan || !isIds(raw.loved, WISHES)) return null;
@@ -173,6 +178,11 @@ export function unpackTrip(text: string): SharedTrip | null {
     ...(raw.budget !== undefined && { budget: readBudget(raw.budget) }),
   };
 }
+
+/** Whether this version of the catalogue has every place in it. */
+export const allKnown = (trip: SharedTrip, known: (id: string) => boolean): boolean =>
+  known(trip.query.origin) &&
+  [...trip.loved, ...(trip.maybe ?? []), ...usedIn(trip.plan)].every(known);
 
 /** Leaves out the places this version of the catalogue doesn't have. */
 export function keepKnown<T extends SharedTrip>(trip: T, known: (id: string) => boolean): T {
