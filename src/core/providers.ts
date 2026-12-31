@@ -54,9 +54,14 @@ export interface MonthClimate {
   /** Average daily high and low, °C. */
   readonly high: number;
   readonly low: number;
-  /** Days with at least 1 mm of rain or snow. */
-  readonly wetDays: number;
+  /**
+   * Days with at least 1 mm of rain or snow. Far from any station we don't know how many: then, whether
+   * it's one of the months it rains more or less there, or `null`.
+   */
+  readonly wetDays: number | RainHint | null;
 }
+/** One of the wettest months of the place, or of the driest. */
+export type RainHint = 'more' | 'less';
 
 export interface DayForecast {
   /** `YYYY-MM-DD`, local. */

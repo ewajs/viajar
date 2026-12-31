@@ -77,7 +77,10 @@ export function createOpenMeteo(
 
   return {
     id: 'open-meteo',
-    credit: { text: 'Open-Meteo.com (CC BY 4.0)', url: 'https://open-meteo.com/' },
+    credit: {
+      text: 'Open-Meteo.com (CC BY 4.0), Servicio Meteorológico Nacional (WMO 1991–2020)',
+      url: 'https://open-meteo.com/',
+    },
     climate: (placeId) => months.get(placeId) ?? null,
     forecast([lat, lng]: LatLng) {
       // About ten metres: the same place always asks the same thing.

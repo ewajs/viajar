@@ -111,7 +111,7 @@ const WET_MM = 1;
  * @param raw The parsed JSON of `/v1/archive?daily=${HISTORY_DAILY}`, whole years, in °C and mm.
  * @throws When the answer is malformed or a month has no data at all.
  */
-export function monthlyClimate(raw: unknown): MonthClimate[] {
+export function monthlyClimate(raw: unknown): (MonthClimate & { readonly wetDays: number })[] {
   const daily = dailyColumns(raw, HISTORY_DAILY);
   const months = Array.from({ length: 12 }, () => ({
     days: 0,
@@ -157,11 +157,15 @@ export interface ClimateEntry {
 
 const isTwelve = (x: unknown): x is number[] =>
   Array.isArray(x) && x.length === 12 && x.every(isNumber);
+const isRain = (x: unknown): x is MonthClimate['wetDays'] =>
+  isNumber(x) || x === 'more' || x === 'less' || x === null;
+const areRains = (x: unknown): x is MonthClimate['wetDays'][] =>
+  Array.isArray(x) && x.length === 12 && x.every(isRain);
 
 /**
- * The climate file as the app uses it: months by place id. Checked entry by entry, so a
+ * The climate file `npm run data` leaves for the app, as it uses it: months by place id. Checked entry by entry, so a
  * broken one is a place without climate rather than an app that doesn't start.
- * @param raw The parsed JSON of data/generated/climate.json; anything else gives no places.
+ * @param raw The parsed JSON of public/data/climate.json; anything else gives no places.
  */
 export function parseClimate(raw: unknown): Map<string, readonly MonthClimate[]> {
   const out = new Map<string, readonly MonthClimate[]>();
@@ -170,10 +174,10 @@ export function parseClimate(raw: unknown): Map<string, readonly MonthClimate[]>
   for (const [id, entry] of Object.entries(places)) {
     if (!isObject(entry)) continue;
     const { high, low, wetDays } = entry;
-    if (!isTwelve(high) || !isTwelve(low) || !isTwelve(wetDays)) continue;
+    if (!isTwelve(high) || !isTwelve(low) || !areRains(wetDays)) continue;
     out.set(
       id,
-      high.map((value, i) => ({ high: value, low: low[i] ?? 0, wetDays: wetDays[i] ?? 0 })),
+      high.map((value, i) => ({ high: value, low: low[i] ?? 0, wetDays: wetDays[i] ?? null })),
     );
   }
   return out;

@@ -100,6 +100,14 @@ for tenths of a degree.
 The coming days aren't here: the app asks for those live
 ([`open-meteo.ts`](../../src/providers/open-meteo.ts)) and keeps the last answers on the phone.
 
+### Corrected by the stations
+
+The model rains too often. `npm run data` corrects it (`scripts/data/correct.ts`, ADR 0045) with what weather
+stations measured from 1991 to 2020: `data/generated/normals.json`, from `npm run data:normals`, to run once per
+edition of the WMO's normals. So `data/generated/climate.json` is the model's, and `public/data/climate.json` is
+what the app shows. A station counts as next to a place within 20 km and 150 m of height, and corrects up to 100 km
+around. Far from all of them the page gives no number of rainy days.
+
 ## Popularity
 
 `data/places/*.yaml` (`wikipedia`) → `data/generated/popularity.json`
