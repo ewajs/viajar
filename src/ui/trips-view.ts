@@ -84,6 +84,11 @@ export class TripsView extends ViajarElement {
         text-overflow: ellipsis;
         white-space: nowrap;
       }
+      .together {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
       .icon-button {
         border: 0;
         background: none;
@@ -146,6 +151,14 @@ export class TripsView extends ViajarElement {
                 es: 'Se guardan solos, y solo en este dispositivo. Borrar los datos del navegador los borra: para tener una copia, mandate el link a vos.',
                 en: 'They save themselves, on this device only. Clearing the browser’s data deletes them: to keep a copy, share the link with yourself.',
               })}
+              ${
+                trips.some((x) => x.together)
+                  ? t({
+                      es: 'Los que planean juntos están, además, cifrados en nuestro servidor.',
+                      en: 'Those you plan together are also on our server, encrypted.',
+                    })
+                  : nothing
+              }
             </p>`
           : nothing
       }
@@ -207,6 +220,13 @@ export class TripsView extends ViajarElement {
                 : t({ es: 'Sin paradas todavía', en: 'No stops yet' })
             }</span
           >
+          ${
+            trip.together
+              ? html`<span class="small muted together"
+                  >${icon('people', 16)}${t({ es: 'Lo planean juntos', en: 'Planned together' })}</span
+                >`
+              : nothing
+          }
         </div>
       </button>
       <button

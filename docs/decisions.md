@@ -390,6 +390,12 @@ version number and the trip, encrypted on the phone with a key that only travels
 It knows nothing about trips. A change says which version it was made on, and if somebody was first the server
 answers with what's there; the phone merges (0046) and tries again.
 
+The app sends what changed a second and a half later, and asks for news every ten seconds while the trip is on
+screen, when it comes back to it and when the signal returns. Everything still happens on the phone first, so
+losing the signal changes nothing. What somebody else changed is announced and can be undone. If their version of
+Viajar has places this one doesn't know, it's left alone until the app is updated: sending it back without them
+would delete them for everybody.
+
 There are no accounts: having the link is being in. That's one thing less to sign up for, and no personal data
 to look after. What it costs: anyone who gets the link can edit, and a trip whose link is lost on every device
 can't be recovered. Accounts can come later on top of this.

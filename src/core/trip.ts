@@ -85,4 +85,18 @@ export interface Trip {
   readonly budget: Budget;
   /** When it was last changed, ms. */
   readonly updated: number;
+  /** It's planned with someone else. */
+  readonly together?: Together;
+}
+
+/** What a trip is about, without what only matters on this device. */
+export type TripContent = Pick<Trip, 'name' | 'query' | 'plan' | 'loved'> &
+  Partial<Pick<Trip, 'maybe' | 'notes' | 'budget'>>;
+
+export interface Together {
+  /** Opens the trip: it's what the link carries, and all there is to it. */
+  readonly secret: string;
+  /** The last version both ends had, and what it said; 0 before the first one is up there. */
+  readonly version: number;
+  readonly base: TripContent;
 }

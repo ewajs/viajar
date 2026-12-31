@@ -1,45 +1,41 @@
-/** Trips in links: deflated and in base 64, after the `#`, so no server ever sees them. */
+/** Links: a trip whole, deflated after the `#` so no server ever sees it, or the way into one. */
 import { packTrip, unpackTrip, type SharedTrip } from '../core/share.ts';
+import { isSecret } from '../core/together.ts';
+import { deflate, fromLetters, inflate, toLetters } from './pack.ts';
 
-const PREFIX = '#viaje=';
+const COPY = '#viaje=';
+const TOGETHER = '#juntos=';
 /** A link that unpacks to more than this isn't a trip, in characters. */
-const MAX_TEXT = 200_000;
+export const MAX_TEXT = 1_000_000;
 
-export async function tripLink(trip: SharedTrip): Promise<string> {
-  const packed = new Blob([packTrip(trip)])
-    .stream()
-    .pipeThrough(new CompressionStream('deflate-raw'));
-  const bytes = new Uint8Array(await new Response(packed).arrayBuffer());
-  let binary = '';
-  for (const byte of bytes) binary += String.fromCharCode(byte);
-  const text = btoa(binary).replaceAll('+', '-').replaceAll('/', '_').replaceAll('=', '');
-  return `${location.origin}${location.pathname}${PREFIX}${text}`;
-}
+const here = () => `${location.origin}${location.pathname}`;
 
-export const hasTrip = (hash: string): boolean => hash.startsWith(PREFIX);
+/** A copy of the trip: whoever opens it gets their own. */
+export const tripLink = async (trip: SharedTrip): Promise<string> =>
+  `${here()}${COPY}${toLetters(await deflate(packTrip(trip)))}`;
+
+/** The way into a trip that's planned together. */
+export const togetherLink = (secret: string): string => `${here()}${TOGETHER}${secret}`;
+
+export const hasTrip = (hash: string): boolean =>
+  hash.startsWith(COPY) || hash.startsWith(TOGETHER);
 
 /** The trip's part of whatever was pasted: a link, or a message with one in it. */
 export const hashIn = (text: string): string =>
-  new RegExp(`${PREFIX}[\\w-]+`).exec(text)?.[0] ?? '';
+  new RegExp(`(${COPY}|${TOGETHER})[\\w-]+`).exec(text)?.[0] ?? '';
+
+/** What opens the trip in an address's hash; `null` when that isn't what it has. */
+export function secretIn(hash: string): string | null {
+  const secret = hash.startsWith(TOGETHER) ? hash.slice(TOGETHER.length) : null;
+  return isSecret(secret) ? secret : null;
+}
 
 /** The trip in an address's hash; `null` when it's damaged or isn't one. */
 export async function tripFromHash(hash: string): Promise<SharedTrip | null> {
+  if (!hash.startsWith(COPY)) return null;
   try {
-    const text = hash.slice(PREFIX.length).replaceAll('-', '+').replaceAll('_', '/');
-    const bytes = Uint8Array.from(atob(text), (c) => c.charCodeAt(0));
-    const reader = new Blob([bytes])
-      .stream()
-      .pipeThrough(new DecompressionStream('deflate-raw'))
-      .getReader();
-    const decoder = new TextDecoder();
-    let json = '';
-    for (;;) {
-      const { done, value } = await reader.read();
-      if (done) break;
-      json += decoder.decode(value, { stream: true });
-      if (json.length > MAX_TEXT) return null;
-    }
-    return unpackTrip(json);
+    const text = await inflate(fromLetters(hash.slice(COPY.length)), MAX_TEXT);
+    return text === null ? null : unpackTrip(text);
   } catch {
     return null;
   }

@@ -13,8 +13,10 @@ import { daysOf } from '../core/planner/read.ts';
 import type { World } from '../core/planner/world.ts';
 import { APPEALS, REGIONS, type Region } from '../core/places.ts';
 import type { Credit, Forecast, MapPadding, WeatherProvider } from '../core/providers.ts';
+import { same } from '../core/merge.ts';
 import type { SharedTrip } from '../core/share.ts';
 import { currentTrip, type Action, type State } from '../core/state.ts';
+import { contentOf, type SyncState } from '../core/together.ts';
 import type { Plan, Trip, TripQuery } from '../core/trip.ts';
 import { onLanguageChange, t } from '../i18n/i18n.ts';
 import {
@@ -39,7 +41,7 @@ import type { LinkDialog } from './link-dialog.ts';
 import type { Whereabouts } from './near-view.ts';
 import type { PlacePeek } from './place-peek.ts';
 import type { StationDialog } from './station-dialog.ts';
-import type { ShareDialog } from './share-dialog.ts';
+import type { ShareDialog, Sharing } from './share-dialog.ts';
 import type { SharedDialog } from './shared-dialog.ts';
 import './bottom-sheet.ts';
 import './budget-view.ts';
@@ -72,6 +74,15 @@ const WIDE = 840;
 const FOOTED: readonly Screen['name'][] = ['setup', 'proposals', 'explore', 'days'];
 
 const NO_STATIONS: readonly Station[] = [];
+
+const idOf = (stop: { readonly id: string }) => stop.id;
+
+/** For a trip someone changed with a newer version than this. */
+export const tooOld = () =>
+  t({
+    es: 'Este viaje usa una versión más nueva de Viajar. Cerrá la app, volvé a abrirla y va a estar.',
+    en: 'This trip uses a newer version of Viajar. Close the app and open it again to see it.',
+  });
 
 interface Toast {
   readonly text: string;
@@ -110,6 +121,9 @@ export class ViajarApp extends LitElement {
   @property({ attribute: false }) weather!: WeatherProvider;
   @property({ attribute: false }) state!: State;
   @property({ attribute: false }) credits: readonly Credit[] = [];
+  /** How each trip planned together is doing. */
+  @property({ attribute: false }) syncs: ReadonlyMap<string, SyncState> = new Map();
+  @property({ attribute: false }) planTogether!: (trip: Trip) => Promise<boolean>;
   @property({ attribute: false }) saveOffline!: (progress: (done: number) => void) => Promise<void>;
   /** Where the phone is, while it's being followed. */
   @property({ attribute: false }) at: Whereabouts = 'looking';
@@ -420,10 +434,40 @@ export class ViajarApp extends LitElement {
   #underway = ({ query, plan }: Trip): boolean =>
     plan.stops.length > 0 && query.start <= this.today && this.today <= query.end;
 
-  /** Offers to keep a trip that came in a link. */
-  async offer(trip: SharedTrip) {
+  /** Offers to keep a trip that came in a link, or to join it. */
+  async offer(trip: SharedTrip & Pick<Trip, 'together'>) {
     await this.updateComplete;
     await this.sharedDialog.open(trip);
+  }
+
+  /** Goes to one of the trips. */
+  open(id: string) {
+    this.#dispatch({ type: 'open-trip', id });
+    this.#go({ name: 'trip', tab: 'plan' });
+  }
+
+  /** Somebody else changed a trip: it says so if it's the one on screen. */
+  received(before: Trip, after: Trip) {
+    if (after.id !== this.state.current || same(contentOf(before), contentOf(after))) return;
+    const { screen } = this;
+    if (screen.name === 'days') {
+      // The stop may have moved, or gone.
+      const id = before.plan.stops[screen.stop]?.id;
+      const stop = after.plan.stops.findIndex((s) => s.id === id && !s.overnight);
+      this.screen = stop < 0 ? { name: 'trip', tab: 'plan' } : { ...screen, stop };
+      history.replaceState(this.#entry(), '');
+    }
+    if (!same(before.plan.stops.map(idOf), after.plan.stops.map(idOf))) this.looking = null;
+    this.notify(t({ es: 'Llegaron cambios al viaje', en: 'The trip was changed' }), () => {
+      const now = this.state.trips.find((x) => x.id === after.id);
+      if (now && same(contentOf(now), contentOf(after)))
+        this.#dispatch({
+          type: 'receive',
+          id: after.id,
+          now: Date.now(),
+          trip: contentOf(before),
+        });
+    });
   }
 
   notify(text: string, undo?: () => void) {
@@ -571,6 +615,8 @@ export class ViajarApp extends LitElement {
       fromScratch: (query) => this.#fromScratch(query),
       addTrip: (shared) => this.#add(shared),
       share: (shared) => void this.shareDialog.open(shared),
+      planTogether: (trip) => this.planTogether(trip),
+      synced: (id) => this.syncs.get(id),
       toast: (text) => this.notify(text),
       showStation: (station) => void this.stationDialog.open(station),
       openSettings: () => this.settings.open(),
@@ -629,10 +675,26 @@ export class ViajarApp extends LitElement {
     this.requestUpdate();
   }
 
-  #share(trip: Trip, all: boolean) {
+  #share(trip: Trip, how: Sharing) {
+    if (how === 'stop') return this.#leave(trip);
+    if (how === 'together')
+      return this.dispatchEvent(new CustomEvent<Trip>('share-trip', { detail: trip }));
     const { name, query, plan, loved, maybe, notes, budget } = trip;
+    const all = how === 'all';
     const detail: SharedTrip = { name, query, plan, loved, maybe, ...(all && { notes, budget }) };
     this.dispatchEvent(new CustomEvent<SharedTrip>('share-trip', { detail }));
+  }
+
+  /** Stops planning a trip together: it stays here, and with the others. */
+  #leave({ id, together }: Trip) {
+    this.#dispatch({ type: 'set-together', id, together: null });
+    this.notify(
+      t({
+        es: 'Este viaje ahora es solo tuyo: los demás siguen con el suyo',
+        en: 'This trip is now yours alone: the others carry on with theirs',
+      }),
+      () => this.#dispatch({ type: 'set-together', id, together: together ?? null }),
+    );
   }
 
   #edit(plan: Plan, done: string) {
@@ -664,7 +726,7 @@ export class ViajarApp extends LitElement {
     this.#dispatch({ type: 'clear-wishlist' });
   }
 
-  #add(trip: SharedTrip) {
+  #add(trip: SharedTrip & Pick<Trip, 'together'>) {
     const { car } = this.state.settings;
     const consumption = consumptionOf(
       car,
@@ -768,7 +830,13 @@ export class ViajarApp extends LitElement {
 
   #delete(trip: Trip) {
     this.#dispatch({ type: 'delete-trip', id: trip.id });
-    this.notify(t({ es: `Borraste ${trip.name}`, en: `Deleted ${trip.name}` }), () => {
+    const text = trip.together
+      ? {
+          es: `Borraste ${trip.name} de este dispositivo: los demás lo siguen teniendo`,
+          en: `Deleted ${trip.name} from this device: the others still have it`,
+        }
+      : { es: `Borraste ${trip.name}`, en: `Deleted ${trip.name}` };
+    this.notify(t(text), () => {
       this.#dispatch({ type: 'add-trip', id: trip.id, now: trip.updated, trip });
       this.#dispatch({ type: 'open-trip', id: null });
     });
@@ -868,8 +936,8 @@ export class ViajarApp extends LitElement {
       ></settings-dialog>
       <share-dialog
         .ctx=${ctx}
-        @share=${(e: CustomEvent<{ trip: Trip; all: boolean }>) =>
-          this.#share(e.detail.trip, e.detail.all)}
+        @share=${(e: CustomEvent<{ trip: Trip; how: Sharing }>) =>
+          this.#share(e.detail.trip, e.detail.how)}
       ></share-dialog>
       <shared-dialog
         .ctx=${ctx}
@@ -1019,10 +1087,14 @@ export class ViajarApp extends LitElement {
       />
       <button
         class="icon-button"
-        aria-label=${t({ es: 'Compartir', en: 'Share' })}
+        aria-label=${
+          trip.together
+            ? t({ es: 'Lo planean juntos', en: 'You plan it together' })
+            : t({ es: 'Compartir', en: 'Share' })
+        }
         @click=${() => ctx.share(trip)}
       >
-        ${icon('share')}
+        ${icon(trip.together ? 'people' : 'share')}
       </button>
       ${settings}
     </header>`;

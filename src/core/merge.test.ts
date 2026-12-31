@@ -76,6 +76,12 @@ describe('merging a trip', () => {
     );
     expect(visits(both).toSorted()).toEqual(['dome', 'pond']);
   });
+  it('leaves a night too many to whoever added it', () => {
+    const mine = planned((p) => setNights(p, at('hills', base), 9));
+    const theirs = having({ name: 'Nuestro', loved: ['pond', 'dome'] });
+    expect(merge(mine, theirs).plan).toEqual(mine.plan);
+    expect(merge(theirs, mine).plan).toEqual(mine.plan);
+  });
   it('takes the last one on the same thing', () => {
     const [mine, theirs] = [having({ name: 'A' }), having({ name: 'B' })];
     expect(merge(mine, theirs).name).toBe('A');
@@ -154,7 +160,7 @@ describe('a merged plan holds', () => {
         expect(nights(both), `seed ${seed}: it fits`).toBeLessThanOrEqual(
           Math.max(most, both.plan.stops.length),
         );
-      if (both !== mine && both !== theirs)
+      if (![mine, theirs].some((x) => same(x.plan, both.plan)))
         for (const stop of both.plan.stops)
           expect(stop.trips.length, `seed ${seed}: a day for each`).toBeLessThan(stop.nights || 1);
       // Whoever gets it next has nothing left to change.
