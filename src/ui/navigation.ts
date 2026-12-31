@@ -2,6 +2,7 @@
 import { daysOf, legsOf } from '../core/planner/read.ts';
 import { placeOf, type World } from '../core/planner/world.ts';
 import { hasRoad, PROVINCES, type Place } from '../core/places.ts';
+import type { LatLng } from '../core/providers.ts';
 import type { Plan, TripQuery } from '../core/trip.ts';
 import { t } from '../i18n/i18n.ts';
 
@@ -69,8 +70,10 @@ export const googleMapsTo = (world: World, id: string): string =>
   `https://www.google.com/maps/dir/?api=1&travelmode=driving&destination=${at(world, id)}`;
 
 /** To a place in Waze, from wherever one is: it takes one destination and nothing else. */
-export const wazeTo = (world: World, id: string): string =>
-  `https://www.waze.com/ul?ll=${encodeURIComponent(at(world, id))}&navigate=yes`;
+export const wazeTo = (world: World, id: string): string => wazeToPoint(parked(world, id).pos);
+
+export const wazeToPoint = (pos: LatLng): string =>
+  `https://www.waze.com/ul?ll=${encodeURIComponent(pos.join(','))}&navigate=yes`;
 
 /** One stretch to drive, with no stops in between, so any navigator can take it. */
 export interface Stretch {

@@ -8,13 +8,14 @@ import { readStations, type StationsFile } from './core/stations.ts';
 import type { Camera, LatLng, MapView } from './core/providers.ts';
 import { picturesToKeep } from './core/offline.ts';
 import { allKnown, keepKnown, type SharedTrip } from './core/share.ts';
+import { mapLinksOf, shortLink } from './core/map-links.ts';
 import { reduce, type Action, type State } from './core/state.ts';
 import { contentOf, hasNews } from './core/together.ts';
 import type { Trip } from './core/trip.ts';
 import { reloadAllowed, UPDATE_CHECK_MS, updateNow } from './core/updates.ts';
 import { hashIn, hasTrip, secretIn, togetherLink, tripFromHash, tripLink } from './data/link.ts';
 import { followPosition } from './data/position.ts';
-import { loadState, onOtherTab, saveState } from './data/storage.ts';
+import { loadLinks, loadState, onOtherTab, saveLinks, saveState } from './data/storage.ts';
 import { newSecret, Server, sync, unlock, type Shelf } from './data/together.ts';
 import { language, pickLanguage, setLanguage, t } from './i18n/i18n.ts';
 import { createOpenMeteo } from './providers/open-meteo.ts';
@@ -263,6 +264,7 @@ function sendSoon() {
   clearTimeout(sending);
   sending = window.setTimeout(() => {
     for (const trip of state.trips) if (hasNews(trip)) void syncTrip(trip.id);
+    void openLinks();
   }, SEND_MS);
 }
 setInterval(() => {
@@ -270,6 +272,30 @@ setInterval(() => {
   if (open && open.together && !syncing.has(open.id)) void syncTrip(open.id);
 }, ASK_MS);
 addEventListener('visibilitychange', syncAll);
+addEventListener('online', () => void openLinks());
+
+// ---- Google's short links in bookings and notes: only our server can see where they go
+
+/** Asked for in this visit and going nowhere: not asked again. */
+const dead = new Set<string>();
+let opening = false;
+async function openLinks() {
+  if (opening) return;
+  opening = true;
+  const links = new Set(state.trips.flatMap(mapLinksOf).map((link) => shortLink(link.url)));
+  try {
+    for (const link of links) {
+      if (!link || dead.has(link) || app.opened.has(link)) continue;
+      const to = await server.open(link);
+      if (!to) dead.add(link);
+      else saveLinks((app.opened = new Map(app.opened).set(link, to)));
+    }
+  } catch {
+    // Without signal: with the next change, or when it returns.
+  } finally {
+    opening = false;
+  }
+}
 addEventListener('online', syncAll);
 
 /** Puts a trip where someone else can get to it; whether it could. */
@@ -417,6 +443,7 @@ async function start() {
   app.today = todayHere();
   app.saveOffline = saveOffline;
   app.planTogether = planTogether;
+  app.opened = loadLinks();
   // Trips saved with places that are gone since.
   const known = (id: string) => app.world.places.has(id);
   setState({
@@ -428,6 +455,7 @@ async function start() {
   document.body.replaceChildren(app);
   await receive();
   syncAll();
+  void openLinks();
   // Not needed to start, but fetched right away so it's there without signal.
   void load<StationsFile>('stations.json')
     .then((file) => (app.stations = readStations(file)))

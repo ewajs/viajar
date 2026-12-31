@@ -1,10 +1,11 @@
 # The server
 
 `server/` is a Cloudflare Worker with a D1 database at `viajar-api.ezequielwajs.com`. It keeps
-the trips two people plan together and nothing else: the app, its data and everyone's other trips
+the trips two people plan together, and says where Google's short links go: the app, its data and everyone's other trips
 don't need it. Why it's like this is in [decision 0047](../decisions.md).
 
 - `trips.ts`: reading and changing a trip, and forgetting the ones nobody opens in 400 days.
+- `links.ts`: where a short Google Maps link goes. It only follows those, and keeps nothing.
 - `index.ts`: which pages may call it, and the weekly clean-up.
 - `src/core/wire.ts`: what the app and the server say to each other.
 
@@ -12,6 +13,9 @@ don't need it. Why it's like this is in [decision 0047](../decisions.md).
 
 A trip's id, its version, its encrypted text and the day it was last used. The key is in the link,
 after the `#`, which browsers never send. It doesn't log requests: the address has the trip's id.
+A short Google Maps link somebody writes in a booking is seen in passing, to follow it, and isn't
+kept or logged either; it comes without the trip.
+
 Whoever makes a request shows their IP address, which is only counted, for a minute, to slow down
 abuse.
 

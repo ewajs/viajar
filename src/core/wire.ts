@@ -7,6 +7,16 @@
  *     PUT /v1/trips/<id>  Push            → 200 { version }, 409 Stored (somebody was first), 404
  */
 
+/**
+ * And about Google's short links, which only their redirect says where they go, and a page can't
+ * see redirects:
+ *
+ *     GET /v1/links?url=<short link>  → 200 Opened, 404
+ */
+export interface Opened {
+  readonly url: string;
+}
+
 /** A trip as the server has it. */
 export interface Stored {
   /** 1 the first time, and one more with every change. */

@@ -43,7 +43,8 @@ import {
   rounded,
 } from './format.ts';
 import { icon, type IconName } from './icons.ts';
-import { contactLink } from './note-form.ts';
+import './note-form.ts';
+import { inWords, written } from './written.ts';
 import { thumb, why } from './parts.ts';
 import { matches } from './search.ts';
 import { fuelBadge, fuelNotes, fuelStyles } from './fuel-notes.ts';
@@ -988,22 +989,16 @@ export class ItineraryView extends ViajarElement {
 
   /** What's written about a stop, at a glance: what one needs at the reception desk. */
   #noted(trip: Trip, stop: Stop) {
+    const { ctx } = this;
     const note = trip.notes[stop.id];
     if (!note) return nothing;
-    const link = note.contact ? contactLink(note.contact) : null;
     return html`<div class="noted">
       ${icon(note.booked ? 'good' : 'bed', 18)}
       <div>
-        ${note.stay ? html`<b>${note.stay}</b><br />` : nothing}
-        ${note.ref ? html`<span>${t({ es: 'Reserva', en: 'Booking' })}: ${note.ref}</span><br />` : nothing}
-        ${
-          note.contact
-            ? link
-              ? html`<a href=${link} target="_blank" rel="noopener">${note.contact}</a><br />`
-              : html`<span>${note.contact}</span><br />`
-            : nothing
-        }
-        ${note.text ? html`<span class="text">${note.text}</span>` : nothing}
+        ${note.stay ? html`<b>${written(ctx, note.stay)}</b><br />` : nothing}
+        ${note.ref ? html`<span>${t({ es: 'Reserva', en: 'Booking' })}: ${written(ctx, note.ref)}</span><br />` : nothing}
+        ${note.contact ? html`<span>${written(ctx, note.contact)}</span><br />` : nothing}
+        ${note.text ? html`<span class="text">${written(ctx, note.text)}</span>` : nothing}
       </div>
     </div>`;
   }
@@ -1017,7 +1012,7 @@ export class ItineraryView extends ViajarElement {
     const { plan, query } = trip;
     const outing = d.trip && outingOf(ctx.world, query, stop.id, d.trip);
     const fuel = index >= 0 ? d.trip && ctx.fuel.get(d.date) : undefined;
-    const own = ownOf(plan, d).map((o) => o.text);
+    const own = ownOf(plan, d).map((o) => inWords(ctx, o.text));
     const { slots, start, end, arrival } = scheduleOf(ctx.world, query, plan, d, ctx.habits);
     const visits = slots.filter((s) => s.kind === 'visit' || s.kind === 'own');
     const afternoon = arrival !== null && arrival < 17;

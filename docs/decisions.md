@@ -402,3 +402,15 @@ can't be recovered. Accounts can come later on top of this.
 
 Discarded: Durable Objects with live connections, more moving parts to save a few seconds of waiting; and
 Firebase and the like, another provider that would see the trips.
+
+## 0048. A Google Maps link is a place, wherever it's written (2026-12-31)
+
+People paste the hotel's Google Maps link in the booking, or a restaurant's in a note. Any text of theirs is
+searched for them (`src/core/map-links.ts`): the link shows with its place's name, the place is on the trip's map
+up close, and one can be taken there. The name and the point are read from the link itself, so it needs no key, costs
+nothing and works offline afterwards. Nothing of it is saved in the trip: what they wrote stays as they wrote it.
+
+Google's short links only say where they go through a redirect, which a page can't see, so our server follows them.
+It's the one time something from a trip is readable there: the link, without the trip, and it isn't kept.
+
+Discarded: a field for the link, which asks people to change what they already do.
