@@ -40,7 +40,10 @@ const isObject = (x: unknown): x is Raw => typeof x === 'object' && x !== null &
 const isInt = (x: unknown, min: number, max: number): x is number =>
   Number.isInteger(x) && (x as number) >= min && (x as number) <= max;
 const isId = (x: unknown): x is string => typeof x === 'string' && /^[a-z0-9-]{1,60}$/.test(x);
-const isIds = (x: unknown): x is string[] => Array.isArray(x) && x.length <= 60 && x.every(isId);
+const isIds = (x: unknown, most = 60): x is string[] =>
+  Array.isArray(x) && x.length <= most && x.every(isId);
+/** The most places one can mark. */
+const WISHES = 1000;
 const oneOf = <T extends string>(x: unknown, options: readonly T[]): x is T =>
   options.includes(x as T);
 
@@ -94,7 +97,7 @@ export function readQuery(raw: unknown): TripQuery | null {
 function readDays(raw: unknown): DayTrip[] | null {
   if (!Array.isArray(raw) || raw.length > 60) return null;
   const days = raw.map((day: unknown) => (isId(day) ? [day] : day));
-  return days.every(isIds) ? days : null;
+  return days.every((day) => isIds(day)) ? days : null;
 }
 
 const isHour = (x: unknown): x is number => typeof x === 'number' && x >= 0 && x < 30;
@@ -159,13 +162,13 @@ export function unpackTrip(text: string): SharedTrip | null {
   if (!isObject(raw) || raw.v !== VERSION) return null;
   const query = readQuery(raw.query);
   const plan = readPlan(raw.plan);
-  if (!query || !plan || !isIds(raw.loved)) return null;
+  if (!query || !plan || !isIds(raw.loved, WISHES)) return null;
   return {
     name: readName(raw.name),
     query,
     plan,
     loved: raw.loved,
-    ...(isIds(raw.maybe) && { maybe: raw.maybe }),
+    ...(isIds(raw.maybe, WISHES) && { maybe: raw.maybe }),
     ...(raw.notes !== undefined && { notes: readNotes(raw.notes) }),
     ...(raw.budget !== undefined && { budget: readBudget(raw.budget) }),
   };
