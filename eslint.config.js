@@ -24,7 +24,7 @@ export default [
   js.configs.recommended,
   ...tseslint.configs.recommended,
   {
-    files: ['src/**/*.ts', 'scripts/**/*.ts'],
+    files: ['src/**/*.ts', 'scripts/**/*.ts', 'server/**/*.ts'],
     plugins: { boundaries },
     settings: {
       'boundaries/root-path': fileURLToPath(new URL('.', import.meta.url)),
@@ -38,11 +38,12 @@ export default [
         // Last, so it only takes the files directly in src/ (main.ts) that no folder above claims.
         { type: 'app', pattern: 'src' },
         { type: 'scripts', pattern: 'scripts' },
+        { type: 'server', pattern: 'server' },
       ],
       'boundaries/files': [{ pattern: '**/*.test.ts', category: 'test' }],
       'import/resolver': {
         typescript: {
-          project: ['tsconfig.json', 'tsconfig.node.json'],
+          project: ['tsconfig.json', 'tsconfig.node.json', 'server/tsconfig.json'],
           noWarnOnMultipleProjects: true,
         },
         node: { extensions: ['.ts', '.js', '.css'] },
@@ -76,6 +77,12 @@ export default [
             allow('scripts', elements('scripts', 'core')),
             allow('scripts', nodeBuiltins),
             allow('scripts', packages('@playwright/test', 'yaml', 'sharp')),
+            // What both ends agree on is in core; the rest of the app is none of its business.
+            allow('server', elements('server', 'core')),
+            {
+              from: { element: { type: 'server' }, file: { categories: 'test' } },
+              allow: { to: [nodeBuiltins, packages('wrangler')] },
+            },
             {
               from: { file: { categories: 'test' } },
               allow: { to: packages('vitest') },

@@ -22,9 +22,14 @@ localStorage, links ────────────────────
 | `src/i18n`      | The two languages                                                    | core       |
 | `src/main.ts`   | Wires them together                                                  | all        |
 | `scripts`       | Build data; run on Node, by hand except `npm run data`               | core       |
+| `server`        | Keeps trips planned together, encrypted; runs on Cloudflare          | core       |
 
 ESLint enforces the table. State flows one way: an event becomes an action, a pure reducer
 returns the new state, it is saved, and the views are given it.
+
+The app works without the server: it's only for trips two people plan together, and both ends
+agree on what they say in [`src/core/wire.ts`](../src/core/wire.ts).
+[The server guide](guides/server.md) covers running and deploying it.
 
 ## Data
 
