@@ -352,3 +352,19 @@ would regret missing.
 0023 kept every request anonymous. With 791 places that meant hours for each round of photos, at ten requests a
 minute. Requests to Wikimedia now carry this repository's address, as its policy asks, and may be 200 a minute.
 The other services still get the generic name.
+
+## 0045. The stations correct the climate, and we say less where there are none (2026-12-31)
+
+Open-Meteo's history (0021) comes from a 9 km model that rains too often: a third more days than measured on the
+plains, twice as many in the north-west, three times in Ushuaia (24 in January; the station measures 9). In narrow
+valleys it mixes the valley with the mountains around, and gave Purmamarca 25 rainy days in January.
+
+`data/generated/normals.json` has what 102 stations measured from 1991 to 2020 (the national weather service's
+figures, from the WMO's collection). `npm run data` corrects each place with the stations around it, by month:
+wet days by their proportion, temperatures by their difference. Leaving each station out in turn, the rest predict
+its wet days within half a day a month on average, instead of two.
+
+That holds up to about 100 km from a station, ten metres of height counting as one. Beyond, the correction can be as
+wrong as the model, either way, so there's no number of days: the page says whether the month is one of the
+wettest or driest of the year there, which the model does get right, or nothing. `climate.json` in
+`data/generated/` keeps the model's own values, so a better correction needs no new downloads.

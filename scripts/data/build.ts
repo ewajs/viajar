@@ -15,6 +15,7 @@ import { fileURLToPath } from 'node:url';
 import type { Place } from '../../src/core/places.ts';
 import { commonsPage } from './commons.ts';
 import { readCars } from './cars.ts';
+import { correctClimate, type RawClimate, type Station } from './correct.ts';
 import { readPlaces } from './places.ts';
 
 const root = new URL('../../', import.meta.url);
@@ -37,11 +38,21 @@ function compile<Entry>(name: string): Record<string, Entry | undefined> {
   return content.places ?? {};
 }
 // Whatever else a script leaves there ships too.
-const KNOWN = ['photos.json', 'climate.json', 'popularity.json'];
+const KNOWN = ['photos.json', 'climate.json', 'normals.json', 'popularity.json'];
 if (existsSync(generated))
   for (const name of readdirSync(generated)) if (!KNOWN.includes(name)) compile(name);
 const photos = compile<{ file: string; thumb: string; page: string }[]>('photos.json');
-const climate = compile<{ pos: number[] }>('climate.json');
+const climate = compile<RawClimate>('climate.json');
+// The model's climate, corrected by what the stations measure.
+const normals = JSON.parse(readFileSync(new URL('normals.json', generated), 'utf8')) as {
+  stations: Station[];
+};
+writeFileSync(
+  new URL('climate.json', out),
+  JSON.stringify({
+    places: correctClimate(climate as Record<string, RawClimate>, normals.stations),
+  }),
+);
 const popularity = compile<{ article: string; asked?: string }>('popularity.json');
 
 // A credit without its picture is a broken image in the app.

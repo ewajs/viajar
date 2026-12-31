@@ -1,6 +1,6 @@
 {
   "name": "viajar",
-  "version": "0.18.8",
+  "version": "0.18.9",
   "private": true,
   "type": "module",
   "license": "MIT",
@@ -25,6 +25,7 @@
     "data:roads": "node scripts/roads/build.ts",
     "data:photos": "node scripts/data/photos.ts",
     "data:climate": "node scripts/data/climate.ts",
+    "data:normals": "node scripts/data/normals.ts",
     "data:popularity": "node scripts/data/popularity.ts",
     "icons": "node scripts/icons.ts"
   },

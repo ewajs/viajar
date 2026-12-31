@@ -11,7 +11,7 @@
  * docs/guides/pipelines.md and ADR 0021.
  */
 import { existsSync } from 'node:fs';
-import { monthlyClimate, HISTORY_DAILY, type ClimateEntry } from '../../src/core/weather.ts';
+import { monthlyClimate, HISTORY_DAILY } from '../../src/core/weather.ts';
 import type { Place } from '../../src/core/places.ts';
 import {
   cache,
@@ -25,6 +25,7 @@ import {
   withQuery,
   writeFile,
 } from './net.ts';
+import type { RawClimate } from './correct.ts';
 import { readPlaces } from './places.ts';
 
 /** First and last year averaged: all of them from the 9 km model (ADR 0021). */
@@ -46,7 +47,7 @@ const usageFile = new URL('climate/usage.json', cache);
 
 interface ClimateFile {
   years: readonly [number, number];
-  places: Record<string, ClimateEntry>;
+  places: Record<string, RawClimate>;
 }
 
 /** Calls spent, by UTC hour (`2026-12-24T05`): the server's windows are the clock's. */
@@ -68,7 +69,7 @@ const rawFile = ([lat, lng]: Place['pos']) =>
   new URL(`climate/${lat}_${lng}_${YEARS[0]}-${YEARS[1]}.json`, cache);
 
 /** A place's months, from the answer in .cache/ or from the API, which is then paid for. */
-async function fetchPlace(place: Place, usage: Usage): Promise<ClimateEntry> {
+async function fetchPlace(place: Place, usage: Usage): Promise<RawClimate> {
   const [lat, lng] = place.pos;
   let answer = readJson(rawFile(place.pos));
   if (!answer) {
@@ -103,7 +104,7 @@ async function fetchPlace(place: Place, usage: Usage): Promise<ClimateEntry> {
 const places = readPlaces();
 const previous = readJson(file) as ClimateFile | null;
 const sameYears = previous?.years[0] === YEARS[0] && previous.years[1] === YEARS[1];
-const entries: Record<string, ClimateEntry> = {};
+const entries: Record<string, RawClimate> = {};
 const missing: Place[] = [];
 for (const place of places) {
   const known = sameYears ? previous.places[place.id] : undefined;
@@ -151,6 +152,23 @@ for (const [i, place] of missing.entries()) {
     }
     failed.push(`${place.id}: ${describe(error)}`);
   }
+}
+
+/** How high each place is, to tell which stations resemble it: a hundred at a time, almost free. */
+const flat = Object.keys(entries).filter((id) => entries[id]!.height === undefined);
+for (let i = 0; i < flat.length; i += 100) {
+  const batch = flat.slice(i, i + 100);
+  const answer = (await (
+    await get(
+      withQuery('https://api.open-meteo.com/v1/elevation', {
+        latitude: batch.map((id) => entries[id]!.pos[0]).join(','),
+        longitude: batch.map((id) => entries[id]!.pos[1]).join(','),
+      }),
+    )
+  ).json()) as { elevation: number[] };
+  for (const [k, id] of batch.entries())
+    entries[id] = { ...entries[id]!, height: Math.round(answer.elevation[k]!) };
+  await sleep(1000);
 }
 
 save();

@@ -6,7 +6,7 @@ import { fullDays, joinIdeas, tripIdeas, whyNot } from '../core/planner/days.ts'
 import { wayIdeas } from '../core/planner/suggest.ts';
 import { hoursBetween, drive, fitOf, tripMonth, usedIn } from '../core/planner/world.ts';
 import { isTour, kindOf, PROVINCES, type Place } from '../core/places.ts';
-import type { DayForecast } from '../core/providers.ts';
+import type { DayForecast, MonthClimate } from '../core/providers.ts';
 import type { Stop } from '../core/trip.ts';
 import { STRONG_GUSTS } from '../core/weather-advice.ts';
 import { language, t } from '../i18n/i18n.ts';
@@ -19,6 +19,22 @@ import { addToDay, canAdd, dayName, planningDay } from './planning.ts';
 import { SKY_ICON } from './weather-bits.ts';
 import { BASE, draftBadge, facts, linked, unmissable, why } from './parts.ts';
 import { ACCESS_TEXT, CAR_TEXT, CROWD_TEXT, GOOD_TEXT, KIND_TEXT } from './texts.ts';
+
+/** What's known of the month's rain: the days, or only how it compares with the rest of the year. */
+function rainText(rain: MonthClimate['wetDays']): string {
+  if (rain === null) return '';
+  if (rain === 'more')
+    return t({ es: 'Es de los meses que más llueve.', en: 'One of the rainiest months.' });
+  if (rain === 'less')
+    return t({ es: 'Es de los meses que menos llueve.', en: 'One of the driest months.' });
+  const days = Math.round(rain);
+  return days
+    ? t({
+        es: `Llueve unos ${count(days, { es: 'día', en: 'day' }, { es: 'días', en: 'days' })}.`,
+        en: `About ${count(days, { es: 'día', en: 'day' }, { es: 'días', en: 'days' })} of rain.`,
+      })
+    : t({ es: 'Casi no llueve.', en: 'Hardly any rain.' });
+}
 
 /**
  * @component All about one place: pictures, why it fits, what to do, how it is that month, how
@@ -445,9 +461,10 @@ export class PlaceCard extends ViajarElement {
           ? html`<li>
               ${icon('clear')}<span
                 >${t({
-                  es: `En ${monthName(month)}: ${Math.round(climate.high)}° de máxima, ${Math.round(climate.low)}° de mínima y ${count(Math.round(climate.wetDays), { es: 'día', en: 'day' }, { es: 'días', en: 'days' })} de lluvia, en promedio`,
-                  en: `In ${monthName(month)}: highs of ${Math.round(climate.high)}°, lows of ${Math.round(climate.low)}° and ${count(Math.round(climate.wetDays), { es: 'día', en: 'day' }, { es: 'días', en: 'days' })} of rain, on average`,
-                })}</span
+                  es: `En ${monthName(month)}, en promedio: ${Math.round(climate.high)}° de máxima y ${Math.round(climate.low)}° de mínima.`,
+                  en: `In ${monthName(month)}, on average: highs of ${Math.round(climate.high)}° and lows of ${Math.round(climate.low)}°.`,
+                })}
+                ${rainText(climate.wetDays)}</span
               >
             </li>`
           : nothing
