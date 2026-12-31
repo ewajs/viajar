@@ -7,7 +7,7 @@ import type { Proposal } from '../core/planner/propose.ts';
 import type { World } from '../core/planner/world.ts';
 import type { MapSpot } from '../core/map-links.ts';
 import type { Place } from '../core/places.ts';
-import type { DayForecast, WeatherProvider } from '../core/providers.ts';
+import type { DayForecast, PlaceFinder, WeatherProvider } from '../core/providers.ts';
 import type { Station } from '../core/stations.ts';
 import type { SharedTrip } from '../core/share.ts';
 import type { Action, State } from '../core/state.ts';
@@ -111,6 +111,12 @@ export interface Context {
   synced(id: string): SyncState | undefined;
   toast(text: string): void;
   showStation(station: Station): void;
+  /** Google's places; `null` when they're turned off or we have no key. */
+  readonly google: PlaceFinder | null;
+  /** What Google calls one of our places, if we know. */
+  googleId(place: string): string | undefined;
+  /** Opens one of Google's places: our page, if we have it, and theirs otherwise. */
+  showGoogle(id: string, theirs?: boolean): void;
   /** What a Google Maps link says about its place; nothing, until a short one is opened. */
   spot(url: string): MapSpot;
   /** The settings, where the car is. */

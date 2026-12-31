@@ -29,6 +29,9 @@ jobs:
       - run: npm run check
       - run: npm audit --omit=dev
       - run: npm run build
+        env:
+          # Public once built; Google only takes it from the site's address (decision 0049).
+          VITE_GOOGLE_MAPS_KEY: ${{ vars.GOOGLE_MAPS_KEY }}
       - name: Upload the site
         id: build-artifact
         uses: actions/upload-artifact@v7.0.2

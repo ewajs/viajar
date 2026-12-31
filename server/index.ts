@@ -12,7 +12,7 @@ export default {
         status: 204,
         headers: {
           ...cors,
-          'access-control-allow-methods': 'GET, PUT',
+          'access-control-allow-methods': 'GET, PUT, POST',
           'access-control-allow-headers': 'content-type',
           'access-control-max-age': '86400',
         },

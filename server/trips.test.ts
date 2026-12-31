@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from 'vitest';
 import { getPlatformProxy } from 'wrangler';
@@ -12,7 +12,8 @@ let env: Env;
 
 beforeAll(async () => {
   proxy = await getPlatformProxy({ configPath: here('wrangler.jsonc'), persist: false });
-  await proxy.env.DB.prepare(readFileSync(here('migrations/0001_trips.sql'), 'utf8')).run();
+  for (const file of readdirSync(here('migrations')).toSorted())
+    await proxy.env.DB.prepare(readFileSync(here(`migrations/${file}`), 'utf8')).run();
 }, 60_000);
 afterAll(() => proxy?.dispose());
 beforeEach(async () => {
@@ -66,6 +67,20 @@ describe('a trip planned together', () => {
     expect(await call('GET')).toMatchObject({ status: 200 });
     await forgetOld(env.DB, days(KEPT_DAYS + 1));
     expect(await call('GET')).toMatchObject({ status: 404 });
+  });
+});
+
+describe('places we don’t have', () => {
+  const miss = (place: string, method = 'POST') =>
+    worker.fetch(new Request(`https://x.test/v1/misses/${place}`, { method }) as never, env);
+  it('are counted by their id and nothing else', async () => {
+    const place = 'ChIJjwP7ArU0LZQRC9RrZaJoNOQ';
+    expect((await miss(place)).status).toBe(204);
+    await miss(place);
+    const { results } = await env.DB.prepare('SELECT * FROM misses').run();
+    expect(results).toEqual([{ place, times: 2, last: Math.floor(Date.now() / 86_400_000) }]);
+    expect((await miss(place, 'GET')).status).toBe(405);
+    expect((await miss('short')).status).toBe(404);
   });
 });
 

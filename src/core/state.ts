@@ -28,6 +28,8 @@ export interface Settings {
   readonly habits: Habits;
   /** What the map shows besides what one is looking at: nothing, until it's asked for. */
   readonly layers: { readonly stations: boolean; readonly places: boolean };
+  /** Looking in Google Maps too, when there's signal. */
+  readonly google: boolean;
 }
 
 export interface State {
@@ -53,6 +55,7 @@ export const INITIAL: State = {
     car: NEW_CAR,
     habits: NEW_HABITS,
     layers: { stations: false, places: false },
+    google: true,
   },
 };
 
@@ -237,6 +240,7 @@ export function readState(raw: unknown): State {
       car: readCar(saved.car),
       habits: readHabits(saved.habits),
       layers: { stations: layers.stations === true, places: layers.places === true },
+      google: saved.google !== false,
     },
   };
 }

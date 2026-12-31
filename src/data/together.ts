@@ -106,6 +106,11 @@ export class Server {
     return ((await response.json()) as { version: number }).version;
   }
 
+  /** Counts one more for a place of Google's that we don't have. It carries nothing else. */
+  async missed(place: string): Promise<void> {
+    await fetch(`${this.#url}/v1/misses/${place}`, { method: 'POST', keepalive: true });
+  }
+
   /** Where one of Google's short links goes; `null` when it goes nowhere. Throws without signal. */
   async open(link: string): Promise<string | null> {
     const response = await fetch(`${this.#url}/v1/links?url=${encodeURIComponent(link)}`, {

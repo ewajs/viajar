@@ -1,6 +1,6 @@
 /**
- * The three things Viajar gets from outside and may one day get from someone else (ADR 0003):
- * the map, travel times and weather. The app only knows these contracts; `main.ts` picks who
+ * What Viajar gets from outside and may one day get from someone else (ADR 0003): the map, travel
+ * times, weather and places beyond the catalogue. The app only knows these contracts; `main.ts` picks who
  * fulfils them. Ours come first and work offline; Google's could take their place.
  */
 import type { Place } from './places.ts';
@@ -92,6 +92,26 @@ export interface WeatherProvider {
    * when it has none, or they're too old to trust.
    */
   forecast(pos: LatLng): Promise<Forecast>;
+}
+
+// ---- Places that aren't in our catalogue
+
+/**
+ * Finds any place there is, and tells about it, drawing in the element it's given: whose places
+ * they are may say how they're shown. It needs a connection and may stop answering, so nothing
+ * can depend on it. Both reject when there's nothing to show.
+ */
+export interface PlaceFinder {
+  readonly id: string;
+  /** What it finds for a text, around `near` if it's given; resolves to how many. */
+  search(
+    into: HTMLElementLike,
+    text: string,
+    near: LatLng | null,
+    pick: (id: string) => void,
+  ): Promise<number>;
+  /** All it knows of one of them. */
+  show(into: HTMLElementLike, id: string): Promise<void>;
 }
 
 // ---- Map

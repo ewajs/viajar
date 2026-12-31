@@ -17,6 +17,14 @@ export interface Opened {
   readonly url: string;
 }
 
+/**
+ * And which of Google's places people open that we don't have, counted by their id:
+ *
+ *     POST /v1/misses/<place id>  → 204
+ */
+export const isPlaceId = (x: unknown): x is string =>
+  typeof x === 'string' && /^[\w-]{20,200}$/.test(x);
+
 /** A trip as the server has it. */
 export interface Stored {
   /** 1 the first time, and one more with every change. */

@@ -23,7 +23,7 @@ All three have an offline part, which is the point on roads without signal.
 Google's could replace them, with conditions to know beforehand: they need a paid key; their
 terms limit storing results and showing them on another company's map, so its map and travel
 times go together; and travel times would have to be fetched for the places being compared.
-Nothing is written for Google until there is a key to test it with.
+Nothing is written for Google until there is a key to test it with. (Places came first, in 0049.)
 
 ## 0004. Installable and offline (2026-12-24)
 
@@ -414,3 +414,25 @@ Google's short links only say where they go through a redirect, which a page can
 It's the one time something from a trip is readable there: the link, without the trip, and it isn't kept.
 
 Discarded: a field for the link, which asks people to change what they already do.
+
+## 0049. Google finds what we don't have, in its own words (2026-12-31)
+
+Under our own results, a search by name shows Google Maps' (`src/providers/google.ts`, behind the `PlaceFinder`
+contract). One of ours opens our page, which also offers Google's photos, opinions and hours; any other opens
+Google's card. Our places answer first and always: without signal, a key or quota, or turned off in the settings,
+Google's part isn't there and nothing else changes.
+
+Google's terms decide the shape. Its places can't be shown with a map that isn't Google's, except through its Places
+UI Kit, which draws them itself; so we never see a name or a rating, can't rank by them, and don't try to restyle
+them past what it allows. Nothing may be kept but place ids, for as long as we want: `data/generated/google.json`
+has what Google calls our places (`npm run data:google`). The name and the point it gives are compared once,
+to know it's the same place, and forgotten.
+
+The key travels in the site, as every browser key does. What protects it is that Google only takes it from our
+address, plus a quota a day. It's a variable of the repository, not a secret, put in by the deploy.
+
+When someone opens a place we lack, the server counts it by Google's id: that says what to add next. Nothing about
+who, when or what they typed. The facts for it still come from our own sources.
+
+Google's code is a megabyte and a half, so it loads with the first search, and a list only asks (and only counts
+against the quota) once it's on screen.

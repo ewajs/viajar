@@ -5,6 +5,9 @@ the trips two people plan together, and says where Google's short links go: the 
 don't need it. Why it's like this is in [decision 0047](../decisions.md).
 
 - `trips.ts`: reading and changing a trip, and forgetting the ones nobody opens in 400 days.
+- `misses`, a table: how many times people opened, in Google's search, each place we don't have.
+  `npx wrangler d1 execute viajar --remote -c server/wrangler.jsonc --command "SELECT * FROM misses ORDER BY times DESC LIMIT 50"`
+  says what to add next. Only ids: `https://www.google.com/maps/place/?q=place_id:<id>` opens one.
 - `links.ts`: where a short Google Maps link goes. It only follows those, and keeps nothing.
 - `index.ts`: which pages may call it, and the weekly clean-up.
 - `src/core/wire.ts`: what the app and the server say to each other.
