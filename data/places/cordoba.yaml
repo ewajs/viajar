@@ -2638,8 +2638,8 @@
       - 'Do the short circuit to the lookout'
       - 'Join the guided long circuit, with stream crossings and stairs'
   tip:
-    es: 'Las distancias desde Capilla del Monte varían según la fuente (de 14 a 18 km) y el último tramo es de ripio: andá despacio y averiguá los horarios antes.'
-    en: 'Distances from Capilla del Monte vary by source (14 to 18 km) and the last stretch is gravel: go slowly and check the hours first.'
+    es: 'Queda a unos 15 km de Capilla del Monte y el último tramo es de ripio: andá despacio y averiguá los horarios antes.'
+    en: 'It is about 15 km from Capilla del Monte and the last stretch is gravel: go slowly and check the hours first.'
   photos:
     - 'Parque Los Terrones - Cordoba, Argentina (6928696364).jpg'
   sources:
@@ -4036,6 +4036,8 @@
   tip:
     es: 'Los museos de la ciudad suelen cerrar los lunes: confirmá días y horarios antes de ir.'
     en: 'City museums usually close on Mondays: check days and hours before going.'
+  photos:
+    - 'Museo Emilio Caraffa 2009-11-25.jpg'
   wikipedia: Museo Emilio Caraffa
   sources:
     - title: Museo Emilio Caraffa (Wikipedia)
@@ -4075,6 +4077,9 @@
   tip:
     es: 'Es corto: va bien como parada entre otras en el centro. Confirmá horarios antes de ir.'
     en: It is short, so it works as one stop among others downtown. Check the hours before going.
+  photos:
+    - 'Museo Genaro Pérez 07.jpg'
+    - 'Museo Genaro Pérez 01.jpg'
   wikipedia: Museo Genaro Pérez
   sources:
     - title: Museo Genaro Pérez (Wikipedia)
@@ -4115,6 +4120,9 @@
   tip:
     es: 'Programa conciertos, obras y visitas guiadas: mirá la agenda antes de ir.'
     en: 'It programs concerts, plays and guided visits: check the agenda before going.'
+  photos:
+    - 'Aguas Danzantes.jpg'
+    - 'Paseo Buen Pastor.JPG'
   wikipedia: Paseo del Buen Pastor
   sources:
     - title: Paseo del Buen Pastor (Wikipedia)
@@ -4154,6 +4162,9 @@
   tip:
     es: Es buen plan para un día de lluvia o de mucho calor, sobre todo con chicos. Confirmá horarios antes de ir.
     en: A good plan for a rainy or very hot day, especially with children. Check the hours before going.
+  photos:
+    - 'MuseoCienciasNaturalesCba.JPG'
+    - 'Ingreso al Museo.JPG'
   wikipedia: Museo de Ciencias Naturales Arturo Illia
   sources:
     - title: Museo de Ciencias Naturales Arturo Illia (Wikipedia)
@@ -4193,6 +4204,8 @@
   tip:
     es: 'Abre solo de lunes a viernes, de 10 a 17 según su sitio: confirmá antes de ir.'
     en: 'It opens only Monday to Friday, 10:00 to 17:00 according to its site: check before going.'
+  photos:
+    - 'Cripta Jesuítica Córdoba 02.jpg'
   sources:
     - title: Cripta Jesuítica (sitio del museo)
       url: https://criptajesuitica.wordpress.com/
@@ -4236,6 +4249,8 @@
       en: In 2026 entry was free with a prior booking, open Thursday to Sunday from 9:00 to 18:00.
       checked: '2026-12-31'
       url: https://hoydia.com.ar/informacion-general/el-parque-de-la-biodiversidad-tiene-nuevos-horarios-de-visita/amp/
+  photos:
+    - 'Hola zoo cordoba.jpg'
   sources:
     - title: El Parque de la Biodiversidad tiene nuevos horarios de visita (Hoy Día Córdoba)
       url: https://hoydia.com.ar/informacion-general/el-parque-de-la-biodiversidad-tiene-nuevos-horarios-de-visita/amp/
@@ -4277,6 +4292,8 @@
   tip:
     es: 'Manejá despacio: hay curvas cerradas y tramos con neblina en altura. Se puede entrar por Río Ceballos o por La Falda.'
     en: 'Drive slowly: there are tight bends and fog at height. You can enter from Río Ceballos or from La Falda.'
+  photos:
+    - 'La Falda, desde el Cuadrado - panoramio.jpg'
   sources:
     - title: Camino del Cuadrado (Billiken)
       url: https://billiken.lat/interesante/camino-del-cuadrado-la-increible-ruta-cordobesa-que-atraviesa-sierras-chicas/
@@ -4437,6 +4454,9 @@
   tip:
     es: 'Queda sobre la ruta E 55, km 22. Abre de miércoles a domingo (10:30 a 16:30 según el mapa): confirmá antes de ir.'
     en: 'It is on road E 55, km 22. It opens Wednesday to Sunday (10:30 to 16:30 per the map): check before going.'
+  photos:
+    - 'MuseoUsinaMolet.jpg'
+    - 'Digue molet.jpg'
   wikipedia: Museo Usina Molet
   sources:
     - title: Museo Usina Molet (Wikipedia)
@@ -4487,6 +4507,9 @@
   tip:
     es: 'Llevá agua y calzado cerrado: hay cruces de arroyo, que con lluvia crecen. Confirmá horarios y condiciones de entrada.'
     en: 'Bring water and closed shoes: there are stream crossings that rise with rain. Check hours and entry rules.'
+  photos:
+    - 'Caminata Vaquerías diquecito.jpg'
+    - 'Caminata Vaquerías vista Valle Hermoso.jpg'
   wikipedia: Vaquerías
   sources:
     - title: Vaquerías (Wikipedia)
@@ -4671,6 +4694,9 @@
   tip:
     es: 'En la semana del festival, a fines de enero, la ciudad se llena: reservá con meses de anticipación.'
     en: 'During festival week, at the end of January, the city is packed: book months ahead.'
+  photos:
+    - 'BalnearioLaToma.JPG'
+    - 'Capilla frente a plaza Prospero Molina.jpg'
   wikipedia: Cosquín
   sources:
     - title: Cosquín (Wikipedia)
@@ -4750,6 +4776,8 @@
   tip:
     es: 'El agua del río Cosquín y del lago San Roque tiene a veces algas: mirá el estado antes de bañarte.'
     en: 'The Cosquín river and San Roque lake sometimes have algae: check the water before swimming.'
+  photos:
+    - 'BialetMasseBarrancasBermejas03.jpg'
   sources:
     - title: Bialet Massé (Wikipedia)
       url: https://es.wikipedia.org/wiki/Bialet_Mass%C3%A9
@@ -4788,6 +4816,9 @@
   tip:
     es: 'El lago tiene problemas de algas y olor en verano: es para mirar, no para bañarse en la zona del dique.'
     en: 'The lake has algae and odour problems in summer: it is for looking, not for swimming near the dam.'
+  photos:
+    - 'Embudo Dique San Roque.JPG'
+    - 'Viejo y nuevo Dique San Roque.JPG'
   wikipedia: Dique San Roque
   sources:
     - title: Dique San Roque (Wikipedia)
@@ -4870,6 +4901,9 @@
   tip:
     es: 'Con tormenta en las sierras el río crece en minutos: mirá el cielo y salí del agua si cambia el color.'
     en: 'With storms in the hills the river rises in minutes: watch the sky and get out if the colour changes.'
+  photos:
+    - 'Rio San Antonio 02.jpg'
+    - 'Rio San Antonio.jpg'
   wikipedia: San Antonio de Arredondo
   sources:
     - title: San Antonio de Arredondo (Agencia Córdoba Turismo)
@@ -4944,6 +4978,9 @@
   tip:
     es: Es base más tranquila que Carlos Paz y queda a mitad de camino de Cuesta Blanca y las Altas Cumbres. En verano reservá con tiempo.
     en: It is a calmer base than Carlos Paz and halfway to Cuesta Blanca and the Altas Cumbres. In summer book ahead.
+  photos:
+    - 'Icho Cruz, Córdoba 02.jpg'
+    - 'Icho Cruz, Córdoba 04.jpg'
   wikipedia: Villa Icho Cruz
   sources:
     - title: Icho Cruz (Agencia Córdoba Turismo)
@@ -4984,6 +5021,9 @@
   tip:
     es: 'Con lluvia en las sierras el río sube de golpe. Cada tramo tiene un dueño y a veces cobra entrada: llevá efectivo.'
     en: 'The river rises suddenly with rain in the hills. Each stretch has an owner and may charge entry: carry cash.'
+  photos:
+    - 'Tres Cascadas (Cabalango) - panoramio.jpg'
+    - 'Balneario de Cabalango, Cordoba.JPG'
   wikipedia: Cabalango
   sources:
     - title: Cabalango (Agencia Córdoba Turismo)
@@ -5023,6 +5063,8 @@
   tip:
     es: 'Es angosto y de ripio, con curvas: hacelo sin apuro y con auto firme. En invierno puede haber hielo y nieve en altura.'
     en: 'It is narrow gravel with bends: take it slowly in a sturdy car. In winter there can be ice and snow at height.'
+  photos:
+    - 'Camino-puentes-colgantes.JPG'
   wikipedia: Camino de los Puentes Colgantes
   sources:
     - title: Camino de los Puentes Colgantes (Wikipedia)
@@ -5360,6 +5402,8 @@
       en: The owner of the Tono post charges a fee to cross his land, and another may be charged at the waterfall; bring cash and ask the price.
       checked: '2026-12-31'
       url: https://www.lanacion.com.ar/revista-lugares/cerro-aspero-la-vieja-mina-que-se-convirtio-en-pueblo-escondido-y-hoy-es-meca-del-trekking-cordobes-nid26092021/
+  photos:
+    - 'Calamuchita Department, Cordoba, Argentina - panoramio (19).jpg'
   sources:
     - title: Salto del Tigre (Welcome Argentina)
       url: https://www.welcomeargentina.com/merlo/salto-del-tigre.html
@@ -5418,6 +5462,8 @@
       en: The refuge has dormitories and camping; bedding is not provided. Book by phoning (03546) 46-2650; there is no email and the signal is poor.
       checked: '2026-12-31'
       url: https://www.lanacion.com.ar/revista-lugares/cerro-aspero-la-vieja-mina-que-se-convirtio-en-pueblo-escondido-y-hoy-es-meca-del-trekking-cordobes-nid26092021/
+  photos:
+    - 'Cerro Aspero - panoramio.jpg'
   sources:
     - title: Cerro Áspero, la vieja mina que se convirtió en Pueblo Escondido (La Nación)
       url: https://www.lanacion.com.ar/revista-lugares/cerro-aspero-la-vieja-mina-que-se-convirtio-en-pueblo-escondido-y-hoy-es-meca-del-trekking-cordobes-nid26092021/
@@ -5628,6 +5674,8 @@
   tip:
     es: 'El arroyo crece con las tormentas: mirá el cielo hacia la sierra antes de quedarte en la orilla.'
     en: 'The stream rises with storms: look at the sky over the hills before staying on the bank.'
+  photos:
+    - 'Casa en Villa Amancay - panoramio.jpg'
   sources:
     - title: Villa Amancay, un paraíso natural (Promos Aéreas)
       url: https://promociones-aereas.com.ar/guia/villa-amancay-un-paraiso-natural-en-el-corazon-de-cordoba-c-c
@@ -5676,6 +5724,8 @@
       en: It opens Monday to Friday 10:00 to 12:30 and 15:30 to 18:30; a small contribution is asked. Confirm with the tourist office, (03546) 491014.
       checked: '2026-12-31'
       url: https://www.cadena3.com/noticia/caminos-de-la-cultura/amboy-el-pueblito-que-enamora-por-su-encanto-e-historia_289403
+  photos:
+    - 'Amboy, Cordoba, Argentina - panoramio (3).jpg'
   sources:
     - title: Amboy, el pueblito que enamora por su encanto e historia (Cadena 3)
       url: https://www.cadena3.com/noticia/caminos-de-la-cultura/amboy-el-pueblito-que-enamora-por-su-encanto-e-historia_289403
@@ -5763,6 +5813,8 @@
       en: The visit is free and places are limited; book by calling 03571 486001.
       checked: '2026-12-31'
       url: https://enula.org/2024/05/la-central-nuclear-embalse-recibio-mas-de-263-000-visitas-a-lo-largo-de-su-historia/
+  photos:
+    - 'Central Nuclear Embalse aerea.JPG'
   sources:
     - title: La Central Nuclear Embalse recibió más de 263.000 visitas (ENULA)
       url: https://enula.org/2024/05/la-central-nuclear-embalse-recibio-mas-de-263-000-visitas-a-lo-largo-de-su-historia/
@@ -5804,6 +5856,9 @@
   tip:
     es: Confirmá los horarios del museo antes de ir.
     en: Confirm the museum hours before going.
+  photos:
+    - 'Paz y armonía, Villa Segunda Usina - panoramio.jpg'
+    - 'Vista panorámica de la Villa Segunda Usina - panoramio.jpg'
   sources:
     - title: 'Viajar a Córdoba: el pueblito de aguas calmas (C5N)'
       url: https://www.c5n.com/economia/viajar-cordoba-el-pueblito-aguas-calmas-que-necesitas-desconectarte-al-100-n220997
@@ -5856,6 +5911,9 @@
       en: 'The lake level and the operators change: check with Córdoba tourism before going.'
       checked: '2026-12-31'
       url: https://www.cadena3.com/noticia/cordoba/dos-pueblos-cordobeses-que-quedaron-bajo-el-agua-y-atraen-a-miles-de-turistas_363077
+  photos:
+    - 'Dique Piedras Moras, Córdoba, Argentina..jpg'
+    - 'Almafuerte dique.jpg'
   sources:
     - title: 'Vacaciones en Córdoba 2026: el espejo de agua más limpio de la provincia (C5N)'
       url: https://www.c5n.com/lifestyle/vacaciones-cordoba-2026-el-destino-no-tan-conocido-que-tiene-el-espejo-agua-mas-limpio-la-provincia-n230120
@@ -6096,6 +6154,8 @@
   tip:
     es: 'El río crece rápido con las tormentas de la sierra: en enero las tardes son de tormenta, y con lluvia arriba no te metas.'
     en: 'The river rises fast with storms in the hills: January afternoons often bring storms, and if it has rained upstream stay out.'
+  photos:
+    - 'RIO LOS REARTES EN VILLA CIUDAD PARQUE.jpg'
   sources:
     - title: Un pueblo encantador a orillas del río Los Reartes (Revista Aire Libre)
       url: https://revista-airelibre.com/2025/01/17/un-pueblo-encantador-a-orillas-del-rio-los-reartes
@@ -6453,6 +6513,8 @@
   tip:
     es: 'Algunas ollas son muy hondas y hay quien se tira de las rocas: medí la profundidad antes. El río sube rápido con las tormentas de la sierra.'
     en: 'Some pools are very deep and people jump from rocks: check the depth first. The river rises fast with storms in the hills.'
+  photos:
+    - 'Intiyaco, Córdoba, Argentina 4.jpg'
   sources:
     - title: 'El camino a La Cumbrecita: Villa Berna, Athos Pampa e Intiyaco (Interpatagonia)'
       url: https://interpatagonia.com/lacumbrecita/camino-a-la-cumbrecita-villa-berna-athos-pampa-intiyaco.html
@@ -6493,6 +6555,8 @@
   tip:
     es: 'El ripio es de montaña y con curvas: manejá despacio y con luz de día.'
     en: 'The gravel is a mountain road with bends: drive slowly and in daylight.'
+  photos:
+    - 'Atos Pampa 04.jpg'
   sources:
     - title: 'El camino a La Cumbrecita: Villa Berna, Athos Pampa e Intiyaco (Interpatagonia)'
       url: https://interpatagonia.com/lacumbrecita/camino-a-la-cumbrecita-villa-berna-athos-pampa-intiyaco.html
@@ -6565,6 +6629,8 @@
   tip:
     es: En enero la costa se llena; en otoño y primavera el lago queda casi vacío y el viento sirve para windsurf.
     en: In January the shore fills up; in autumn and spring the lake is almost empty and the wind suits windsurfing.
+  photos:
+    - 'Atardecer en Villa Rumipal.jpg'
   wikipedia: Villa Rumipal
   sources:
     - title: Villa Rumipal (Wikipedia)
@@ -6608,6 +6674,9 @@
       en: The museum opens Tuesday to Saturday 10:00 to 18:00 and Sundays 10:00 to 13:00; confirm the hours.
       checked: '2026-12-31'
       url: https://promociones-aereas.com.ar/guia/donde-queda-y-que-hacer-en-alpa-corral
+  photos:
+    - 'Alpa Corral, sierras.jpg'
+    - 'Puente Colgante Alpa Corral.jpg'
   sources:
     - title: El pueblo escondido de Córdoba con ollas cristalinas, un puente colgante y puenting (Aire de Santa Fe)
       url: https://www.airedesantafe.com.ar/el-pueblo-escondido-cordoba-ollas-cristalinas-un-puente-colgante-y-puenting-45-metros-n670138
@@ -6649,6 +6718,8 @@
   tip:
     es: 'La corriente es fuerte y el río crece con las lluvias de la sierra: con chicos, buscá los sectores calmos.'
     en: 'The current is strong and the river rises with hill rain: with children, look for the calm stretches.'
+  photos:
+    - 'El Talita y Las Moras, Alpa Corral.JPG'
   sources:
     - title: El pueblo escondido de Córdoba con ollas cristalinas (Aire de Santa Fe)
       url: https://www.airedesantafe.com.ar/el-pueblo-escondido-cordoba-ollas-cristalinas-un-puente-colgante-y-puenting-45-metros-n670138
@@ -6771,6 +6842,8 @@
   tip:
     es: 'Las tormentas de verano en la sierra hacen subir el río en minutos: si hay lluvia arriba, quedate afuera.'
     en: 'Summer storms in the hills make the river rise in minutes: if it is raining upstream, stay out.'
+  photos:
+    - 'Diquecito - panoramio.jpg'
   sources:
     - title: Achiras (Agencia Córdoba Turismo)
       url: https://www.cordobaturismo.gov.ar/localidades/achiras/
@@ -7003,6 +7076,9 @@
   tip:
     es: 'Es un área protegida: seguí a los guardaparques, quedate en los senderos y no hagas fuego. Consultá antes en Ambiente de la provincia cómo y cuándo se visita, y llevá agua y combustible: no hay servicios.'
     en: 'It is a protected area: follow the rangers, stay on the trails and light no fires. Ask the provincial environment office first how and when to visit, and bring water and fuel: there are no services.'
+  photos:
+    - 'Ruta 28 Córdoba.jpg'
+    - 'PN Chancaní.jpg'
   sources:
     - title: Reserva Chancaní (Promociones Aéreas)
       url: https://promociones-aereas.com.ar/guia/ecoturismo-en-cordoba-descubri-la-reservar-forestal-chancani-c
@@ -7042,6 +7118,9 @@
   tip:
     es: 'Es un lugar de pocos servicios: llevá agua y lo que vayas a comer.'
     en: 'There are few services: bring water and food.'
+  photos:
+    - 'Atardecer en el Dique Boca de Rio.JPG'
+    - 'Dique boca de rio.JPG'
   sources:
     - title: El pueblito de Córdoba que esconde cascadas (Crónica)
       url: https://www.cronica.com.ar/sociedad/un-paraiso-en-la-tierra-el-pueblito-que-esconde-cascadas-de-aguas-cristalinas-2165/
@@ -7154,6 +7233,9 @@
   tip:
     es: 'Las tormentas de verano hacen crecer los ríos en minutos: salí del agua apenas veas nubes oscuras en las sierras.'
     en: 'Summer storms make these rivers rise within minutes: get out of the water as soon as dark clouds build over the hills.'
+  photos:
+    - 'Río de Los Sauces, Nono 06, juntura con Río Chico.jpg'
+    - 'Río de Los Sauces, Nono 04, juntura con Río Chico.jpg'
   sources:
     - title: 'Ruta 14: 8 paradas para disfrutar los paisajes de Córdoba (Cadena 3)'
       url: https://www.cadena3.com/noticia/cordoba/ruta-14-8-paradas-para-disfrutar-los-paisajes-de-cordoba_319902
@@ -7192,6 +7274,9 @@
   tip:
     es: 'Las tormentas de verano hacen crecer los ríos en minutos: salí del agua apenas veas nubes oscuras en las sierras.'
     en: 'Summer storms make these rivers rise within minutes: get out of the water as soon as dark clouds build over the hills.'
+  photos:
+    - 'Río panaholma 5.jpg'
+    - 'Río panaholma 4.jpg'
   sources:
     - title: Río Panaholma (Wikipedia)
       url: https://es.wikipedia.org/wiki/R%C3%ADo_Panaholma
@@ -7307,6 +7392,8 @@
   tip:
     es: Confirmá horarios y precios antes de ir; con viento fuerte o lluvia puede no funcionar.
     en: Check hours and prices before going; it may not run in strong wind or rain.
+  photos:
+    - 'Estación superior aerosilla de Los Cocos y Los Cocos Park.JPG'
   sources:
     - title: Aerosillas y un laberinto en Los Cocos (Ámbito)
       url: https://www.ambito.com/lifestyle/aerosillas-y-un-imponente-laberinto-el-rincon-cordoba-que-es-perfecto-visitar-los-mas-chicos-n6288320
@@ -7345,6 +7432,8 @@
   tip:
     es: Confirmá horarios y precios antes de ir.
     en: Check hours and prices before going.
+  photos:
+    - 'El Descanso, Los Cocos, Cordoba.jpg'
   sources:
     - title: Aerosillas y un laberinto en Los Cocos (Ámbito)
       url: https://www.ambito.com/lifestyle/aerosillas-y-un-imponente-laberinto-el-rincon-cordoba-que-es-perfecto-visitar-los-mas-chicos-n6288320
@@ -7383,6 +7472,8 @@
   tip:
     es: 'Es un dique de abastecimiento: no es para bañarse. Se llega por la ruta 66 pasando la estancia El Rosario, o por la huella desde El Chorrito.'
     en: 'It is a supply dam: not for swimming. Reach it on road 66 past Estancia El Rosario, or by the track from El Chorrito.'
+  photos:
+    - 'EL DIQUE (19867132441).jpg'
   sources:
     - title: Un paseo único por el dique San Jerónimo de La Cumbre (Cadena 3)
       url: https://www.cadena3.com/noticia/cordoba/un-paseo-unico-por-el-dique-san-jeronimo-de-la-cumbre_287940
@@ -7419,6 +7510,8 @@
     en:
       - Look out over the valley from the pergola
       - Go on to [Los Quimbaletes](balneario-los-quimbaletes)
+  photos:
+    - 'Molino de Thea, Villa Giardino, Córdoba. Argentina.jpg'
   sources:
     - title: Visita a Villa Giardino (Welcome Argentina)
       url: https://www.welcomeargentina.com/lafalda/visita_villa_giardino.html
@@ -7571,6 +7664,8 @@
   tip:
     es: Los paseos a caballo y la excursión a Los Alazanes van siempre con guía. Llevá agua y salí temprano.
     en: The horse rides and the trip to Los Alazanes always go with a guide. Bring water and start early.
+  photos:
+    - 'Agua de los Palos.jpg'
   sources:
     - title: 'Capilla del Monte: 7 paseos elegidos (La Nación)'
       url: https://www.lanacion.com.ar/revista-lugares/capilla-del-monte-7-paseos-elegidos-para-disfrutar-en-el-pueblo-de-los-ovnis-nid13032023/
@@ -7764,6 +7859,9 @@
   tip:
     es: 'En verano el calor es fuerte en esta zona: ir temprano o al atardecer.'
     en: 'Summers are very hot here: go early or at sunset.'
+  photos:
+    - 'Al pie del Dique Cruz del Eje.jpg'
+    - 'Embalse Cruz del Eje 3.jpg'
   sources:
     - title: Embalse de Cruz del Eje (Wikipedia)
       url: https://es.wikipedia.org/wiki/Embalse_de_Cruz_del_Eje
@@ -7804,6 +7902,8 @@
   tip:
     es: Confirmá días y horarios antes de ir.
     en: Check days and hours before going.
+  photos:
+    - 'Casa Pte A.Illia.jpg'
   sources:
     - title: Cruz del Eje (Wikipedia)
       url: https://es.wikipedia.org/wiki/Cruz_del_Eje_(provincia_de_C%C3%B3rdoba)
@@ -8110,6 +8210,9 @@
   tip:
     es: Las visitas son con guía y en pocos horarios por día. Confirmá en Miramar si sigue abierto antes de ir.
     en: Visits are guided and at few times a day. Confirm in Miramar that it is still open before going.
+  photos:
+    - 'San Justo Department, Cordoba, Argentina - panoramio.jpg'
+    - 'San Justo Department, Cordoba, Argentina - panoramio (2).jpg'
   sources:
     - title: 6 imperdibles en Miramar de Ansenuza (Cadena 3)
       url: https://www.cadena3.com/noticia/argentina/6-imperdibles-en-miramar-de-ansenuza_300768
@@ -8181,6 +8284,9 @@
   tip:
     es: 'Es un pueblo chico y en invierno hay poca actividad: confirmá qué atracciones abren.'
     en: 'It is a small village and quiet in winter: check which attractions are open.'
+  photos:
+    - 'Calle,Los Cocos, Cordoba.jpg'
+    - 'Capilla Santa Teresita.jpg'
   sources:
     - title: Aerosillas y un laberinto en Los Cocos (Ámbito)
       url: https://www.ambito.com/lifestyle/aerosillas-y-un-imponente-laberinto-el-rincon-cordoba-que-es-perfecto-visitar-los-mas-chicos-n6288320
@@ -8214,6 +8320,8 @@
   tip:
     es: 'Las tormentas de verano hacen crecer los arroyos en minutos: no los cruces si el agua cambia de color.'
     en: 'Summer storms make the streams rise in minutes: do not cross if the water changes colour.'
+  photos:
+    - 'Nature in Villa Giardino.jpg'
   sources:
     - title: Visita a Villa Giardino (Welcome Argentina)
       url: https://www.welcomeargentina.com/lafalda/visita_villa_giardino.html
@@ -8318,6 +8426,8 @@
       en: In December 2026 it opened Tuesday to Sunday from 10:00 to 18:00, free of charge.
       checked: '2026-12-31'
       url: https://museojesuitico.cultura.gob.ar/
+  photos:
+    - 'EstanciaJesusMaría5.jpg'
   wikipedia: Estancia de Jesús María - Museo Jesuítico Nacional
   sources:
     - title: Museo Jesuítico Nacional

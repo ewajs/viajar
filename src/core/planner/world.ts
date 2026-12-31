@@ -113,8 +113,16 @@ export const tooRough = (route: Route, query: TripQuery): boolean =>
   query.gravel === 'avoid' && route.unpavedKm > SHORT_GRAVEL_KM;
 
 /** The month the trip is mostly in, 0 to 11. */
-export const tripMonth = (query: TripQuery): number =>
-  monthOf(addDays(query.start, Math.floor(nightsBetween(query.start, query.end) / 2)));
+export function tripMonth(query: TripQuery): number {
+  // Asked for every place from every base.
+  let month = months.get(query);
+  if (month === undefined) {
+    month = monthOf(addDays(query.start, Math.floor(nightsBetween(query.start, query.end) / 2)));
+    months.set(query, month);
+  }
+  return month;
+}
+const months = new WeakMap<TripQuery, number>();
 
 /** Every place a plan already uses. */
 export const usedIn = (plan: Plan): Set<string> =>
