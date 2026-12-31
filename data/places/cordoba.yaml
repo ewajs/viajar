@@ -15,15 +15,19 @@
     en: 'The summer hub of Traslasierra, at the foot of the Sierras Grandes: the Mina Clavero river comes down from the Altas Cumbres, crosses the town and joins the warmer Panaholma to form the Los Sauces river. A few kilometres south, [Nono](nono) is quieter.'
   todo:
     es:
-      - 'Pasar el día en un balneario del río Mina Clavero, como el [Nido del Águila](nido-del-aguila)'
+      - 'Pasar el día en el río, de [Los Cajones](los-cajones) a [Los Elefantes](los-elefantes)'
+      - 'Zambullirte en un balneario del río Mina Clavero, como el [Nido del Águila](nido-del-aguila) o [La Toma](la-toma-mina-clavero), con toboganes naturales'
+      - 'Ir al [balneario Abuela Teresa](balneario-abuela-teresa), con pozas hondas para saltar'
       - 'Pasar una tarde en el [Paso de las Tropas](paso-de-las-tropas), sobre el río Chico'
-      - 'Recorrer el [Museo Rocsen](museo-rocsen), en Nono'
+      - 'Recorrer el [Museo Rocsen](museo-rocsen), en Nono, o el [Museo Arqueológico Comechingón](museo-arqueologico-comechingon)'
       - 'Cruzar el [Camino de las Altas Cumbres](camino-de-las-altas-cumbres) con tiempo para parar'
     en:
-      - 'Spend the day at a river beach on the Mina Clavero, such as [Nido del Águila](nido-del-aguila)'
-      - 'Spend an afternoon at [Paso de las Tropas](paso-de-las-tropas), on the Chico river'
-      - 'Visit the [Rocsen museum](museo-rocsen), in Nono'
-      - 'Drive the [Altas Cumbres road](camino-de-las-altas-cumbres) with time to stop'
+      - 'Spend the day on the river, from [Los Cajones](los-cajones) to [Los Elefantes](los-elefantes)'
+      - 'Dive into a Mina Clavero river beach such as [Nido del Águila](nido-del-aguila) or [La Toma](la-toma-mina-clavero), with natural water slides'
+      - 'Go to [Abuela Teresa](balneario-abuela-teresa), with deep pools to jump into'
+      - 'Spend an afternoon at [Paso de las Tropas](paso-de-las-tropas), on the Río Chico'
+      - 'See the [Rocsen Museum](museo-rocsen), in Nono, or the [Comechingón Archaeological Museum](museo-arqueologico-comechingon)'
+      - 'Cross the [Camino de las Altas Cumbres](camino-de-las-altas-cumbres) with time to stop'
   tip:
     es: 'Hay balnearios con todos los servicios y otros agrestes: si querés menos gente, alejate del centro o andá a [Nono](nono).'
     en: 'Some river beaches have every service and others are wild: for fewer people, move away from the centre or go to [Nono](nono).'
@@ -367,13 +371,19 @@
     es:
       - 'Subir al [cerro Uritorco](cerro-uritorco)'
       - 'Caminar por [Los Terrones](los-terrones)'
-      - 'Ir hasta El Zapato, con vista al lago del [dique El Cajón](dique-el-cajon)'
+      - 'Ir hasta [El Zapato](el-zapato), con vista al lago del [dique El Cajón](dique-el-cajon)'
+      - 'Bañarte entre los granitos de [Los Mogotes](los-mogotes)'
       - 'Refrescarte en el [balneario La Toma](balneario-la-toma), sobre el río Calabalumba'
+      - 'Salir a [Agua de los Palos](agua-de-los-palos) y subir a Las Gemelas'
+      - 'Pasar un rato de lluvia en el [Castillo del Cómic](castillo-del-comic)'
     en:
-      - 'Climb [Mount Uritorco](cerro-uritorco)'
+      - 'Climb [Cerro Uritorco](cerro-uritorco)'
       - 'Walk through [Los Terrones](los-terrones)'
-      - 'Go to El Zapato rock, overlooking [El Cajón reservoir](dique-el-cajon)'
-      - 'Cool off at [La Toma](balneario-la-toma), on the Calabalumba river'
+      - 'Go to [El Zapato](el-zapato), with a view of the lake at [El Cajón dam](dique-el-cajon)'
+      - 'Swim among the granite of [Los Mogotes](los-mogotes)'
+      - 'Cool off at [La Toma beach](balneario-la-toma), on the Calabalumba river'
+      - 'Head to [Agua de los Palos](agua-de-los-palos) and climb Las Gemelas'
+      - 'Spend a rainy hour at the [Comic Castle](castillo-del-comic)'
   tip:
     es: 'Antes de subir al Uritorco hay que completar una declaración jurada: es zona de riesgo según la ley provincial 9856.'
     en: 'Before climbing Uritorco you must fill in a sworn statement: it is a risk area under provincial law 9856.'
@@ -415,12 +425,14 @@
       - 'Pasar el día en las playas y ollas del [río Quilpo](rio-quilpo)'
       - 'Subir al cerro de la Cruz al atardecer'
       - 'Recorrer la feria de artesanos de la plaza Cacique Tulián'
-      - 'Visitar el Museo Hippie'
+      - 'Visitar el [Museo Hippie](museo-hippie)'
+      - 'Acercarte al [dique de Cruz del Eje](dique-cruz-del-eje) y a la [casa de Illia](casa-museo-illia)'
     en:
-      - 'Spend the day at the beaches and pools of the [Quilpo river](rio-quilpo)'
+      - 'Spend the day on the beaches and pools of the [Quilpo river](rio-quilpo)'
       - 'Climb Cerro de la Cruz at sunset'
       - 'Browse the craft fair on Plaza Cacique Tulián'
-      - 'Visit the Hippie museum'
+      - 'Visit the [Hippie Museum](museo-hippie)'
+      - 'Drive over to [Cruz del Eje dam](dique-cruz-del-eje) and [Illia’s house](casa-museo-illia)'
   tip:
     es: 'Solo la avenida de acceso está asfaltada y hay poca iluminación pública: de noche, llevá linterna.'
     en: 'Only the access avenue is paved and there is little street lighting: carry a torch at night.'
@@ -456,12 +468,14 @@
     es:
       - 'Mirar aves en el [Parque Nacional Ansenuza](parque-nacional-ansenuza)'
       - 'Navegar hasta la desembocadura del río Xanaes'
-      - 'Visitar el museo Gran Hotel Viena'
+      - 'Visitar el [museo Gran Hotel Viena](museo-gran-hotel-viena)'
+      - 'Entender la laguna en el [Museo de Ciencias Naturales](museo-ciencias-naturales-miramar)'
       - 'Quedarte en la playa hasta el atardecer'
     en:
       - 'Watch birds in [Ansenuza National Park](parque-nacional-ansenuza)'
-      - 'Take a boat to the mouth of the Xanaes river'
-      - 'Visit the Gran Hotel Viena museum'
+      - 'Sail to the mouth of the Xanaes river'
+      - 'Visit the [Gran Hotel Viena museum](museo-gran-hotel-viena)'
+      - 'Understand the lagoon at the [Natural Sciences Museum](museo-ciencias-naturales-miramar)'
       - 'Stay on the beach until sunset'
   photos:
     - 'Laguna de Mar Chiquita, Córdoba.jpg'
@@ -494,13 +508,13 @@
   todo:
     es:
       - 'Hacer la visita guiada a los aleros con pinturas de la [reserva](reserva-cerro-colorado)'
-      - 'Visitar la casa museo de Atahualpa Yupanqui y caminar el sendero El Silencio'
+      - 'Visitar la [casa museo de Atahualpa Yupanqui](museo-atahualpa-yupanqui) y caminar el sendero El Silencio'
       - 'Pasar por el Museo Arqueológico'
       - 'Bajar al río Los Tártagos'
     en:
       - 'Take the guided visit to the painted shelters of the [reserve](reserva-cerro-colorado)'
-      - 'Visit the Atahualpa Yupanqui house museum and walk the El Silencio trail'
-      - 'Stop at the Archaeological museum'
+      - 'Visit the [Atahualpa Yupanqui house museum](museo-atahualpa-yupanqui) and walk the El Silencio trail'
+      - 'Stop at the Archaeological Museum'
       - 'Go down to the Los Tártagos river'
   tip:
     es: 'A las pinturas solo se entra con un guía habilitado y se ven algunos aleros, no todos. Se llega por la RN 9 hasta Santa Elena y de ahí por la RP 21, asfaltada.'
@@ -581,13 +595,17 @@
     es:
       - 'Recorrer la feria de los sábados en la plaza'
       - 'Caminar los senderos La Calandria, El Picahueso o Los Jilgueros'
+      - 'Bañarte en el [balneario Guasmara](balneario-guasmara)'
       - 'Ir al [dique La Viña](dique-la-vina) al atardecer'
-      - 'Hacer una visita con degustación en una bodega o una olivícola'
+      - 'Hacer una visita con degustación en la [finca Las Breas](bodega-las-breas) o en otra bodega u olivícola'
+      - 'Ver la puesta de sol en el [dique Boca del Río](dique-boca-del-rio)'
     en:
       - 'Browse the Saturday fair on the square'
       - 'Walk the La Calandria, El Picahueso or Los Jilgueros trails'
-      - 'Go to the [La Viña dam](dique-la-vina) at sunset'
-      - 'Take a tasting visit at a winery or an olive mill'
+      - 'Swim at [Guasmara](balneario-guasmara)'
+      - 'Go to [La Viña dam](dique-la-vina) at sunset'
+      - 'Take a tasting visit at [Finca Las Breas](bodega-las-breas) or another winery or olive grove'
+      - 'Watch the sunset at [Boca del Río dam](dique-boca-del-rio)'
   photos:
     - 'Villa de Las Rosas 05.jpg'
   wikipedia: 'Villa de las Rosas'
@@ -846,11 +864,13 @@
       - 'Subir al [cerro La Banderita](cerro-la-banderita)'
       - 'Pasar la tarde en el dique La Falda o en [Siete Cascadas](siete-cascadas)'
       - 'Salir a la Pampa de Olaen, hasta la [cascada](cascada-de-olaen)'
+      - 'Seguir al norte por [Villa Giardino](villa-giardino) y [Los Cocos](los-cocos)'
     en:
-      - 'Take the guided visit of the [Eden Hotel museum](museo-hotel-eden)'
+      - 'Take the guided tour of the [Edén Hotel Museum](museo-hotel-eden)'
       - 'Climb [Cerro La Banderita](cerro-la-banderita)'
-      - 'Spend the afternoon at La Falda dam or [Siete Cascadas](siete-cascadas)'
-      - 'Head out to the Pampa de Olaen and its [waterfall](cascada-de-olaen)'
+      - 'Spend the afternoon at La Falda dam or at [Siete Cascadas](siete-cascadas)'
+      - 'Head to the Pampa de Olaen, up to the [waterfall](cascada-de-olaen)'
+      - 'Go on north through [Villa Giardino](villa-giardino) and [Los Cocos](los-cocos)'
   notes:
     - es: 'En enero de 2026 la ocupación fue del 85 %.'
       en: 'In January 2026 occupancy was 85%.'
@@ -899,12 +919,16 @@
       - 'Subir por el sendero al [Cristo Redentor](cristo-redentor-la-cumbre)'
       - 'Visitar la [casa museo de Mujica Lainez](casa-museo-mujica-lainez), en Cruz Chica'
       - 'Ir al mirador de [Cuchi Corral](cuchi-corral) y bajar al río Pintos'
+      - 'Caminar por el muro del [dique San Jerónimo](dique-san-jeronimo)'
       - 'Salir a cabalgar: hay salidas de medio día a varias jornadas'
+      - 'Seguir a [Villa Giardino](villa-giardino) y [Los Cocos](los-cocos)'
     en:
-      - 'Walk up the trail to the [Cristo Redentor](cristo-redentor-la-cumbre)'
+      - 'Walk the trail up to the [Cristo Redentor](cristo-redentor-la-cumbre)'
       - 'Visit the [Mujica Lainez house museum](casa-museo-mujica-lainez), in Cruz Chica'
-      - 'Go to the [Cuchi Corral](cuchi-corral) lookout and down to the Pintos river'
-      - 'Go horse riding: outings run from half a day to several days'
+      - 'Go to the [Cuchi Corral](cuchi-corral) viewpoint and down to the Pintos river'
+      - 'Walk the wall of [San Jerónimo dam](dique-san-jeronimo)'
+      - 'Go horse riding: rides last from half a day to several days'
+      - 'Go on to [Villa Giardino](villa-giardino) and [Los Cocos](los-cocos)'
   photos:
     - 'La Cumbre desde el cristo.jpg'
   wikipedia: 'La Cumbre (Córdoba)'
@@ -999,12 +1023,12 @@
   todo:
     es:
       - 'Recorrer las tres grutas; en la última hay ocho morteros'
-      - 'Subir al cerro Colchiquí, unas tres horas de marcha'
-      - 'Visitar el museo Deodoro Roca'
+      - 'Subir al [cerro Colchiquí](cerro-colchiqui), unas cuatro horas ida y vuelta'
+      - 'Visitar el [centro cultural Deodoro Roca](museo-deodoro-roca)'
     en:
-      - 'Walk the three caves; the last has eight grinding holes'
-      - 'Climb Cerro Colchiquí, about three hours of walking'
-      - 'Visit the Deodoro Roca museum'
+      - 'Walk the three caves; the last has eight mortars'
+      - 'Climb [Cerro Colchiquí](cerro-colchiqui), about four hours round trip'
+      - 'Visit the [Deodoro Roca cultural centre](museo-deodoro-roca)'
   tip:
     es: 'Las grutas están en un predio privado y se paga entrada. No llega transporte público: sin auto hay que contratar un traslado en Capilla del Monte.'
     en: 'The caves are on private land and charge an entrance fee. No public transport gets there: without a car, hire a transfer in Capilla del Monte.'
@@ -1080,15 +1104,21 @@
     en: 'A town in northern Córdoba 50 km from the capital on RN 9, on the old Camino Real. Its Jesuit estancia, a World Heritage site, had vineyards and a winery and is now the National Jesuit Museum; every January the National Rodeo and Folklore Festival fills the town.'
   todo:
     es:
-      - 'Visitar el Museo Jesuítico Nacional'
+      - 'Visitar la [estancia jesuítica](estancia-jesuitica-jesus-maria), hoy Museo Jesuítico Nacional'
       - 'Subir a la Torre Céspedes y pasar por el Museo de la Ciudad'
       - 'Caminar por la reserva Parque del Oeste, sobre el río Guanusacate'
       - 'Seguir a las estancias de [Santa Catalina](estancia-santa-catalina) y [Caroya](estancia-jesuitica-caroya)'
+      - 'Pasar por el [Museo Casa Copetti](museo-casa-copetti), en Colonia Caroya'
+      - 'Ir a las [Tres Cascadas](tres-cascadas-ascochinga), por Ascochinga'
+      - 'Seguir el Camino Real a Villa del Totoral, al [museo Pinto](museo-octavio-pinto) y al [Cajón de Piedra](cajon-de-piedra)'
     en:
-      - 'Visit the National Jesuit Museum'
-      - 'Go up the Céspedes tower and stop at the City museum'
-      - 'Walk in Parque del Oeste reserve, on the Guanusacate river'
-      - 'Continue to the estancias of [Santa Catalina](estancia-santa-catalina) and [Caroya](estancia-jesuitica-caroya)'
+      - 'Visit the [Jesuit estancia](estancia-jesuitica-jesus-maria), now the National Jesuit Museum'
+      - 'Climb the Céspedes Tower and stop at the City Museum'
+      - 'Walk the Parque del Oeste reserve, on the Guanusacate river'
+      - 'Go on to the [Santa Catalina](estancia-santa-catalina) and [Caroya](estancia-jesuitica-caroya) estancias'
+      - 'Stop at the [Casa Copetti Museum](museo-casa-copetti), in Colonia Caroya'
+      - 'Go to the [Tres Cascadas](tres-cascadas-ascochinga), via Ascochinga'
+      - 'Follow the Camino Real to Villa del Totoral, for the [Pinto museum](museo-octavio-pinto) and [Cajón de Piedra](cajon-de-piedra)'
   tip:
     es: 'Durante el festival de enero conviene reservar con mucha anticipación o venir solo por el día.'
     en: 'During the January festival, book well ahead or come just for the day.'
@@ -1936,13 +1966,15 @@
     en: 'A village founded in the late 18th century, some 10 km south of Mina Clavero, with adobe houses, old general stores and a 1908 chapel by the square. The shallow, warm Los Sauces river and the Chico river, with pools among boulders, make it a calmer base than Mina Clavero.'
   todo:
     es:
-      - 'Bañarte en el río Los Sauces con los chicos y caminar hasta la juntura con el río Chico'
-      - 'Pasar la tarde en los balnearios Las Tropas o Los Remansos'
+      - 'Bañarte en el río Los Sauces con los chicos y caminar hasta [la juntura](la-juntura-nono) con el río Chico'
+      - 'Pasar la tarde en los balnearios [Paso de las Tropas](paso-de-las-tropas) o [Los Remansos](balneario-los-remansos-nono)'
+      - 'Recorrer el [Museo Rocsen](museo-rocsen)'
       - 'Salir a caballo con baqueanos por las sierras'
     en:
-      - 'Swim in the Los Sauces river with the kids and walk to its meeting with the Chico river'
-      - 'Spend the afternoon at the Las Tropas or Los Remansos river beaches'
-      - 'Go horse riding with local guides in the hills'
+      - 'Swim in the Los Sauces river with the children and walk to [the confluence](la-juntura-nono) with the Chico river'
+      - 'Spend the afternoon at the [Paso de las Tropas](paso-de-las-tropas) or [Los Remansos](balneario-los-remansos-nono) beaches'
+      - 'Tour the [Rocsen Museum](museo-rocsen)'
+      - 'Ride out with local guides in the hills'
   tip:
     es: 'En enero llena casi como Mina Clavero y se agota el alojamiento: reservá con mucha anticipación o venite en marzo.'
     en: 'In January it fills almost like Mina Clavero and lodging runs out: book far ahead or come in March.'
@@ -6784,3 +6816,1511 @@
       url: https://es.wikipedia.org/wiki/Achiras
     - title: Achiras (Agencia Córdoba Turismo)
       url: https://www.cordobaturismo.gov.ar/localidades/achiras/
+
+- id: los-cajones
+  name:
+    es: Los Cajones
+    en: Los Cajones
+  role: visit
+  kind: river
+  worth: 2
+  appeal: { water: 4, nature: 3 }
+  pos: [-31.7188, -65.007]
+  tags: [water]
+  plans:
+    - id: rio
+      what:
+        es: Bañarte en los pozones del río Los Sauces, entre rocas de formas curiosas, y seguir río abajo hasta Los Elefantes
+        en: Swim in the pools of the Los Sauces river between oddly shaped rocks, then walk downstream to Los Elefantes
+      hours: 2
+      effort: 1
+  good: [swim, picnic]
+  crowd: [4, 3, 3, 2, 1, 1, 3, 1, 1, 2, 2, 3]
+  access: paved
+  car: 'no'
+  about:
+    es: Tramo del río Los Sauces, cerca del centro de Mina Clavero, donde el cauce se cierra entre piedras grandes. El agua corre rápida y deja pozones hondos.
+    en: A stretch of the Los Sauces river near the centre of Mina Clavero where the channel closes in between big boulders. The water runs fast and leaves deep pools.
+  todo:
+    es:
+      - Zambullirte en los pozones más hondos
+      - Seguir a [Los Elefantes](los-elefantes), río abajo
+    en:
+      - Dive into the deepest pools
+      - Go on to [Los Elefantes](los-elefantes), downstream
+  tip:
+    es: 'Las tormentas de verano hacen crecer los ríos en minutos: salí del agua apenas veas nubes oscuras en las sierras. Hay rápidos y pozas hondas: con chicos, que no se aparten de tu vista.'
+    en: 'Summer storms make these rivers rise within minutes: get out of the water as soon as dark clouds build over the hills. There are rapids and deep pools: keep children in sight.'
+  sources:
+    - title: 'Verano 2025: 5 balnearios para disfrutar en Mina Clavero (Cadena 3)'
+      url: https://www.cadena3.com/noticia/cordoba/verano-2025-5-balnearios-para-disfrutar-en-mina-clavero_309589
+
+- id: los-elefantes
+  name:
+    es: Los Elefantes
+    en: Los Elefantes
+  role: visit
+  kind: river
+  worth: 2
+  appeal: { water: 4, relax: 2, nature: 2 }
+  pos: [-31.7224, -65.0143]
+  tags: [water]
+  plans:
+    - id: rio
+      what:
+        es: Pasar la tarde en el balneario del río Los Sauces, entre rocas con forma de elefante
+        en: Spend the afternoon at the Los Sauces river beach among elephant-shaped rocks
+      hours: 2
+      effort: 1
+  good: [swim, picnic]
+  crowd: [4, 3, 3, 2, 1, 1, 3, 1, 1, 2, 2, 3]
+  access: paved
+  car: 'no'
+  about:
+    es: Balneario en el río Los Sauces, a continuación de Los Cajones, conocido por sus rocas que parecen elefantes. Es una de las paradas clásicas de Mina Clavero.
+    en: A beach on the Los Sauces river right after Los Cajones, known for rocks that look like elephants. It is one of the classic stops in Mina Clavero.
+  todo:
+    es:
+      - Sacar fotos a las rocas con forma de elefante
+      - Empezar por [Los Cajones](los-cajones), río arriba
+    en:
+      - Photograph the elephant-shaped rocks
+      - Start at [Los Cajones](los-cajones), upstream
+  tip:
+    es: 'Las tormentas de verano hacen crecer los ríos en minutos: salí del agua apenas veas nubes oscuras en las sierras.'
+    en: 'Summer storms make these rivers rise within minutes: get out of the water as soon as dark clouds build over the hills.'
+  sources:
+    - title: 'Verano 2025: 5 balnearios para disfrutar en Mina Clavero (Cadena 3)'
+      url: https://www.cadena3.com/noticia/cordoba/verano-2025-5-balnearios-para-disfrutar-en-mina-clavero_309589
+
+- id: balneario-abuela-teresa
+  name:
+    es: Balneario Abuela Teresa
+    en: Abuela Teresa river spot
+  role: visit
+  kind: river
+  worth: 2
+  appeal: { water: 4, relax: 2 }
+  pos: [-31.6581, -64.9483]
+  tags: [water]
+  plans:
+    - id: rio
+      what:
+        es: Alternar entre zonas playas bajas y pozas hondas para saltar, con caminatas cortas por los senderos del balneario
+        en: Alternate between shallow stretches and deep pools for jumping, with short walks on the spot’s trails
+      hours: 3
+      effort: 1
+  good: [swim, picnic]
+  crowd: [4, 3, 3, 2, 1, 1, 3, 1, 1, 2, 2, 3]
+  access: gravel
+  car: needed
+  about:
+    es: Balneario en el nacimiento del río Hondo, a unos 11 km de la plaza de Mina Clavero. Tiene sectores bajos y pozas hondas, restaurante y senderos.
+    en: A river spot at the source of the Río Hondo, about 11 km from Mina Clavero’s main square. It has shallow stretches and deep pools, a restaurant and trails.
+  todo:
+    es:
+      - Saltar a las pozas más hondas
+      - Caminar por los senderos del lugar
+    en:
+      - Jump into the deepest pools
+      - Walk the spot’s trails
+  tip:
+    es: 'Confirmá el estado del camino antes de ir y no te metas al río si el agua cambia de color: crece rápido con las lluvias.'
+    en: 'Check the state of the road before going and stay out if the water changes colour: it rises fast with rain.'
+  sources:
+    - title: 'Verano 2025: 5 balnearios para disfrutar en Mina Clavero (Cadena 3)'
+      url: https://www.cadena3.com/noticia/cordoba/verano-2025-5-balnearios-para-disfrutar-en-mina-clavero_309589
+
+- id: la-toma-mina-clavero
+  name:
+    es: La Toma de Mina Clavero
+    en: La Toma, Mina Clavero
+  role: visit
+  kind: river
+  worth: 2
+  appeal: { water: 4, relax: 3 }
+  pos: [-31.7133, -64.9688]
+  tags: [water]
+  plans:
+    - id: toboganes
+      what:
+        es: Bajar por los toboganes naturales del río y nadar en los tramos hondos
+        en: Slide down the river’s natural water slides and swim the deep stretches
+      hours: 3
+      effort: 1
+  good: [swim, kids, picnic]
+  crowd: [5, 4, 3, 2, 1, 1, 3, 1, 1, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: Balneario sobre el río Mina Clavero, unos kilómetros al este del pueblo, con toboganes naturales, cascaditas y tramos profundos. Tiene confitería y almacén.
+    en: A beach on the Mina Clavero river a few kilometres east of town, with natural water slides, small falls and deep stretches. It has a tea house and a shop.
+  todo:
+    es:
+      - Deslizarte por los toboganes de piedra
+      - Tomar algo en la confitería
+    en:
+      - Ride the stone slides
+      - Have something at the tea house
+  tip:
+    es: 'El estacionamiento es pago. Las tormentas de verano hacen crecer los ríos en minutos: salí del agua apenas veas nubes oscuras en las sierras.'
+    en: 'Parking is paid. Summer storms make these rivers rise within minutes: get out of the water as soon as dark clouds build over the hills.'
+  sources:
+    - title: 'Verano 2025: 5 balnearios para disfrutar en Mina Clavero (Cadena 3)'
+      url: https://www.cadena3.com/noticia/cordoba/verano-2025-5-balnearios-para-disfrutar-en-mina-clavero_309589
+
+- id: reserva-chancani
+  name:
+    es: Reserva Chancaní
+    en: Chancaní Reserve
+  role: visit
+  kind: park
+  worth: 2
+  appeal: { wildlife: 4, nature: 3 }
+  pos: [-31.3724, -65.4458]
+  tags: [mountain, wildlife]
+  plans:
+    - id: visita
+      what:
+        es: Recorrer los senderos de la reserva y buscar cóndores en la Quebrada de la Mermela
+        en: Walk the reserve’s trails and look for condors in the Mermela gorge
+      hours: 4
+      effort: 2
+      best: morning
+  crowd: [3, 2, 2, 2, 1, 1, 2, 1, 1, 1, 1, 2]
+  access: gravel
+  car: needed
+  about:
+    es: Reserva provincial de más de 5.000 hectáreas en el departamento Pocho, entre sierra y llanura, con una colonia de cría de cóndores. Se llega por la ruta 15 hasta Pocho y la 28.
+    en: A provincial reserve of over 5,000 hectares in Pocho department, between hills and plain, with a condor breeding colony. You get there by road 15 to Pocho and then road 28.
+  todo:
+    es:
+      - Mirar cóndores desde la Quebrada de la Mermela
+      - Hacer el sendero de interpretación por la Pampa de Pocho
+    en:
+      - Watch condors from the Mermela gorge
+      - Walk the interpretive trail across the Pampa de Pocho
+  tip:
+    es: 'Es un área protegida: seguí a los guardaparques, quedate en los senderos y no hagas fuego. Consultá antes en Ambiente de la provincia cómo y cuándo se visita, y llevá agua y combustible: no hay servicios.'
+    en: 'It is a protected area: follow the rangers, stay on the trails and light no fires. Ask the provincial environment office first how and when to visit, and bring water and fuel: there are no services.'
+  sources:
+    - title: Reserva Chancaní (Promociones Aéreas)
+      url: https://promociones-aereas.com.ar/guia/ecoturismo-en-cordoba-descubri-la-reservar-forestal-chancani-c
+
+- id: dique-boca-del-rio
+  name:
+    es: Dique Boca del Río
+    en: Boca del Río dam
+  role: visit
+  kind: lake
+  worth: 1
+  appeal: { nature: 2, relax: 2 }
+  pos: [-31.9132, -65.1125]
+  tags: [water]
+  plans:
+    - id: atardecer
+      what:
+        es: Sentarte a la orilla del dique con mate y esperar la puesta de sol detrás de las sierras
+        en: Sit by the dam with a mate and wait for the sun to set behind the hills
+      hours: 2
+      effort: 1
+      best: afternoon
+  good: [picnic, kids]
+  crowd: [3, 2, 2, 2, 1, 1, 2, 1, 1, 1, 1, 2]
+  access: gravel
+  car: needed
+  about:
+    es: Dique nivelador donde llega el río Los Sauces, cerca de Las Tapias, a unos 40 km de Mina Clavero. Se viene a mirar la puesta de sol y a hacer un picnic.
+    en: A levelling dam where the Los Sauces river ends up, near Las Tapias and some 40 km from Mina Clavero. People come for the sunset and a picnic.
+  todo:
+    es:
+      - Hacer un picnic frente a las sierras
+      - Quedarte hasta el atardecer
+    en:
+      - Have a picnic facing the hills
+      - Stay until sunset
+  tip:
+    es: 'Es un lugar de pocos servicios: llevá agua y lo que vayas a comer.'
+    en: 'There are few services: bring water and food.'
+  sources:
+    - title: El pueblito de Córdoba que esconde cascadas (Crónica)
+      url: https://www.cronica.com.ar/sociedad/un-paraiso-en-la-tierra-el-pueblito-que-esconde-cascadas-de-aguas-cristalinas-2165/
+
+- id: bodega-las-breas
+  name:
+    es: Finca Las Breas
+    en: Las Breas estate
+  role: visit
+  kind: winery
+  worth: 1
+  appeal: { wine: 3 }
+  pos: [-31.9578, -65.0946]
+  tags: [wine]
+  plans:
+    - id: visita
+      what:
+        es: Hacer la visita guiada por la finca y probar sus malbec y sus aceitunas
+        en: Take the guided tour of the estate and taste its malbec and olives
+      hours: 1.5
+      effort: 1
+  crowd: [3, 2, 2, 2, 1, 1, 2, 1, 1, 1, 1, 2]
+  access: paved
+  car: needed
+  openDays: [1, 2, 3, 4, 5, 6]
+  about:
+    es: Bodega y olivícola de Las Tapias, a unos 6 km de Villa Dolores, fundada en 2004. La visita guiada termina en una degustación de vinos y aceitunas.
+    en: A winery and olive grove at Las Tapias, about 6 km from Villa Dolores, founded in 2004. The guided tour ends with a tasting of wines and olives.
+  todo:
+    es:
+      - Probar el malbec y las aceitunas en salmuera
+    en:
+      - Taste the malbec and the brined olives
+  tip:
+    es: 'Confirmá días y horarios antes de ir: los domingos no suele haber visitas.'
+    en: 'Confirm days and hours before going: Sundays usually have no visits.'
+  sources:
+    - title: Un paseo con degustación en Finca Las Breas (Cadena 3)
+      url: https://www.cadena3.com/noticia/siempre-juntos/un-paseo-con-degustacion-en-finca-las-breas-de-las-tapias_277874
+
+- id: balneario-los-remansos-nono
+  name:
+    es: Balneario Los Remansos
+    en: Los Remansos river spot
+  role: visit
+  kind: river
+  worth: 2
+  appeal: { water: 4, relax: 3 }
+  pos: [-31.7982, -64.9828]
+  tags: [water]
+  plans:
+    - id: rio
+      what:
+        es: Pasar el día en el río Chico, entre pozones y rocas que sirven de trampolín, con el Champaquí de fondo
+        en: Spend the day on the Río Chico among pools and rocks that work as diving boards, with Champaquí behind
+      hours: 3
+      effort: 1
+  good: [swim, kids, picnic]
+  crowd: [5, 4, 3, 2, 1, 1, 3, 1, 1, 2, 2, 3]
+  access: gravel
+  car: helps
+  about:
+    es: Balneario del río Chico, cerca de Nono y de la juntura con el Los Sauces, con pozones hondos, playas amplias y vista al Champaquí. Tiene proveeduría, baños y guardavidas.
+    en: A beach on the Río Chico near Nono and its confluence with the Los Sauces, with deep pools, wide beaches and a view of Champaquí. It has a shop, toilets and lifeguards.
+  todo:
+    es:
+      - Nadar en los pozones y trepar a las rocas
+      - Caminar hasta [La Juntura](la-juntura-nono)
+    en:
+      - Swim in the pools and climb the rocks
+      - Walk to [La Juntura](la-juntura-nono)
+  tip:
+    es: 'El estacionamiento se paga en verano. Las tormentas de verano hacen crecer los ríos en minutos: salí del agua apenas veas nubes oscuras en las sierras.'
+    en: 'Parking is paid in summer. Summer storms make these rivers rise within minutes: get out of the water as soon as dark clouds build over the hills.'
+  sources:
+    - title: Un balneario con ollitas profundas en Nono (Cadena 3)
+      url: https://www.cadena3.com/noticia/cordoba/un-balneario-con-ollitas-profundas-para-visitar-en-nono_314778
+
+- id: la-juntura-nono
+  name:
+    es: La Juntura
+    en: La Juntura
+  role: visit
+  kind: trail
+  worth: 2
+  appeal: { water: 3, relax: 3, nature: 2 }
+  pos: [-31.8035, -65.0113]
+  tags: [water]
+  plans:
+    - id: caminata
+      what:
+        es: Caminar por la costa hasta donde se juntan el río Chico y el Los Sauces, con playas de arena dorada
+        en: Walk along the bank to where the Chico and Los Sauces rivers meet, with golden-sand beaches
+      hours: 1.5
+      effort: 1
+  good: [kids, swim, dogs]
+  crowd: [4, 3, 3, 2, 1, 1, 3, 1, 1, 2, 2, 3]
+  access: paved
+  car: 'no'
+  about:
+    es: Punto donde el río Chico, de pozones, y el Los Sauces, más cálido y bajo, se juntan junto a Nono. Hay un sendero señalizado desde el pueblo.
+    en: The point where the Chico river, with its pools, meets the warmer, shallower Los Sauces beside Nono. A marked trail leads there from the village.
+  todo:
+    es:
+      - Caminar el sendero desde el pueblo
+      - Bañarte en el tramo del Los Sauces
+    en:
+      - Walk the trail from the village
+      - Swim in the Los Sauces stretch
+  tip:
+    es: 'Las tormentas de verano hacen crecer los ríos en minutos: salí del agua apenas veas nubes oscuras en las sierras.'
+    en: 'Summer storms make these rivers rise within minutes: get out of the water as soon as dark clouds build over the hills.'
+  sources:
+    - title: 'Ruta 14: 8 paradas para disfrutar los paisajes de Córdoba (Cadena 3)'
+      url: https://www.cadena3.com/noticia/cordoba/ruta-14-8-paradas-para-disfrutar-los-paisajes-de-cordoba_319902
+
+- id: piedras-rosadas-panaholma
+  name:
+    es: Piedras Rosadas
+    en: Piedras Rosadas
+  role: visit
+  kind: river
+  worth: 2
+  appeal: { water: 3, relax: 3 }
+  pos: [-31.624, -65.0527]
+  tags: [water]
+  plans:
+    - id: rio
+      what:
+        es: Pasar el día en la playa del río Panaholma, de agua clara y arena dorada
+        en: Spend the day at the Panaholma river beach, with clear water and golden sand
+      hours: 3
+      effort: 1
+  good: [swim, kids, picnic]
+  crowd: [4, 3, 3, 2, 1, 1, 3, 1, 1, 2, 2, 3]
+  access: gravel
+  car: needed
+  about:
+    es: Balneario del río Panaholma, junto al pueblo del mismo nombre y al norte de Villa Cura Brochero. El río tiene playas de arena dorada y agua templada.
+    en: A beach on the Panaholma river beside the village of that name, north of Villa Cura Brochero. The river has golden-sand beaches and mild water.
+  todo:
+    es:
+      - Tirarte en la arena y entrar al río
+      - Seguir al [balneario Las Maravillas](balneario-las-maravillas), río abajo
+    en:
+      - Lie on the sand and wade in
+      - Go on to [Las Maravillas](balneario-las-maravillas), downstream
+  tip:
+    es: 'Las tormentas de verano hacen crecer los ríos en minutos: salí del agua apenas veas nubes oscuras en las sierras.'
+    en: 'Summer storms make these rivers rise within minutes: get out of the water as soon as dark clouds build over the hills.'
+  sources:
+    - title: Río Panaholma (Wikipedia)
+      url: https://es.wikipedia.org/wiki/R%C3%ADo_Panaholma
+
+- id: balneario-guasmara
+  name:
+    es: Balneario Guasmara
+    en: Guasmara river spot
+  role: visit
+  kind: river
+  worth: 1
+  appeal: { water: 3, relax: 2 }
+  pos: [-31.945, -65.0694]
+  tags: [water]
+  plans:
+    - id: rio
+      what:
+        es: Pasar la tarde en el balneario municipal del río, a la salida de Villa de Las Rosas
+        en: Spend the afternoon at the municipal river beach just outside Villa de Las Rosas
+      hours: 2
+      effort: 1
+      best: afternoon
+  good: [swim, kids, picnic]
+  crowd: [4, 3, 3, 2, 1, 1, 3, 1, 1, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: Balneario municipal de Villa de Las Rosas, a un par de kilómetros del centro, junto al monumento al cacique Guasmara. Los arroyos de la zona bajan del Champaquí.
+    en: The municipal river beach of Villa de Las Rosas, a couple of kilometres from the centre, by the monument to Cacique Guasmara. The area’s streams come down from Champaquí.
+  todo:
+    es:
+      - Bañarte en el río
+      - Volver al pueblo por los senderos de los Zorzales y los Jilgueros
+    en:
+      - Swim in the river
+      - Return to the village by the trails of the Zorzales and Jilgueros
+  tip:
+    es: 'Las tormentas de verano hacen crecer los ríos en minutos: salí del agua apenas veas nubes oscuras en las sierras.'
+    en: 'Summer storms make these rivers rise within minutes: get out of the water as soon as dark clouds build over the hills.'
+  sources:
+    - title: Cinco sitios imperdibles para conocer en Traslasierra (Cadena 3)
+      url: https://www.cadena3.com/noticia/turismo/cinco-sitios-imperdibles-para-conocer-en-una-visita-a-traslasierra_357739
+
+- id: museo-arqueologico-comechingon
+  name:
+    es: Museo Arqueológico Comechingón
+    en: Comechingón Archaeological Museum
+  role: visit
+  kind: museum
+  worth: 1
+  appeal: { culture: 2 }
+  pos: [-31.7576, -64.9724]
+  tags: [culture]
+  plans:
+    - id: visita
+      what:
+        es: Recorrer las salas sobre los pueblos originarios que vivieron en Traslasierra
+        en: Walk the rooms on the native peoples who lived in Traslasierra
+      hours: 1
+      effort: 1
+  good: [rain]
+  crowd: [3, 3, 3, 3, 2, 2, 4, 2, 2, 3, 3, 3]
+  access: paved
+  car: helps
+  about:
+    es: Museo entre Mina Clavero y Nono sobre los pueblos comechingones de la zona. Sirve de parada para un día de lluvia o de calor fuerte.
+    en: A museum between Mina Clavero and Nono on the area’s Comechingón peoples. A good stop on a rainy or very hot day.
+  todo:
+    es:
+      - Ver las piezas de los pueblos comechingones
+      - Combinarlo con el [Museo Rocsen](museo-rocsen), en Nono
+    en:
+      - See the Comechingón pieces
+      - Combine it with the [Rocsen Museum](museo-rocsen), in Nono
+  tip:
+    es: Confirmá días y horarios antes de ir.
+    en: Check days and hours before going.
+  sources:
+    - title: Cinco sitios imperdibles para conocer en Traslasierra (Cadena 3)
+      url: https://www.cadena3.com/noticia/turismo/cinco-sitios-imperdibles-para-conocer-en-una-visita-a-traslasierra_357739
+
+- id: aerosilla-los-cocos
+  name:
+    es: Complejo Aerosilla Los Cocos
+    en: Los Cocos chairlift complex
+  role: visit
+  kind: viewpoint
+  worth: 2
+  appeal: { nature: 3 }
+  pos: [-30.9367, -64.4932]
+  tags: [mountain]
+  plans:
+    - id: aerosilla
+      what:
+        es: Subir en aerosilla al punto más alto del cerro, mirar las sierras y bajar en el aerotren
+        en: Ride the chairlift to the hill’s top, look out over the hills and come down on the aerotrain
+      hours: 1.5
+      effort: 1
+  good: [kids]
+  crowd: [4, 3, 3, 2, 1, 1, 3, 1, 1, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: Aerosilla de Los Cocos con vista a las sierras, un aerotren corto y un pequeño acuario. Es de los paseos más pensados para chicos del pueblo.
+    en: The Los Cocos chairlift with views of the hills, a short aerotrain and a small aquarium. One of the village’s outings most aimed at children.
+  todo:
+    es:
+      - Subir en la aerosilla
+      - Seguir al [parque El Descanso](parque-el-descanso), a pocas cuadras
+    en:
+      - Ride the chairlift
+      - Go on to [El Descanso park](parque-el-descanso), a few blocks away
+  tip:
+    es: Confirmá horarios y precios antes de ir; con viento fuerte o lluvia puede no funcionar.
+    en: Check hours and prices before going; it may not run in strong wind or rain.
+  sources:
+    - title: Aerosillas y un laberinto en Los Cocos (Ámbito)
+      url: https://www.ambito.com/lifestyle/aerosillas-y-un-imponente-laberinto-el-rincon-cordoba-que-es-perfecto-visitar-los-mas-chicos-n6288320
+
+- id: parque-el-descanso
+  name:
+    es: Parque El Descanso
+    en: El Descanso park
+  role: visit
+  kind: park
+  worth: 2
+  appeal: { relax: 2, culture: 2 }
+  pos: [-30.9372, -64.495]
+  tags: [culture]
+  plans:
+    - id: visita
+      what:
+        es: Perderte en el laberinto de cercos vivos y entrar a los museos y a la capilla antigua del parque
+        en: Get lost in the living-hedge labyrinth and visit the park’s museums and old chapel
+      hours: 2
+      effort: 1
+  good: [kids]
+  crowd: [4, 3, 3, 2, 1, 1, 3, 1, 1, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: Parque de Los Cocos cuyo centro es un gran laberinto de cercos vivos, con museos de objetos antiguos y una capilla histórica. Va bien con chicos.
+    en: A park in Los Cocos built around a big living-hedge labyrinth, with museums of antiques and a historic chapel. Good with children.
+  todo:
+    es:
+      - Encontrar la salida del laberinto
+      - Recorrer los museos y la capilla
+    en:
+      - Find the way out of the labyrinth
+      - Visit the museums and the chapel
+  tip:
+    es: Confirmá horarios y precios antes de ir.
+    en: Check hours and prices before going.
+  sources:
+    - title: Aerosillas y un laberinto en Los Cocos (Ámbito)
+      url: https://www.ambito.com/lifestyle/aerosillas-y-un-imponente-laberinto-el-rincon-cordoba-que-es-perfecto-visitar-los-mas-chicos-n6288320
+
+- id: dique-san-jeronimo
+  name:
+    es: Dique San Jerónimo
+    en: San Jerónimo dam
+  role: visit
+  kind: lake
+  worth: 1
+  appeal: { nature: 3 }
+  pos: [-30.9838, -64.4608]
+  tags: [water, mountain]
+  plans:
+    - id: paseo
+      what:
+        es: Caminar por la cresta del dique de 1942 y mirar el vertedero que cae en cascada
+        en: Walk along the crest of the 1942 dam and watch the spillway fall as a waterfall
+      hours: 1.5
+      effort: 1
+  good: [picnic, dogs]
+  crowd: [4, 3, 3, 2, 1, 1, 3, 1, 1, 2, 2, 3]
+  access: gravel
+  car: needed
+  about:
+    es: Dique de arco de unos 18 metros de alto, inaugurado en 1942, a unos 8 km de La Cumbre. Se camina por el muro y hay bosque con araucarias y pájaros.
+    en: An arch dam about 18 metres high, opened in 1942, some 8 km from La Cumbre. You can walk along the wall and there is woodland with araucarias and birds.
+  todo:
+    es:
+      - Caminar por el muro del dique
+      - Comer algo en el restaurante de la entrada
+    en:
+      - Walk along the dam wall
+      - Eat at the restaurant by the entrance
+  tip:
+    es: 'Es un dique de abastecimiento: no es para bañarse. Se llega por la ruta 66 pasando la estancia El Rosario, o por la huella desde El Chorrito.'
+    en: 'It is a supply dam: not for swimming. Reach it on road 66 past Estancia El Rosario, or by the track from El Chorrito.'
+  sources:
+    - title: Un paseo único por el dique San Jerónimo de La Cumbre (Cadena 3)
+      url: https://www.cadena3.com/noticia/cordoba/un-paseo-unico-por-el-dique-san-jeronimo-de-la-cumbre_287940
+
+- id: molino-de-thea
+  name:
+    es: Molino de Thea
+    en: Molino de Thea
+  role: visit
+  kind: viewpoint
+  worth: 1
+  appeal: { nature: 2 }
+  pos: [-31.0617, -64.5129]
+  tags: [mountain]
+  plans:
+    - id: mirador
+      what:
+        es: Subir a la pérgola sobre el viejo molino y mirar el valle y el río Grande de Punilla
+        en: Climb the pergola over the old mill and look out over the valley and the Río Grande de Punilla
+      hours: 1
+      effort: 1
+      best: afternoon
+  good: [picnic]
+  crowd: [4, 3, 3, 2, 1, 1, 3, 1, 1, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: Antiguo molino de Villa Giardino, al sur del pueblo, con un mirador sobre el valle de Punilla. Es parada corta, de las que se suman al camino.
+    en: An old mill at Villa Giardino, south of the village, with a viewpoint over the Punilla valley. A short stop that fits on the way.
+  todo:
+    es:
+      - Mirar el valle desde la pérgola
+      - Seguir al [balneario Los Quimbaletes](balneario-los-quimbaletes)
+    en:
+      - Look out over the valley from the pergola
+      - Go on to [Los Quimbaletes](balneario-los-quimbaletes)
+  sources:
+    - title: Visita a Villa Giardino (Welcome Argentina)
+      url: https://www.welcomeargentina.com/lafalda/visita_villa_giardino.html
+
+- id: balneario-los-quimbaletes
+  name:
+    es: Balneario Los Quimbaletes
+    en: Los Quimbaletes river spot
+  role: visit
+  kind: river
+  worth: 1
+  appeal: { water: 3, relax: 2 }
+  pos: [-31.0389, -64.513]
+  tags: [water]
+  plans:
+    - id: arroyo
+      what:
+        es: Pasar la tarde junto al arroyo, bañarte en los pozones y hacer un picnic
+        en: Spend the afternoon by the stream, swim in the pools and have a picnic
+      hours: 3
+      effort: 1
+  good: [swim, picnic, dogs]
+  crowd: [4, 3, 3, 2, 1, 1, 3, 1, 1, 2, 2, 3]
+  access: gravel
+  car: helps
+  about:
+    es: Balneario sobre un arroyo, a unos veinte minutos del centro de Villa Giardino, con una cascada baja y sector de picnic. Es más tranquilo que los balnearios de la ruta.
+    en: A stream beach about twenty minutes from the centre of Villa Giardino, with a low waterfall and a picnic area. Quieter than the beaches along the main road.
+  todo:
+    es:
+      - Bañarte en los pozones
+      - Armar un picnic en la zona de césped
+    en:
+      - Swim in the pools
+      - Set up a picnic on the lawn
+  tip:
+    es: 'Las tormentas de verano hacen crecer los ríos en minutos: salí del agua apenas veas nubes oscuras en las sierras.'
+    en: 'Summer storms make these rivers rise within minutes: get out of the water as soon as dark clouds build over the hills.'
+  sources:
+    - title: Visita a Villa Giardino (Welcome Argentina)
+      url: https://www.welcomeargentina.com/lafalda/visita_villa_giardino.html
+
+- id: dique-el-portecelo
+  name:
+    es: Dique El Portecelo
+    en: El Portecelo dam
+  role: visit
+  kind: lake
+  worth: 1
+  appeal: { water: 3, relax: 2 }
+  pos: [-31.0488, -64.5112]
+  tags: [water]
+  plans:
+    - id: dique
+      what:
+        es: Pasar la tarde en el balneario municipal del dique y mirar aves en la costa
+        en: Spend the afternoon at the dam’s municipal beach and watch birds on the shore
+      hours: 2.5
+      effort: 1
+  good: [swim, kids, picnic]
+  crowd: [4, 3, 3, 2, 1, 1, 3, 1, 1, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: Dique de Villa Giardino con balneario y camping municipal. Es reserva natural por sus aves y plantas.
+    en: A dam at Villa Giardino with a municipal beach and campsite. It is a nature reserve for its birds and plants.
+  todo:
+    es:
+      - Bañarte en el balneario municipal
+      - Caminar la costa con prismáticos
+    en:
+      - Swim at the municipal beach
+      - Walk the shore with binoculars
+  tip:
+    es: Bañate solo en el sector habilitado y confirmá si el balneario está abierto.
+    en: Swim only in the designated area and check whether the beach is open.
+  sources:
+    - title: Visita a Villa Giardino (Welcome Argentina)
+      url: https://www.welcomeargentina.com/lafalda/visita_villa_giardino.html
+
+- id: castillo-del-comic
+  name:
+    es: Castillo del Cómic
+    en: Comic Castle
+  role: visit
+  kind: museum
+  worth: 1
+  appeal: { culture: 2 }
+  pos: [-30.8589, -64.5198]
+  tags: [culture]
+  plans:
+    - id: visita
+      what:
+        es: Recorrer las ocho salas con más de 20.000 figuras de colección y revistas de historietas
+        en: Walk the eight rooms with over 20,000 collectible figures and comic magazines
+      hours: 1.5
+      effort: 1
+  good: [rain, kids]
+  crowd: [3, 3, 3, 3, 2, 2, 4, 2, 2, 3, 3, 3]
+  access: paved
+  car: 'no'
+  about:
+    es: 'Museo en una casona de Capilla del Monte con la colección de Hernán Doering: figuras de Star Wars, DC, Marvel, Harry Potter y manga, además de juguetes antiguos y armaduras. Tiene patio con cerveza y restaurante.'
+    en: 'A museum in a Capilla del Monte mansion with Hernán Doering’s collection: Star Wars, DC, Marvel, Harry Potter and manga figures, plus antique toys and armour. It has a beer patio and restaurant.'
+  todo:
+    es:
+      - Ver las figuras y los juguetes antiguos
+      - Tomar algo en el patio
+    en:
+      - See the figures and antique toys
+      - Have a drink on the patio
+  tip:
+    es: 'Los horarios cambian entre verano y el resto del año: confirmalos antes de ir.'
+    en: 'Hours change between summer and the rest of the year: check them before going.'
+  sources:
+    - title: 'Capilla del Monte: 7 paseos elegidos (La Nación)'
+      url: https://www.lanacion.com.ar/revista-lugares/capilla-del-monte-7-paseos-elegidos-para-disfrutar-en-el-pueblo-de-los-ovnis-nid13032023/
+
+- id: agua-de-los-palos
+  name:
+    es: Agua de los Palos
+    en: Agua de los Palos
+  role: visit
+  kind: trail
+  worth: 1
+  appeal: { trek: 3, nature: 3 }
+  pos: [-30.8866, -64.4976]
+  tags: [mountain, trek]
+  plans:
+    - id: gemelas
+      what:
+        es: Subir por tu cuenta al cerro Las Gemelas y volver a la pileta y la confitería del complejo
+        en: Climb Cerro Las Gemelas on your own and come back to the complex’s pool and café
+      hours: 4
+      effort: 2
+  good: [picnic]
+  crowd: [3, 2, 2, 2, 1, 1, 2, 1, 1, 1, 1, 2]
+  access: gravel
+  car: needed
+  about:
+    es: Complejo de montaña en la estancia Las Gemelas, al sur de Capilla del Monte, con pileta, confitería y cabalgatas. Desde acá salen la subida al cerro Las Gemelas y la excursión al dique Los Alazanes.
+    en: A mountain complex on the Las Gemelas estancia, south of Capilla del Monte, with a pool, café and horse rides. The climb of Cerro Las Gemelas and the trip to Los Alazanes dam start here.
+  todo:
+    es:
+      - Subir al cerro Las Gemelas
+      - Salir a caballo con guía
+    en:
+      - Climb Cerro Las Gemelas
+      - Ride out on horseback with a guide
+  tip:
+    es: Los paseos a caballo y la excursión a Los Alazanes van siempre con guía. Llevá agua y salí temprano.
+    en: The horse rides and the trip to Los Alazanes always go with a guide. Bring water and start early.
+  sources:
+    - title: 'Capilla del Monte: 7 paseos elegidos (La Nación)'
+      url: https://www.lanacion.com.ar/revista-lugares/capilla-del-monte-7-paseos-elegidos-para-disfrutar-en-el-pueblo-de-los-ovnis-nid13032023/
+    - title: Capilla del Monte (Wikipedia)
+      url: https://es.wikipedia.org/wiki/Capilla_del_Monte
+
+- id: el-zapato
+  name:
+    es: El Zapato
+    en: El Zapato
+  role: visit
+  kind: park
+  worth: 2
+  appeal: { nature: 3 }
+  pos: [-30.8563, -64.5398]
+  tags: [mountain]
+  plans:
+    - id: paseo
+      what:
+        es: Recorrer los miradores del paseo privado hasta la roca con forma de zapato, sobre el dique El Cajón
+        en: Walk the viewpoints of the private path up to the shoe-shaped rock above El Cajón dam
+      hours: 1.5
+      effort: 1
+  crowd: [4, 3, 3, 2, 1, 1, 3, 1, 1, 2, 2, 3]
+  access: gravel
+  car: helps
+  about:
+    es: Formación de roca con forma de zapato gigante, en un paseo privado con entrada paga sobre la costa del dique El Cajón. Tiene una serie de miradores sobre el lago.
+    en: A rock formation shaped like a giant shoe, on a private path with an entry fee above El Cajón dam. A series of viewpoints look over the lake.
+  todo:
+    es:
+      - Subir por los miradores
+      - Mirar el lago desde arriba
+    en:
+      - Climb past the viewpoints
+      - Look down at the lake
+  tip:
+    es: 'Se paga entrada: confirmá precio y horarios antes de ir.'
+    en: 'There is an entry fee: check price and hours before going.'
+  sources:
+    - title: Capilla del Monte (Wikipedia)
+      url: https://es.wikipedia.org/wiki/Capilla_del_Monte
+
+- id: los-mogotes
+  name:
+    es: Los Mogotes
+    en: Los Mogotes
+  role: visit
+  kind: river
+  worth: 2
+  appeal: { water: 3, nature: 3 }
+  pos: [-30.8417, -64.5467]
+  tags: [water]
+  plans:
+    - id: rio
+      what:
+        es: Bañarte entre los mogotes de granito redondeados donde se juntan los ríos Dolores y Calabalumba
+        en: Swim among the rounded granite mogotes where the Dolores and Calabalumba rivers meet
+      hours: 3
+      effort: 1
+  good: [swim, picnic]
+  crowd: [4, 3, 3, 2, 1, 1, 3, 1, 1, 2, 2, 3]
+  access: gravel
+  car: helps
+  about:
+    es: Zona de mogotes de granito redondeados donde se encuentran los ríos Dolores y Calabalumba, al oeste de Capilla del Monte. Hay pozones y rocas para tomar sol.
+    en: An area of rounded granite mogotes where the Dolores and Calabalumba rivers meet, west of Capilla del Monte. There are pools and rocks for sunbathing.
+  todo:
+    es:
+      - Bañarte en los pozones
+      - Seguir al [Zapato](el-zapato), a menos de 2 km
+    en:
+      - Swim in the pools
+      - Go on to [El Zapato](el-zapato), less than 2 km away
+  tip:
+    es: 'Las tormentas de verano hacen crecer los ríos en minutos: salí del agua apenas veas nubes oscuras en las sierras.'
+    en: 'Summer storms make these rivers rise within minutes: get out of the water as soon as dark clouds build over the hills.'
+  sources:
+    - title: Capilla del Monte (Wikipedia)
+      url: https://es.wikipedia.org/wiki/Capilla_del_Monte
+
+- id: cerro-colchiqui
+  name:
+    es: Cerro Colchiquí
+    en: Cerro Colchiquí
+  role: visit
+  kind: peak
+  worth: 2
+  appeal: { trek: 3, nature: 4 }
+  pos: [-30.7843, -64.4278]
+  tags: [mountain, trek]
+  plans:
+    - id: ascenso
+      what:
+        es: Subir por la pendiente suave hasta la cumbre, de unos 4 km, con vista a todo el valle de Ongamira
+        en: Climb the gentle slope to the top, about 4 km, with views over the whole Ongamira valley
+      hours: 4
+      effort: 2
+      km: 4
+  crowd: [3, 2, 2, 2, 1, 1, 2, 1, 1, 1, 1, 2]
+  access: gravel
+  car: needed
+  about:
+    es: Cerro de unos 1.575 metros que protege el valle de Ongamira, también llamado Charalqueta. El camino sube de a poco y no necesita guía.
+    en: A hill of about 1,575 metres guarding the Ongamira valley, also called Charalqueta. The path climbs gently and needs no guide.
+  todo:
+    es:
+      - Subir hasta la cumbre
+      - Mirar el cielo por si pasan cóndores
+    en:
+      - Climb to the summit
+      - Scan the sky for condors
+  tip:
+    es: Evitá los días de viento, lluvia o mucho frío y salí con tiempo para bajar con luz. Las grutas de Ongamira quedan a unos 500 metros.
+    en: Avoid days of wind, rain or hard cold and leave time to come down in daylight. The Ongamira caves are about 500 metres away.
+  sources:
+    - title: Un trekking por la historia ancestral de Ongamira (Cadena 3)
+      url: https://www.cadena3.com/noticia/cordoba/un-trekking-por-la-historia-ancestral-de-ongamira_279948
+    - title: Cuevas de Ongamira (Wikipedia)
+      url: https://es.wikipedia.org/wiki/Cuevas_de_Ongamira
+
+- id: museo-deodoro-roca
+  name:
+    es: Centro cultural Deodoro Roca
+    en: Deodoro Roca Cultural Centre
+  role: visit
+  kind: museum
+  worth: 1
+  appeal: { culture: 2 }
+  pos: [-30.7772, -64.3871]
+  tags: [culture]
+  plans:
+    - id: visita
+      what:
+        es: Recorrer el centro cultural del valle de Ongamira, con piezas arqueológicas de la zona
+        en: Visit the Ongamira valley cultural centre, with archaeological pieces from the area
+      hours: 1
+      effort: 1
+  good: [rain]
+  crowd: [3, 2, 2, 2, 1, 1, 2, 1, 1, 1, 1, 2]
+  access: gravel
+  car: needed
+  about:
+    es: Centro cultural y museo en el valle de Ongamira, al que se llega por la ruta provincial 17. Suma piezas arqueológicas y objetos de época al paseo por las grutas.
+    en: A cultural centre and museum in the Ongamira valley, reached by provincial road 17. It adds archaeological pieces and period objects to a visit to the caves.
+  todo:
+    es:
+      - Ver las piezas arqueológicas
+      - Combinarlo con las grutas de [Ongamira](ongamira)
+    en:
+      - See the archaeological pieces
+      - Combine it with the caves at [Ongamira](ongamira)
+  tip:
+    es: 'Confirmá días y horarios antes de ir: queda lejos de cualquier otro servicio.'
+    en: 'Check days and hours before going: it is far from other services.'
+  sources:
+    - title: Capilla del Monte (Wikipedia)
+      url: https://es.wikipedia.org/wiki/Capilla_del_Monte
+
+- id: dique-cruz-del-eje
+  name:
+    es: Dique de Cruz del Eje
+    en: Cruz del Eje dam
+  role: visit
+  kind: lake
+  worth: 1
+  appeal: { water: 3, relax: 2 }
+  pos: [-30.7619, -64.7525]
+  tags: [water]
+  plans:
+    - id: dique
+      what:
+        es: Caminar por el paredón, pescar o salir en bote y en banana desde el parador Yaco Huasi
+        en: Walk the dam wall, fish, or go out by boat and banana boat from the Yaco Huasi spot
+      hours: 3
+      effort: 1
+  good: [picnic, kids]
+  crowd: [3, 2, 2, 2, 1, 1, 2, 1, 1, 1, 1, 2]
+  access: paved
+  car: helps
+  about:
+    es: Embalse de unas 1.300 hectáreas a 7 km de la ciudad, con un muro de unos 3 km de largo. Se pesca trucha y pejerrey y hay deportes náuticos.
+    en: A reservoir of some 1,300 hectares 7 km from the city, with a wall about 3 km long. People fish trout and silverside and do water sports.
+  todo:
+    es:
+      - Caminar el paredón
+      - Alquilar un bote en el parador Yaco Huasi
+    en:
+      - Walk the dam wall
+      - Rent a boat at the Yaco Huasi spot
+  tip:
+    es: 'En verano el calor es fuerte en esta zona: ir temprano o al atardecer.'
+    en: 'Summers are very hot here: go early or at sunset.'
+  sources:
+    - title: Embalse de Cruz del Eje (Wikipedia)
+      url: https://es.wikipedia.org/wiki/Embalse_de_Cruz_del_Eje
+    - title: El parador Yaco Huasi en Cruz del Eje (Cadena 3)
+      url: https://www.cadena3.com/noticia/edicion-2024/el-parador-yaco-huasi-en-cruz-del-eje-un-lugar-para-disfrutar-y-refrescarse_379904
+
+- id: casa-museo-illia
+  name:
+    es: Casa Museo Arturo Illia
+    en: Arturo Illia House Museum
+  role: visit
+  kind: museum
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-30.7233, -64.8056]
+  tags: [culture, city]
+  plans:
+    - id: visita
+      what:
+        es: Recorrer con guía la casa donde vivió y atendió como médico el presidente Illia
+        en: Take a guided tour of the house where President Illia lived and worked as a doctor
+      hours: 1
+      effort: 1
+  good: [rain]
+  crowd: [3, 3, 3, 3, 2, 2, 4, 2, 2, 3, 3, 3]
+  access: paved
+  car: 'no'
+  about:
+    es: Casa de Arturo Illia en Cruz del Eje, Monumento Histórico Nacional y museo desde 2003. Conserva el mobiliario sencillo como lo dejó al asumir en 1963.
+    en: Arturo Illia’s house in Cruz del Eje, a National Historic Monument and a museum since 2003. It keeps its simple furniture as he left it when taking office in 1963.
+  todo:
+    es:
+      - Hacer la visita guiada
+      - Seguir al [dique](dique-cruz-del-eje), a 7 km
+    en:
+      - Take the guided visit
+      - Go on to the [dam](dique-cruz-del-eje), 7 km away
+  tip:
+    es: Confirmá días y horarios antes de ir.
+    en: Check days and hours before going.
+  sources:
+    - title: Cruz del Eje (Wikipedia)
+      url: https://es.wikipedia.org/wiki/Cruz_del_Eje_(provincia_de_C%C3%B3rdoba)
+
+- id: dique-pichanas
+  name:
+    es: Dique Pichanas
+    en: Pichanas dam
+  role: visit
+  kind: lake
+  worth: 1
+  appeal: { water: 2, nature: 2 }
+  pos: [-30.9224, -65.1697]
+  tags: [water]
+  plans:
+    - id: dique
+      what:
+        es: Mirar el embalse de 440 hectáreas, pescar y hacer deportes náuticos
+        en: Look over the 440-hectare reservoir, fish and do water sports
+      hours: 2
+      effort: 1
+  good: [picnic]
+  crowd: [3, 2, 2, 2, 1, 1, 2, 1, 1, 1, 1, 2]
+  access: gravel
+  car: needed
+  about:
+    es: Embalse de 440 hectáreas y muro de 54 metros, construido entre 1966 y 1978 al oeste de Villa de Soto. Se usa para pesca y deportes náuticos.
+    en: A 440-hectare reservoir with a 54-metre wall, built between 1966 and 1978 west of Villa de Soto. It is used for fishing and water sports.
+  todo:
+    es:
+      - Pescar desde la orilla
+      - Mirar el embalse desde el muro
+    en:
+      - Fish from the shore
+      - Look over the reservoir from the wall
+  tip:
+    es: 'Hay pocos servicios: llevá agua y confirmá cómo está el camino antes de ir.'
+    en: 'Services are few: bring water and check the road before going.'
+  sources:
+    - title: Villa de Soto (Wikipedia)
+      url: https://es.wikipedia.org/wiki/Villa_de_Soto_(Argentina)
+
+- id: museo-hippie
+  name:
+    es: Museo Hippie
+    en: Hippie Museum
+  role: visit
+  kind: museum
+  worth: 1
+  appeal: { culture: 2 }
+  pos: [-30.7727, -64.6429]
+  tags: [culture]
+  plans:
+    - id: visita
+      what:
+        es: Recorrer el museo de la cultura hippie, que sus dueños presentan como el primero del mundo
+        en: Visit the hippie-culture museum, which its owners present as the world’s first
+      hours: 1
+      effort: 1
+  good: [rain]
+  crowd: [3, 3, 3, 3, 2, 2, 4, 2, 2, 3, 3, 3]
+  access: gravel
+  car: helps
+  about:
+    es: Museo privado en San Marcos Sierras sobre el movimiento hippie, en un pueblo que tuvo una colonia hippie. Se suma a la feria y a los ríos del pueblo.
+    en: A private museum in San Marcos Sierras on the hippie movement, in a village that had a hippie colony. It goes with the craft fair and the village’s rivers.
+  todo:
+    es:
+      - Hacer la visita al museo
+      - Pasar por la feria de artesanos de la plaza
+    en:
+      - Visit the museum
+      - Stop at the craft fair on the square
+  tip:
+    es: 'Confirmá horarios antes de ir: es un museo privado.'
+    en: 'Check hours before going: it is a private museum.'
+  sources:
+    - title: 'San Marcos Sierras: el pueblo hippie (Welcome Argentina)'
+      url: https://www.welcomeargentina.com/san-marcos-sierras/the-town.html
+
+- id: tres-cascadas-ascochinga
+  name:
+    es: Tres Cascadas de Ascochinga
+    en: Tres Cascadas of Ascochinga
+  role: visit
+  kind: waterfall
+  worth: 2
+  appeal: { water: 3, nature: 3 }
+  pos: [-30.9418, -64.3201]
+  tags: [water, forest]
+  plans:
+    - id: cascada
+      what:
+        es: Caminar 400 m desde el estacionamiento hasta la cascada y bañarte en las ollas
+        en: Walk 400 m from the car park to the waterfall and swim in its pools
+      hours: 3
+      effort: 1
+  good: [swim, picnic]
+  crowd: [5, 4, 3, 2, 1, 1, 3, 1, 1, 2, 2, 3]
+  access: gravel
+  car: needed
+  about:
+    es: Salto escalonado del río Ascochinga, a unos 7 km de ripio de la ruta, con ollas profundas de agua clara dentro de una reserva. El agua tiene mucha corriente.
+    en: A stepped fall on the Ascochinga river, about 7 km of gravel off the road, with deep pools of clear water inside a reserve. The current is strong.
+  todo:
+    es:
+      - Bañarte bajo la cascada
+      - 'Llevar mate y comida: no hay comercios'
+    en:
+      - Swim beneath the fall
+      - 'Bring mate and food: there are no shops'
+  tip:
+    es: 'Las piedras grandes resbalan: llevá calzado firme. El cupo de autos es limitado y no se permiten mascotas, música ni fuego. Las tormentas de verano hacen crecer los ríos en minutos: salí del agua apenas veas nubes oscuras en las sierras.'
+    en: 'The big stones are slippery: wear sturdy shoes. Car numbers are limited and pets, music and fires are not allowed. Summer storms make these rivers rise within minutes: get out of the water as soon as dark clouds build over the hills.'
+  sources:
+    - title: La belleza del balneario Las Tres Cascadas en Ascochinga (Cadena 3)
+      url: https://www.cadena3.com/noticia/cordoba/la-belleza-del-balneario-las-tres-cascadas-en-ascochinga_279423
+    - title: Un paraíso con ollas y cascadas a 50 km de Córdoba (Cadena 3)
+      url: https://www.cadena3.com/noticia/cordoba/un-paraiso-con-ollas-y-cascadas-a-50-km-de-cordoba_314988
+
+- id: museo-casa-copetti
+  name:
+    es: Museo de la Friulanidad Casa Copetti
+    en: Casa Copetti Friulian Museum
+  role: visit
+  kind: museum
+  worth: 1
+  appeal: { culture: 2 }
+  pos: [-31.0271, -64.0431]
+  tags: [culture]
+  plans:
+    - id: visita
+      what:
+        es: Recorrer con guía la casa de 1896 con la vida cotidiana de los inmigrantes friulanos
+        en: Take a guided tour of the 1896 house showing the daily life of Friulian immigrants
+      hours: 1
+      effort: 1
+  good: [rain]
+  crowd: [3, 3, 3, 3, 2, 2, 4, 2, 2, 3, 3, 3]
+  access: paved
+  car: helps
+  openDays: [0, 2, 3, 4, 5, 6]
+  about:
+    es: Casa de 1896 en Colonia Caroya, Monumento Histórico, con ropa, utensilios, muebles y herramientas de los inmigrantes friulanos. Está a cargo de la municipalidad.
+    en: An 1896 house in Colonia Caroya, a Historic Monument, with the clothes, utensils, furniture and tools of Friulian immigrants. It is run by the municipality.
+  todo:
+    es:
+      - Hacer la visita guiada
+      - Seguir a la [estancia jesuítica](estancia-jesuitica-caroya) y a la [bodega La Caroyense](bodega-la-caroyense)
+    en:
+      - Take the guided tour
+      - Go on to the [Jesuit estancia](estancia-jesuitica-caroya) and [La Caroyense winery](bodega-la-caroyense)
+  tip:
+    es: 'Abre de martes a domingo: confirmá los horarios.'
+    en: 'It opens Tuesday to Sunday: check the hours.'
+  sources:
+    - title: Museo de la Friulanidad Casa Copetti (Welcome Argentina)
+      url: https://www.welcomeargentina.com/colonia-caroya/museum-friulanidad-casa-copetti.html
+
+- id: museo-octavio-pinto
+  name:
+    es: Casa Museo Octavio Pinto
+    en: Octavio Pinto House Museum
+  role: visit
+  kind: museum
+  worth: 1
+  appeal: { culture: 2 }
+  pos: [-30.7044, -64.0689]
+  tags: [culture]
+  plans:
+    - id: visita
+      what:
+        es: Ver las obras del pintor Octavio Pinto y recorrer la casa frente a la plaza
+        en: See the paintings of Octavio Pinto and walk the house on the square
+      hours: 1
+      effort: 1
+  good: [rain]
+  crowd: [3, 3, 3, 3, 2, 2, 4, 2, 2, 3, 3, 3]
+  access: paved
+  car: helps
+  about:
+    es: Casa museo frente a la plaza de Villa del Totoral, con obras del pintor Octavio Pinto y la historia de los exiliados republicanos españoles que pasaron por el pueblo, como Rafael Alberti. La entrada es gratuita.
+    en: A house museum on the square of Villa del Totoral, with paintings by Octavio Pinto and the story of the Spanish republican exiles who passed through the village, such as Rafael Alberti. Entry is free.
+  todo:
+    es:
+      - Ver las obras de Pinto
+      - Mirar las esculturas de Pinto, Neruda y Alberti en la entrada
+    en:
+      - See Pinto’s paintings
+      - Look at the sculptures of Pinto, Neruda and Alberti at the entrance
+  tip:
+    es: Hay guías; confirmá los horarios antes de ir.
+    en: Guides are available; check the hours before going.
+  sources:
+    - title: Casa museo de Octavio Pinto en Villa del Totoral (Cadena 3)
+      url: https://www.cadena3.com/noticia/caminos-de-la-cultura/un-viaje-cultural-hacia-la-casa-museo-de-octavio-pinto-en-villa-del-totoral_406098
+
+- id: cajon-de-piedra
+  name:
+    es: Cajón de Piedra
+    en: Cajón de Piedra
+  role: visit
+  kind: river
+  worth: 1
+  appeal: { water: 3, nature: 2 }
+  pos: [-30.7001, -64.0814]
+  tags: [water]
+  plans:
+    - id: rio
+      what:
+        es: Bañarte en la pileta natural que forman las pequeñas cascadas del río Totoral y buscar los morteros en las piedras
+        en: Swim in the natural pool formed by small falls on the Totoral river and look for the grinding holes in the rocks
+      hours: 2.5
+      effort: 1
+  good: [swim, picnic]
+  crowd: [4, 3, 3, 2, 1, 1, 3, 1, 1, 2, 2, 3]
+  access: gravel
+  car: needed
+  about:
+    es: Balneario del río Totoral, también llamado La Cascadita, donde pequeñas cascadas forman una pileta natural entre piedras. En las rocas se ven morteros que dejaron los comechingones.
+    en: A swimming spot on the Totoral river, also known as La Cascadita, where small falls form a natural pool among rocks. The rocks show grinding holes left by the Comechingones.
+  todo:
+    es:
+      - Bañarte en la pileta natural
+      - Buscar los morteros en las piedras
+    en:
+      - Swim in the natural pool
+      - Look for the grinding holes in the rocks
+  tip:
+    es: 'Las tormentas de verano hacen crecer los ríos en minutos: salí del agua apenas veas nubes oscuras en las sierras.'
+    en: 'Summer storms make these rivers rise within minutes: get out of the water as soon as dark clouds build over the hills.'
+  sources:
+    - title: Villa del Totoral, una belleza natural del norte cordobés (Cadena 3)
+      url: https://www.cadena3.com/noticia/operativo-verano-2020/villa-del-totoral-una-belleza-natural-del-norte-cordobes_250399
+    - title: 'Camino Real: un recorrido de postas (Cadena 3)'
+      url: https://www.cadena3.com/noticia/cordoba/camino-real-un-recorrido-de-postas-que-cuentan-historias_245252
+
+- id: museo-atahualpa-yupanqui
+  name:
+    es: Casa Museo Atahualpa Yupanqui
+    en: Atahualpa Yupanqui House Museum
+  role: visit
+  kind: museum
+  worth: 3
+  appeal: { culture: 4 }
+  pos: [-30.0858, -63.9349]
+  tags: [culture]
+  plans:
+    - id: visita
+      what:
+        es: Recorrer la casa Agua Escondida, con objetos personales y recuerdos de viaje de Atahualpa Yupanqui, y tomar algo en el café
+        en: Walk through the Agua Escondida house, with Atahualpa Yupanqui’s belongings and travel mementos, and have something at the café
+      hours: 1.5
+      effort: 1
+  good: [rain]
+  crowd: [3, 2, 2, 2, 1, 1, 2, 1, 1, 1, 1, 2]
+  access: gravel
+  car: needed
+  about:
+    es: Casa Agua Escondida, al pie del cerro Colorado, donde descansó el músico Atahualpa Yupanqui. Guarda sus objetos personales, un piano y muestras que cambian cada tres meses.
+    en: The Agua Escondida house at the foot of Cerro Colorado, where the musician Atahualpa Yupanqui rested. It keeps his belongings, a piano and exhibitions that change every three months.
+  todo:
+    es:
+      - Ver los objetos personales de Yupanqui
+      - Quedarte a una de las peñas de música de los sábados
+    en:
+      - See Yupanqui’s belongings
+      - Stay for one of the Saturday music sessions
+  tip:
+    es: 'El horario publicado era de 9 a 20, todos los días: confirmalo antes de ir.'
+    en: 'The published hours were 9 to 20 every day: check them before going.'
+  sources:
+    - title: Una invitación a la historia en la casa museo de Atahualpa (Cadena 3)
+      url: https://www.cadena3.com/noticia/operativo-verano-2020/una-invitacion-a-la-historia-en-la-casa-museo-de-atahualpa_250497
+
+- id: museo-gran-hotel-viena
+  name:
+    es: Museo Gran Hotel Viena
+    en: Gran Hotel Viena Museum
+  role: visit
+  kind: heritage
+  worth: 2
+  appeal: { culture: 3 }
+  pos: [-30.9036, -62.6714]
+  tags: [culture, water]
+  plans:
+    - id: visita
+      what:
+        es: Hacer la visita guiada por el hotel de 1945 que quedó sumergido por la laguna
+        en: Take the guided tour of the 1945 hotel left behind by the lagoon
+      hours: 1
+      effort: 1
+  crowd: [4, 3, 3, 2, 1, 1, 3, 1, 1, 2, 2, 3]
+  access: paved
+  car: 'no'
+  about:
+    es: Hotel termal inaugurado en 1945 por inmigrantes alemanes sobre la costa de Mar Chiquita, abandonado después y hoy visitado con guía. Tenía médicos las 24 horas y tratamientos con barro.
+    en: A spa hotel opened in 1945 by German immigrants on the shore of Mar Chiquita, abandoned later and now visited with a guide. It had doctors round the clock and mud treatments.
+  todo:
+    es:
+      - Hacer la visita guiada
+    en:
+      - Take the guided visit
+  tip:
+    es: Las visitas son con guía y en pocos horarios por día. Confirmá en Miramar si sigue abierto antes de ir.
+    en: Visits are guided and at few times a day. Confirm in Miramar that it is still open before going.
+  sources:
+    - title: 6 imperdibles en Miramar de Ansenuza (Cadena 3)
+      url: https://www.cadena3.com/noticia/argentina/6-imperdibles-en-miramar-de-ansenuza_300768
+
+- id: museo-ciencias-naturales-miramar
+  name:
+    es: Museo de Ciencias Naturales de Miramar
+    en: Miramar Natural Sciences Museum
+  role: visit
+  kind: museum
+  worth: 1
+  appeal: { culture: 2 }
+  pos: [-30.9135, -62.6754]
+  tags: [culture, wildlife]
+  plans:
+    - id: visita
+      what:
+        es: Aprender por qué la laguna es salada y de dónde viene el nombre Ansenuza, y escuchar el canto de las aves locales
+        en: Learn why the lagoon is salty and where the name Ansenuza comes from, and hear the local birdsong
+      hours: 1
+      effort: 1
+  good: [rain, kids]
+  crowd: [3, 3, 3, 3, 2, 2, 4, 2, 2, 3, 3, 3]
+  access: paved
+  car: 'no'
+  about:
+    es: Museo de 1954 sobre la historia de la laguna Mar Chiquita, con grabaciones de aves y muestras de las que se ven en la costa. Ayuda a entender el lugar antes de salir a mirar aves.
+    en: A museum from 1954 on the history of the Mar Chiquita lagoon, with bird recordings and displays of the species seen on the shore. It helps you understand the place before going out birdwatching.
+  todo:
+    es:
+      - Ver cómo se formó la laguna
+      - Después, salir a mirar aves a la costanera
+    en:
+      - See how the lagoon formed
+      - Then go birdwatching on the waterfront
+  tip:
+    es: 'Abre a la mañana y a la tarde, con pausa al mediodía: confirmá los horarios.'
+    en: 'It opens morning and evening with a midday break: check the hours.'
+  sources:
+    - title: 6 imperdibles en Miramar de Ansenuza (Cadena 3)
+      url: https://www.cadena3.com/noticia/argentina/6-imperdibles-en-miramar-de-ansenuza_300768
+
+- id: los-cocos
+  name:
+    es: Los Cocos
+    en: Los Cocos
+  role: stay
+  kind: town
+  worth: 1
+  appeal: { relax: 3, nature: 2 }
+  pos: [-30.9251, -64.5027]
+  tags: [town, mountain]
+  nights: 2
+  crowd: [5, 4, 3, 3, 2, 2, 4, 2, 2, 3, 3, 4]
+  access: paved
+  car: helps
+  about:
+    es: 'Pueblo serrano al norte de La Falda, entre Villa Giardino y La Cumbre, pensado para ir con chicos: aerosilla, laberinto de cercos vivos y un parque de diversiones. Hay senderos fáciles entre el monte.'
+    en: 'A hill village north of La Falda, between Villa Giardino and La Cumbre, geared to families: a chairlift, a living-hedge labyrinth and an amusement park. There are easy trails through the scrub.'
+  todo:
+    es:
+      - Subir en la [aerosilla](aerosilla-los-cocos)
+      - Perderte en el laberinto del [parque El Descanso](parque-el-descanso)
+      - Ir a [Agua de los Palos](agua-de-los-palos), al pie de las Gemelas
+    en:
+      - Ride the [chairlift](aerosilla-los-cocos)
+      - Get lost in the labyrinth of [El Descanso park](parque-el-descanso)
+      - Go to [Agua de los Palos](agua-de-los-palos), at the foot of Las Gemelas
+  tip:
+    es: 'Es un pueblo chico y en invierno hay poca actividad: confirmá qué atracciones abren.'
+    en: 'It is a small village and quiet in winter: check which attractions are open.'
+  sources:
+    - title: Aerosillas y un laberinto en Los Cocos (Ámbito)
+      url: https://www.ambito.com/lifestyle/aerosillas-y-un-imponente-laberinto-el-rincon-cordoba-que-es-perfecto-visitar-los-mas-chicos-n6288320
+
+- id: villa-giardino
+  name:
+    es: Villa Giardino
+    en: Villa Giardino
+  role: stay
+  kind: town
+  worth: 1
+  appeal: { relax: 3, water: 3, nature: 2 }
+  pos: [-31.0504, -64.4969]
+  tags: [town, mountain]
+  nights: 1
+  crowd: [4, 4, 3, 2, 1, 1, 3, 1, 1, 2, 2, 3]
+  access: paved
+  car: helps
+  about:
+    es: Pueblo de Punilla entre La Falda y La Cumbre, con balnearios en arroyos y diques, un mirador en el Molino de Thea y un paseo de artesanos. Un camino de ripio llega a La Cumbre.
+    en: A Punilla village between La Falda and La Cumbre, with stream and dam beaches, a viewpoint at the Molino de Thea and a craft walk. A gravel road runs on to La Cumbre.
+  todo:
+    es:
+      - Parar en el [Molino de Thea](molino-de-thea)
+      - Bañarte en [Los Quimbaletes](balneario-los-quimbaletes) o en el [dique El Portecelo](dique-el-portecelo)
+      - Hacer el Camino de los Artesanos hasta La Cumbre
+    en:
+      - Stop at the [Molino de Thea](molino-de-thea)
+      - Swim at [Los Quimbaletes](balneario-los-quimbaletes) or at [El Portecelo dam](dique-el-portecelo)
+      - Take the Camino de los Artesanos to La Cumbre
+  tip:
+    es: 'Las tormentas de verano hacen crecer los arroyos en minutos: no los cruces si el agua cambia de color.'
+    en: 'Summer storms make the streams rise in minutes: do not cross if the water changes colour.'
+  sources:
+    - title: Visita a Villa Giardino (Welcome Argentina)
+      url: https://www.welcomeargentina.com/lafalda/visita_villa_giardino.html
+
+- id: cruz-del-eje
+  name:
+    es: Cruz del Eje
+    en: Cruz del Eje
+  role: stopover
+  pos: [-30.7219, -64.8086]
+  tags: [town]
+  appeal: {}
+  crowd: [4, 3, 3, 2, 1, 1, 3, 1, 1, 2, 2, 3]
+  access: paved
+  car: helps
+  todo:
+    es:
+      - Ver el [dique](dique-cruz-del-eje) y el parador Yaco Huasi
+      - Visitar la [casa de Illia](casa-museo-illia)
+      - Ir al [dique Pichanas](dique-pichanas), cerca de Villa de Soto
+    en:
+      - See the [dam](dique-cruz-del-eje) and the Yaco Huasi spot
+      - Visit [Illia’s house](casa-museo-illia)
+      - Go to [Pichanas dam](dique-pichanas), near Villa de Soto
+
+- id: villa-del-totoral
+  name:
+    es: Villa del Totoral
+    en: Villa del Totoral
+  role: stopover
+  pos: [-30.7046, -64.0682]
+  tags: [town]
+  appeal: {}
+  crowd: [4, 3, 3, 2, 1, 1, 3, 1, 1, 2, 2, 3]
+  access: paved
+  car: helps
+  todo:
+    es:
+      - Ver la [casa museo de Octavio Pinto](museo-octavio-pinto)
+      - Bañarte en el [Cajón de Piedra](cajon-de-piedra)
+    en:
+      - See the [Octavio Pinto house museum](museo-octavio-pinto)
+      - Swim at [Cajón de Piedra](cajon-de-piedra)
+
+- id: colonia-caroya
+  name:
+    es: Colonia Caroya
+    en: Colonia Caroya
+  role: stopover
+  pos: [-31.0221, -64.0617]
+  tags: [town]
+  appeal: {}
+  crowd: [4, 3, 3, 2, 1, 1, 3, 1, 1, 2, 2, 3]
+  access: paved
+  car: helps
+  todo:
+    es:
+      - Visitar el [Museo de la Friulanidad](museo-casa-copetti)
+      - Recorrer la [estancia jesuítica](estancia-jesuitica-caroya)
+      - Probar vino en la [bodega La Caroyense](bodega-la-caroyense)
+    en:
+      - Visit the [Friulian Museum](museo-casa-copetti)
+      - Tour the [Jesuit estancia](estancia-jesuitica-caroya)
+      - Taste wine at [La Caroyense winery](bodega-la-caroyense)
+
+- id: estancia-jesuitica-jesus-maria
+  name:
+    es: Estancia Jesuítica de Jesús María
+    en: Jesús María Jesuit Estancia
+  role: visit
+  kind: heritage
+  worth: 3
+  appeal: { culture: 5 }
+  pos: [-30.9702, -64.0974]
+  tags: [culture]
+  plans:
+    - id: museo
+      what:
+        es: Recorrer la iglesia, los claustros y la bodega, con las salas del Museo Jesuítico Nacional
+        en: Walk through the church, the cloisters and the winery, with the rooms of the National Jesuit Museum
+      hours: 2
+      effort: 1
+  good: [kids]
+  crowd: [4, 3, 3, 3, 2, 2, 4, 2, 2, 3, 2, 2]
+  access: paved
+  car: 'no'
+  openDays: [0, 2, 3, 4, 5, 6]
+  about:
+    es: Una de las estancias que los jesuitas levantaron en Córdoba, Patrimonio de la Humanidad desde el 2000. Compraron las tierras en 1618, con 20.000 cepas, y acá hacían vino; hoy es museo nacional.
+    en: One of the estancias the Jesuits built in Córdoba, a World Heritage site since 2000. They bought the land in 1618, with 20,000 vines, and made wine here; today it is a national museum.
+  todo:
+    es:
+      - Mirar los ángeles de rasgos nativos en la cúpula de la iglesia
+      - Bajar a la vieja bodega
+      - Seguir a la [posta de Sinsacate](posta-de-sinsacate), que depende del mismo museo
+    en:
+      - Look at the angels with native features in the church dome
+      - Go down to the old winery
+      - Carry on to the [Sinsacate post](posta-de-sinsacate), run by the same museum
+  notes:
+    - es: En diciembre de 2026 abría de martes a domingo de 10 a 18, con entrada gratuita.
+      en: In December 2026 it opened Tuesday to Sunday from 10:00 to 18:00, free of charge.
+      checked: '2026-12-31'
+      url: https://museojesuitico.cultura.gob.ar/
+  wikipedia: Estancia de Jesús María - Museo Jesuítico Nacional
+  sources:
+    - title: Museo Jesuítico Nacional
+      url: https://museojesuitico.cultura.gob.ar/
+    - title: 'Wikipedia: Estancia de Jesús María'
+      url: https://es.wikipedia.org/wiki/Estancia_Jesu%C3%ADtica_Jes%C3%BAs_Mar%C3%ADa
