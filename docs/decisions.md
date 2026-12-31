@@ -380,3 +380,19 @@ beds on the way worked out again, no more nights than the dates give, no visit t
 Discarded: the last whole trip wins, which loses work whenever two people edit in the same afternoon, or one of
 them without signal; and a CRDT library, which merges lists of text well but knows nothing of nights, dates or
 places that can't be visited twice, so its result would need the same settling.
+
+## 0047. A server that keeps trips it can't read (2026-12-31)
+
+Planning together needs somewhere both phones can reach. It's a Cloudflare Worker with one table: an id, a
+version number and the trip, encrypted on the phone with a key that only travels in the link's hash. So what
+0009's links promise still holds: no server of ours can see where anyone is going.
+
+It knows nothing about trips. A change says which version it was made on, and if somebody was first the server
+answers with what's there; the phone merges (0046) and tries again.
+
+There are no accounts: having the link is being in. That's one thing less to sign up for, and no personal data
+to look after. What it costs: anyone who gets the link can edit, and a trip whose link is lost on every device
+can't be recovered. Accounts can come later on top of this.
+
+Discarded: Durable Objects with live connections, more moving parts to save a few seconds of waiting; and
+Firebase and the like, another provider that would see the trips.

@@ -1,0 +1,8 @@
+// Cloudflare's runtime: its types, and neither the browser's nor (but for the tests) Node's.
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["@cloudflare/workers-types", "node"]
+  },
+  "include": ["."]
+}

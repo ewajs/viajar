@@ -10,3 +10,4 @@ playwright-report/
 .cache/
 # Compiled from data/ by `npm run data`.
 public/data/
+.wrangler/
