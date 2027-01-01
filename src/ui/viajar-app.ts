@@ -310,9 +310,7 @@ export class ViajarApp extends LitElement {
         accent-color: var(--color-accent-strong);
       }
       .tabs {
-        display: grid;
-        grid-auto-columns: 1fr;
-        grid-auto-flow: column;
+        display: flex;
         gap: 4px;
         margin: 10px 16px;
         border-radius: 999px;
@@ -320,8 +318,11 @@ export class ViajarApp extends LitElement {
         background: var(--color-accent-soft);
       }
       .tabs button {
+        flex: 1 1 auto;
         height: 40px;
+        padding: 0 4px;
         border: 0;
+        white-space: nowrap;
         border-radius: 999px;
         background: none;
         color: var(--color-muted);
@@ -408,7 +409,8 @@ export class ViajarApp extends LitElement {
       }
       @media (max-width: 839.98px) {
         :host {
-          grid-template-columns: 1fr;
+          /* Not wider than the screen, whatever a field or a name would like to measure. */
+          grid-template-columns: minmax(0, 1fr);
         }
         .area {
           position: relative;

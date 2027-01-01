@@ -101,11 +101,13 @@ export class TodayView extends ViajarElement {
       }
       .actions {
         display: flex;
+        flex-wrap: wrap;
         gap: 8px;
         margin-top: 10px;
       }
       .actions > * {
-        flex: 1;
+        flex: 1 0 auto;
+        max-width: 100%;
       }
       .place {
         display: flex;
