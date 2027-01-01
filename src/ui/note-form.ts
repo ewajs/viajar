@@ -5,7 +5,7 @@ import { t } from '../i18n/i18n.ts';
 import { shared, ViajarElement } from './base.ts';
 import { fieldStyles, moneyField, textField } from './fields.ts';
 import { icon } from './icons.ts';
-import { noteActions } from './written.ts';
+import { noteActions, spotOf, written } from './written.ts';
 
 /**
  * @component What the traveller writes about one place of the trip: the booking, a note, the
@@ -43,6 +43,7 @@ export class NoteForm extends ViajarElement {
   override render() {
     const { ctx, place, stay } = this;
     const note = ctx.trip?.notes[place] ?? {};
+    const map = spotOf(note);
     const save = (change: Partial<PlaceNote>) =>
       ctx.dispatch({ type: 'set-note', place, note: change });
     return html`<div class="form">
@@ -78,6 +79,7 @@ export class NoteForm extends ViajarElement {
         note.contact,
         (x) => save({ contact: x }),
       )}
+      ${map ? html`<p>${written(ctx, map)}</p>` : nothing}
       <div class="actions">${noteActions(ctx, note)}</div>
       ${moneyField(
         stay
